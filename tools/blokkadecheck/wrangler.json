@@ -2,6 +2,14 @@
   "name": "blokkadecheck",
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "tools.properaccess.nl/blokkadecheck*", "zone_name": "properaccess.nl" }
+  ],
   "browser": { "binding": "BROWSER" },
+  "ratelimits": [
+    { "name": "SCAN_LIMIT", "namespace_id": "4701", "simple": { "limit": 3, "period": 60 } }
+  ],
+  "observability": { "enabled": false },
   "rules": [{ "type": "Text", "globs": ["**/axe.min.js"], "fallthrough": true }]
 }
