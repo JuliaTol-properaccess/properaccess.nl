@@ -51,6 +51,7 @@
   var busy = false;
   var widgetId = null;
   var pendingToken = null;
+  var laadTekst = '';
 
   // axe-regel -> { profiel, regel }
   var regelIndex = {};
@@ -80,7 +81,15 @@
             appearance: 'interaction-only',
             execution: 'execute',
             callback: function (token) { if (pendingToken) { pendingToken.resolve(token); pendingToken = null; } },
-            'error-callback': function () { if (pendingToken) { pendingToken.reject(new Error('turnstile')); pendingToken = null; } }
+            'error-callback': function () { if (pendingToken) { pendingToken.reject(new Error('turnstile')); pendingToken = null; } },
+            // Turnstile vraagt soms om een vinkje. De laadtekst klopt dan niet: de controle wacht op de bezoeker.
+            'before-interactive-callback': function () {
+              statusEl.classList.remove('bc-loading--busy');
+              statusEl.textContent = 'Vink eerst het vakje "Ik ben geen robot" aan. Daarna start de controle.';
+            },
+            'after-interactive-callback': function () {
+              if (busy) { statusEl.classList.add('bc-loading--busy'); statusEl.textContent = laadTekst; }
+            }
           });
         } else {
           window.turnstile.reset(widgetId);
@@ -135,7 +144,8 @@
     var host = new URL(url).host;
 
     result.hidden = true;
-    setBusy(true, 'We openen ' + host + ' en controleren de pagina. Dit kan even duren.');
+    laadTekst = 'We openen ' + host + ' en controleren de pagina. Dit kan even duren.';
+    setBusy(true, laadTekst);
 
     getToken()
       .then(function (token) {
