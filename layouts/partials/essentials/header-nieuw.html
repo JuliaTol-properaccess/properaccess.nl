@@ -15,7 +15,7 @@
 
   Actieve link: aria-current="page" als de link precies naar deze pagina gaat,
   aria-current="true" als deze pagina eronder valt (een blogartikel onder
-  "/ kennis"). Beide krijgen de stijl uit het prototype: magenta, onderstreept.
+  "Kennis"). Beide krijgen de stijl uit het prototype: magenta, onderstreept.
 
   Onder 960 pixels past de lijst niet in de balk (gemeten: vanaf 930 past
   hij op één regel). Dan verschijnt een knop
@@ -25,12 +25,12 @@
 */}}
 {{ $hier := .RelPermalink }}
 {{ $links := slice
-  (dict "label" "/ onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
-  (dict "label" "/ training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
-  (dict "label" "/ tools" "href" "/tools/" "onder" (slice "/tools/"))
-  (dict "label" "/ kennis" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/academy/" "/eaa/"))
-  (dict "label" "/ over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
-  (dict "label" "/ contact" "href" "/contact/" "onder" (slice "/contact/"))
+  (dict "label" "Onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
+  (dict "label" "Training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
+  (dict "label" "Tools" "href" "/tools/" "onder" (slice "/tools/"))
+  (dict "label" "Kennis" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/academy/" "/eaa/"))
+  (dict "label" "Over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
+  (dict "label" "Contact" "href" "/contact/" "onder" (slice "/contact/"))
 }}
 <header class="hn" id="hn">
   <div class="hn__bar">
@@ -80,7 +80,7 @@
   .hn__logo img { height: 2rem; width: auto; max-width: none; flex: none; }
   .hn__lijst {
     list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 24px;
-    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 14px;
+    font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 600;
   }
   .hn__lijst li { margin: 0; padding: 0; }
   .hn__lijst li::before { content: none; }
@@ -90,7 +90,7 @@
   .hn__acties { display: flex; align-items: center; gap: 12px; flex: none; }
   .hn__zoek {
     display: inline-flex; align-items: center; gap: 8px; cursor: pointer; min-height: 44px;
-    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 14px; color: #1F2937;
+    font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 600; color: #1F2937;
     background: none; border: 0; padding: 8px 6px;
   }
   .hn__zoek:hover { color: #A30D4B; text-decoration: underline; text-underline-offset: 6px; }
@@ -105,7 +105,7 @@
   .hn__cta[aria-current]:hover { background: #A30D4B; color: #fff; }
   .hn__toggle {
     display: inline-flex; align-items: center; gap: 10px; cursor: pointer; min-height: 44px;
-    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 14px; color: #1F2937;
+    font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 600; color: #1F2937;
     background: #fff; border: 1.5px solid #1F2937; border-radius: 10px; padding: 8px 14px;
   }
   .hn__toggle[hidden] { display: none; }
