@@ -1,28 +1,22 @@
 {{/*
-  Aankondiging op de plek waar de gratis PDF-check stond.
+  De hoofdpagina van de PDF-tool van Proper Access, op /tools/pdf-toegankelijk/ en
+  /en/tools/pdf-accessibility/.
 
-  Die tool is op 19 augustus 2026 offline gehaald, op besluit van Julia. De opvolger staat op
-  pdf-toegankelijk.nl en valt in twee delen.
+  Geschiedenis. Tot 19 augustus 2026 stond op /tools/pdf-checker/ een gratis PDF-check; die is op
+  besluit van Julia offline gehaald. De opvolger stond op pdf-toegankelijk.nl. Sinds de verhuizing
+  (besluit Julia, 27 november 2026, plan ~/.claude/plans/properaccess-pdf-verhuizing.md) draait de
+  tool op pdf.properaccess.nl en staan de hoofdpagina, de infopagina's en de kennisbank hier. De oude
+  adressen /tools/pdf-checker/ en /en/tools/pdf-checker/ zijn aliassen van deze pagina. De
+  doeladressen staan ook in `webapp/properaccess.py` van de app; verandert hier een pad, dan daar ook.
 
-  Sinds 7 september 2026 is het controleren openbaar: iedereen kan er zonder account een PDF laten
-  nakijken op pdf-toegankelijk.nl/controleren. Het repareren draait nog in besloten test. Tot
-  14 oktober 2026 stond onderaan een wachtlijst voor het repareren; die is eraf gehaald op besluit
-  van Julia. Het formulier staat in de git-historie, met de bron `pdf-tool-wachtlijst`.
-
-  Deze pagina was de tweede meest bezochte pagina van de site, dus de URL blijft bestaan.
+  Het menu van de app linkt naar #zelf-repareren: de NL-content heeft een kop met dat id.
 
   De tekst staat in de contentbestanden, in het Nederlands en in het Engels apart. Deze layout knipt
   die tekst bij elke h2 in een eigen sectie over de volle paginabreedte, met een tekening ernaast.
   Welke tekening en welke ondergrond bij een kop horen staat in $secties hieronder, op de id die
   Hugo van de kop maakt. Verandert een kop van tekst, dan verandert die id mee en valt de tekening
-  weg zonder dat de pagina stukgaat. Zet hem er dan opnieuw in.
-
-  Terugzetten van de oude tool kan door in het contentbestand `layout: "pdf-checker"` te zetten en
-  `static/js/tool-pdf-checker.js` uit de git-historie te halen.
-
-  Het formulier gebruikt `paFormSubmit` uit `static/js/form-submit.js`, dat in de footer op elke pagina
-  staat. Dat stuurt naar de Cloudflare Worker die het adres in het CRM zet, dus er komt geen nieuwe
-  verwerker bij en het adres blijft in de EU.
+  weg zonder dat de pagina stukgaat. Zet hem er dan opnieuw in. Een sectie zonder tekening krijgt
+  de volle breedte, voor de vergelijkingstabel en de vragen.
 */}}
 {{ define "main" }}
 {{ $nl := eq .Lang "nl" }}
@@ -31,9 +25,9 @@
      repareren, over de grens van de tool en over waar het document blijft; een van die drie hier
      neerzetten zou de controle iets laten beloven wat hij niet doet. */}}
 {{ $secties := dict
-  "wat-we-van-je-bewaren"          (dict "visual" "eu"        "toon" "grijs")
+  "zelf-repareren"                 (dict "visual" "reparatie" "toon" "wit")
+  "veelgestelde-vragen"            (dict "toon" "donker")
   "what-we-keep"                   (dict "visual" "eu"        "toon" "grijs")
-  "de-stap-na-de-controle"         (dict "visual" "reparatie" "toon" "wit")
   "the-step-after-the-check"       (dict "visual" "reparatie" "toon" "wit")
   "wat-de-tool-niet-doet"          (dict "visual" "grens"     "toon" "donker")
   "what-the-tool-does-not-do"      (dict "visual" "grens"     "toon" "donker")
@@ -55,11 +49,13 @@
         <span class="hp-hero__badge">{{ if $nl }}Gratis controleren, zonder account{{ else }}Checking is free, no account{{ end }}</span>
         <h1 class="pdfann-hero__title">{{ .Title }}</h1>
         <div class="pdfann-hero__intro">{{ $intro | safeHTML }}</div>
-        {{/* Sinds 7 september 2026 is de controle er echt, dus de knop gaat ernaartoe. De tweede knop,
-             naar de wachtlijst, is op 14 oktober 2026 met de wachtlijst verdwenen. */}}
+        {{/* Controleren is gratis en zonder account; voor repareren en omzetten vraag je de tool aan. */}}
         <div class="pdfann-hero__actions">
-          <a class="hp-btn hp-btn--primary" href="https://pdf-toegankelijk.nl/controleren">
+          <a class="hp-btn hp-btn--primary" href="https://pdf.properaccess.nl/controleren">
             {{ if $nl }}Controleer je PDF{{ else }}Check your PDF{{ end }}
+          </a>
+          <a class="hp-btn hp-btn--outline" href="https://pdf.properaccess.nl/aanvragen">
+            {{ if $nl }}Tool aanvragen{{ else }}Request the tool{{ end }}
           </a>
         </div>
       </div>
@@ -78,16 +74,17 @@
   {{ $body  := $full | replaceRE `(?s)^<h2[^>]*>.*?</h2>` "" }}
   {{ $meta  := index $secties $id }}
   {{ $toon  := cond (ne $meta nil) (index $meta "toon") "wit" }}
-  <section class="pdfann-blok pdfann-blok--{{ $toon }}{{ if modBool $i 2 }} pdfann-blok--gespiegeld{{ end }}" id="{{ $id }}">
+  {{ $beeld := and (ne $meta nil) (isset $meta "visual") }}
+  <section class="pdfann-blok pdfann-blok--{{ $toon }}{{ if not $beeld }} pdfann-blok--breed{{ else if modBool $i 2 }} pdfann-blok--gespiegeld{{ end }}" id="{{ $id }}">
     <div class="hp-container">
       <div class="pdfann-blok__grid">
         <div class="pdfann-blok__tekst">
           <h2 class="pdfann-blok__kop">{{ $kop | safeHTML }}</h2>
           {{ $body | safeHTML }}
         </div>
-        {{ with $meta }}
+        {{ if $beeld }}
         <div class="pdfann-blok__visual" aria-hidden="true">
-          {{ partial (printf "tools/pdf-aankondiging/svg-%s.html" (index . "visual")) (dict "nl" $nl) }}
+          {{ partial (printf "tools/pdf-aankondiging/svg-%s.html" (index $meta "visual")) (dict "nl" $nl) }}
         </div>
         {{ end }}
       </div>

@@ -18646,6 +18646,158 @@ html.dark .contrast-voorbeeld__swatch {
   color: #fff;
 }
 
+/* ─── Sinds de verhuizing van de PDF-tool (december 2026): lijsten, links, tabel en vragen in
+   de secties, en secties zonder tekening over de volle breedte. ─── */
+
+.pdfann-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pdfann-blok--breed .pdfann-blok__grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pdfann-blok--breed .pdfann-blok__tekst {
+  max-width: 64rem;
+}
+
+.pdfann-blok__tekst ul,
+.pdfann-blok__tekst ol {
+  margin: 0 0 1rem;
+  padding-left: 1.4em;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: #4B5563;
+}
+
+.pdfann-blok__tekst ul { list-style: disc; }
+.pdfann-blok__tekst ol { list-style: decimal; }
+
+.pdfann-blok__tekst li {
+  margin-bottom: 0.5rem;
+}
+
+.pdfann-blok__tekst a:not(.btn):not(.hp-btn) {
+  color: #A30D4B;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.pdfann-blok--donker .pdfann-blok__tekst a:not(.btn):not(.hp-btn) {
+  color: #fff;
+}
+
+.pdfann-blok--donker .pdfann-blok__tekst li {
+  color: #d1d5db;
+}
+
+.pdftool-beeld {
+  margin: 1.5rem 0 0;
+}
+
+.pdftool-beeld img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #1F2937;
+  border-radius: 0.75rem;
+}
+
+.pdftool-beeld figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #4B5563;
+}
+
+.pdftool-tabel {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid #1F2937;
+  border-radius: 0.75rem;
+}
+
+.pdftool-tabel:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 2px;
+}
+
+.pdftool-tabel table {
+  width: 100%;
+  min-width: 48rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #1F2937;
+}
+
+.pdftool-tabel caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.pdftool-tabel th,
+.pdftool-tabel td {
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid #d1d5db;
+  text-align: left;
+  vertical-align: top;
+}
+
+.pdftool-tabel thead th {
+  background: #1F2937;
+  color: #fff;
+}
+
+.pdftool-tabel th[scope="rowgroup"] {
+  background: #f5f5f5;
+  font-weight: 800;
+}
+
+.pdftool-tabel th[scope="row"] {
+  font-weight: 600;
+}
+
+.pdftool-tabel td:nth-child(2) {
+  font-weight: 700;
+}
+
+.pdftool-vraag {
+  background: #fff;
+  border-radius: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding: 0 1.25rem;
+}
+
+.pdftool-vraag summary {
+  cursor: pointer;
+  padding: 1rem 0;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.pdftool-vraag summary:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 2px;
+}
+
+.pdfann-blok--donker .pdftool-vraag p,
+.pdfann-blok--donker .pdftool-vraag li {
+  color: #1F2937;
+}
+
+.pdfann-blok--donker .pdfann-blok__tekst .pdftool-vraag a:not(.btn):not(.hp-btn) {
+  color: #A30D4B;
+}
+
+.pdftool-vraag[open] {
+  padding-bottom: 1rem;
+}
+
 /* ─── Wachtlijst ─── */
 
 .pdfann-wachtlijst {
