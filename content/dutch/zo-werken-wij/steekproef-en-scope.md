@@ -57,16 +57,16 @@ De standaard. We toetsen alle 55 succescriteria van WCAG 2.2 op niveau A en AA, 
 {{< /section-card >}}
 {{< section-card title="Contentaudit" >}}
 
-Alleen de content, niet de techniek. Geschikt als de techniek bij een externe leverancier ligt en je daar zelf niets aan kunt veranderen. We toetsen 33 succescriteria. Eventuele technische problemen schrijven we wel op, zodat je leverancier ermee aan de slag kan.
+Alleen de content, niet de techniek. Geschikt als de techniek bij een externe leverancier ligt en je daar zelf niets aan kunt veranderen. We toetsen 33 succescriteria. Een technisch probleem dat binnen het systeemonderzoek van je leverancier valt, melden we je apart, buiten het rapport.
 
 [Lees over de contentaudit →](/contentaudit/)
 
 {{< /section-card >}}
-{{< section-card title="Techniek- of systeemaudit" >}}
+{{< section-card title="Techniekaudit" >}}
 
 Voor softwareleveranciers en productteams die een component, plug-in of compleet platform laten toetsen. We toetsen 48 succescriteria: alles behalve de criteria die over multimedia en pure content gaan.
 
-[Lees over de techniek- of systeemaudit →](/techniekaudit/)
+[Lees over de techniekaudit →](/techniekaudit/)
 
 {{< /section-card >}}
 {{< section-card title="Hercontrole" >}}

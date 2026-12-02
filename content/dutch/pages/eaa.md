@@ -146,7 +146,7 @@ Boekingssites, reisapps en de verkoop van vervoerbewijzen. Het toezicht op perso
 
 {{< section-card title="E-books, streaming en software" >}}
 E-boeken en lezers, streamingdiensten en software die je aan consumenten levert. EN 301 549 stelt ook eisen aan de documentatie die je meelevert.
-[Techniek- of systeemaudit](/techniekaudit/)
+[Techniekaudit](/techniekaudit/)
 {{< /section-card >}}
 
 {{< section-card title="Ben je overheid? Dan geldt het BDTO" >}} Een overheidsinstantie of publiekrechtelijke instelling valt onder het Besluit digitale toegankelijkheid overheid. Voor je eigen website geldt het ene of het andere, nooit allebei. [Toegankelijkheid voor de overheid](/digitale-toegankelijkheid-overheid/) {{< /section-card >}}

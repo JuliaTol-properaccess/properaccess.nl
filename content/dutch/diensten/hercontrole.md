@@ -88,13 +88,12 @@ sections:
     eyebrow: "Voor elke audit"
     title: "Voor welk type audit?"
     intro: "We doen hercontroles op alle audits die we eerder hebben uitgevoerd. Het type hercontrole volgt het type audit."
-    columns: 4
+    columns: 3
     stijl: "rand"
     items:
       - { kicker: "Na een", title: "Volledige audit", link: "/toegankelijkheidsonderzoek/", linklabel: "Volledige hercontrole" }
       - { kicker: "Na een", title: "Contentaudit", link: "/contentaudit/", linklabel: "Content-hercontrole" }
       - { kicker: "Na een", title: "Techniekaudit", link: "/techniekaudit/", linklabel: "Techniek-hercontrole" }
-      - { kicker: "Na een", title: "Systeemaudit", text: "Systeem-hercontrole" }
 
   - type: price-split
     id: "prijs"
