@@ -1,0 +1,21 @@
+{{/* Kennisbank van de PDF-tool: het overzicht (_index.md) en elk artikel, NL en EN.
+     De list-layout van tools toont anders het tooloverzicht. Verder gelijk aan de standaard
+     single-layout, plus een klikvlak van minstens 24px voor links die alleen in een
+     lijstitem staan ("Verder lezen", "Only in Dutch"), voor WCAG 2.5.8. */}}
+{{ define "main" }}
+  {{ partial "page-header" . }}
+  <style>
+    .pdf-kennisbank li > a:only-child { display: inline-block; min-height: 24px; padding-block: 4px; }
+  </style>
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          <div class="content pdf-kennisbank">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}
