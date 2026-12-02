@@ -19,7 +19,7 @@ keywords:
 # De vroegere features en vragen staan in de git-historie (vóór 22-11-2026).
 faqs:
   - question: Wat kost een toegankelijkheidsaudit?
-    answer: "De kosten hangen af van de omvang en complexiteit van je digitale product. Tot en met 31 december kosten de meeste audits van een website tussen € 2.195 en € 2.795 exclusief btw, inclusief hercontrole. Een eenvoudige website zit aan de onderkant, een gemiddelde website aan de bovenkant. Voor een prijs op maat vul je het formulier hierboven in: binnen 1 werkdag heb je een offerte."
+    answer: "De kosten hangen af van de omvang en complexiteit van je digitale product. De meeste audits van een website tussen € 2.195 en € 2.795 exclusief btw, inclusief hercontrole. Een eenvoudige website zit aan de onderkant, een gemiddelde website aan de bovenkant. Voor een prijs op maat vul je het formulier hierboven in: binnen 1 werkdag heb je een offerte."
   - question: Hoe lang duurt een audit?
     answer: "Meestal 1 tot 4 weken. Dat hangt af van de omvang en complexiteit van je website."
   - question: Kan het ook sneller?
