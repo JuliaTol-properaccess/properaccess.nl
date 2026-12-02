@@ -55,7 +55,7 @@ Dit werkt alleen in een **tagged PDF**. Zorg dus dat je document eerst van tags 
 
 Niet alle tekstverwerkers voegen automatisch een _Quote_\-tag toe bij export naar PDF. Vaak moet je dit dus handmatig aanpassen in Acrobat Pro.
 
-Zit er in je document helemaal geen tagstructuur, dan begin je een stap eerder. [pdf-toegankelijk.nl](https://pdf-toegankelijk.nl) zet die basisstructuur er alsnog in, met koppen, alinea's, lijsten en tabellen, zonder dat er iets verandert aan wat je ziet. Het fijnwerk zoals dit citaat blijft daarna handwerk in Acrobat. De tool is van ons en nu in besloten test.
+Zit er in je document helemaal geen tagstructuur, dan begin je een stap eerder. [De PDF-tool van Proper Access](/tools/pdf-toegankelijk/) zet die basisstructuur er alsnog in, met koppen, alinea's, lijsten en tabellen, zonder dat er iets verandert aan wat je ziet. Het fijnwerk zoals dit citaat blijft daarna handwerk in Acrobat. De tool is van ons en nu in besloten test.
 
 ## Conclusie
 
