@@ -16,7 +16,7 @@ kolommen:
       - { naam: "App-audit", url: "/app-toegankelijkheid-testen/" }
       - { naam: "Training webredactie", url: "/trainen-van-webredactie/" }
       - { naam: "Contentaudit", url: "/contentaudit/" }
-      - { naam: "Techniek- of systeemaudit", url: "/techniekaudit/" }
+      - { naam: "Techniekaudit", url: "/techniekaudit/" }
       - { naam: "Hercontrole", url: "/hercontrole/" }
       - { naam: "Hulp bij de EAA", url: "/hulp-bij-europese-toegankelijkheidswetgeving/" }
       - { naam: "Offerte aanvragen", url: "/offerte-wcag-onderzoek/" }

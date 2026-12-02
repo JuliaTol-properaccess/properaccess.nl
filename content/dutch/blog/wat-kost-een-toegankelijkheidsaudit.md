@@ -72,7 +72,6 @@ met de extra kostenfactoren van checkout, account en productfilters.
 | Mini-audit: een senior auditor kijkt tot 5 uur met de hand | 495 euro |
 | Content-audit: teksten, afbeeldingen, video's, documenten | v.a. 1.650 euro |
 | Techniekaudit: HTML, ARIA, toetsenbord, formuliervalidatie | v.a. 1.995 euro |
-| Systeem-audit: herbruikbare componenten en design systems | 3.800 euro |
 | Nabespreking van het rapport | in de prijs |
 | Eerste hercontrole, binnen 12 weken na oplevering | in de prijs |
 | Extra uur nabespreking | 250 euro |

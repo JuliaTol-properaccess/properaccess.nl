@@ -133,8 +133,8 @@ paginanav:
 <div class="ca-split__main ca-stack ca-stack--sm">
 <span class="ca-eyebrow">Afbakening</span>
 <h2 class="ca-h2">Wat gebeurt er met technische problemen?</h2>
-<p class="ca-muted">Technische problemen nemen we als informatie op, zodat je ze kunt doorgeven aan de juiste partij.</p>
-<p class="ca-muted">Tijdens dit onderzoek kijken we ook in het techniekonderzoek dat je leverancier heeft laten opstellen. Daarom vragen we je om dat technische rapport met ons te delen. Zo voorkomen we dubbele bevindingen en kunnen we beter bepalen waar een probleem thuishoort.</p>
+<p class="ca-muted">Valt een technisch probleem binnen de scope van het systeemonderzoek van je leverancier, dan hoort het niet in de contentaudit. Het telt dan ook niet mee voor je nalevingsstatus. Zo staat het in de beleidslijn van Logius. We melden het je wel apart, zodat je het aan je leverancier kunt doorgeven.</p>
+<p class="ca-muted">Is niet duidelijk of het probleem binnen die scope valt, dan nemen we het op in de contentaudit. Daarom vragen we je om het rapport van het systeemonderzoek met ons te delen. Daarin staat wat er is onderzocht.</p>
 </div>
 <div class="ca-split__side ca-stack ca-stack--sm">
 <div class="ca-duo">
