@@ -12,7 +12,7 @@ tags:
   - "alt-tekst"
   - "koppen"
 description: "Een PDF uit InDesign kan er perfect uitzien en toch onbruikbaar zijn met een schermlezer. Dit zijn de fouten die ik in audits terugzie, en hoe je ze in InDesign voorkomt."
-meta_description: "Toegankelijke PDF maken in InDesign? Dit zijn de fouten uit onze audits: koppen, leesvolgorde, alt-tekst en tabellen. Zo voorkom je ze."
+meta_description: "Toegankelijke PDF maken in InDesign? Dit zijn de fouten uit onze audits: koppen, leesvolgorde, alt-tekst en tabellen. Zo voorkom en vind je ze."
 keywords:
   - toegankelijk indesign
   - indesign toegankelijke pdf
@@ -99,13 +99,20 @@ Gaat het document naar de drukker, kies dan Adobe PDF (Print). Zet Compatibility
 
 Vul vóór de export bij File > File Info een titel in. Die neemt InDesign mee naar de PDF.
 
-## Mijn controle in Acrobat Pro
+## Controleer je PDF met onze PDF-tool
 
-Een PDF uit InDesign is zelden in één keer klaar. Dit loop ik na voordat ik een document goedkeur:
+Een PDF uit InDesign is zelden in één keer klaar. Controleer daarom elke export voordat hij online gaat. Daarvoor hebben we de [PDF-tool van Proper Access](/tools/pdf-toegankelijk/) gebouwd. De controles komen uit dezelfde bevindingen die we in onze audits opschrijven.
 
-1. **Titel.** Bij File > Properties staat op het tabblad Description een titel. Op het tabblad Initial View staat bij Show de optie Document Title, en niet de bestandsnaam.
-2. **Taal.** Op het tabblad Advanced is de taal van het document ingesteld. Zonder taal leest een schermlezer de tekst voor in zijn standaardtaal, en dat is niet altijd Nederlands.
-3. **Tags.** In het paneel Tags kloppen de koppen, lijsten en tabellen met wat je op de pagina ziet. Vul rijkoppen hier aan.
-4. **Volgorde.** In het paneel Order staat de inhoud in de volgorde waarin je hem zou lezen.
+Op [pdf.properaccess.nl/controleren](https://pdf.properaccess.nl/controleren) controleer je een PDF tot 10 MB, gratis en zonder account. De controle vindt de fouten uit dit artikel:
 
-Daarna draai ik PAC. Die tool vindt tekst die buiten de tags is gevallen, iets wat je in Acrobat makkelijk mist. Hoe dat werkt, lees je in [niet-getagde tekst in een PDF herkennen](/blog/hoe-herken-je-niet-getagde-tekst-in-een-pdf/).
+- tekst die eruitziet als een kop, maar als gewone alinea is getagd;
+- een documenttitel als kop van het hoogste niveau, met direct daarna nog zo'n kop;
+- een titel die niet wordt getoond, of een taal die ontbreekt;
+- afbeeldingen zonder tekstalternatief, of met een bestandsnaam als alt-tekst;
+- tabellen zonder kopcellen, en tabellen die alleen voor de opmaak dienen;
+- opsommingen die niet als lijst zijn gemarkeerd;
+- tekst die buiten de tagstructuur staat.
+
+Daarnaast meet de controle het contrast per tekstkleur. Bij elk punt staat op welke pagina het zit, met een link naar de uitleg in onze kennisbank.
+
+Twee dingen beslist de tool niet voor je: of een alt-tekst beschrijft wat er te zien is, en of de leesvolgorde logisch is. Die loop je zelf na. Kom je er niet uit, dan kan ons team [je PDF repareren](/tools/pdf-toegankelijk/laten-repareren/).
