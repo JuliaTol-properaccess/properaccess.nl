@@ -113,7 +113,7 @@ Aan een bedrag zie je niet wat je ervoor krijgt. Deze zes vragen halen dat boven
   </li>
   <li>
     <strong>Mag ik vragen stellen na oplevering?</strong>
-    En zo ja, wat dat kost. Bij ons loopt dat via de strippenkaart, vanaf 20 euro per vraag.
+    En zo ja, wat dat kost. Bij ons loopt dat via de strippenkaart, 25 euro per vraag.
   </li>
 </ul>
 

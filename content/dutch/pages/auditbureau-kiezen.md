@@ -32,7 +32,7 @@ faqs:
   - question: "Hoelang duurt een onderzoek?"
     answer: "Een mini-audit levert binnen een week resultaat op. Een volledig onderzoek duurt gewoonlijk drie tot vijf weken, inclusief de interne review door de tweede auditor."
   - question: "Kan ik na het rapport vragen blijven stellen?"
-    answer: "Ja. Zodra je een rapport van ons hebt, loopt het contact rechtstreeks met een senior auditor. Vragen gaan via de strippenkaart: één vraag over één onderwerp kost één strip, en vervolgvragen in dezelfde draad kosten niets extra. De strip gaat er af op het moment dat wij antwoorden, dus een vraag die buiten scope valt kost je niets. Een strip kost € 20 tot € 25, afhankelijk van de bundel, en een bundel is twaalf maanden geldig.\n\nBen je nog geen klant, dan spreek je eerst onze relatiebeheerder."
+    answer: "Ja. Zodra je een rapport van ons hebt, loopt het contact rechtstreeks met een senior auditor. Vragen gaan via de strippenkaart: één vraag over één onderwerp kost één strip, en vervolgvragen in dezelfde draad kosten niets extra. De strip gaat er af op het moment dat wij antwoorden, dus een vraag die buiten scope valt kost je niets. Een strip kost € 25 en een bundel is twaalf maanden geldig.\n\nBen je nog geen klant, dan spreek je eerst onze relatiebeheerder."
   - question: "Wat als jullie een systeem niet kennen?"
     answer: "We kennen er inmiddels zo’n 150, van maatwerkframeworks tot standaard-CMS’en met modules en plug-ins eroverheen. Kom je met iets dat we nog niet zijn tegengekomen, dan verandert dat weinig aan het onderzoek: we toetsen wat de bezoeker in de browser krijgt. Bij het oplossen denken we mee over wat er binnen de grenzen van jouw systeem mogelijk is."
 ---

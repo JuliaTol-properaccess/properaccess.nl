@@ -54,7 +54,7 @@ Bij Proper Access werken we daarom met indicatieve ranges:
 | Mini-audit (handmatige eerste controle) | € 495 exclusief btw |
 | Eerste hercontrole na fixes                | in de prijs       |
 | Nabespreking met je team              | in de prijs       |
-| Strippenkaart (per vraag)             | € 20 tot € 25     |
+| Strippenkaart (per vraag)             | € 25              |
 
 Waar je in die range zit, hangt af van je webshop. Een eenvoudige Shopify-shop zit aan de onderkant. Een marketplace met meerdere talen, een uitgebreid accountgedeelte, subdomeinen met eigen templates en een actieve blog zit aan de bovenkant. De meeste Nederlandse webshops vallen in de categorie gemiddeld en liggen rond de € 2.850.
 

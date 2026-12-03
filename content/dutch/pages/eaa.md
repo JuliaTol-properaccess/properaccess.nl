@@ -244,7 +244,7 @@ Een handmatig onderzoek volgens WCAG-EM, getoetst aan WCAG 2.2 niveau AA. Je kri
 Tot 5 uur handmatige controle door een senior auditor. Voor als je eerst wilt weten hoe groot het probleem is voordat je een heel traject start.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Vragen tijdens het oplossen" prijs="€ 20 tot € 25 per vraag" link="/strippenkaart/" cta="Bekijk de strippenkaart" >}}
+{{< dienst-kaart title="Vragen tijdens het oplossen" prijs="€ 25 per vraag" link="/strippenkaart/" cta="Bekijk de strippenkaart" >}}
 Kom je bij een bevinding niet verder, dan leg je de vraag voor aan een senior auditor. Eén strip is één vraag over één onderwerp; vervolgvragen in dezelfde draad kosten niets extra.
 {{< /dienst-kaart >}}
 
