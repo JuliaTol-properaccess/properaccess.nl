@@ -148,7 +148,7 @@ Een tool laat zien dát er iets mis is. Wat een goed alternatief is, staat er ze
 
 Onder elke check in de WCAG Radar zit een link waarmee je die bevinding voorlegt aan een senior auditor.
 
-Eén strip is één vraag over één onderwerp. Vervolgvragen in dezelfde draad kosten niets extra, en de strip gaat er pas af als wij antwoorden. Valt je vraag buiten onze scope, dan kost hij dus niets. Je hoort binnen 3 tot 5 werkdagen iets, en afhankelijk van de bundel betaal je € 20 tot € 25 per vraag.
+Eén strip is één vraag over één onderwerp. Vervolgvragen in dezelfde draad kosten niets extra, en de strip gaat er pas af als wij antwoorden. Valt je vraag buiten onze scope, dan kost hij dus niets. Je hoort binnen 3 tot 5 werkdagen iets, en een vraag kost € 25.
 
 {{< /section-highlight >}}
 
@@ -214,7 +214,7 @@ We toetsen je website, webshop of app handmatig volgens WCAG-EM, de evaluatiemet
 Welk type onderzoek past hangt af van wat je zelf kunt veranderen. Wil je eerst een indicatie, dan is er de [mini-audit](/webshop-quickscan/) van € 495.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Vragen tijdens het oplossen" prijs="€ 20 tot € 25 per vraag" link="/strippenkaart/" cta="Bekijk de strippenkaart" >}}
+{{< dienst-kaart title="Vragen tijdens het oplossen" prijs="€ 25 per vraag" link="/strippenkaart/" cta="Bekijk de strippenkaart" >}}
 Het oplossen doet je eigen team. De vragen die daarbij ontstaan gaan bijna altijd over wat een goed alternatief is. Met een strip bekijken we alternatieven, reviewen we code of testen we tussentijds, zonder dat er een traject omheen hoeft.
 
 Wil je je team opleiden, dan kan dat met een [training voor devteams](/training-devteams/) of voor je [webredactie](/trainen-van-webredactie/).

@@ -197,7 +197,7 @@ Wil je weten waar jouw website staat? Neem [contact op](https://www.properaccess
 
 Liever eerst zelf checken? Gebruik onze [gratis tools](https://www.properaccess.nl/tools/) om de basis te controleren. Wil je een onderbouwing die standhoudt richting het Register of een toezichthouder, kijk dan bij de [toegankelijkheidsaudit](/toegankelijkheidsonderzoek/).
 
-Kom je bij het zelf verbeteren ergens niet uit, dan kun je die ene vraag voorleggen via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip, vanaf 20 euro, en een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen. Vervolgvragen in dezelfde draad zijn gratis.
+Kom je bij het zelf verbeteren ergens niet uit, dan kun je die ene vraag voorleggen via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip van 25 euro, en een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen. Vervolgvragen in dezelfde draad zijn gratis.
 
 ---
 
