@@ -564,6 +564,57 @@ dl.dash-research-list dd {
   color: #A30D4B;
 }
 
+/* ── Steekproef ────────────────────────────────── */
+
+.dash-sample {
+  margin: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.dash-sample > h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.dash-sample > p {
+  margin: 0 0 0.75rem;
+}
+
+.dash-sample-details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #A30D4B;
+  padding: 0.25rem 0;
+}
+
+.dash-sample-details[open] > summary {
+  margin-bottom: 0.75rem;
+}
+
+.dash-sample-list {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.dash-sample-list li {
+  margin-bottom: 0.6rem;
+}
+
+.dash-sample-title {
+  display: block;
+  font-weight: 600;
+}
+
+.dash-sample-url {
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+
 /* ── Voortgang section ─────────────────────────── */
 
 .dash-voortgang {
@@ -781,7 +832,9 @@ dl.dash-research-list dd {
   flex-wrap: wrap;
 }
 
-.filter-group[hidden] {
+.filter-group[hidden],
+.filters[hidden],
+.expand-controls[hidden] {
   display: none !important;
 }
 
@@ -1511,6 +1564,14 @@ figure.chart figcaption {
   }
 
   .issue {
+    break-inside: avoid;
+  }
+
+  .dash-sample-details > summary {
+    display: none;
+  }
+
+  .dash-sample-list li {
     break-inside: avoid;
   }
 }
