@@ -31,7 +31,7 @@ Overheidsorganisaties én bedrijven die aan de overheid of consumenten leveren, 
 
 - Mensen met een visuele beperking of gebruikers in fel zonlicht kunnen informatie niet lezen.
 - De gebruikerservaring verslechtert, ook voor mensen zonder beperking.
-- De software voldoet niet aan WCAG 2.1 AA, met mogelijke juridische of. contractuele gevolgen
+- De software voldoet niet aan EN 301 549, met mogelijke juridische of contractuele gevolgen
 
 Kortom: het is essentieel dat gebruikersinterfaces niet blindelings de huisstijlkleuren uit een logo gebruiken, maar deze eerst toetsen op toegankelijkheid.
 

@@ -176,7 +176,7 @@ Ja. WCAG 2.1 is nog steeds een geldige standaard. Maar omdat WCAG 2.2 achterwaar
 Kort gezegd: ja, voor de meeste organisaties is WCAG verplicht. De wetgeving verschilt per sector:
 
 - **Bedrijfsleven:** de European Accessibility Act (EAA) is de WCAG-wet voor het bedrijfsleven. Heb je 10 of meer medewerkers, dan is de toegankelijkheid van je website verplicht sinds juni 2025. Ben je kleiner, dan geldt die plicht zodra je jaaromzet én je balanstotaal boven de 2 miljoen euro liggen. De EAA verwijst naar de Europese norm EN 301 549, die op haar beurt verwijst naar WCAG.
-- **Overheid:** het Besluit digitale toegankelijkheid overheid (BDTO) verplicht overheidswebsites al langer om aan WCAG te voldoen.
+- **Overheid:** het Besluit digitale toegankelijkheid overheid (BDTO) verplicht overheidswebsites al langer om aan EN 301 549 te voldoen.
 - **Semipublieke sector:** organisaties in het onderwijs, de zorg en de cultuursector vallen vaak onder de EAA of het BDTO, afhankelijk van hun financiering en rechtsvorm.
 
 De WCAG-wetgeving is dus geen optie meer; het is een verplichting. Hoe eerder je begint, hoe minder het kost.
