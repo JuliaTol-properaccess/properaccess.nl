@@ -745,6 +745,15 @@ document.addEventListener("DOMContentLoaded", () => {
   let activeImpact = "all";
   let activeStatus = "all";
 
+  // Rapport zonder bevindingen: filterknoppen met overal 0 weglaten, en
+  // "Alles uitklappen" alleen tonen als er iets uit te klappen is.
+  if (issues.length === 0) {
+    document.querySelectorAll(".dash-findings .filters").forEach((el) => (el.hidden = true));
+    if (!document.querySelector("#issues details")) {
+      document.querySelectorAll(".dash-findings .expand-controls").forEach((el) => (el.hidden = true));
+    }
+  }
+
   /* =========================================================
      1️⃣ Lees TYPE en IMPACT exact uit de DOM
   ========================================================= */
@@ -1197,7 +1206,9 @@ document.addEventListener("DOMContentLoaded", () => {
       article.hidden = !hasVisible;
     });
 
-    noResults.hidden = visible !== 0;
+    // Zonder bevindingen (bv. een hercontrole waarin alles is opgelost) is er
+    // niets te filteren; dan klopt "geen bevindingen voor dit filter" niet.
+    noResults.hidden = issues.length === 0 || visible !== 0;
   }
 
   /* =========================================================
@@ -1417,4 +1428,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+});
+
+// Steekproef: bij afdrukken het uitklapblok openen, zodat de lijst op papier staat.
+window.addEventListener("beforeprint", () => {
+  document.querySelectorAll("details.dash-sample-details").forEach((d) => { d.open = true; });
 });
