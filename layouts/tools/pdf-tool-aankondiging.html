@@ -24,7 +24,18 @@
 {{/* De sectie "wat de controle je laat zien" heeft met opzet geen tekening. De vier die er zijn gaan over
      repareren, over de grens van de tool en over waar het document blijft; een van die drie hier
      neerzetten zou de controle iets laten beloven wat hij niet doet. */}}
+{{/* "vorm" geeft een sectie de opmaak van de landingspagina van de app (webapp/templates/landing.html
+     in 2026_claude_PDF), op basis van de lijst in de content: "kaarten" maakt van elk lijstitem een
+     kaart met de vette tekst als titel, "routes" doet dat met vier kaarten op een rij waarvan de link
+     onderaan de hele kaart klikbaar maakt, "stappen" maakt van een genummerde lijst grote stappen, "kolommen" zet twee lijsten met elk een
+     inleidende zin naast elkaar, met vinkjes.
+     Toegevoegd op 4 december 2026, omdat de pagina na de verhuizing grotendeels in één kolom stond. */}}
 {{ $secties := dict
+  "herken-je-dit"                  (dict "vorm" "kaarten"     "toon" "wit")
+  "vier-manieren-om-verder-te-komen" (dict "vorm" "routes"    "toon" "grijs")
+  "wat-de-controle-je-laat-zien"   (dict "vorm" "kolommen"    "toon" "wit")
+  "zo-werkt-omzetten-naar-html"    (dict "vorm" "stappen"     "toon" "grijs")
+  "wat-zet-je-op-je-website"       (dict "vorm" "kaarten"     "toon" "wit")
   "zelf-repareren"                 (dict "visual" "reparatie" "toon" "wit")
   "veelgestelde-vragen"            (dict "toon" "donker")
   "what-we-keep"                   (dict "visual" "eu"        "toon" "grijs")
@@ -59,10 +70,20 @@
           </a>
         </div>
       </div>
-      <div class="pdfann-hero__visual" aria-hidden="true">
-        {{ partial "tools/pdf-aankondiging/svg-hero.html" (dict "nl" $nl) }}
-      </div>
+      {{/* De screenshot van de structuur-editor is sinds 4 december 2026 het beeld van de hero
+           (Julia: "de belangrijkste USP"). Hij stond eerder onder "Zo werkt omzetten naar HTML". */}}
+      <figure class="pdfann-hero__visual pdfann-hero__beeld">
+        <img src="/images/tools/pdf-toegankelijk/tool-structuur-editor-2x.webp" width="2304" height="1606" fetchpriority="high"
+          alt="{{ if $nl }}De structuur-editor met een voorbeelddocument. Links staat de pagina van de PDF. Rechts staan de regels van de HTML, elk met een soort. De regel met de kop Bezoekers is geselecteerd en heeft links op de pagina een kader. Verder: een kop 1 met de titel Jaarverslag 2025, drie koppen 2, alinea's, drie opsommingspunten en een tabel met een kopregel voor Kwartaal en Bezoekers.{{ else }}The structure editor with a sample document. On the left is the page of the PDF. On the right are the lines of the HTML, each with a type. The line with the heading Bezoekers is selected and has a frame on the page on the left. Also shown: a heading 1 with the title Jaarverslag 2025, three headings 2, paragraphs, three list items and a table with a header row for Kwartaal and Bezoekers.{{ end }}">
+        <figcaption>{{ if $nl }}Voorbeeld uit de tool, met een voorbeeld-PDF die we zelf maakten.{{ else }}Example from the tool, with a sample PDF we made ourselves.{{ end }}</figcaption>
+      </figure>
     </div>
+      {{/* "Geen AI-dienst" volgt de app: "geen taalmodel en geen AI-dienst in de verwerking". */}}
+      <ul class="pdfann-hero__punten">
+        {{ range (cond $nl (slice "Eigen server in Duitsland" "Geen AI-dienst" "Niet naar een ander bedrijf") (slice "Our own server in Germany" "No AI service" "Not sent to another company")) }}
+        <li><svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="18" height="18"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ . }}</li>
+        {{ end }}
+      </ul>
   </div>
 </section>
 
@@ -75,7 +96,8 @@
   {{ $meta  := index $secties $id }}
   {{ $toon  := cond (ne $meta nil) (index $meta "toon") "wit" }}
   {{ $beeld := and (ne $meta nil) (isset $meta "visual") }}
-  <section class="pdfann-blok pdfann-blok--{{ $toon }}{{ if not $beeld }} pdfann-blok--breed{{ else if modBool $i 2 }} pdfann-blok--gespiegeld{{ end }}" id="{{ $id }}">
+  {{ $vorm  := cond (and (ne $meta nil) (isset $meta "vorm")) (index $meta "vorm") "" }}
+  <section class="pdfann-blok pdfann-blok--{{ $toon }}{{ if not $beeld }} pdfann-blok--breed{{ else if modBool $i 2 }} pdfann-blok--gespiegeld{{ end }}{{ with $vorm }} pdfann-blok--{{ . }}{{ end }}" id="{{ $id }}">
     <div class="hp-container">
       <div class="pdfann-blok__grid">
         <div class="pdfann-blok__tekst">
@@ -92,19 +114,20 @@
   </section>
 {{ end }}
 
-<!-- ─── NU AL EEN ANTWOORD NODIG ─── -->
+<!-- ─── LAAT JE PDF ONDERZOEKEN ─── -->
+{{/* De kop zegt sinds 4 december 2026 wat dit blok aanbiedt: een onderzoek door een auditor. Tot
+     dan stond er "Heb je nu een antwoord nodig?" (Julia: dekt de boodschap niet). */}}
 <section class="pdfann-slot">
   <div class="hp-container">
     <div class="pdfann-slot__grid">
       <div>
         <h2 class="pdfann-slot__kop">
-          {{ if $nl }}Heb je nu een antwoord nodig?{{ else }}Do you need an answer now?{{ end }}
+          {{ if $nl }}Laat je PDF onderzoeken door een auditor{{ else }}Have an auditor check your PDF{{ end }}
         </h2>
         <p class="pdfann-slot__tekst">
           {{ if $nl }}
-            Moet je weten of een document klaar is om te publiceren, dan is een onderzoek het antwoord en
-            geen tool. Een auditor beoordeelt de leesorde, de tabellen en de beschrijvingen bij
-            afbeeldingen. Dat kan een tool niet, en die grens verschuift niet doordat de tool beter wordt.
+            Wil je weten of je PDF klaar is om te publiceren? Dan heb je een onderzoek nodig. Een auditor
+            beoordeelt de leesorde, de tabellen en de beschrijvingen bij afbeeldingen. Dat kan geen tool.
           {{ else }}
             If you need to know whether a document is ready to publish, an audit is the answer and a tool
             is not. An auditor judges the reading order, the tables and the descriptions of images. No tool
@@ -113,10 +136,14 @@
         </p>
       </div>
       <div class="pdfann-slot__actie">
-        {{/* Engels heeft geen dienstenoverzicht, alleen de auditpagina. Zie config/_default/menus.en.toml. */}}
-        <a href="{{ if $nl }}/diensten/{{ else }}/en/accessibility-audit/{{ end }}" class="hp-btn hp-btn--ghost">
-          {{ if $nl }}Bekijk wat een onderzoek inhoudt{{ else }}See what an audit involves{{ end }}
-        </a>
+        {{/* Engels heeft geen offertepagina en geen dienstenoverzicht, alleen de auditpagina. Zie
+             config/_default/menus.en.toml. */}}
+        {{ if $nl }}
+        <a href="/offerte-wcag-onderzoek/" class="hp-btn hp-btn--primary">Vraag een offerte aan</a>
+        <a href="/toegankelijkheidsonderzoek/" class="hp-btn hp-btn--ghost">Wat een onderzoek inhoudt</a>
+        {{ else }}
+        <a href="/en/accessibility-audit/" class="hp-btn hp-btn--ghost">See what an audit involves</a>
+        {{ end }}
       </div>
     </div>
   </div>
