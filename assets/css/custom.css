@@ -18558,6 +18558,89 @@ html.dark .contrast-voorbeeld__swatch {
   margin-bottom: 0;
 }
 
+/* Sinds 4 december 2026: drie punten onder de h1, drie punten naast elkaar onder de knoppen, en
+   de screenshot van de editor als beeld. */
+.pdfann-hero__intro ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.pdfann-hero__intro li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: #4B5563;
+}
+
+.pdfann-hero__intro li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.55em;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #A30D4B;
+}
+
+.pdfann-hero__intro strong {
+  color: #1F2937;
+}
+
+.pdfann-hero__punten {
+  list-style: none;
+  padding: 1.5rem 0 0;
+  margin: 2.5rem 0 0;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+}
+
+.pdfann-hero__punten li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.pdfann-hero__punten svg {
+  color: #A30D4B;
+  flex-shrink: 0;
+}
+
+@media (min-width: 900px) {
+  .pdfann-hero__grid:has(.pdfann-hero__beeld) {
+    grid-template-columns: 5fr 7fr;
+    gap: 3rem;
+  }
+}
+
+.pdfann-hero__beeld {
+  margin: 0;
+}
+
+.pdfann-hero__beeld img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #1F2937;
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 40px -15px rgba(31, 41, 55, 0.25);
+}
+
+.pdfann-hero__beeld figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: #4B5563;
+}
+
 /* ─── De secties uit de content ─── */
 
 .pdfann-blok {
@@ -18663,6 +18746,13 @@ html.dark .contrast-voorbeeld__swatch {
   max-width: 64rem;
 }
 
+/* Leesbare regellengte in brede secties; de kaarten, routes en stappen blijven over de volle breedte
+   (4 december 2026). */
+.pdfann-blok--breed .pdfann-blok__tekst > p,
+.pdfann-blok--breed:not(.pdfann-blok--kaarten):not(.pdfann-blok--routes):not(.pdfann-blok--stappen) .pdfann-blok__tekst > ul {
+  max-width: 48rem;
+}
+
 .pdfann-blok__tekst ul,
 .pdfann-blok__tekst ol {
   margin: 0 0 1rem;
@@ -18691,6 +18781,226 @@ html.dark .contrast-voorbeeld__swatch {
 
 .pdfann-blok--donker .pdfann-blok__tekst li {
   color: #d1d5db;
+}
+
+/* ─── Vormen uit de landingspagina van de app (4 december 2026). De layout zet
+   pdfann-blok--kaarten, --routes of --stappen op een sectie; de lijst uit de content krijgt
+   daarmee de opmaak. Kaarten hebben alleen een rand, geen achtergrondkleur. ─── */
+
+.pdfann-blok--kaarten .pdfann-blok__tekst,
+.pdfann-blok--routes .pdfann-blok__tekst,
+.pdfann-blok--stappen .pdfann-blok__tekst {
+  max-width: none;
+}
+
+.pdfann-blok--kaarten .pdfann-blok__tekst > p,
+.pdfann-blok--stappen .pdfann-blok__tekst > p {
+  max-width: 48rem;
+}
+
+/* Kaarten: elk lijstitem een kaart, de vette tekst aan het begin is de titel */
+.pdfann-blok--kaarten .pdfann-blok__tekst ul,
+.pdfann-blok--routes .pdfann-blok__tekst ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.pdfann-blok--kaarten .pdfann-blok__tekst li,
+.pdfann-blok--routes .pdfann-blok__tekst li {
+  margin: 0;
+  padding: 1.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #4B5563;
+}
+
+.pdfann-blok--kaarten .pdfann-blok__tekst li > strong:first-child,
+.pdfann-blok--routes .pdfann-blok__tekst li > strong:first-child {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: #1F2937;
+}
+
+/* De eerste kaart onder "Herken je dit?" gaat over een scan, en die valt op met een donkere
+   achtergrond (Julia, 4 december 2026). Het id komt van de kop in de content. */
+#herken-je-dit .pdfann-blok__tekst li:first-child {
+  background: #1F2937;
+  border-color: #1F2937;
+  color: #e5e7eb;
+}
+
+#herken-je-dit .pdfann-blok__tekst li:first-child > strong:first-child {
+  color: #fff;
+}
+
+/* Routes: vier kaarten naast elkaar; de link onderaan maakt de hele kaart klikbaar */
+@media (min-width: 600px) {
+  .pdfann-blok--routes .pdfann-blok__tekst ul { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) {
+  .pdfann-blok--routes .pdfann-blok__tekst ul { grid-template-columns: repeat(4, 1fr); }
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-color: #1F2937;
+  transition: border-color 0.15s;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li:hover {
+  border-color: #A30D4B;
+}
+
+/* De twee kaarten over de tool zelf hebben een dikkere rand */
+.pdfann-blok--routes .pdfann-blok__tekst li:nth-child(2),
+.pdfann-blok--routes .pdfann-blok__tekst li:nth-child(3) {
+  border-width: 2px;
+  padding: calc(1.75rem - 1px);
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li > strong:first-child {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child {
+  display: block;
+  margin-top: auto;
+  padding-top: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li:hover a:last-child,
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child:focus-visible {
+  outline: none;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child:focus-visible::after {
+  outline: 3px solid #A30D4B;
+  outline-offset: 3px;
+}
+
+/* Kolommen: twee lijsten naast elkaar, elk met de zin erboven als kopje, en magenta vinkjes.
+   Volgorde in de content: h2, zin, lijst, zin, lijst, slotzin. */
+.pdfann-blok--kolommen .pdfann-blok__tekst {
+  max-width: none;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > p:not(:last-child) {
+  margin: 0 0 0.75rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > ul {
+  list-style: none;
+  padding: 1.25rem 0 0;
+  margin: 0 0 1.5rem;
+  border-top: 2px solid #1F2937;
+  max-width: none;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > ul > li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='%23A30D4B' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+@media (min-width: 900px) {
+  .pdfann-blok--kolommen .pdfann-blok__tekst {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 4rem;
+  }
+
+  .pdfann-blok--kolommen .pdfann-blok__kop,
+  .pdfann-blok--kolommen .pdfann-blok__tekst > p:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .pdfann-blok--kolommen .pdfann-blok__tekst > p:nth-of-type(1) { grid-column: 1; grid-row: 2; }
+  .pdfann-blok--kolommen .pdfann-blok__tekst > ul:nth-of-type(1) { grid-column: 1; grid-row: 3; }
+  .pdfann-blok--kolommen .pdfann-blok__tekst > p:nth-of-type(2) { grid-column: 2; grid-row: 2; }
+  .pdfann-blok--kolommen .pdfann-blok__tekst > ul:nth-of-type(2) { grid-column: 2; grid-row: 3; }
+}
+
+/* Stappen: grote magenta nummers boven een lijn */
+.pdfann-blok--stappen .pdfann-blok__tekst ol {
+  list-style: none;
+  counter-reset: stap;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 2.5rem;
+  border-top: 2px solid #1F2937;
+}
+
+.pdfann-blok--stappen .pdfann-blok__tekst ol > li {
+  counter-increment: stap;
+  margin: 0;
+  padding-top: 2rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: #4B5563;
+}
+
+.pdfann-blok--stappen .pdfann-blok__tekst ol > li::before {
+  content: counter(stap);
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: #A30D4B;
+}
+
+.pdfann-blok--stappen .pdfann-blok__tekst ol > li > strong:first-child {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.35rem;
+  color: #1F2937;
 }
 
 .pdftool-beeld {
@@ -18881,6 +19191,12 @@ html.dark .contrast-voorbeeld__swatch {
   .pdfann-slot__actie {
     justify-self: end;
   }
+}
+
+.pdfann-slot__actie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
 .pdfann-slot__kop {
