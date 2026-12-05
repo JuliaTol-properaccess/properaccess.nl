@@ -26,7 +26,7 @@ Een gebruiker met dyslexie past de regelafstand aan naar 1.5x. Iemand met slecht
 
 ## Waarom is dit relevant?
 
-Sinds juni 2025 is de European Accessibility Act (EAA) van kracht. Webshops, banken, ticketsites: allemaal verplicht om te voldoen aan WCAG 2.1 niveau AA. En daar valt [SC 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) onder.
+Sinds juni 2025 is de European Accessibility Act (EAA) van kracht. Webshops, banken, ticketsites: allemaal verplicht om te voldoen aan EN 301 549. Die norm neemt WCAG 2.1 niveau AA over, en daar valt [SC 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) onder.
 
 **De regels zijn simpel:**
 Gebruikers moeten de volgende teksteigenschappen kunnen aanpassen zonder dat er content verdwijnt, overlapt, of onleesbaar wordt:

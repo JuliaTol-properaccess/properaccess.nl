@@ -71,7 +71,7 @@ Het `<abbr>`-element markeert een afkorting. Met het `title`-attribuut geef je d
 <p class="academy-example__label">Fout</p>
 
 ```html
-<p>De website voldoet aan WCAG 2.2 niveau AA.</p>
+<p>De website voldoet aan EN 301 549.</p>
 ```
 
 Niet iedereen weet wat WCAG betekent. Er is geen programmatische uitleg beschikbaar.

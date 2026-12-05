@@ -90,7 +90,7 @@ Twee voorbeelden waar dit goed gaat:
 
 ![Links een ontoegankelijke PDF met vage tekstregels, rechts dezelfde inhoud als nette webpagina met koppen en tekst.](/images/blog/alt-pdf-html.webp)
 
-**Een ontoegankelijke PDF naast een toegankelijke HTML-pagina.** Op een gemeentepagina staat een uitgebreid beleidsstuk in PDF, dat niet voldoet aan WCAG. Maar boven de PDF staat exact dezelfde tekst in HTML, met goede koppen, links en alt-teksten. De HTML is dan de primaire weg. Dit voldoet, mits die echt alles bevat, dus ook de bijlagen en grafieken in toegankelijke vorm.
+**Een ontoegankelijke PDF naast een toegankelijke HTML-pagina.** Op een gemeentepagina staat een uitgebreid beleidsstuk in PDF, dat niet voldoet aan EN 301 549. Maar boven de PDF staat exact dezelfde tekst in HTML, met goede koppen, links en alt-teksten. De HTML is dan de primaire weg. Dit voldoet, mits die echt alles bevat, dus ook de bijlagen en grafieken in toegankelijke vorm.
 
 ![Een webpagina met links een kaart met magenta locatiespelden en rechts een lijst met dezelfde locaties en adressen als tekst.](/images/blog/alt-kaart-lijst.webp)
 

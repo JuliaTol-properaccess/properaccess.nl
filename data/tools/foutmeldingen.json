@@ -10,7 +10,7 @@
     "principle331dd": "Als er een invoerfout wordt ontdekt, wordt het onderdeel met de fout aan de gebruiker getoond en wordt de fout in tekst beschreven.",
     "principle333dt": "<strong>SC 3.3.3</strong> Foutsuggestie <span class=\"tool-fout__level\">Niveau AA</span>",
     "principle333dd": "Als er een invoerfout wordt ontdekt en suggesties voor verbetering bekend zijn, worden deze aan de gebruiker getoond, tenzij dit de beveiliging of het doel van de inhoud in gevaar brengt.",
-    "ctaLine1": "Wil je weten of de foutmeldingen op jouw website voldoen aan de WCAG-richtlijnen?",
+    "ctaLine1": "Wil je weten of de foutmeldingen op jouw website voldoen aan EN 301 549?",
     "ctaLine2": "<a href=\"/contact/\">Vraag een audit aan</a> of bel <a href=\"tel:+31855055890\">085&nbsp;5055&nbsp;890</a>.",
     "langAction": ", schakel naar Engels"
   },
