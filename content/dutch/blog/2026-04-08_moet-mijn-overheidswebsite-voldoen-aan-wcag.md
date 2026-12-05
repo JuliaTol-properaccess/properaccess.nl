@@ -11,13 +11,13 @@ tags:
   - "audit"
   - "wcag"
   - "overheid"
-description: "Is jouw overheidswebsite verplicht om te voldoen aan WCAG? Ja, en dat geldt al sinds 2018. Lees wat je moet doen."
+description: "Is jouw overheidswebsite verplicht om te voldoen aan EN 301 549? Ja, en dat geldt al sinds 2018. Lees wat je moet doen."
 keywords:
   - digitale toegankelijkheid
   - WCAG
   - overheid
 howto:
-  name: "Een overheidswebsite laten voldoen aan WCAG"
+  name: "Een overheidswebsite laten voldoen aan EN 301 549"
   description: "De vier belangrijkste stappen om de digitale toegankelijkheid van een overheidswebsite op orde te brengen."
   steps:
     - name: "Voldoe aan de EN 301 549-norm"
@@ -30,7 +30,7 @@ howto:
       text: "Plan minimaal jaarlijks een hertest, omdat wijzigingen aan de website nieuwe toegankelijkheidsproblemen kunnen veroorzaken."
 ---
 
-Ja. Overheidswebsites zijn al sinds 2018 verplicht om te voldoen aan WCAG 2.1 niveau AA. Dit is vastgelegd in het Besluit digitale toegankelijkheid overheid (BDTO).
+Ja. Overheidswebsites zijn al sinds 2018 verplicht om te voldoen aan EN 301 549. Die norm neemt WCAG 2.1 niveau AA over. Dit is vastgelegd in het Besluit digitale toegankelijkheid overheid (BDTO).
 
 Voor gemeenten en andere overheidsorganisaties staat de praktische route op onze pagina over
 [toegankelijkheidsonderzoek voor overheidsorganisaties](/digitale-toegankelijkheid-overheid/).
