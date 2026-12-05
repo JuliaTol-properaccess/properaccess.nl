@@ -20,4 +20,15 @@ keywords:
   - "alt-tekst quiz"
   - "koppenstructuur quiz"
 translationKey: "quiz-webredactie"
+hero_eyebrow: "Quiz voor webredacties"
+hero_titel: "Hoe toegankelijk schrijf jij?"
+hero_intro: "Twintig situaties uit het CMS. Over alt-teksten, koppen, links, kleur, video en tabellen. Bij elk antwoord lees je waarom het zo werkt."
+hero_knop_toelichting: "Uitleg bij elk antwoord"
+hero_aantal: 20
+hero_onderwerpen:
+  - "Afbeeldingen"
+  - "Tekst en opmaak"
+  - "Links en knoppen"
+  - "Kleur en contrast"
+  - "Video, tabellen, taal"
 ---

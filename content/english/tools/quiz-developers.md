@@ -15,4 +15,15 @@ keywords:
   - digital accessibility quiz
   - developer quiz
   - WCAG knowledge test
+hero_eyebrow: "Quiz for developers"
+hero_titel: "How accessible is your code?"
+hero_intro: "Twenty real-world scenarios, each with a working demo and its source code. They cover keyboard access, focus, forms, ARIA and status messages. A question can have more than one correct answer."
+hero_knop_toelichting: "Level: advanced"
+hero_aantal: 20
+hero_onderwerpen:
+  - "Keyboard and focus"
+  - "Forms and errors"
+  - "Names and labels"
+  - "ARIA and status messages"
+  - "Zoom and text spacing"
 ---

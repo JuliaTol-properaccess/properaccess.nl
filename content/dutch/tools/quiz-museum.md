@@ -17,4 +17,15 @@ keywords:
   - "WCAG culturele sector"
   - "alt-tekst museum"
   - "toegankelijkheid culturele sector"
+hero_eyebrow: "Quiz voor musea en culturele instellingen"
+hero_titel: "Hoe toegankelijk is jouw museumcontent?"
+hero_intro: "Twintig situaties die je als webredacteur bij een museum, theater of festival tegenkomt. Van de alt-tekst bij een kunstwerk tot het ticketformulier. Bij elk antwoord lees je waarom het zo werkt."
+hero_knop_toelichting: "Uitleg bij elk antwoord"
+hero_aantal: 20
+hero_onderwerpen:
+  - "Afbeeldingen en kunstwerken"
+  - "Koppen en links"
+  - "Kleur en contrast"
+  - "Formulieren en tickets"
+  - "Video, pdf, tabellen"
 ---

@@ -17,4 +17,15 @@ keywords:
   - alt text quiz
   - heading structure quiz
 translationKey: "quiz-webredactie"
+hero_eyebrow: "Quiz for web editors"
+hero_titel: "How accessible is your writing?"
+hero_intro: "Twenty situations you run into in a CMS: alt text, headings, links, colour, video and tables. Every answer comes with an explanation. The questions are in Dutch."
+hero_knop_toelichting: "An explanation with every answer"
+hero_aantal: 20
+hero_onderwerpen:
+  - "Images"
+  - "Text and formatting"
+  - "Links and buttons"
+  - "Colour and contrast"
+  - "Video, tables, language"
 ---

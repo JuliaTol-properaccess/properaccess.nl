@@ -1,0 +1,29 @@
+{{/* Hero voor de quizpagina's. Inhoud uit de front matter: hero_eyebrow, hero_titel,
+     hero_intro, hero_knop_toelichting, hero_aantal, hero_onderwerpen. De knop
+     #quizHeroStart wordt door de quiz-JS opgepakt. */}}
+{{ $p := . }}
+{{ $nl := eq $p.Lang "nl" }}
+<section class="quiz-hero">
+  <div class="quiz-hero__inner">
+    <div class="quiz-hero__tekst">
+      {{ with $p.Params.hero_eyebrow }}<p class="quiz-hero__eyebrow">{{ . }}</p>{{ end }}
+      <h1 class="quiz-hero__titel">{{ $p.Params.hero_titel | default $p.Title }}</h1>
+      {{ with $p.Params.hero_intro }}<p class="quiz-hero__intro">{{ . }}</p>{{ end }}
+      <div class="quiz-hero__actie">
+        <button type="button" class="quiz-hero__knop" id="quizHeroStart">{{ if $nl }}Start de quiz{{ else }}Start the quiz{{ end }}</button>
+        {{ with $p.Params.hero_knop_toelichting }}<span class="quiz-hero__toelichting">{{ . }}</span>{{ end }}
+      </div>
+    </div>
+    <div class="quiz-hero__getal" aria-hidden="true">
+      <div class="quiz-hero__aantal">
+        <span class="quiz-hero__aantal-num">{{ $p.Params.hero_aantal | default 20 }}</span>
+        <span class="quiz-hero__aantal-label">{{ if $nl }}VRAGEN{{ else }}QUESTIONS{{ end }}</span>
+      </div>
+      {{ with $p.Params.hero_onderwerpen }}
+      <div class="quiz-hero__onderwerpen">
+        {{ range . }}<span>{{ . }}</span>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>

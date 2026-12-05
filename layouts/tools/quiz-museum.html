@@ -1,14 +1,11 @@
 {{ define "main" }}
-<section class="section pt-14">
-  <div class="container">
-
-    <h1 class="mb-2">{{ .Title }}</h1>
+{{ partial "quiz-hero.html" . }}
+<div id="quiz" class="quiz-main">
 
     <section class="quiz-section" id="quizSection">
       <div id="quizContainer"></div>
     </section>
 
-  </div>
-</section>
+</div>
 <script src="{{ "js/museum-quiz.js" | relURL }}" defer></script>
 {{ end }}

@@ -1,8 +1,6 @@
 {{ define "main" }}
-<section class="section pt-14">
-  <div class="container">
-
-    <h1 class="mb-2">{{ .Title }}</h1>
+{{ partial "quiz-hero.html" . }}
+<div id="quiz" class="quiz-main">
 
     {{ $nl := eq .Lang "nl" }}
     <section class="quiz-section" id="quizSection">
@@ -16,8 +14,7 @@
       <div id="quizContainer"></div>
     </section>
 
-  </div>
-</section>
+</div>
 <script>window.__paToolLang = "{{ .Lang }}";</script>
 <script src="{{ "js/accessibility-quiz.js" | relURL }}" defer></script>
 <script>

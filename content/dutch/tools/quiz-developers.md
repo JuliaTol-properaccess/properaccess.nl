@@ -16,4 +16,15 @@ keywords:
   - digitale toegankelijkheid quiz
   - developer quiz
   - WCAG kennis test
+hero_eyebrow: "Quiz voor developers"
+hero_titel: "Hoe toegankelijk bouw jij?"
+hero_intro: "Twintig scenario's uit de praktijk, elk met een werkende demo en de broncode. Over toetsenbordbediening, focus, formulieren, ARIA en statusberichten. Bij een vraag kunnen meerdere antwoorden goed zijn."
+hero_knop_toelichting: "Niveau: gevorderd"
+hero_aantal: 20
+hero_onderwerpen:
+  - "Toetsenbord en focus"
+  - "Formulieren en fouten"
+  - "Namen en labels"
+  - "ARIA en statusberichten"
+  - "Zoom en tekstafstand"
 ---

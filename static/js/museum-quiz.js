@@ -654,7 +654,7 @@
 
   var cur = 0;
   var st = {};
-  var currentScreen = 'welcome';
+  var currentScreen = 'play';
 
   function resetState() {
     cur = 0;
@@ -676,7 +676,7 @@
      Rendering
      ═══════════════════════════════════════════ */
 
-  function showScreen(name) {
+  function showScreen(name, noScroll) {
     currentScreen = name;
     var container = el('quizContainer');
     if (!container) return;
@@ -686,24 +686,9 @@
     }
     var target = container.querySelector('[data-screen="' + name + '"]');
     if (target) target.classList.add('quiz__screen--active');
-    scrollToQuiz();
+    if (!noScroll) scrollToQuiz();
   }
 
-  function renderWelcome() {
-    return '<div class="quiz__screen quiz__screen--active" data-screen="welcome">' +
-      '<div class="quiz__welcome"><div class="quiz__welcome-card">' +
-      '<h2 class="quiz__welcome-title">' + t('title') + '</h2>' +
-      '<p class="quiz__welcome-subtitle">' + t('subtitle') + '</p>' +
-      '<div class="quiz__welcome-stats">' +
-      '<div class="quiz__welcome-stat"><div class="quiz__welcome-stat-num">20</div><div class="quiz__welcome-stat-label">' + t('questions') + '</div></div>' +
-      '<div class="quiz__welcome-stat"><div class="quiz__welcome-stat-num">~15 min</div><div class="quiz__welcome-stat-label">' + t('duration') + '</div></div>' +
-      '<div class="quiz__welcome-stat"><div class="quiz__welcome-stat-num">' + t('levelValue') + '</div><div class="quiz__welcome-stat-label">' + t('level') + '</div></div>' +
-      '<div class="quiz__welcome-stat"><div class="quiz__welcome-stat-num">A/B/C/D</div><div class="quiz__welcome-stat-label">' + t('selectType') + '</div></div>' +
-      '</div>' +
-      '<ul class="quiz__welcome-features">' + t('welcomeFeatures') + '</ul>' +
-      '<button class="quiz__btn quiz__btn--start" id="quizStartBtn">' + t('startBtn') + '</button>' +
-      '</div></div></div>';
-  }
 
   function renderPlay() {
     return '<div class="quiz__screen" data-screen="play">' +
@@ -775,10 +760,8 @@
   function renderAll() {
     var container = el('quizContainer');
     if (!container) return;
-    container.innerHTML = renderWelcome() + renderPlay() + renderResults() + renderReview();
+    container.innerHTML = renderPlay() + renderResults() + renderReview();
 
-    var startBtn = el('quizStartBtn');
-    if (startBtn) startBtn.addEventListener('click', startQuiz);
     var reviewBtn = el('quizReviewBtn');
     if (reviewBtn) reviewBtn.addEventListener('click', showReviewScreen);
     var retakeBtn = el('quizRetakeBtn');
@@ -841,7 +824,7 @@
       html += '<div class="quiz__illustration">' + SVG[q.svg] + '</div>';
     }
 
-    html += '<div class="quiz__scenario">' + q.scenario + '</div>';
+    html += '<div class="quiz__scenario" tabindex="-1">' + q.scenario + '</div>';
 
     // Options (single-select radio style)
     html += '<div class="quiz__options" id="quizOptions" role="radiogroup" aria-label="Antwoordopties">';
@@ -941,11 +924,11 @@
      Quiz Logic
      ═══════════════════════════════════════════ */
 
-  function startQuiz() {
+  function startQuiz(noScroll) {
     cur = 0;
     buildDots();
     renderQuestion();
-    showScreen('play');
+    showScreen('play', noScroll);
   }
 
   function checkAnswer() {
@@ -1137,10 +1120,33 @@
      Init
      ═══════════════════════════════════════════ */
 
+  /* Hero-knop (partial quiz-hero.html): scrollt naar het quizscherm en zet de focus op de vraag.
+     Het welkomstscherm is vervallen; de quiz staat vanaf het laden op vraag 1. */
+  function focusQuestion() {
+    var q = document.querySelector('#quizContainer .quiz__screen--active .quiz__scenario');
+    if (q) q.focus({ preventScroll: true });
+  }
+
+  function bindHeroStart() {
+    var btn = el('quizHeroStart');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      if (currentScreen !== 'play') resetQuiz();
+      var target = el('quiz') || el('quizContainer');
+      if (target) {
+        var top = target.getBoundingClientRect().top + window.scrollY - 24;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+      focusQuestion();
+    });
+  }
+
   function init() {
     var container = el('quizContainer');
     if (!container) return;
     renderAll();
+    startQuiz(true);
+    bindHeroStart();
   }
 
   if (document.readyState === 'loading') {
