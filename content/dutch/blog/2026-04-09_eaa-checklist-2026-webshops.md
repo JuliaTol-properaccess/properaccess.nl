@@ -218,7 +218,7 @@ _Vereist door EAA voor het kunnen opstellen van een onderbouwde toegankelijkheid
 - 30 punten verdeeld over scope, technische basis, productpagina's, checkout, account, content en governance.
 - Volgorde: eerst scope, dan basis, dan checkout en productpagina's, dan governance.
 
-Wil je weten waar jouw webshop staat? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw) of bel **{{< feit contact.telefoon >}}**.
+Wil je weten waar jouw webshop staat? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw) of bel **{{< feit contact.telefoon >}}**.
 
 ## Meer in deze serie
 

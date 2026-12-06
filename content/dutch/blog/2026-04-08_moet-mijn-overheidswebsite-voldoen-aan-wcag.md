@@ -91,4 +91,4 @@ Wil je een rapport dat je toegankelijkheidsverklaring onderbouwt? Lees dan hoe e
 [toegankelijkheidsonderzoek voor overheidsorganisaties](/digitale-toegankelijkheid-overheid/)
 wordt uitgevoerd.
 
-Wil je weten waar je website nu staat? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Dan heb je snel een eerste beeld.
+Wil je weten waar je website nu staat? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Dan heb je snel een eerste beeld.

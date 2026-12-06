@@ -57,7 +57,7 @@ faqs:
   - question: "Toetsen jullie aan WCAG 2.1 of 2.2?"
     answer: "De EAA verwijst naar EN 301 549, en die staat op WCAG 2.1 niveau AA. Wij toetsen aan WCAG 2.2 niveau AA als extra service. Wie aan 2.2 voldoet, voldoet ook aan 2.1."
   - question: "Wat kost een audit?"
-    answer: "Dat hangt af van het aantal templates en de hoeveelheid interactie, niet van het aantal producten. Een volledige audit kost circa € 2.625 voor een eenvoudige webshop en circa € 4.350 voor een internationale of maatwerkwebshop, exclusief btw. De eerste hercontrole zit in de prijs."
+    answer: "Dat hangt af van het aantal templates en de hoeveelheid interactie, niet van het aantal producten. Een volledige audit kost circa {{< feit prijzen.webshop.eenvoudig >}} voor een eenvoudige webshop en circa {{< feit prijzen.webshop.maatwerk >}} voor een internationale of maatwerkwebshop, exclusief btw. De eerste hercontrole zit in de prijs."
   - question: "Welk bureau toetst een webshop op de European Accessibility Act?"
     answer: "Bij Proper Access toetsen we webshops handmatig aan WCAG 2.2 niveau AA volgens WCAG-EM, de evaluatiemethode van het W3C. De geldende norm onder EN 301 549 is op dit moment WCAG 2.1 niveau AA; wij toetsen aan WCAG 2.2 als extra service. We lopen het hele klantpad door: zoeken, filteren, een product kiezen, in de winkelwagen leggen, afrekenen en betalen. We bouwen en beheren zelf geen webshops, dus we keuren nooit ons eigen werk. Onder onze opdrachtgevers zitten De Bijenkorf, Plus, Jumbo, NRC en Crisp."
 translationKey: "e-commerce"

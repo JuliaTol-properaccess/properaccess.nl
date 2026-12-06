@@ -36,7 +36,7 @@ Voor de algemene prijsopbouw van toegankelijkheidsonderzoeken, inclusief niet-we
 
 ## Korte antwoord
 
-> Een WCAG-audit voor een webshop kost bij Proper Access indicatief tussen de **€ 2.625 en € 4.350**. Het exacte bedrag hangt af van de complexiteit: een eenvoudige webshop met één template en één taal zit aan de onderkant, een complexe internationale webshop met multilingual checkout, zelfgemaakte componenten en een uitgebreid accountgedeelte zit aan de bovenkant. Een mini-audit kost 495 euro exclusief btw.
+> Een WCAG-audit voor een webshop kost bij Proper Access indicatief tussen de **{{< feit prijzen.webshop.eenvoudig >}} en {{< feit prijzen.webshop.maatwerk >}}**. Het exacte bedrag hangt af van de complexiteit: een eenvoudige webshop met één template en één taal zit aan de onderkant, een complexe internationale webshop met multilingual checkout, zelfgemaakte componenten en een uitgebreid accountgedeelte zit aan de bovenkant. Een mini-audit kost {{< feit prijzen.mini_audit >}} exclusief btw.
 
 Dat is het in één alinea. De rest van dit artikel is uitleg waarom die range zo is, wat je voor dat bedrag krijgt, en welke factoren het naar boven of beneden duwen.
 
@@ -50,13 +50,13 @@ Bij Proper Access werken we daarom met indicatieve ranges:
 
 | Onderdeel                             | Indicatie         |
 | ------------------------------------- | ----------------- |
-| Webshop-audit (eenvoudig tot complex) | € 2.625 - € 4.350 |
-| Mini-audit (handmatige eerste controle) | € 495 exclusief btw |
+| Webshop-audit (eenvoudig tot complex) | {{< feit prijzen.webshop.eenvoudig >}} - {{< feit prijzen.webshop.maatwerk >}} |
+| Mini-audit (handmatige eerste controle) | {{< feit prijzen.mini_audit >}} exclusief btw |
 | Eerste hercontrole na fixes                | in de prijs       |
 | Nabespreking met je team              | in de prijs       |
-| Strippenkaart (per vraag)             | € 25              |
+| Strippenkaart (per vraag)             | {{< feit prijzen.strippenkaart.per_vraag_10 >}}              |
 
-Waar je in die range zit, hangt af van je webshop. Een eenvoudige Shopify-shop zit aan de onderkant. Een marketplace met meerdere talen, een uitgebreid accountgedeelte, subdomeinen met eigen templates en een actieve blog zit aan de bovenkant. De meeste Nederlandse webshops vallen in de categorie gemiddeld en liggen rond de € 2.850.
+Waar je in die range zit, hangt af van je webshop. Een eenvoudige Shopify-shop zit aan de onderkant. Een marketplace met meerdere talen, een uitgebreid accountgedeelte, subdomeinen met eigen templates en een actieve blog zit aan de bovenkant. De meeste Nederlandse webshops vallen in de categorie gemiddeld en liggen rond de {{< feit prijzen.webshop.gemiddeld >}}.
 
 De definitieve prijs maken we na een korte intake waarin we kijken naar de concrete omvang.
 
@@ -110,7 +110,7 @@ Als je bij ons een audit afneemt voor de gemiddelde webshop, dan krijg je:
 
 ## Hoe verhoudt dit zich tot een mini-audit?
 
-Een mini-audit is geen volledige audit. Het is een handmatige eerste controle waarin een senior auditor tot 5 uur naar je website of app kijkt en de belangrijkste problemen op techniek, design en content in kaart brengt. Bij Proper Access kost die 495 euro exclusief btw. Hij is bedoeld om twee vragen te beantwoorden:
+Een mini-audit is geen volledige audit. Het is een handmatige eerste controle waarin een senior auditor tot 5 uur naar je website of app kijkt en de belangrijkste problemen op techniek, design en content in kaart brengt. Bij Proper Access kost die {{< feit prijzen.mini_audit >}} exclusief btw. Hij is bedoeld om twee vragen te beantwoorden:
 
 1. _Hoe ernstig is het ongeveer?_
 2. _Wat zou een complete audit voor jou ongeveer kosten?_
@@ -183,9 +183,9 @@ Mijn advies: vraag minimaal twee offertes aan. Vraag specifiek **wie de audit ui
 
 ## Kort samengevat
 
-- Een WCAG-audit voor een webshop kost bij Proper Access indicatief **€ 2.625 - € 4.350**, met de meeste Nederlandse webshops rond de € 2.850.
+- Een WCAG-audit voor een webshop kost bij Proper Access indicatief **{{< feit prijzen.webshop.eenvoudig >}} - {{< feit prijzen.webshop.maatwerk >}}**, met de meeste Nederlandse webshops rond de {{< feit prijzen.webshop.gemiddeld >}}.
 - De prijs hangt af van templates, checkout-complexiteit, interactieve componenten, talen en de diepte van het rapport.
-- Een mini-audit (495 euro exclusief btw bij ons) is een diagnose, geen vervanging van een audit.
+- Een mini-audit ({{< feit prijzen.mini_audit >}} exclusief btw bij ons) is een diagnose, geen vervanging van een audit.
 - Een overlay-tool is geen audit en lost het probleem niet op.
 - Vraag minimaal twee offertes aan en let op wie hem uitvoert, hoe het rapport er uit ziet en of een hercontrole erin zit.
 

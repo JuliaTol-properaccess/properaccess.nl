@@ -12,7 +12,7 @@
       {{ with index $s $variant }}
       <div class="lp-prijs__kaart lp-prijs__kaart--{{ $variant }}">
         {{ with .kicker }}<p class="lp-prijs__kicker">{{ . }}</p>{{ end }}
-        <p class="lp-prijs__bedrag">{{ .prijs }}</p>
+        <p class="lp-prijs__bedrag">{{ partial "feiten-invullen.html" .prijs }}</p>
         {{ with .text }}<p class="lp-prijs__tekst">{{ . | markdownify }}</p>{{ end }}
       </div>
       {{ end }}

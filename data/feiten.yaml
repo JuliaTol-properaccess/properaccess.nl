@@ -12,3 +12,42 @@ contact:
 
 # Reactietermijn: binnen zoveel werkdagen antwoord op een aanvraag of vraag.
 reactietermijn_werkdagen: 1
+
+# Prijzen in euro, exclusief btw. Kaal getal; de partial maakt er "€ 2.175" (NL) of "€2,175" (EN) van.
+# Gebruik: {{< feit prijzen.audit.eenvoudig >}}. Alleen het getal, zonder euroteken: zet "getal." voor de sleutel.
+prijzen:
+  mini_audit: 495
+  # Volledige audit van een website, per categorie. "Eenvoudig" is de vanaf-prijs.
+  audit:
+    eenvoudig: 2175
+    gemiddeld: 2850
+    gemiddeld_complex: 3675
+    complex: 4350
+  # Webshop-audit, per categorie (de hele checkout zit erin).
+  webshop:
+    eenvoudig: 2625
+    gemiddeld: 2850
+    complex: 3675
+    maatwerk: 4350
+  contentaudit_vanaf: 1650
+  techniekaudit_vanaf: 1995
+  app_per_platform: 2150
+  # Een tweede hercontrole: aparte offerte, meestal tussen deze bedragen.
+  hercontrole_extra:
+    van: 300
+    tot: 1100
+  # Strippenkaart: bundelprijs per aantal strippen. De prijs per vraag rekent de partial uit
+  # (sleutel prijzen.strippenkaart.per_vraag_<aantal>, en per_vraag_vanaf voor de laagste).
+  strippenkaart:
+    strippen_10: 250
+    strippen_20: 470
+    strippen_50: 1100
+    strippen_100: 2000
+    losse_vraag: 37.50
+  uurtarief: 150
+  # Training voor webredacteuren, per deelnemer. Dagdeel = één onderwerp; dag = beide dagdelen.
+  training_webredactie:
+    dagdeel_online: 595
+    dagdeel_kantoor: 400
+    dag_online: 1195
+    dag_kantoor: 800

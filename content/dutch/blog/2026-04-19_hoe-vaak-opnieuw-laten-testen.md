@@ -81,6 +81,6 @@ Een hercontrole focust op de punten uit de eerdere audit. We controleren of:
 - De oplossingen geen nieuwe problemen hebben geïntroduceerd
 - Er geen regressie is op eerder goedgekeurde onderdelen
 
-Kosten: de eerste hercontrole zit in de prijs van de audit. Voor een tweede hercontrole rekenen we per bevinding die we nakijken, met een minimum van € 300.
+Kosten: de eerste hercontrole zit in de prijs van de audit. Voor een tweede hercontrole rekenen we per bevinding die we nakijken, met een minimum van {{< feit prijzen.hercontrole_extra.van >}}.
 
-Wil je starten met een eerste meting? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Dan heb je een baseline om vanuit te werken.
+Wil je starten met een eerste meting? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Dan heb je een baseline om vanuit te werken.

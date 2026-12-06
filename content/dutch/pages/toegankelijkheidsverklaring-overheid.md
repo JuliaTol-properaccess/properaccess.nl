@@ -167,7 +167,7 @@ Een senior auditor voert het onderzoek uit en een tweede auditor reviewt.
 
 De gegevens die het model over het onderzoek vraagt staan bij elkaar in het rapport, in de woorden
 van het model, zodat je ze kunt overnemen in de invulassistent. Een volledig onderzoek begint bij
-circa € 2.175; welk type bij je kanaal past staat op de pagina over
+circa {{< feit prijzen.audit.eenvoudig >}}; welk type bij je kanaal past staat op de pagina over
 [toegankelijkheidsonderzoek](/toegankelijkheidsonderzoek/). Zijn de bevindingen opgelost, dan legt
 een [hercontrole](/hercontrole/) vast dat ze weg zijn.
 

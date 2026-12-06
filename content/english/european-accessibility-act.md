@@ -93,7 +93,7 @@ sections:
 steps_header: "What to do first"
 steps:
   - title: "Find out where you stand"
-    body: "A manual audit following WCAG-EM shows which problems your service has and how severe they are. A [mini audit](/en/mini-audit/) of €495 gives you the biggest issues within five working days; a [full audit](/en/accessibility-audit/) gives you every finding per component."
+    body: "A manual audit following WCAG-EM shows which problems your service has and how severe they are. A [mini audit](/en/mini-audit/) of {{< feit prijzen.mini_audit >}} gives you the biggest issues within five working days; a [full audit](/en/accessibility-audit/) gives you every finding per component."
   - title: "Fix, and report where required"
     body: "If the AFM supervises you, non-conformity has to be reported: within a week of finding it for problems with critical or serious impact, within a month for moderate and minor ones. Those are deadlines for reporting, not for fixing. Our report gives you the wording: which function, which WCAG criterion, which platform, what you are doing about it."
   - title: "Prove it and publish it"

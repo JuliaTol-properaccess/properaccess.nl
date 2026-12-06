@@ -6,9 +6,9 @@
   <div class="hp-container">
     <div class="hp-hero__grid">
       <div class="hp-hero__text">
-        {{ with .badge }}<span class="hp-hero__badge">{{ . }}</span>{{ end }}
-        <h1 class="hp-hero__title">{{ .title | markdownify }}</h1>
-        <p class="hp-hero__subtitle">{{ .content | markdownify }}</p>
+        {{ with .badge }}<span class="hp-hero__badge">{{ partial "feiten-invullen.html" . }}</span>{{ end }}
+        <h1 class="hp-hero__title">{{ partial "feiten-invullen.html" .title | markdownify }}</h1>
+        <p class="hp-hero__subtitle">{{ partial "feiten-invullen.html" .content | markdownify }}</p>
         {{ with .bullets }}
         <div class="hp-contrast__checks" style="margin-top: 0.5rem;">
           {{ range . }}

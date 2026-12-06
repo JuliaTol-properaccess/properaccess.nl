@@ -6,6 +6,10 @@
        contact.telefoon_nationaal        altijd de nationale vorm (0..)
        contact.telefoon_internationaal   altijd de internationale vorm (+31 ..)
        reactietermijn                    NL "1 werkdag", EN "1 business day"
+       prijzen.*                         bedrag: NL "€ 2.175" (vaste spatie), EN "€2,175"; met centen "€ 37,50" / "€37.50"
+       getal.prijzen.*                   alleen het getal in de notatie van de taal: "2.175" / "2,175"
+       centen.prijzen.*                  altijd met centen, voor een kolom bedragen: "€ 25,00"
+       prijzen.strippenkaart.per_vraag_N bundelprijs gedeeld door N strippen; per_vraag_vanaf = de laagste
      Elke andere sleutel geeft de kale waarde uit het bestand (bv. "contact.telefoon_tel").
      Een onbekende sleutel laat de build falen. */}}
 {{- $sleutel := . -}}
@@ -31,6 +35,40 @@
     {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "business day" "business days") -}}
   {{- else -}}
     {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "werkdag" "werkdagen") -}}
+  {{- end -}}
+{{- else if or (hasPrefix $sleutel "prijzen.") (hasPrefix $sleutel "getal.prijzen.") (hasPrefix $sleutel "centen.prijzen.") -}}
+  {{- $pad := strings.TrimPrefix "centen." (strings.TrimPrefix "getal." $sleutel) -}}
+  {{- $bedrag := 0 -}}
+  {{- $sk := $f.prijzen.strippenkaart -}}
+  {{- if eq $pad "prijzen.strippenkaart.per_vraag_vanaf" -}}
+    {{- $bedrag = div (float $sk.strippen_100) 100 -}}
+    {{- range $k, $v := $sk -}}
+      {{- if hasPrefix $k "strippen_" -}}
+        {{- $per := div (float $v) (int (strings.TrimPrefix "strippen_" $k)) -}}
+        {{- if lt $per $bedrag -}}{{- $bedrag = $per -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else if hasPrefix $pad "prijzen.strippenkaart.per_vraag_" -}}
+    {{- $n := strings.TrimPrefix "prijzen.strippenkaart.per_vraag_" $pad -}}
+    {{- $bundel := index $sk (printf "strippen_%s" $n) -}}
+    {{- if not $bundel -}}{{- errorf "feit.html: geen strippenkaart van %s strippen (%q)" $n $sleutel -}}{{- end -}}
+    {{- $bedrag = div (float $bundel) (int $n) -}}
+  {{- else -}}
+    {{- $v := $f -}}
+    {{- range split $pad "." -}}
+      {{- if reflect.IsMap $v -}}{{- $v = index $v . -}}{{- else -}}{{- $v = nil -}}{{- end -}}
+    {{- end -}}
+    {{- if or (eq $v nil) (reflect.IsMap $v) (reflect.IsSlice $v) -}}
+      {{- errorf "feit.html: onbekende sleutel %q (zie data/feiten.yaml)" $sleutel -}}
+    {{- end -}}
+    {{- $bedrag = float $v -}}
+  {{- end -}}
+  {{- $decimalen := cond (and (eq $bedrag (math.Floor $bedrag)) (not (hasPrefix $sleutel "centen."))) 0 2 -}}
+  {{- $getal := lang.FormatNumberCustom $decimalen $bedrag (cond $en "- . ," "- , .") -}}
+  {{- if hasPrefix $sleutel "getal." -}}
+    {{- $waarde = $getal -}}
+  {{- else -}}
+    {{- $waarde = printf (cond $en "€%s" "€\u00a0%s") $getal -}}
   {{- end -}}
 {{- else -}}
   {{- $v := $f -}}

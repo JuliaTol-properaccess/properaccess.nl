@@ -155,7 +155,7 @@ Drie stappen, in deze volgorde.
 
 ### 1. Laat een audit doen op je onderliggende site
 
-Een handmatige WCAG-audit door een onafhankelijke partij geeft je een rapport met concrete issues en oplossingen. Voor een webshop kost dat bij ons indicatief [€ 2.625 tot € 4.350](/blog/wat-kost-wcag-audit-webshop/). Dat klinkt veel tegenover een overlay-abonnement van € 49 per maand voor een kleine site. Maar voor grote e-commerce sites begint een overlay-abonnement vaak pas vanaf **€ 2.000 per jaar** en loopt het bij enterprise-tarieven snel verder op. Reken het uit over drie jaar: dat is € 6.000 of meer aan abonnementskosten, en je hebt nog steeds geen rapport, geen aanwijsbare verbetering en geen juridische dekking. Voor datzelfde bedrag kun je een complete audit + hercontrole hebben gehad én de echte issues opgelost.
+Een handmatige WCAG-audit door een onafhankelijke partij geeft je een rapport met concrete issues en oplossingen. Voor een webshop kost dat bij ons indicatief [{{< feit prijzen.webshop.eenvoudig >}} tot {{< feit prijzen.webshop.maatwerk >}}](/blog/wat-kost-wcag-audit-webshop/). Dat klinkt veel tegenover een overlay-abonnement van € 49 per maand voor een kleine site. Maar voor grote e-commerce sites begint een overlay-abonnement vaak pas vanaf **€ 2.000 per jaar** en loopt het bij enterprise-tarieven snel verder op. Reken het uit over drie jaar: dat is € 6.000 of meer aan abonnementskosten, en je hebt nog steeds geen rapport, geen aanwijsbare verbetering en geen juridische dekking. Voor datzelfde bedrag kun je een complete audit + hercontrole hebben gehad én de echte issues opgelost.
 
 ### 2. Los de issues op in de code, niet in een widget
 
@@ -167,7 +167,7 @@ Na de fixes laat je een hercontrole doen. Zo weet je dat de oplossingen werken �
 
 Wil je vast zelf kijken hoe je site ervoor staat, gebruik dan de [WCAG Radar van Proper Access](/tools/wcag-radar/). Die verandert niets aan je site: hij markeert wat er mis is op de pagina die je bekijkt, en laat het oplossen aan jou. Dat is het verschil met een overlay, die belooft het voor je op te lossen en dat niet waarmaakt.
 
-Bij Proper Access werken we volgens deze drie stappen bij elke webshop-klant. Je kunt beginnen met een [mini-audit](/webshop-quickscan/) (495 euro exclusief btw) waarin een senior auditor de meest opvallende problemen vindt.
+Bij Proper Access werken we volgens deze drie stappen bij elke webshop-klant. Je kunt beginnen met een [mini-audit](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw) waarin een senior auditor de meest opvallende problemen vindt.
 
 ## Veelgestelde vragen
 
@@ -175,7 +175,7 @@ Bij Proper Access werken we volgens deze drie stappen bij elke webshop-klant. Je
 Vraag wie die experts zijn en of je hun namen mag opzoeken. In de praktijk blijken het vaak medewerkers van het overlay-bedrijf te zijn, of partners die op commissie werken. Onafhankelijke accessibility-organisaties (de Overlay Fact Sheet, WebAIM, IAAP, het Bureau of Internet Accessibility) zijn unaniem kritisch.
 
 **Helpt een overlay als ik geen budget heb voor een audit?**
-Het helpt minder dan niets-doen, omdat het je in slaap sust. Je betaalt elke maand, je denkt dat je gedekt bent, en je echte probleem groeit ondertussen door. Een mini-audit (495 euro exclusief btw) is een betere eerste stap: je weet meteen waar je echt staat.
+Het helpt minder dan niets-doen, omdat het je in slaap sust. Je betaalt elke maand, je denkt dat je gedekt bent, en je echte probleem groeit ondertussen door. Een mini-audit ({{< feit prijzen.mini_audit >}} exclusief btw) is een betere eerste stap: je weet meteen waar je echt staat.
 
 **Maar AccessiBe heeft toch klanten met logo's van grote merken?**
 Ja, en sommige van die merken zijn vervolgens aangeklaagd. Logo-walls zijn geen bewijs van werking.

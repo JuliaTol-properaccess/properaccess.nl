@@ -85,7 +85,7 @@
 <div class="ta-fact"><span class="ta-fact__num">WCAG 2.2</span><span class="ta-fact__label">Niveau A en AA</span></div>
 <div class="ta-fact"><span class="ta-fact__num">48 / 55</span><span class="ta-fact__label">Succescriteria onderzocht</span></div>
 <div class="ta-fact"><span class="ta-fact__num">Per element</span><span class="ta-fact__label">Bevindingen per component</span></div>
-<div class="ta-fact"><span class="ta-fact__num">€ 1.995</span><span class="ta-fact__label">Vanaf, exclusief btw</span></div>
+<div class="ta-fact"><span class="ta-fact__num">{{ partial "feit.html" "prijzen.techniekaudit_vanaf" }}</span><span class="ta-fact__label">Vanaf, exclusief btw</span></div>
 <p class="ta-facts__foot">Voor softwareleveranciers, productteams en SaaS-partijen.</p>
 </div>
 </div>
@@ -207,7 +207,7 @@
 <div class="ta-price">
 <div class="ta-price__text">
 <span class="ta-eyebrow">Prijs</span>
-<span class="ta-price__amount">Vanaf circa € 1.995 <span class="ta-price__vat">exclusief btw</span></span>
+<span class="ta-price__amount">Vanaf circa {{ partial "feit.html" "prijzen.techniekaudit_vanaf" }} <span class="ta-price__vat">exclusief btw</span></span>
 <span class="ta-muted">De definitieve prijs hangt af van de omvang van je product.</span>
 <span class="ta-muted">Na een upgrade met nieuwe functionaliteit is een nieuw onderzoek nodig. Na een update, zoals een bugfix of beveiligingspatch, niet.</span>
 </div>

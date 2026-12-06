@@ -111,7 +111,7 @@ sections:
     notitie:
       icon: "fa-regular fa-calendar"
       kop: "Audit besteld vóór 23 oktober 2026?"
-      text: "Dan geldt je offerte van toen en krijg je voor de hercontrole een aparte offerte. Meestal komt die uit tussen € 300 en € 1.100, exclusief 21% btw."
+      text: "Dan geldt je offerte van toen en krijg je voor de hercontrole een aparte offerte. Meestal komt die uit tussen {{< feit prijzen.hercontrole_extra.van >}} en {{< feit prijzen.hercontrole_extra.tot >}}, exclusief 21% btw."
 
   - type: timeline
     id: "wanneer"
