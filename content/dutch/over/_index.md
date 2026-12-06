@@ -31,14 +31,14 @@ banner:
     voor iedereen, ook voor mensen met een beperking. We onderzoeken wat er in de praktijk
     beter kan en geven concrete adviezen waarmee je team direct aan de slag kan.
   tijdlijn:
-    - jaar: "2019"
+    - jaar: "{{< feit track_record.sinds >}}"
       tekst: "Proper Access opgericht in Amsterdam"
     - jaar: "2022"
       tekst: "Aangewezen als expert binnen DigiToegankelijk TOP van Logius, tot en met 2026"
     - jaar: "2023"
       tekst: "IAAP-gecertificeerd: WAS en CPACC"
     - jaar: "2026"
-      tekst: "950+ audits, 236 opdrachten voor 63 opdrachtgevers. Stand op 7 augustus 2026"
+      tekst: "{{< feit track_record.audits >}}+ audits, {{< feit track_record.opdrachten >}} opdrachten voor {{< feit track_record.opdrachtgevers >}} opdrachtgevers. Stand op {{< feit track_record.peildatum >}}"
   button:
     enable: true
     label: "Plan een vrijblijvend gesprek"
@@ -61,7 +61,7 @@ team:
       role: "Oprichter, CEO & senior auditor"
       image: "/images/julia.webp"
       bio: >
-        Julia richtte Proper Access op in 2019 met één missie: digitale toegankelijkheid
+        Julia richtte Proper Access op in {{< feit track_record.sinds >}} met één missie: digitale toegankelijkheid
         **praktisch** maken. Niet theoretisch, niet academisch, maar toepasbaar. Ze werkt
         direct met product owners, digitale teams en webredacties, en bouwde het
         bedrijf op rond de overtuiging dat een goed rapport alleen waarde heeft als je
@@ -69,7 +69,7 @@ team:
       highlights:
         - "Senior WCAG-auditor, IAAP-gecertificeerd (WAS)"
         - "Betrokken bij DigiToegankelijk TOP Logius 2022-2025"
-        - "950+ audits uitgevoerd sinds 2019"
+        - "{{< feit track_record.audits >}}+ audits uitgevoerd sinds {{< feit track_record.sinds >}}"
         - "Rechtstreeks aanspreekbaar voor klanten met een rapport van ons"
     - name: "Het team achter Julia"
       role: "Een team van 10 auditors, onderzoekers en reviewers"
@@ -143,7 +143,7 @@ Proper Access is een onafhankelijk specialistisch auditbureau voor digitale toeg
 We onderzoeken websites en apps met de hand en vertalen onze bevindingen naar concrete
 oplossingen waarmee digitale teams direct aan de slag kunnen.
 
-We werken sinds 2019 met product owners, digitale teams, marketingleiders en webredacties, binnen musea, culturele instellingen, e-commerce en de overheid. Wat we overal zien: toegankelijkheid voelt vaak als een last-minute zorg. Een bron van onzekerheid, stress en paniekerig herstelwerk vlak voor een deadline.
+We werken sinds {{< feit track_record.sinds >}} met product owners, digitale teams, marketingleiders en webredacties, binnen musea, culturele instellingen, e-commerce en de overheid. Wat we overal zien: toegankelijkheid voelt vaak als een last-minute zorg. Een bron van onzekerheid, stress en paniekerig herstelwerk vlak voor een deadline.
 
 **Dat willen we veranderen.** Wij maken van toegankelijkheid een helder, beheersbaar proces. Een betrouwbaar fundament onder je digitale kwaliteit, niet een vinkje op een checklist.
 

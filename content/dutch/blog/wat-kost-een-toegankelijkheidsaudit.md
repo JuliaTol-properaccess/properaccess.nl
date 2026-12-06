@@ -73,7 +73,7 @@ met de extra kostenfactoren van checkout, account en productfilters.
 | Content-audit: teksten, afbeeldingen, video's, documenten | v.a. {{< feit prijzen.contentaudit_vanaf >}} |
 | Techniekaudit: HTML, ARIA, toetsenbord, formuliervalidatie | v.a. {{< feit prijzen.techniekaudit_vanaf >}} |
 | Nabespreking van het rapport | in de prijs |
-| Eerste hercontrole, binnen 12 weken na oplevering | in de prijs |
+| Eerste hercontrole, binnen {{< feit hercontrole >}} na oplevering | in de prijs |
 | Extra uur nabespreking | 250 euro |
 
 Een content-audit voeren we alleen uit als de techniek van de website ook is onderzocht, door ons of door iemand anders. Een verklaring vraagt om bewijs over de hele website en niet alleen over de redactielaag.

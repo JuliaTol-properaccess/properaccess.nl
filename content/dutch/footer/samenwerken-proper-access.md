@@ -81,7 +81,7 @@ Een cursus is nuttig als introductie. Maar WCAG toepassen in de praktijk vraagt 
 - **Juridische context**: wat moet er echt volgens de wet, en wat is een "nice to have"?
 - **Updates**: WCAG 2.2 is er, aan WCAG 3.0 wordt gewerkt, en browsers veranderen continu
 
-Wij doen dit fulltime, sinds 2019. Ons team test wekelijks nieuwe situaties, onderzoekt browsergedrag, en stelt kritische vragen bij wat "de standaard" zegt. Die ervaring kun je niet in een paar dagen oppikken.
+Wij doen dit fulltime, sinds {{< feit track_record.sinds >}}. Ons team test wekelijks nieuwe situaties, onderzoekt browsergedrag, en stelt kritische vragen bij wat "de standaard" zegt. Die ervaring kun je niet in een paar dagen oppikken.
 
 **Dat betekent niet dat je zelf niks hoeft te weten**, integendeel. Basale kennis van WCAG helpt je om beter met je klant te communiceren. Maar voor de uitvoering? Daar zijn wij voor.
 
@@ -106,7 +106,7 @@ Wij doen dit fulltime, sinds 2019. Ons team test wekelijks nieuwe situaties, ond
 
 {{< section-full title="Wat kun je verwachten?" bg="light" >}}
 
-- **950+ audits uitgevoerd**, van overheidsinstanties, musea tot webshops
+- **{{< feit track_record.audits >}}+ audits uitgevoerd**, van overheidsinstanties, musea tot webshops
 - **Rapporten die je team direct kan gebruiken**: per pagina, per element, met screenshots en code-snippets
 - **Een auditor die je vragen beantwoordt**: via de strippenkaart, één strip per vraag, en we denken mee tot het resultaat er staat
 - **Een partner die meedenkt**: niet alleen een rapport opleveren, maar denken graag mee over de alternatieve oplossingen

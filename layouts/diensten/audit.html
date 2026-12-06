@@ -213,7 +213,7 @@
         </p>
         <p class="hp-vp__credential">
           <span class="material-symbols-outlined hp-vp__credential-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">verified_user</span>
-          Senior auditor, IAAP-gecertificeerd (WAS&nbsp;+&nbsp;CPACC) &mdash; 950+ audits uitgevoerd.
+          Senior auditor, IAAP-gecertificeerd (WAS&nbsp;+&nbsp;CPACC) &mdash; {{ partial "feit.html" "track_record.audits" }}+ audits uitgevoerd.
         </p>
         <a href="/toegankelijkheidsonderzoek/#voorbeeldrapporten" class="hp-btn hp-btn--primary">
           Bekijk een voorbeeldrapport
@@ -322,7 +322,7 @@
 <section class="hp-proof"{{ if .Params.paginanav }} id="ervaring"{{ end }}>
   <div class="hp-container">
     <div class="hp-proof__header">
-      <h2 class="hp-proof__title">Dit is waarom 63 organisaties ons kiezen</h2>
+      <h2 class="hp-proof__title">Dit is waarom {{ partial "feit.html" "track_record.opdrachtgevers" }} organisaties ons kiezen</h2>
       <p class="hp-proof__intro">
         Van een Rijksmuseum-app tot een Jumbo-checkout &mdash; we leveren rapporten
         waar teams écht mee verder komen.
@@ -332,7 +332,7 @@
     <div class="hp-proof__grid">
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits van websites</span>
         </div>
         <div class="hp-proof__stat">
@@ -348,7 +348,7 @@
           <span class="hp-proof__stat-number">4 op de 10</span>
           <span class="hp-proof__stat-label">klanten komt terug voor een tweede audit</span>
         </div>
-        <p class="stats-peildatum">Peildatum 7 augustus 2026.</p>
+        <p class="stats-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
       </div>
 
       <div class="hp-proof__card hp-proof__card--case">

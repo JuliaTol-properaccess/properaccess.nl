@@ -66,7 +66,7 @@
     <div class="fg__adressen">
       <address class="fg__adres">
         <span class="fg__adres-kop">Adres</span>
-        Keizersgracht 520 H<br>1017 EK Amsterdam
+        {{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>{{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}
       </address>
       <p class="fg__adres">
         <span class="fg__adres-kop">Proper Access B.V.</span>

@@ -37,7 +37,7 @@
   <div class="hb-container">
     <p class="hb-hero__kenmerken">
       <span>Onafhankelijk auditbureau</span>
-      <span class="hb-hero__kenmerk-grijs">Sinds 2019</span>
+      <span class="hb-hero__kenmerk-grijs">Sinds {{ partial "feit.html" "track_record.sinds" }}</span>
       <span class="hb-hero__kenmerk-grijs">IAAP-gecertificeerd</span>
     </p>
     <h1 class="hb-hero__titel">
@@ -53,7 +53,7 @@
       <a class="hb-cta" href="/contact/">Plan een kennismaking</a>
     </p>
     <ul class="hb-bewijs" role="list" aria-label="Wat we gedaan hebben en voor wie">
-      <li class="hb-bewijs__cijfer">950+ audits</li>
+      <li class="hb-bewijs__cijfer">{{ partial "feit.html" "track_record.audits" }}+ audits</li>
       <li>Rijksmuseum</li>
       <li>De Bijenkorf</li>
       <li>Provincie Noord-Holland</li>
@@ -158,8 +158,8 @@
   <div class="hb-container">
     <h2 class="sr-only" id="hb-cijfers-titel">WCAG-audits in cijfers</h2>
     <ul class="hb-cijfers__rij">
-      <li><span class="hb-cijfer">950+</span><span class="hb-cijfer__uitleg">audits van websites en apps</span></li>
-      <li><span class="hb-cijfer">236</span><span class="hb-cijfer__uitleg">opdrachten uitgevoerd</span></li>
+      <li><span class="hb-cijfer">{{ partial "feit.html" "track_record.audits" }}+</span><span class="hb-cijfer__uitleg">audits van websites en apps</span></li>
+      <li><span class="hb-cijfer">{{ partial "feit.html" "track_record.opdrachten" }}</span><span class="hb-cijfer__uitleg">opdrachten uitgevoerd</span></li>
       <li><span class="hb-cijfer">63</span><span class="hb-cijfer__uitleg">opdrachtgevers</span></li>
       <li><span class="hb-cijfer hb-cijfer--woord">1 werkdag</span><span class="hb-cijfer__uitleg">reactie op je aanvraag</span></li>
     </ul>
@@ -213,7 +213,7 @@
           </ul>
         </div>
       </div>
-      <p class="hb-klanten__voet">Cijfers per 7 augustus 2026.</p>
+      <p class="hb-klanten__voet">Cijfers per {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
     </div>
   </div>
 </section>

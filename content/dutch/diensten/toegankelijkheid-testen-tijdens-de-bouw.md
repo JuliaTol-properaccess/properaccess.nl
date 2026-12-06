@@ -47,7 +47,7 @@ paginanav:
 </div>
 <div class="tb-stats">
 <div class="tb-card"><div class="tb-stat__num">5+ jaar</div><div class="tb-stat__label">ervaring in QA, per tester</div></div>
-<div class="tb-card"><div class="tb-stat__num">7+ jaar</div><div class="tb-stat__label">ervaring met toegankelijkheidstesten, sinds 2019</div></div>
+<div class="tb-card"><div class="tb-stat__num">7+ jaar</div><div class="tb-stat__label">ervaring met toegankelijkheidstesten, sinds {{< feit track_record.sinds >}}</div></div>
 <div class="tb-card tb-stat--wide"><div class="tb-stat__num">200+</div><div class="tb-stat__label">controlepunten, op basis van praktijkervaring en best practices</div></div>
 </div>
 </div>

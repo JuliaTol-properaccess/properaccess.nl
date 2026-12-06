@@ -36,16 +36,16 @@
 <section class="hc-feiten-sectie">
   <div class="hc-feiten">
     <dl class="hc-cijfers">
-      <div><dt class="hc-label hc-label--klein">audits sinds 2019</dt><dd>950+</dd></div>
+      <div><dt class="hc-label hc-label--klein">audits sinds {{ partial "feit.html" "track_record.sinds" }}</dt><dd>{{ partial "feit.html" "track_record.audits" }}+</dd></div>
       <div><dt class="hc-label hc-label--klein">opdrachtgevers</dt><dd>63</dd></div>
       <div><dt class="hc-label hc-label--klein">van onze klanten komt terug</dt><dd>40%</dd></div>
     </dl>
     <div>
       <h2 class="hc-label hc-label--klein hc-adreskop">postadres</h2>
-      <address class="hc-adres">Proper Access B.V.<br>Keizersgracht 520 H<br>1017 EK Amsterdam</address>
+      <address class="hc-adres">Proper Access B.V.<br>{{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>{{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}</address>
     </div>
   </div>
-  <p class="hc-wrap hc-peil hc-label hc-label--klein">Stand augustus 2026</p>
+  <p class="hc-wrap hc-peil hc-label hc-label--klein">Stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }}</p>
 </section>
 
 {{ with .Params.faqs }}

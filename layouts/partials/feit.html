@@ -6,6 +6,9 @@
        contact.telefoon_nationaal        altijd de nationale vorm (0..)
        contact.telefoon_internationaal   altijd de internationale vorm (+31 ..)
        reactietermijn                    NL "1 werkdag", EN "1 business day"
+       hercontrole                       NL "12 weken", EN "12 weeks"
+       track_record.peildatum            NL "7 augustus 2026", EN "7 August 2026"
+       track_record.peildatum_maand      NL "augustus 2026", EN "August 2026"
        prijzen.*                         bedrag: NL "€ 2.175" (vaste spatie), EN "€2,175"; met centen "€ 37,50" / "€37.50"
        getal.prijzen.*                   alleen het getal in de notatie van de taal: "2.175" / "2,175"
        centen.prijzen.*                  altijd met centen, voor een kolom bedragen: "€ 25,00"
@@ -36,6 +39,14 @@
   {{- else -}}
     {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "werkdag" "werkdagen") -}}
   {{- end -}}
+{{- else if eq $sleutel "hercontrole" -}}
+  {{- $n := $f.hercontrole_weken -}}
+  {{- $waarde = printf "%d %s" $n (cond $en (cond (eq $n 1) "week" "weeks") (cond (eq $n 1) "week" "weken")) -}}
+{{- else if or (eq $sleutel "track_record.peildatum") (eq $sleutel "track_record.peildatum_maand") -}}
+  {{- $d := time.AsTime $f.track_record.peildatum -}}
+  {{- $maanden := cond $en (slice "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December") (slice "januari" "februari" "maart" "april" "mei" "juni" "juli" "augustus" "september" "oktober" "november" "december") -}}
+  {{- $waarde = printf "%d %s %d" $d.Day (index $maanden (sub (int $d.Month) 1)) $d.Year -}}
+  {{- if eq $sleutel "track_record.peildatum_maand" -}}{{- $waarde = printf "%s %d" (index $maanden (sub (int $d.Month) 1)) $d.Year -}}{{- end -}}
 {{- else if or (hasPrefix $sleutel "prijzen.") (hasPrefix $sleutel "getal.prijzen.") (hasPrefix $sleutel "centen.prijzen.") -}}
   {{- $pad := strings.TrimPrefix "centen." (strings.TrimPrefix "getal." $sleutel) -}}
   {{- $bedrag := 0 -}}

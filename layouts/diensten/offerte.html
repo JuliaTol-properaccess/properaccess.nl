@@ -110,7 +110,7 @@
       <li>Provincie Noord-Holland</li>
       <li>Gemeente <span class="ho-nowrap">'s-Hertogenbosch</span></li>
     </ul>
-    <p class="ho-label ho-label--klein">950+ audits sinds 2019 · 63 opdrachtgevers · 40% komt terug (stand augustus 2026)</p>
+    <p class="ho-label ho-label--klein">{{ partial "feit.html" "track_record.audits" }}+ audits sinds {{ partial "feit.html" "track_record.sinds" }} · {{ partial "feit.html" "track_record.opdrachtgevers" }} opdrachtgevers · 40% komt terug (stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }})</p>
   </div>
 </section>
 

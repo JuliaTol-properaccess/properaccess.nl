@@ -138,7 +138,7 @@ Sometimes. Contact us directly and mention that it's urgent, and we'll see what'
 <summary class="faq-question">Where are you based?</summary>
 <div class="faq-answer">
 
-In Amsterdam, the Netherlands. But we work fully remote, so location doesn't matter. We support organisations throughout the Netherlands and internationally.
+In {{< feit kantoren.hoofdkantoor.plaats >}}, the Netherlands. But we work fully remote, so location doesn't matter. We support organisations throughout the Netherlands and internationally.
 
 </div>
 </details>
@@ -148,7 +148,7 @@ In Amsterdam, the Netherlands. But we work fully remote, so location doesn't mat
 
 {{< section-cta title="Still hesitating?" >}}
 
-**63 organisations** chose us, together accounting for more than **950 audits**. Measured 7 August 2026. From government institutions to online stores, from museums to digital agencies. They chose Proper Access because we don't just write reports: we think along, explain, and solve.
+**{{< feit track_record.opdrachtgevers >}} organisations** chose us, together accounting for more than **{{< feit track_record.audits >}} audits**. Measured {{< feit track_record.peildatum >}}. From government institutions to online stores, from museums to digital agencies. They chose Proper Access because we don't just write reports: we think along, explain, and solve.
 
 [Call us: {{< feit contact.telefoon >}}](tel:{{< feit contact.telefoon_tel >}}) | [Email us](mailto:info@properaccess.nl) | [Schedule a video call](https://calendar.app.google/k4VvBfPKnH3Lk2ut8)
 

@@ -87,7 +87,7 @@ getoetst, en komt de ACM daarna met een lijst punten, dan gaat het gesprek met j
 meer over de website. Dan gaat het over jouw beoordeling.
 
 Proper Access bouwt en beheert zelf geen websites. We concurreren dus niet met je op de
-opdracht, en we nemen je klant niet over. Dat is de reden dat we sinds 2019 samenwerken met
+opdracht, en we nemen je klant niet over. Dat is de reden dat we sinds {{< feit track_record.sinds >}} samenwerken met
 bureaus als [Fabrique](https://www.fabrique.nl/), [Q42](https://www.q42.nl/),
 [Wirelab](https://wirelab.nl/), [Curious Mind](https://www.curiousmind.se/) en [Onstuimig](https://onstuimig.nl/).
 

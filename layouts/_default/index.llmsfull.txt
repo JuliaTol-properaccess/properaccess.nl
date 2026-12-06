@@ -14,7 +14,7 @@
   "address"   (cond $nl "Adres" "Address")
   "founder"   (cond $nl "Oprichter" "Founder")
   "founded"   (cond $nl "Opgericht" "Founded")
-  "foundedOn" (cond $nl "september 2019" "September 2019")
+  "foundedOn" (printf "%s %s" (cond $nl "september" "September") (partial "feit.html" "track_record.sinds"))
   "languages" (cond $nl "Talen" "Languages")
   "langList"  (cond $nl "Nederlands, Engels, Zweeds" "Dutch, English, Swedish")
   "seniorAud" (cond $nl "senior auditor" "senior auditor")
@@ -51,7 +51,7 @@
 URL: {{ site.BaseURL }}
 {{ $t.phone }}: {{ partial "feit.html" "contact.telefoon_nationaal" }} ({{ partial "feit.html" "contact.telefoon_internationaal" }})
 {{ $t.email }}: info@properaccess.nl
-{{ $t.address }}: Keizersgracht 520 H, 1017 EK Amsterdam, {{ cond $nl "Nederland" "the Netherlands" }}
+{{ $t.address }}: {{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}, {{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}, {{ cond $nl "Nederland" "the Netherlands" }}
 {{ $t.founder }}: Julia Tol ({{ $t.seniorAud }})
 {{ $t.founded }}: {{ $t.foundedOn }}
 {{ $t.languages }}: {{ $t.langList }}
@@ -59,7 +59,7 @@ URL: {{ site.BaseURL }}
 ## {{ $t.about }}
 
 {{ if $nl -}}
-Onafhankelijk auditbureau voor digitale toegankelijkheid. Sinds 2019 hebben we 950+ audits uitgevoerd: 236 opdrachten bij 63 klanten. Daar zitten Rijksmuseum, Provincies Noord- en Zuid-Holland, NRC, Museumvereniging, Plus en Jumbo bij. 40% van onze klanten komt terug. Peildatum van die cijfers: 7 augustus 2026.
+Onafhankelijk auditbureau voor digitale toegankelijkheid. Sinds {{ partial "feit.html" "track_record.sinds" }} hebben we {{ partial "feit.html" "track_record.audits" }}+ audits uitgevoerd: {{ partial "feit.html" "track_record.opdrachten" }} opdrachten bij {{ partial "feit.html" "track_record.opdrachtgevers" }} klanten. Daar zitten Rijksmuseum, Provincies Noord- en Zuid-Holland, NRC, Museumvereniging, Plus en Jumbo bij. 40% van onze klanten komt terug. Peildatum van die cijfers: {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.
 
 Wat ons onderscheidt:
 - **We leren je hoe je zelf moet testen**: een rapport zegt wat er nu mis is, wij zorgen dat je het de volgende keer zelf ziet
@@ -70,7 +70,7 @@ Wat ons onderscheidt:
 - **Eigen research**: wekelijks studeren, browser- en hulpsoftwaregedrag testen
 - **Eigen tools, volledig EU**: gebouwd op basis van onze auditervaring, gemaakt en gehost in Europa
 {{- else -}}
-Independent audit firm for digital accessibility. Since 2019 we have carried out more than 950 audits: 236 assignments for 63 clients, among them the Rijksmuseum, the provinces of North and South Holland, NRC, the Dutch Museum Association, Plus and Jumbo. 40% of our clients come back for a second assignment. Those figures are current as of 7 August 2026.
+Independent audit firm for digital accessibility. Since {{ partial "feit.html" "track_record.sinds" }} we have carried out more than {{ partial "feit.html" "track_record.audits" }} audits: {{ partial "feit.html" "track_record.opdrachten" }} assignments for {{ partial "feit.html" "track_record.opdrachtgevers" }} clients, among them the Rijksmuseum, the provinces of North and South Holland, NRC, the Dutch Museum Association, Plus and Jumbo. 40% of our clients come back for a second assignment. Those figures are current as of {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "en") }}.
 
 What sets us apart:
 - **We teach you how to test it yourself**: a report tells you what is wrong today, we make sure you spot it yourself next time
@@ -309,12 +309,12 @@ URL: {{ .Permalink }}
 ## {{ $t.ownTools }}
 
 {{ if $nl -}}
-Gemaakt en gehost in de EU, op basis van wat we in ruim 950 audits zijn tegengekomen.
+Gemaakt en gehost in de EU, op basis van wat we in ruim {{ partial "feit.html" "track_record.audits" }} audits zijn tegengekomen.
 
 - {{ $toolsiteNaam }}: {{ $toolsite }}. Onze toolsite met de WCAG Radar en een scan die tot tien pagina's van een openbaar adres naloopt met axe-core in een echte browser. De andere taalversie staat op {{ $toolsiteAnder }}.
 - WCAG Radar: {{ $toolsite }}/wcag-radar. Bookmarklet en browserextensie met drie tabbladen voor redactie, design en development. Rekent lokaal in je browser, werkt achter een login en op localhost. De gratis versie doet 29 van de 50 checks. Onder elke check zit een link waarmee je de bevinding voorlegt aan een auditor.
 {{- else -}}
-Made and hosted in the EU, built on what we ran into across more than 950 audits.
+Made and hosted in the EU, built on what we ran into across more than {{ partial "feit.html" "track_record.audits" }} audits.
 
 - {{ $toolsiteNaam }}: {{ $toolsite }}. Our tool site, with the WCAG Radar and a scan that walks up to ten pages of a public address using axe-core in a real browser. The other language version is at {{ $toolsiteAnder }}.
 - WCAG Radar: {{ $toolsite }}/wcag-radar. Bookmarklet and browser extension with three tabs, one each for editors, designers and developers. Everything runs locally in your browser, including behind a login and on localhost. The free version covers 29 of the 50 checks. Under every check is a link that puts the finding to an auditor.

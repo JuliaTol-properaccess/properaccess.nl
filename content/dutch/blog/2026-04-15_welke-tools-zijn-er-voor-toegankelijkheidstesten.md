@@ -32,7 +32,7 @@ Wil je het zelf doen, dan werkt deze combinatie het beste: een tool die de meetb
 
 ## Wat een geautomatiseerde tool wel en niet ziet
 
-WCAG 2.2 telt op niveau A en AA samen 55 succescriteria. Een geautomatiseerde scan herkent daar ongeveer 30% van. Dat cijfer is een schatting uit het vakgebied en geen meting van ons, dus neem het als orde van grootte. In 950 audits sinds 2019 klopt het aardig met wat we zien.
+WCAG 2.2 telt op niveau A en AA samen 55 succescriteria. Een geautomatiseerde scan herkent daar ongeveer 30% van. Dat cijfer is een schatting uit het vakgebied en geen meting van ons, dus neem het als orde van grootte. In {{< feit track_record.audits >}} audits sinds {{< feit track_record.sinds >}} klopt het aardig met wat we zien.
 
 Waar de scheidslijn ligt, is wel goed te beschrijven. Een tool kan meten wat meetbaar is: ontbreekt er een alt-attribuut, is de contrastverhouding lager dan 4,5:1, heeft een knop een toegankelijke naam, klopt de nesting van de HTML. Wat een tool niet kan beoordelen is betekenis. Of die alt-tekst klopt bij de afbeelding. Of de volgorde waarin een schermlezer voorleest logisch is. Of je met het toetsenbord weer uit een dialoogvenster komt. Of een foutmelding wordt aangekondigd op het moment dat hij verschijnt.
 

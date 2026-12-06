@@ -253,8 +253,8 @@ redactielaag.
 
 {{< section-full title="Waar onze ervaring vandaan komt" id="ervaring" >}}
 
-Sinds 2019 deden we ruim 950 audits. Dat waren 236 opdrachten voor 63 opdrachtgevers, en 40%
-daarvan kwam terug voor een tweede opdracht. Die cijfers zijn de stand per 7 augustus 2026.
+Sinds {{< feit track_record.sinds >}} deden we ruim {{< feit track_record.audits >}} audits. Dat waren {{< feit track_record.opdrachten >}} opdrachten voor {{< feit track_record.opdrachtgevers >}} opdrachtgevers, en 40%
+daarvan kwam terug voor een tweede opdracht. Die cijfers zijn de stand per {{< feit track_record.peildatum >}}.
 
 Onder onze opdrachtgevers zitten het Rijksmuseum, het Van Gogh Museum en de Museumvereniging, de
 provincies Noord- en Zuid-Holland, de gemeenten Amersfoort, 's-Hertogenbosch en Alkmaar, en aan

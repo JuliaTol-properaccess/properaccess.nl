@@ -470,15 +470,15 @@
     <div class="hp-proof__header">
       <h2 class="hp-proof__title">Waar dit op gebouwd is</h2>
       <p class="hp-proof__intro">
-        Ruim 950 audits sinds 2019, van abonnementsflows en afrekenprocessen tot apps op echte
-        toestellen. De cijfers hieronder zijn van 7 augustus 2026.
+        Ruim {{ partial "feit.html" "track_record.audits" }} audits sinds {{ partial "feit.html" "track_record.sinds" }}, van abonnementsflows en afrekenprocessen tot apps op echte
+        toestellen. De cijfers hieronder zijn van {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.
       </p>
     </div>
 
     <div class="hp-proof__grid">
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits van websites</span>
         </div>
         <div class="hp-proof__stat">
@@ -494,7 +494,7 @@
           <span class="hp-proof__stat-number">4 op de 10</span>
           <span class="hp-proof__stat-label">opdrachtgevers komt terug voor een tweede opdracht</span>
         </div>
-        <p class="stats-peildatum">Peildatum 7 augustus 2026.</p>
+        <p class="stats-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
       </div>
 
       <div class="hp-proof__card hp-proof__card--case">

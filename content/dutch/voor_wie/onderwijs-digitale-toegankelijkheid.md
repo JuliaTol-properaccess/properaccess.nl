@@ -165,7 +165,7 @@ sections:
       - kicker: "Volledige audit"
         vanaf: true
         prijs: "{{< feit prijzen.audit.eenvoudig >}}"
-        text: "Inclusief de eerste hercontrole binnen twaalf weken na het rapport en een uur nabespreking."
+        text: "Inclusief de eerste hercontrole binnen {{< feit hercontrole >}} na het rapport en een uur nabespreking."
         stijl: "accent"
         button: { label: "Vraag een offerte aan", link: "/offerte-wcag-onderzoek/" }
       - kicker: "Mini-audit"
@@ -191,7 +191,7 @@ sections:
       - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "spook" }
 
   - type: feiten
-    peildatum: "7 augustus 2026"
+    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---

@@ -51,3 +51,26 @@ prijzen:
     dagdeel_kantoor: 400
     dag_online: 1195
     dag_kantoor: 800
+
+# Hercontrole: één zit in de prijs van elke audit, binnen zoveel weken na oplevering van het rapport.
+# Gebruik: {{< feit hercontrole >}} geeft "12 weken" (NL) of "12 weeks" (EN).
+hercontrole_weken: 12
+
+# Vestigingen. Hoofdkantoor is ook het postadres en het adres in de voorwaarden en JSON-LD.
+kantoren:
+  hoofdkantoor:
+    straat: "Keizersgracht 520 H"
+    postcode: "1017 EK"
+    plaats: "Amsterdam"
+  # Onder meer voor trainingen op kantoor.
+  tweede_kantoor:
+    plaats: "Emmeloord"
+
+# Track record. De site schrijft "950+ audits sinds 2019": de "+" staat in de tekst, niet hier.
+# Opdrachten, opdrachtgevers en de peildatum horen bij elkaar: werk ze samen bij.
+track_record:
+  audits: 950
+  sinds: 2019
+  opdrachten: 236
+  opdrachtgevers: 63
+  peildatum: "2026-08-07"

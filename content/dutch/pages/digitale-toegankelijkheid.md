@@ -223,7 +223,7 @@ De hele lijst, plus zes vragen die je aan elk bureau kunt stellen voordat je een
 
 {{< section-split title="Weten waar jouw website staat?" photos="/images/julia.webp,/images/phi.jpeg" contact="true" >}}
 
-We doen dit sinds 2019 en we bouwen of beheren zelf geen websites, dus we keuren nooit ons eigen werk. Elk rapport wordt door drie mensen bekeken voordat het de deur uit gaat.
+We doen dit sinds {{< feit track_record.sinds >}} en we bouwen of beheren zelf geen websites, dus we keuren nooit ons eigen werk. Elk rapport wordt door drie mensen bekeken voordat het de deur uit gaat.
 
 [Vraag een offerte aan](/offerte-wcag-onderzoek/) en je krijgt binnen {{< feit reactietermijn >}} een prijs die klopt met het werk. Liever eerst overleggen? Bel of mail, we reageren binnen {{< feit reactietermijn >}}.
 

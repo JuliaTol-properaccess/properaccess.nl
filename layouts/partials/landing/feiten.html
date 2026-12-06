@@ -2,7 +2,7 @@
      Velden: items[] {getal, label} (standaard de vaste cijfers), peildatum. */}}
 {{ $s := .s }}
 {{ $items := $s.items | default (slice
-  (dict "getal" "950+" "label" "Websites geaudit")
+  (dict "getal" (printf "%s+" (partial "feit.html" "track_record.audits")) "label" "Websites geaudit")
   (dict "getal" "50+" "label" "Apps geaudit")
   (dict "getal" "63" "label" "Opdrachtgevers")
   (dict "getal" "40%" "label" "Herhalingsklanten")) }}
@@ -13,6 +13,6 @@
       <li class="lp-feit"><span class="lp-feit__getal">{{ .getal }}</span> <span class="lp-feit__label">{{ .label }}</span></li>
       {{ end }}
     </ul>
-    <p class="lp-feiten__peildatum">Peildatum {{ $s.peildatum | default "7 augustus 2026" }}.</p>
+    <p class="lp-feiten__peildatum">Peildatum {{ partial "feiten-invullen.html" $s.peildatum | default (partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl")) }}.</p>
   </div>
 </section>

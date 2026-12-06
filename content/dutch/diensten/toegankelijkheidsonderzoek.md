@@ -57,7 +57,7 @@ faqs:
 <section style="background: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
 <div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">WCAG 2.2 · niveau AA · 950+ audits sinds 2019</span>
+<span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">WCAG 2.2 · niveau AA · {{< feit track_record.audits >}}+ audits sinds {{< feit track_record.sinds >}}</span>
 <h1 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.035em; font-weight: 800">Toegankelijkheids&shy;onderzoek voor je website of app</h1>
 <p style="margin: 0; font-size: 20px; line-height: 1.55; color: #4A5463; max-width: 580px">Een praktisch inzetbaar rapport voor je toegankelijkheidsverklaring.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
@@ -228,11 +228,11 @@ faqs:
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
 <li style="border: 1.5px solid #E3E6EB; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 15px; font-weight: 800; color: #A30D4B">01 · Week 0</span><h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Kennismaking en vaste prijs</h3><p style="margin: 0; color: #4A5463; font-size: 16px">In 30 minuten kijken we samen naar je site of app en bepalen we wat we onderzoeken. Binnen 2 werkdagen krijg je een vaste prijs, zonder nacalculatie.</p></li>
 <li style="border: 1.5px solid #E3E6EB; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 15px; font-weight: 800; color: #A30D4B">02 · Week 1–5</span><h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Onderzoek en rapport</h3><p style="margin: 0; color: #4A5463; font-size: 16px">We kiezen een steekproef van 17 tot 20 pagina's die alle paginatypes en interacties dekt. Die zie je vooraf. Na het toetsen staan alle bevindingen in je eigen dashboard, ook als CSV voor je planning.</p></li>
-<li style="border: 1.5px solid #E3E6EB; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 15px; font-weight: 800; color: #A30D4B">03 · Binnen 12 weken</span><h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Nabespreking en hercontrole</h3><p style="margin: 0; color: #4A5463; font-size: 16px">We lopen het rapport samen door en helpen je prioriteren. Daarna controleren we of alles is opgelost. Dat is het bewijs voor je toegankelijkheidsverklaring.</p></li>
+<li style="border: 1.5px solid #E3E6EB; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><span style="font-size: 15px; font-weight: 800; color: #A30D4B">03 · Binnen {{< feit hercontrole >}}</span><h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Nabespreking en hercontrole</h3><p style="margin: 0; color: #4A5463; font-size: 16px">We lopen het rapport samen door en helpen je prioriteren. Daarna controleren we of alles is opgelost. Dat is het bewijs voor je toegankelijkheidsverklaring.</p></li>
 </ol>
 <div style="background: #F6F7F9; border-radius: 18px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline">
 <h3 style="margin: 0; font-size: 17px; font-weight: 800">Is een steekproef genoeg?</h3>
-<p style="margin: 0; flex: 1 1 520px; color: #4A5463; font-size: 16px">Ja. In 950 audits zagen we dat problemen vrijwel altijd in de templates zitten. 17 tot 20 goed gekozen pagina's zeggen meer dan tweeduizend URL's. Uitzonderingen, zoals een kaartmodule, nemen we apart mee.</p>
+<p style="margin: 0; flex: 1 1 520px; color: #4A5463; font-size: 16px">Ja. In {{< feit track_record.audits >}} audits zagen we dat problemen vrijwel altijd in de templates zitten. 17 tot 20 goed gekozen pagina's zeggen meer dan tweeduizend URL's. Uitzonderingen, zoals een kaartmodule, nemen we apart mee.</p>
 </div>
 </div>
 </section>
@@ -250,7 +250,7 @@ faqs:
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Rapport per element, met user stories</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Je eigen dashboard</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Online nabespreking</li>
-<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Eén hercontrole binnen 12 weken</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Eén hercontrole binnen {{< feit hercontrole >}}</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Een jaar licentie op de WCAG Radar</li>
 </ul>
 </div>
@@ -286,7 +286,7 @@ faqs:
 <section style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 32px">
 <div style="background: linear-gradient(100deg, #1F2937 55%, #3B2440); color: #ffffff; border-radius: 28px; padding: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">950+</span><span style="font-size: 15px; color: #D3D9E1">Websites onderzocht</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">{{< feit track_record.audits >}}+</span><span style="font-size: 15px; color: #D3D9E1">Websites onderzocht</span></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">50+</span><span style="font-size: 15px; color: #D3D9E1">Apps onderzocht</span></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">63</span><span style="font-size: 15px; color: #D3D9E1">Opdrachtgevers</span></div>
 </div>

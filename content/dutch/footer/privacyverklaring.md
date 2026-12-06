@@ -18,12 +18,12 @@ hero_meta:
 
 {{< offerte-section title="1. Wie zijn wij" >}}
 
-Proper Access, gevestigd aan Keizersgracht 520 H, 1017 EK te Amsterdam, is verantwoordelijk voor de verwerking van persoonsgegevens zoals weergegeven in deze privacyverklaring.
+Proper Access, gevestigd aan {{< feit kantoren.hoofdkantoor.straat >}}, {{< feit kantoren.hoofdkantoor.postcode >}} te {{< feit kantoren.hoofdkantoor.plaats >}}, is verantwoordelijk voor de verwerking van persoonsgegevens zoals weergegeven in deze privacyverklaring.
 
 **Contactgegevens**
 
 - Website: [properaccess.nl](https://www.properaccess.nl)
-- Postadres: Keizersgracht 520 H, 1017 EK Amsterdam
+- Postadres: {{< feit kantoren.hoofdkantoor.straat >}}, {{< feit kantoren.hoofdkantoor.postcode >}} {{< feit kantoren.hoofdkantoor.plaats >}}
 - Telefoon: {{< feit contact.telefoon >}}
 
 Julia Tol is de Functionaris Gegevensbescherming van Proper Access. Zij is te bereiken via [julia@properaccess.nl](mailto:julia@properaccess.nl).
