@@ -1,0 +1,12 @@
+{{/*
+  Zoekveld op het blogoverzicht. Met JavaScript opent het het zoekvenster van de
+  site met de zoekterm erin (assets/js/search.js, [data-search-launch]). Zonder
+  JavaScript gaat het formulier naar dezelfde pagina met ?s=.
+*/}}
+<form class="blog-search" role="search" action="{{ .RelPermalink }}" method="get" data-search-launch>
+  <label for="blog-search-input" class="blog-search__label">{{ T "blog_search_label" }}</label>
+  <div class="blog-search__row">
+    <input id="blog-search-input" class="blog-search__input" type="search" name="s" autocomplete="off">
+    <button type="submit" class="blog-search__btn">{{ T "blog_search_button" }}</button>
+  </div>
+</form>

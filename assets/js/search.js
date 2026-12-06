@@ -536,6 +536,22 @@ if (hasSearchWrapper) {
     });
   });
 
+  // Zoekveld op een pagina (bv. het blogoverzicht): open het zoekvenster met de
+  // zoekterm erin. Zonder JavaScript verstuurt het formulier gewoon ?s=.
+  document.querySelectorAll("form[data-search-launch]").forEach((form) => {
+    form.addEventListener("submit", (e) => {
+      const term = form.querySelector("input[name='s']").value.trim();
+      if (!term) return;
+      e.preventDefault();
+      showModal();
+      const modalInput = document.querySelector("[data-search-input]");
+      if (modalInput) {
+        modalInput.value = term;
+        modalInput.dispatchEvent(new Event("input", { bubbles: true }));
+      }
+    });
+  });
+
   // Close modal on click outside modal-body
   searchWrapper.addEventListener("click", function (e) {
     if (e.target.classList.contains("search-wrapper")) {
