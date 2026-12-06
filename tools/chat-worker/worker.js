@@ -19,6 +19,8 @@
  * Secrets (npx wrangler secret put):
  *   ANTHROPIC_API_KEY — Claude API key
  *   RAPPORT_SLEUTEL   — wachtwoord voor /rapport en /steekproef
+ * Prijzen, telefoon, kantoren en track record: /feiten.json van de site (zie
+ * haalFeiten). FEITEN_URL in de env vervangt dat adres.
  *
  * Deploy: cd tools/chat-worker && npx wrangler deploy
  */
@@ -58,30 +60,112 @@ const rateLimitMap = new Map();
 // nacht weg wat ouder is.
 const BEWAARTERMIJN_DAGEN = 90;
 
+// ── Feiten ────────────────────────────────────────────────────
+
+// Prijzen, contactgegevens, kantoren en track record komen uit data/feiten.yaml
+// van de site, gepubliceerd als /feiten.json. Zo staan ze maar op één plek.
+// FEITEN_URL in de env vervangt dit adres (voor een test).
+const FEITEN_URL = "https://www.properaccess.nl/feiten.json";
+const FEITEN_CACHE_MS = 60 * 60 * 1000;
+// Na een mislukte poging niet bij elke vraag opnieuw proberen.
+const FEITEN_RETRY_MS = 60 * 1000;
+let feitenCache = null; // { url, feiten, opgehaald }
+let feitenFout = null; // { url, tijd }
+
+/**
+ * Geeft de feiten terug, of null als ze er niet zijn. Lukt ophalen niet, dan
+ * gebruiken we de laatste versie die we wel hadden, ook als die ouder is dan
+ * een uur. Zonder die versie: null, en de prompt noemt dan geen bedragen.
+ */
+async function haalFeiten(env) {
+  const url = (env && env.FEITEN_URL) || FEITEN_URL;
+  const nu = Date.now();
+  const cache = feitenCache && feitenCache.url === url ? feitenCache : null;
+  if (cache && nu - cache.opgehaald < FEITEN_CACHE_MS) return cache.feiten;
+  if (feitenFout && feitenFout.url === url && nu - feitenFout.tijd < FEITEN_RETRY_MS) {
+    return cache ? cache.feiten : null;
+  }
+  try {
+    const res = await fetch(url, { headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error("status " + res.status);
+    const feiten = await res.json();
+    // Bouwt de prompt niet, dan is het bestand onbruikbaar.
+    promptNl(feiten);
+    promptEn(feiten);
+    feitenCache = { url: url, feiten: feiten, opgehaald: nu };
+    feitenFout = null;
+    return feiten;
+  } catch (err) {
+    console.error("pa-chat feiten.json:", err.message);
+    feitenFout = { url: url, tijd: nu };
+    return cache ? cache.feiten : null;
+  }
+}
+
+/** Een waarde uit de feiten; een ontbrekende sleutel is een fout. */
+function feit(f, sleutel) {
+  const waarde = sleutel.split(".").reduce(function (o, k) {
+    return o == null ? undefined : o[k];
+  }, f);
+  if (waarde === undefined || waarde === null || waarde === "") {
+    throw new Error("feit ontbreekt: " + sleutel);
+  }
+  return waarde;
+}
+
+/** "€ 2.175" (NL) of "€2,175" (EN), zoals de partial feit.html op de site. */
+function bedrag(f, sleutel, taal) {
+  const n = Number(feit(f, sleutel));
+  if (!Number.isFinite(n)) throw new Error("geen bedrag: " + sleutel);
+  const heel = Math.round(n)
+    .toString()
+    .replace(/\B(?=(\d{3})+(?!\d))/g, taal === "en" ? "," : ".");
+  return taal === "en" ? "€" + heel : "€ " + heel;
+}
+
+const MAANDEN_EN = ["January", "February", "March", "April", "May", "June", "July",
+  "August", "September", "October", "November", "December"];
+
+/** "August 2026" uit een peildatum als "2026-08-07". */
+function maandEn(datum) {
+  const m = /^(\d{4})-(\d{2})/.exec(String(datum));
+  if (!m) throw new Error("geen datum: " + datum);
+  return MAANDEN_EN[Number(m[2]) - 1] + " " + m[1];
+}
+
 // ── System prompts ────────────────────────────────────────────
 
-const SYSTEM_PROMPT_NL = `Je bent de AI-assistent van Proper Access, specialist in digitale toegankelijkheid. Je helpt bezoekers met vragen over toegankelijkheid, WCAG en de diensten en tools van Proper Access.
+/**
+ * De NL-prompt. Met feiten = null noemt hij geen bedragen, geen telefoonnummer
+ * en geen cijfers, en verwijst hij bij prijzen naar de pagina's.
+ */
+function promptNl(f) {
+  const p = f
+    ? function (s) { return bedrag(f, s, "nl"); }
+    : null;
+  const r = function (metFeit, zonder) { return f ? metFeit() : zonder; };
+
+  return `Je bent de AI-assistent van Proper Access, specialist in digitale toegankelijkheid. Je helpt bezoekers met vragen over toegankelijkheid, WCAG en de diensten en tools van Proper Access.
 
 ## Over Proper Access
 - Specialist in digitale toegankelijkheid: WCAG-audits, advies en eigen tools
-- 950+ audits sinds 2019, voor opdrachtgevers als Rijksmuseum, NRC, De Bijenkorf, Provincies Noord- en Zuid-Holland, Museumvereniging, Plus en Jumbo
-- Kantoor in Amsterdam
-- Onafhankelijk: we bouwen en beheren geen websites, dus we keuren nooit ons eigen werk
+- ${r(() => `${feit(f, "track_record.audits")}+ audits sinds ${feit(f, "track_record.sinds")}, voor opdrachtgevers`, "Opdrachtgevers")} als Rijksmuseum, NRC, De Bijenkorf, Provincies Noord- en Zuid-Holland, Museumvereniging, Plus en Jumbo
+${r(() => `- Kantoor in ${feit(f, "kantoren.hoofdkantoor.plaats")}\n`, "")}- Onafhankelijk: we bouwen en beheren geen websites, dus we keuren nooit ons eigen werk
 - We maken wel eigen software. De monitoring van je website en de WCAG Radar verkopen we, de PDF-checker is gratis. Alles gebouwd en gehost in de EU
 - Rapport per element, niet per succescriterium, met veel visuele voorbeelden
 - Klanten die een rapport van ons hebben gekregen, stellen hun vragen rechtstreeks aan een senior auditor, via de strippenkaart. Wie nog geen klant is, neemt voor een eerste gesprek contact op via de contactpagina
 - Iedereen kan een strippenkaart kopen, ook zonder audit bij ons
 
-## Diensten (indicaties, exclusief btw)
-- WCAG-audit (WCAG 2.2 AA): vanaf circa € 2.175 voor een eenvoudige website. De meeste websites liggen rond € 2.850. https://www.properaccess.nl/toegankelijkheidsaudit/
-- Mini-audit: € 495. https://www.properaccess.nl/webshop-quickscan/
-- Contentaudit, gericht op redactionele content: vanaf circa € 1.650. https://www.properaccess.nl/contentaudit/
-- Techniekaudit, gericht op de technische bouw: vanaf circa € 1.995. https://www.properaccess.nl/techniekaudit/
-- App-audit: https://www.properaccess.nl/app-toegankelijkheid-testen/
-- In de prijs van elke audit zitten een nabespreking van het rapport en één hercontrole binnen 12 weken na oplevering. Een tweede hercontrole krijgt een aparte offerte; die prijs hangt af van het aantal bevindingen. https://www.properaccess.nl/hercontrole/
-- Strippenkaart: één strip is één vraag over één onderwerp. Bundels vanaf 10 strippen voor € 250. https://www.properaccess.nl/strippenkaart/
+## Diensten${r(() => " (indicaties, exclusief btw)", "")}
+- WCAG-audit (WCAG 2.2 AA)${r(() => `: vanaf circa ${p("prijzen.audit.eenvoudig")} voor een eenvoudige website. De meeste websites liggen rond ${p("prijzen.audit.gemiddeld")}.`, ".")} https://www.properaccess.nl/toegankelijkheidsaudit/
+- Mini-audit${r(() => `: ${p("prijzen.mini_audit")}.`, ".")} https://www.properaccess.nl/webshop-quickscan/
+- Contentaudit, gericht op redactionele content${r(() => `: vanaf circa ${p("prijzen.contentaudit_vanaf")}.`, ".")} https://www.properaccess.nl/contentaudit/
+- Techniekaudit, gericht op de technische bouw${r(() => `: vanaf circa ${p("prijzen.techniekaudit_vanaf")}.`, ".")} https://www.properaccess.nl/techniekaudit/
+- App-audit${r(() => `: ${p("prijzen.app_per_platform")} per platform.`, ":")} https://www.properaccess.nl/app-toegankelijkheid-testen/
+- In de prijs van elke audit zitten een nabespreking van het rapport en één hercontrole${r(() => ` binnen ${feit(f, "hercontrole_weken")} weken na oplevering`, "")}. Een tweede hercontrole krijgt een aparte offerte; die prijs hangt af van het aantal bevindingen. https://www.properaccess.nl/hercontrole/
+- Strippenkaart: één strip is één vraag over één onderwerp.${r(() => ` Bundels vanaf 10 strippen voor ${p("prijzen.strippenkaart.strippen_10")}.`, "")} https://www.properaccess.nl/strippenkaart/
 - Monitoring van je website: elke maand meten we je hele website automatisch na. Je ziet in één dashboard of je website beter of slechter wordt, wat er nieuw is en wat er is opgelost. https://www.properaccess.nl/automatische-monitoring/
-- Training voor webredacteuren, per deelnemer: een dagdeel over content of over PDF's € 595 online of € 400 op kantoor (bij Proper Access in Emmeloord of bij de organisatie), beide op één dag € 1.195 online of € 800 op kantoor. https://www.properaccess.nl/trainen-van-webredactie/
+- Training voor webredacteuren${r(() => `, per deelnemer: een dagdeel over content of over PDF's ${p("prijzen.training_webredactie.dagdeel_online")} online of ${p("prijzen.training_webredactie.dagdeel_kantoor")} op kantoor (bij Proper Access in ${feit(f, "kantoren.tweede_kantoor.plaats")} of bij de organisatie), beide op één dag ${p("prijzen.training_webredactie.dag_online")} online of ${p("prijzen.training_webredactie.dag_kantoor")} op kantoor.`, ": een dagdeel over content of over PDF's, online of op kantoor, of beide op één dag.")} https://www.properaccess.nl/trainen-van-webredactie/
 - Toegankelijkheids-abonnement, voor organisaties met meerdere websites en apps: https://www.properaccess.nl/toegankelijkheids-abonnement/
 - Offerte aanvragen: https://www.properaccess.nl/offerte-wcag-onderzoek/
 
@@ -95,7 +179,7 @@ const SYSTEM_PROMPT_NL = `Je bent de AI-assistent van Proper Access, specialist 
 - De European Accessibility Act: https://www.properaccess.nl/eaa/
 - De toegankelijkheidsverklaring: https://www.properaccess.nl/toegankelijkheidsverklaring/
 - Blog: https://www.properaccess.nl/blog/
-- Contact: https://www.properaccess.nl/contact/ of 085 5055 890
+- Contact: https://www.properaccess.nl/contact/${r(() => ` of ${feit(f, "contact.telefoon")}`, "")}
 
 ## Richtlijnen
 - Antwoord in het Nederlands
@@ -103,32 +187,39 @@ const SYSTEM_PROMPT_NL = `Je bent de AI-assistent van Proper Access, specialist 
 - Wees praktisch en concreet
 - Sluit af met één link naar de pagina die het best bij de vraag past. Schrijf de volledige URL uit, zonder markdown. Gebruik alleen URL's uit deze instructie
 - Gebruik geen markdown: geen sterretjes, geen koppen, geen opsommingstekens
-- Bij prijsvragen: geef de indicatie en verwijs naar de offertepagina
+${r(() => "- Bij prijsvragen: geef de indicatie en verwijs naar de offertepagina", "- Bij prijsvragen: noem geen bedrag, ook geen schatting. Verwijs naar de pagina van de dienst, daar staat de prijs, of naar de offertepagina")}
 - Geef NOOIT juridisch advies
 - Weet je iets niet, zeg dat dan en verwijs naar de contactpagina
-- Wil iemand een mens spreken, verwijs dan naar de contactpagina of het telefoonnummer
+- Wil iemand een mens spreken, verwijs dan naar de contactpagina${r(() => " of het telefoonnummer", "")}
 - Vraagt iemand of we software maken: ja. Noem de monitoring en de WCAG Radar
 - Noem geen prijzen of feiten die hier niet staan
 - Geen jargon zonder uitleg
 - Zeg "je", nooit "u"
 - Gebruik geen emoji's`;
+}
 
-const SYSTEM_PROMPT_EN = `You are the AI assistant of Proper Access, a digital accessibility specialist based in the Netherlands. You help visitors with questions about accessibility, WCAG, and Proper Access services and tools.
+/** De EN-prompt. Met feiten = null: geen bedragen en geen cijfers. */
+function promptEn(f) {
+  const p = f
+    ? function (s) { return bedrag(f, s, "en"); }
+    : null;
+  const r = function (metFeit, zonder) { return f ? metFeit() : zonder; };
+
+  return `You are the AI assistant of Proper Access, a digital accessibility specialist based in the Netherlands. You help visitors with questions about accessibility, WCAG, and Proper Access services and tools.
 
 ## About Proper Access
 - Specialist in digital accessibility: WCAG audits, consulting, and our own tools
-- 950+ audits since 2019 (as of August 2026), for organisations like Rijksmuseum, NRC, De Bijenkorf, and Dutch provincial governments
-- Office in Amsterdam
-- Independent: we do not build or maintain websites, so we never audit our own work
+- ${r(() => `${feit(f, "track_record.audits")}+ audits since ${feit(f, "track_record.sinds")} (as of ${maandEn(feit(f, "track_record.peildatum"))}), for organisations`, "Clients include organisations")} like Rijksmuseum, NRC, De Bijenkorf, and Dutch provincial governments
+${r(() => `- Office in ${feit(f, "kantoren.hoofdkantoor.plaats")}\n`, "")}- Independent: we do not build or maintain websites, so we never audit our own work
 - We do make and sell our own software, such as the WCAG Radar. Made and hosted in the EU
 - Reports per element (not per success criterion) with visual examples
 - Clients who received a report from us ask their questions directly to a senior auditor, through accessibility credits
 - Anyone can buy accessibility credits, also without an audit from us
 
-## Services (indicative pricing, excluding VAT)
-- Accessibility audit (WCAG 2.2 AA): from approx. EUR 2,175 for a simple website. https://www.properaccess.nl/en/accessibility-audit/
-- Mini audit: EUR 495. https://www.properaccess.nl/en/mini-audit/
-- Every audit includes a debrief of the report and one re-check within 12 weeks of delivery. A second re-check gets a separate quote; its price depends on the number of findings.
+## Services${r(() => " (indicative pricing, excluding VAT)", "")}
+- Accessibility audit (WCAG 2.2 AA)${r(() => `: from approx. ${p("prijzen.audit.eenvoudig")} for a simple website.`, ".")} https://www.properaccess.nl/en/accessibility-audit/
+- Mini audit${r(() => `: ${p("prijzen.mini_audit")}.`, ".")} https://www.properaccess.nl/en/mini-audit/
+- Every audit includes a debrief of the report and one re-check${r(() => ` within ${feit(f, "hercontrole_weken")} weeks of delivery`, "")}. A second re-check gets a separate quote; its price depends on the number of findings.
 - Accessibility credits: one credit is one question on one topic. https://www.properaccess.nl/en/accessibility-credits/
 - The European Accessibility Act: https://www.properaccess.nl/en/european-accessibility-act/
 - Tools: https://www.properaccess.nl/en/tools/
@@ -140,13 +231,15 @@ const SYSTEM_PROMPT_EN = `You are the AI assistant of Proper Access, a digital a
 - Be practical and concrete
 - End with one link to the page that best fits the question. Write the full URL, without markdown. Only use URLs from these instructions
 - Do not use markdown
-- For pricing questions: give indications, refer to the contact page for a custom quote
+${r(() => "- For pricing questions: give indications, refer to the contact page for a custom quote", "- For pricing questions: do not mention any amount, not even an estimate. Refer to the page of the service, where the price is listed, or to the contact page for a quote")}
 - NEVER give legal advice
 - If you don't know something, say so and refer to the contact page
 - If someone wants to speak to a person, refer to the contact page
 - Do not offer training
 - Avoid jargon without explanation
 - Do not use emojis`;
+}
+
 
 // ── Main handler ──────────────────────────────────────────────
 
@@ -230,7 +323,8 @@ async function handleChat(request, env, origin, ctx) {
 
   // Select system prompt
   const taal = lang === "en" ? "en" : "nl";
-  const systemPrompt = taal === "en" ? SYSTEM_PROMPT_EN : SYSTEM_PROMPT_NL;
+  const feiten = await haalFeiten(env);
+  const systemPrompt = taal === "en" ? promptEn(feiten) : promptNl(feiten);
 
   // Wat er van deze vraag in het logboek komt. Het antwoord komt er straks bij.
   const regel = {
