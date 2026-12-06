@@ -6,18 +6,50 @@
         {{ with .Params.description }}<p class="blog-list__intro">{{ . }}</p>{{ end }}
       </header>
 
-      {{ partial "blog-filters.html" (dict "active" "" "Context" .) }}
+      <div class="blog-list__toolbar">
+        {{ partial "blog-filters.html" (dict "active" "" "Context" .) }}
+        {{ partial "blog-search.html" . }}
+      </div>
 
       {{/* Let op: partials/basic-seo.html roept .Paginator al in de head aan, met de
            standaardvolgorde (weight eerst). Die wint van de sortering hier. Geef een
            blogartikel daarom geen weight. */}}
       {{ $paginator := .Paginate .RegularPages.ByDate.Reverse }}
+
+      {{/* Uitgelichte artikelen: lijst `uitgelicht` in _index.md, alleen op pagina 1. */}}
+      {{ if eq $paginator.PageNumber 1 }}
+        {{ $uitgelicht := slice }}
+        {{ range .Params.uitgelicht }}
+          {{ with site.GetPage (printf "/blog/%s" .) }}{{ $uitgelicht = $uitgelicht | append . }}{{ end }}
+        {{ end }}
+        {{ with $uitgelicht }}
+          <section class="blog-featured" aria-labelledby="blog-featured-title">
+            <h2 id="blog-featured-title" class="blog-featured__title">{{ T "blog_featured_label" }}</h2>
+            <div class="blog-featured__grid">
+              {{ range . }}
+                {{ partial "components/blog-item.html" (dict "page" . "featured" true) }}
+              {{ end }}
+            </div>
+          </section>
+        {{ end }}
+      {{ end }}
+
+      {{/* CTA-blok halverwege de lijst: `blog_cta` in _index.md. */}}
+      {{ $cta := .Params.blog_cta }}
+      {{ $half := div (len $paginator.Pages) 2 }}
       <div class="blog-list__layout">
         {{ partial "blog-topics.html" (dict "active" "" "Context" .) }}
         <div class="blog-list__main">
           <div class="blog-list__grid">
-            {{ range $paginator.Pages }}
-              {{ partial "components/blog-item.html" . }}
+            {{ range $i, $p := $paginator.Pages }}
+              {{ if and $cta (gt $i 0) (eq $i $half) }}
+                <aside class="blog-cta-inline" aria-labelledby="blog-cta-inline-title">
+                  <h2 id="blog-cta-inline-title" class="blog-cta-inline__title">{{ $cta.titel }}</h2>
+                  <p class="blog-cta-inline__text">{{ $cta.tekst }}</p>
+                  <a class="btn btn-primary" href="{{ $cta.link | relLangURL }}">{{ $cta.label }}</a>
+                </aside>
+              {{ end }}
+              {{ partial "components/blog-item.html" $p }}
             {{ end }}
           </div>
           {{ partial "components/pagination.html" . }}

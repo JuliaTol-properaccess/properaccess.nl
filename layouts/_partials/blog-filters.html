@@ -10,7 +10,8 @@
 {{ $blog := $ctx.Site.GetPage "/blog" }}
 {{ $order := slice "webredactie" "developer" "manager" }}
 {{ if $ctx.Site.GetPage "/doelgroepen/developer" }}
-<nav class="blog-filter" aria-label="{{ T "blog_filter_label" }}">
+<nav class="blog-filter" aria-labelledby="blog-filter-title">
+  <span id="blog-filter-title" class="blog-filter__label">{{ T "blog_filter_visible" }}</span>
   {{ with $blog }}
     <a href="{{ .RelPermalink }}" class="blog-filter__btn{{ if eq $active "" }} blog-filter__btn--active{{ end }}"{{ if eq $active "" }} aria-current="page"{{ end }}>{{ T "blog_filter_all" }}</a>
   {{ end }}
