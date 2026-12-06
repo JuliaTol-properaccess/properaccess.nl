@@ -1,4 +1,6 @@
 ---
+# Alle home-formaten uit hugo.toml behalve Feiten: feiten.json bestaat alleen op de NL-site.
+outputs: ["HTML", "RSS", "WebAppManifest", "SearchIndex", "LLMs", "LLMsFull"]
 title: "Proper Access: digital accessibility that works"
 meta_title: "Proper Access: digital accessibility audits and advice"
 date: 2026-01-24

@@ -90,7 +90,7 @@ target = 'assets/notwatching/hugo_stats.json'
 
 ############################# Outputs ############################
 [outputs]
-home = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "LLMs", "LLMsFull"]
+home = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "LLMs", "LLMsFull", "Feiten"]
 
 ############################# Imaging ############################
 [imaging]
@@ -169,6 +169,14 @@ notAlternative = true
 [outputFormats.LLMsFull]
 mediaType = "text/plain"
 baseName = "llms-full"
+isPlainText = true
+notAlternative = true
+
+# /feiten.json: data/feiten.yaml als JSON, voor de chatbot (tools/chat-worker). Alleen NL;
+# content/english/_index.md laat dit formaat weg in zijn eigen outputs.
+[outputFormats.Feiten]
+mediaType = "application/json"
+baseName = "feiten"
 isPlainText = true
 notAlternative = true
 

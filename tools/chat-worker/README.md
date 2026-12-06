@@ -7,6 +7,19 @@ Sinds oktober 2026 houdt hij ook een logboek van de vragen en de antwoorden.
 Draait op `https://pa-chat.juliatol.workers.dev`. De widget op de site staat in
 `static/js/chat-widget.js` en `layouts/partials/chat-widget.html`.
 
+## Prijzen en andere feiten
+
+Prijzen, het telefoonnummer, de kantoren, de termijn voor de hercontrole en het
+track record staan niet in `worker.js`. De Worker haalt ze op uit
+`https://www.properaccess.nl/feiten.json`, dat Hugo bouwt uit
+`data/feiten.yaml`. Hij bewaart ze een uur. Wijzig je een prijs in
+`data/feiten.yaml`, dan noemt de chat hem binnen een uur na de deploy van de
+site; de Worker hoeft niet opnieuw uitgerold te worden.
+
+Lukt ophalen niet, dan gebruikt de Worker de laatste versie die hij wel had.
+Heeft hij er nog geen, dan noemt de chat geen bedragen en verwijst hij naar de
+pagina van de dienst.
+
 ## Wat er in het logboek komt
 
 Eén rij per vraag, met zes velden:
@@ -136,6 +149,7 @@ bezoekers hebben getypt, dus de route erheen is onderdeel van het ontwerp.
 
 ```bash
 cd tools/chat-worker && node test-opslag.mjs
+node test-feiten.mjs   # na npm run build in de root: leest public/feiten.json
 ```
 
 Dat draait `schema.sql` in een sqlite-database in het geheugen, zet daar een
