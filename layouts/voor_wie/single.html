@@ -339,7 +339,7 @@
     <div class="hp-proof__grid">
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits van websites</span>
         </div>
         <div class="hp-proof__stat">
@@ -352,10 +352,10 @@
           <span class="hp-proof__stat-sub">Provincie NH &amp; ZH &middot; Gemeenten &middot; Rijksmuseum</span>
         </div>
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">Sinds 2019</span>
+          <span class="hp-proof__stat-number">Sinds {{ partial "feit.html" "track_record.sinds" }}</span>
           <span class="hp-proof__stat-label">actief voor de overheidssector</span>
         </div>
-        <p class="stats-peildatum">Peildatum 7 augustus 2026.</p>
+        <p class="stats-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
       </div>
 
       <div class="hp-proof__card hp-proof__card--case">

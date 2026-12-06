@@ -89,8 +89,8 @@ after the audit is delivered.
 
 ## Where the answers come from
 
-Your question goes to a senior auditor who knows your site or your report. Since 2019 we have run
-more than 950 audits, as of 7 August 2026, and that is what the answers are built on. You get
+Your question goes to a senior auditor who knows your site or your report. Since {{< feit track_record.sinds >}} we have run
+more than {{< feit track_record.audits >}} audits, as of {{< feit track_record.peildatum >}}, and that is what the answers are built on. You get
 explanation, code examples and context, pitched at your background: developers get code, product
 owners get plain language.
 

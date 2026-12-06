@@ -29,7 +29,7 @@ faqs:
   - question: Zijn de bevindingen openbaar?
     answer: "Dat kies je zelf. Je krijgt een besloten dashboard in ons klantportaal, waar alleen je eigen team in kan. Daarnaast is er een openbare HTML-versie van het rapport. Daar kun je in je toegankelijkheidsverklaring naar linken."
   - question: Wat gebeurt er na het rapport?
-    answer: "We bespreken het rapport een uur met je na. Daarna lost je team de problemen op, en binnen 12 weken doen we één hercontrole. Allebei zitten in de prijs. Vragen tijdens het oplossen lopen via de strippenkaart."
+    answer: "We bespreken het rapport een uur met je na. Daarna lost je team de problemen op, en binnen {{< feit hercontrole >}} doen we één hercontrole. Allebei zitten in de prijs. Vragen tijdens het oplossen lopen via de strippenkaart."
   - question: Lossen jullie de problemen ook op?
     answer: "Nee. We zijn onafhankelijk: ons oordeel hangt niet af van werk dat we daarna krijgen. Je eigen team of bureau lost de problemen op, met de oplossingen uit het rapport."
   - question: Kunnen jullie ook een app of PDF's onderzoeken?

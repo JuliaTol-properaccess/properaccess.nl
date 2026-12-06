@@ -33,7 +33,7 @@ social:
     link: https://medium.com/@juliatol
 ---
 
-Julia Tol test websites en apps op toegankelijkheid, en leert teams hoe ze dat zelf doen. Ze richtte Proper Access op in 2019. Haar team deed sindsdien meer dan 950 audits, voor opdrachtgevers als het Rijksmuseum, NRC en de provincie Noord-Holland. Stand 7 augustus 2026.
+Julia Tol test websites en apps op toegankelijkheid, en leert teams hoe ze dat zelf doen. Ze richtte Proper Access op in {{< feit track_record.sinds >}}. Haar team deed sindsdien meer dan {{< feit track_record.audits >}} audits, voor opdrachtgevers als het Rijksmuseum, NRC en de provincie Noord-Holland. Stand {{< feit track_record.peildatum >}}.
 
 Ze studeerde in 2015 af als webdeveloper in Zweden. Ze werkte voor het Ministerie van Justitie en Veiligheid en voor het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties. Van 2020 tot 2024 deed ze als zelfstandige audits voor alle grote Nederlandse auditbureaus, en van 2022 tot 2025 was ze expert binnen DigiToegankelijk TOP.
 

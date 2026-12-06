@@ -327,7 +327,7 @@
     <div class="hp-proof__grid">
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits van websites</span>
         </div>
         <div class="hp-proof__stat">
@@ -343,7 +343,7 @@
           <span class="hp-proof__stat-number">4 op de 10</span>
           <span class="hp-proof__stat-label">klanten komt terug voor een tweede audit</span>
         </div>
-        <p class="stats-peildatum">Peildatum 7 augustus 2026.</p>
+        <p class="stats-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
       </div>
 
       <div class="hp-proof__card hp-proof__card--case">

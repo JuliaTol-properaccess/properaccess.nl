@@ -5,7 +5,7 @@
   <div class="hp-container">
     <div class="hp-hero__grid">
       <div class="hp-hero__text">
-        <span class="hp-hero__badge">Web accessibility audits since 2019 &middot; 950+ audits for Rijksmuseum, NRC, Plus and many others</span>
+        <span class="hp-hero__badge">Web accessibility audits since {{ partial "feit.html" "track_record.sinds" }} &middot; {{ partial "feit.html" "track_record.audits" }}+ audits for Rijksmuseum, NRC, Plus and many others</span>
         <h1 class="hp-hero__title">
           Web accessibility audits for companies that must meet the<br>
           <span class="hp-hero__title-accent hp-hero__title-sub">European Accessibility Act in the Netherlands</span>
@@ -137,7 +137,7 @@
 <section class="hp-proof">
   <div class="hp-container">
     <div class="hp-proof__header">
-      <h2 class="hp-proof__title">This is why 63 organisations choose us</h2>
+      <h2 class="hp-proof__title">This is why {{ partial "feit.html" "track_record.opdrachtgevers" }} organisations choose us</h2>
       <p class="hp-proof__intro">
         From a Rijksmuseum app to a Jumbo checkout &mdash; we deliver reports
         that teams actually get somewhere with.
@@ -148,9 +148,9 @@
       <!-- Card 1: Stats -->
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits of websites and apps</span>
-          <span class="hp-proof__stat-sub">since 2019</span>
+          <span class="hp-proof__stat-sub">since {{ partial "feit.html" "track_record.sinds" }}</span>
         </div>
         <div class="hp-proof__stat">
           <span class="hp-proof__stat-number">63</span>
@@ -161,7 +161,7 @@
           <span class="hp-proof__stat-number">4 in 10</span>
           <span class="hp-proof__stat-label">clients come back for a second audit</span>
         </div>
-        <p class="stats-peildatum">Measured 7 August 2026.</p>
+        <p class="stats-peildatum">Measured {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "en") }}.</p>
       </div>
 
       <!-- Card 2: Concrete work -->

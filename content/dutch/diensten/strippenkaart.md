@@ -148,7 +148,7 @@ tussenlaag die je vraag doorstuurt.
 
 - Antwoorden met uitleg, codevoorbeelden en context
 - We stemmen af op je achtergrond: developers krijgen code, product owners krijgen duidelijke taal
-- Sinds 2019 deden we meer dan 950 audits, stand 7 augustus 2026. Dat is waar de antwoorden uit
+- Sinds {{< feit track_record.sinds >}} deden we meer dan {{< feit track_record.audits >}} audits, stand {{< feit track_record.peildatum >}}. Dat is waar de antwoorden uit
   komen
 - Je kunt bijlagen meesturen, zoals een screenshot of een PDF
 - Alle gesprekken staan bij elkaar in het portaal, dus je kunt later teruglezen wat er is

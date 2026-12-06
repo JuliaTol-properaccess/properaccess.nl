@@ -103,7 +103,7 @@ sections:
     donker:
       kicker: "Eerste hercontrole"
       prijs: "Inbegrepen"
-      text: "De eerste hercontrole zit in de prijs van de audit. Je plant hem binnen twaalf weken na oplevering van het rapport."
+      text: "De eerste hercontrole zit in de prijs van de audit. Je plant hem binnen {{< feit hercontrole >}} na oplevering van het rapport."
     licht:
       kicker: "Daarna"
       prijs: "Op offerte"
@@ -117,11 +117,11 @@ sections:
     id: "wanneer"
     eyebrow: "Planning"
     title: "Wanneer plan je het in?"
-    intro: "Onze richtlijn: binnen twaalf weken na oplevering van het rapport. Hoe langer je wacht, hoe meer er op de website verandert. Op een gegeven moment is de oude steekproef niet meer representatief."
+    intro: "Onze richtlijn: binnen {{< feit hercontrole >}} na oplevering van het rapport. Hoe langer je wacht, hoe meer er op de website verandert. Op een gegeven moment is de oude steekproef niet meer representatief."
     items:
       - { title: "Audit start", text: "Werk je naar een EAA- of BDTO-deadline toe? Plan de hercontrole nu al in." }
       - { title: "Rapport opgeleverd", text: "Je team gaat aan de slag. In het portaal vink je per bevinding aan dat hij is opgelost." }
-      - { title: "Binnen 12 weken", text: "De hercontrole. Duurt het oplossen langer? Overleg dan even, het is geen harde grens.", accent: true }
+      - { title: "Binnen {{< feit hercontrole >}}", text: "De hercontrole. Duurt het oplossen langer? Overleg dan even, het is geen harde grens.", accent: true }
       - { title: "Aangepast rapport", text: "Het bewijs voor je toegankelijkheidsverklaring.", eind: true }
 
   - type: cards
@@ -170,7 +170,7 @@ sections:
       - { label: "Lees over de audit zelf", link: "/toegankelijkheidsonderzoek/", variant: "spook" }
 
   - type: feiten
-    peildatum: "7 augustus 2026"
+    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---

@@ -76,7 +76,7 @@
             {{ . }}
           </span>
           {{ end }}
-          {{ with $s.card_title }}<h4 class="hp-pain-card__title">{{ . }}</h4>{{ end }}
+          {{ with $s.card_title }}<h4 class="hp-pain-card__title">{{ partial "feiten-invullen.html" . }}</h4>{{ end }}
           {{ with $s.card_list }}
           <ul class="hp-pain-card__list">
             {{ range . }}<li>{{ partial "feiten-invullen.html" . | markdownify }}</li>{{ end }}

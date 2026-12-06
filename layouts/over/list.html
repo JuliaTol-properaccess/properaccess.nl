@@ -16,7 +16,7 @@
         {{ with .tijdlijn }}
         <dl class="jaartijdlijn jaartijdlijn--hero">
           {{ range . }}
-          <dt>{{ .jaar }}</dt>
+          <dt>{{ partial "feiten-invullen.html" .jaar }}</dt>
           <dd>{{ .tekst | markdownify }}</dd>
           {{ end }}
         </dl>

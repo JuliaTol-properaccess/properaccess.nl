@@ -252,12 +252,12 @@
 
 <div>
 <ul class="ta-stats">
-<li><span class="ta-stats__num">950+</span><span class="ta-stats__label">Websites geaudit</span></li>
+<li><span class="ta-stats__num">{{ partial "feit.html" "track_record.audits" }}+</span><span class="ta-stats__label">Websites geaudit</span></li>
 <li><span class="ta-stats__num">50+</span><span class="ta-stats__label">Apps geaudit</span></li>
 <li><span class="ta-stats__num">63</span><span class="ta-stats__label">Opdrachtgevers</span></li>
 <li><span class="ta-stats__num">40%</span><span class="ta-stats__label">Herhalingsklanten</span></li>
 </ul>
-<p class="ta-peildatum">Peildatum 7 augustus 2026</p>
+<p class="ta-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}</p>
 </div>
 </div>
 </section>

@@ -42,8 +42,8 @@
           </p>
           <address class="site-footer__address">
             Proper Access B.V.<br>
-            Keizersgracht 520 H<br>
-            1017 EK Amsterdam<br>
+            {{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>
+            {{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}<br>
             {{ i18n "footer_country" | default "Nederland" }}<br>
             <span class="site-footer__address-legal">KvK 95350985 · BTW NL867096755B01</span>
           </address>

@@ -12,7 +12,7 @@
   "description": "{{ site.Params.metadata.description }}",
   "telephone": {{ printf "%q" (partial "feit.html" "contact.telefoon_tel") | safeJS }},
   "email": "info@properaccess.nl",
-  "foundingDate": "2019-09",
+  "foundingDate": {{ printf "%q" (printf "%s-09" (partial "feit.html" "track_record.sinds")) | safeJS }},
   "priceRange": "€€",
   "currenciesAccepted": "EUR",
   "paymentAccepted": ["Invoice", "Bank transfer"],
@@ -31,9 +31,9 @@
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Keizersgracht 520 H",
-    "postalCode": "1017 EK",
-    "addressLocality": "Amsterdam",
+    "streetAddress": {{ printf "%q" (partial "feit.html" "kantoren.hoofdkantoor.straat") | safeJS }},
+    "postalCode": {{ printf "%q" (partial "feit.html" "kantoren.hoofdkantoor.postcode") | safeJS }},
+    "addressLocality": {{ printf "%q" (partial "feit.html" "kantoren.hoofdkantoor.plaats") | safeJS }},
     "addressRegion": "Noord-Holland",
     "addressCountry": "NL"
   },
@@ -436,7 +436,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "{{ default $.Title .name }}",
-  "description": "{{ default $.Params.description .description }}",
+  "description": "{{ partial "feiten-invullen.html" (default $.Params.description .description) }}",
   {{ with $.Params.image }}"image": "{{ . | absURL }}",{{ end }}
   {{ with .totalTime }}"totalTime": "{{ . }}",{{ end }}
   "step": [
@@ -512,7 +512,7 @@
     "@type": "Offer",
     "priceCurrency": "EUR",
     "availability": "https://schema.org/InStock",
-    {{ with .description }}"description": "{{ . }}",{{ end }}
+    {{ with .description }}"description": "{{ partial "feiten-invullen.html" . }}",{{ end }}
     "priceSpecification": {
       "@type": "PriceSpecification",
       "minPrice": {{ .amount }},

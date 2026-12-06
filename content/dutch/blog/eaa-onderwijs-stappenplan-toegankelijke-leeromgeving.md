@@ -36,7 +36,7 @@ Je leeromgeving draait, je docenten zijn enthousiast over digitaal onderwijs en 
 
 Sinds 28 juni 2025 is de [European Accessibility Act (EAA)](/eaa/) van kracht. Voor een deel van de onderwijsinstellingen is dat de wet die geldt. Voor het andere deel gold de plicht al jaren, via het Besluit digitale toegankelijkheid overheid. Welke van de twee bij jou hoort, staat hieronder. Maar wat moet je dan precies doen? En waar begin je als je meerdere platformen hebt, honderden documenten en een IT-afdeling die al overvol zit?
 
-In dit artikel neem ik je mee door de zes stappen die we bij Proper Access doorlopen met onderwijsinstellingen. Het stappenplan komt uit de 950+ audits die we sinds 2019 hebben gedaan, stand 7 augustus 2026.
+In dit artikel neem ik je mee door de zes stappen die we bij Proper Access doorlopen met onderwijsinstellingen. Het stappenplan komt uit de {{< feit track_record.audits >}}+ audits die we sinds {{< feit track_record.sinds >}} hebben gedaan, stand {{< feit track_record.peildatum >}}.
 
 ## Eerst even: onder welke wet valt jouw instelling?
 
@@ -155,7 +155,7 @@ Verbeteringen doorgevoerd? Dan wil je zeker weten dat alles goed is opgelost en 
 
 Daarmee ben je er nog niet. Nieuwe content, een nieuwe plugin of een nieuw stuk functionaliteit kan opnieuw barrières opleveren.
 
-**Hoe wij hierbij helpen:** De eerste hercontrole zit in de prijs van de audit, als je hem binnen 12 weken na de oplevering plant. We controleren of de bevindingen uit de oorspronkelijke audit zijn opgelost en signaleren eventuele nieuwe problemen.
+**Hoe wij hierbij helpen:** De eerste hercontrole zit in de prijs van de audit, als je hem binnen {{< feit hercontrole >}} na de oplevering plant. We controleren of de bevindingen uit de oorspronkelijke audit zijn opgelost en signaleren eventuele nieuwe problemen.
 
 Voor instellingen die structureel willen borgen, bieden we een toegankelijkheids-abonnement of strippenkaart aan. Dan denken we doorlopend mee: bij nieuwe releases, bij de keuze voor een nieuwe plugin, bij de inrichting van een nieuw deel van je leeromgeving. Zo voorkom je dat je over een jaar weer van voren af aan moet beginnen.
 

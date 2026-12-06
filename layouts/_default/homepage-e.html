@@ -179,11 +179,11 @@
 
     {{/* Cijfers: ~/.claude/proper-access-merk.md, "Track record", stand 7 augustus 2026. */}}
     <dl class="he-cijfers">
-      <div class="he-cijfer"><dt>Audits sinds 2019</dt><dd>950+</dd></div>
+      <div class="he-cijfer"><dt>Audits sinds {{ partial "feit.html" "track_record.sinds" }}</dt><dd>{{ partial "feit.html" "track_record.audits" }}+</dd></div>
       <div class="he-cijfer"><dt>Opdrachtgevers</dt><dd>63</dd></div>
       <div class="he-cijfer"><dt>Van onze klanten komt terug</dt><dd>40%</dd></div>
     </dl>
-    <p class="he-label he-label--klein he-bewijs__peil">Stand augustus 2026</p>
+    <p class="he-label he-label--klein he-bewijs__peil">Stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }}</p>
 
     <ul class="he-klanten" aria-label="Opdrachtgevers">
       <li>Rijksmuseum</li>

@@ -33,7 +33,7 @@ Deze tools scannen je pagina en rapporteren technische fouten:
 - De gratis versie doet 29 van de 50 checks, zonder account
 - [Bekijk wat de WCAG Radar controleert](/tools/wcag-radar/)
 
-Deze bouwen we zelf bij Proper Access, op basis van wat we in 950 audits sinds 2019 zijn tegengekomen. Onder elke check zit een link waarmee je de bevinding voorlegt aan een van onze auditors.
+Deze bouwen we zelf bij Proper Access, op basis van wat we in {{< feit track_record.audits >}} audits sinds {{< feit track_record.sinds >}} zijn tegengekomen. Onder elke check zit een link waarmee je de bevinding voorlegt aan een van onze auditors.
 
 ### WAVE (web accessibility evaluation tool)
 - Browser-extensie voor Chrome en Firefox

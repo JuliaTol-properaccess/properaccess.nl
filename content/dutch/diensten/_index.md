@@ -54,7 +54,7 @@ je site en zeggen wat we zouden doen.
 - Screenshots en code-voorbeelden bij de bevindingen.
 - Een CSV met alle bevindingen, zodat je ze in je eigen projectmanagement kunt inlezen.
 
-Een [hercontrole](/hercontrole/) doe je wanneer je zover bent. De richtlijn is binnen 12 weken na
+Een [hercontrole](/hercontrole/) doe je wanneer je zover bent. De richtlijn is binnen {{< feit hercontrole >}} na
 de audit, want hoe langer je wacht, hoe meer er in de tussentijd verandert. Later kan ook.
 
 Proper Access bouwt en beheert zelf geen websites. We keuren dus nooit ons eigen werk.

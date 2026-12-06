@@ -20,7 +20,7 @@ hero_meta:
 
 In deze voorwaarden betekent:
 
-- **Proper Access:** Proper Access B.V., gevestigd aan de Keizersgracht 520 H, 1017 EK Amsterdam, KVK 95350985.
+- **Proper Access:** Proper Access B.V., gevestigd aan de {{< feit kantoren.hoofdkantoor.straat >}}, {{< feit kantoren.hoofdkantoor.postcode >}} {{< feit kantoren.hoofdkantoor.plaats >}}, KVK 95350985.
 - **Opdrachtgever:** de organisatie of persoon die Proper Access opdracht geeft.
 - **Opdracht:** de werkzaamheden die Proper Access uitvoert volgens de offerte of opdrachtbevestiging.
 - **Rapport:** het rapport, de bevindingen, de bestanden en andere resultaten die Proper Access voor de opdrachtgever maakt.
@@ -87,7 +87,7 @@ Wijzigingen in content, techniek, software, plug-ins, documenten of systemen na 
 
 Een hercontrole is beperkt tot de bevindingen en onderdelen die in de offerte of opdrachtbevestiging zijn afgesproken. Een hercontrole is geen nieuw volledig toegankelijkheidsonderzoek. Als de digitale omgeving sinds het eerste onderzoek wezenlijk is veranderd, kan Proper Access een nieuwe scope of offerte voorstellen.
 
-Bij een audit is één hercontrole inbegrepen in de prijs. Die hercontrole wordt binnen 12 weken na oplevering van het rapport uitgevoerd. Als de opdrachtgever de verbeteringen niet tijdig beschikbaar stelt of de website te veel is veranderd, kan een nieuwe offerte nodig zijn.
+Bij een audit is één hercontrole inbegrepen in de prijs. Die hercontrole wordt binnen {{< feit hercontrole >}} na oplevering van het rapport uitgevoerd. Als de opdrachtgever de verbeteringen niet tijdig beschikbaar stelt of de website te veel is veranderd, kan een nieuwe offerte nodig zijn.
 
 {{< /offerte-section >}}
 
@@ -183,7 +183,7 @@ Heb je vragen over deze voorwaarden? Neem contact op via [info@properaccess.nl](
 
 **Proper Access B.V.**
 
-Keizersgracht 520 H, 1017 EK Amsterdam, Nederland
+{{< feit kantoren.hoofdkantoor.straat >}}, {{< feit kantoren.hoofdkantoor.postcode >}} {{< feit kantoren.hoofdkantoor.plaats >}}, Nederland
 
 KVK 95350985 · btw NL867096755B01
 

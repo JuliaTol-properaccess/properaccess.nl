@@ -235,9 +235,9 @@
         <p>Volgens WCAG-EM, getoetst aan WCAG 2.2 AA. Op je live webshop: je klanten merken er niets van.</p>
       </li>
       <li class="ecx-step">
-        <p class="ecx-step__big">12 weken</p>
+        <p class="ecx-step__big">{{ partial "feit.html" (dict "sleutel" "hercontrole" "taal" "nl") }}</p>
         <h3 class="ecx-h3 ecx-h3--sm">3. Rapport, oplossen, hercontrole</h3>
-        <p>Je team werkt het plan af. Daarna toetsen we opnieuw en leggen vast wat is opgelost. Onze richtlijn is een hercontrole binnen 12 weken.</p>
+        <p>Je team werkt het plan af. Daarna toetsen we opnieuw en leggen vast wat is opgelost. Onze richtlijn is een hercontrole binnen {{ partial "feit.html" (dict "sleutel" "hercontrole" "taal" "nl") }}.</p>
       </li>
     </ol>
   </div>
@@ -280,11 +280,11 @@
   <div class="ecx-wrap">
     <h2 id="ecx-bewijs-titel" class="ecx-sr">Ervaring in cijfers</h2>
     <div class="ecx-grid ecx-grid--220 ecx-stats">
-      <div><p class="ecx-stats__n">950+</p><p>audits sinds 2019</p></div>
-      <div><p class="ecx-stats__n">63</p><p>opdrachtgevers, samen goed voor 236 opdrachten</p></div>
+      <div><p class="ecx-stats__n">{{ partial "feit.html" "track_record.audits" }}+</p><p>audits sinds {{ partial "feit.html" "track_record.sinds" }}</p></div>
+      <div><p class="ecx-stats__n">{{ partial "feit.html" "track_record.opdrachtgevers" }}</p><p>opdrachtgevers, samen goed voor {{ partial "feit.html" "track_record.opdrachten" }} opdrachten</p></div>
       <div><p class="ecx-stats__n">4 op 10</p><p>opdrachtgevers komt terug voor een tweede opdracht</p></div>
     </div>
-    <p class="ecx-stats__date">Stand augustus 2026.</p>
+    <p class="ecx-stats__date">Stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }}.</p>
     <p class="ecx-stats__case">Hoe zo'n samenwerking eruitziet? Lees <a href="/blog/case-nrc-de-klant-die-de-meeste-vragen-stelt/">het verhaal over NRC</a>.</p>
   </div>
 </section>

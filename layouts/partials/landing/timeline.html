@@ -10,7 +10,7 @@
       {{ range $s.items }}
       <li class="lp-tijdlijn__punt{{ if .accent }} lp-tijdlijn__punt--accent{{ end }}{{ if .eind }} lp-tijdlijn__punt--eind{{ end }}">
         <span class="lp-tijdlijn__markering" aria-hidden="true"><span class="lp-tijdlijn__stip"></span><span class="lp-tijdlijn__lijn"></span></span>
-        <h3 class="lp-tijdlijn__titel">{{ .title }}</h3>
+        <h3 class="lp-tijdlijn__titel">{{ partial "feiten-invullen.html" .title }}</h3>
         {{ with .text }}<p class="lp-tijdlijn__tekst">{{ . | markdownify }}</p>{{ end }}
       </li>
       {{ end }}
