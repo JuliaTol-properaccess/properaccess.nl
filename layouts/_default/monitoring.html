@@ -315,7 +315,7 @@
       <h2 class="mo-contact__titel" id="mo-contact-titel">Een demo of een offerte?</h2>
       <p class="mo-contact__tekst">
         In een demo laten we het dashboard zien van een website die we al meten. Wil je liever een prijs op
-        papier, vraag dan een offerte. Bel <a href="tel:+31855055890">085 5055 890</a>, mail naar
+        papier, vraag dan een offerte. Bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>, mail naar
         <a href="mailto:info@properaccess.nl">info@properaccess.nl</a> of laat hiernaast je gegevens achter.
         Zet er het adres van je website bij, dan kijken we alvast hoe groot hij is. Je hoort binnen
         1 werkdag van ons.
@@ -336,7 +336,7 @@
       class="mo-form"
       id="mo-contact-form"
       novalidate
-      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'monitoring', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen 1 werkdag van ons.' });">
+      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'monitoring', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons.' });">
       <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
       <fieldset class="mo-veld mo-keuzeveld">
         <legend class="mo-veld__label">Waar gaat het over?</legend>

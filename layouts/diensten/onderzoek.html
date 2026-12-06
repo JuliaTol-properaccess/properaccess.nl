@@ -22,7 +22,7 @@
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Veelgestelde vragen</h2>
 <div style="display: flex; flex-direction: column; gap: 10px">
 {{ range $i, $f := . }}
-<details{{ if eq $i 0 }} open{{ end }} style="border: 1.5px solid #E3E6EB; border-radius: 16px; background: #ffffff"><summary style="list-style: none; cursor: pointer; padding: 20px 24px; min-height: 44px; font-weight: 700; display: flex; justify-content: space-between; gap: 16px; align-items: center">{{ $f.question }}<svg class="pa-faq-icon" style="flex: 0 0 auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18202B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0; padding: 0 24px 22px; color: #4A5463; font-size: 16px">{{ $f.answer | markdownify }}</p></details>
+<details{{ if eq $i 0 }} open{{ end }} style="border: 1.5px solid #E3E6EB; border-radius: 16px; background: #ffffff"><summary style="list-style: none; cursor: pointer; padding: 20px 24px; min-height: 44px; font-weight: 700; display: flex; justify-content: space-between; gap: 16px; align-items: center">{{ $f.question }}<svg class="pa-faq-icon" style="flex: 0 0 auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18202B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0; padding: 0 24px 22px; color: #4A5463; font-size: 16px">{{ partial "feiten-invullen.html" $f.answer | markdownify }}</p></details>
 {{ end }}
 </div>
 </div>
@@ -43,7 +43,7 @@
 <div style="flex: 0 1 300px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; background: rgba(255,255,255,0.07); border-radius: 20px; padding: 32px 24px">
 <img src="{{ "images/phi.jpeg" | relURL }}" alt="" width="144" height="144" loading="lazy" style="width: 144px; height: 144px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,0.25)">
 <span style="display: flex; flex-direction: column; line-height: 1.35"><strong style="font-size: 20px">Phi Pham</strong><span style="font-size: 15px; color: #D3D9E1">Projectmanager</span></span>
-<span style="font-size: 14px; color: #D3D9E1">Reactie binnen één werkdag.</span>
+<span style="font-size: 14px; color: #D3D9E1">Reactie binnen {{ partial "feit.html" "reactietermijn" }}.</span>
 </div>
 </div>
 </div>

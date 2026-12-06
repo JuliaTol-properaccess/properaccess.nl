@@ -29,7 +29,7 @@ service:
 <p class="gp-hero__lead">Je laat je websites onderzoeken en je webredactie leert hoe ze de content toegankelijk houdt. Audits, hercontroles, een tool voor je webredactie en een Community met trainingen, in één pakket.</p>
 <div class="gp-actions">
 <a class="gp-btn gp-btn--primary" href="#aanvragen">Vraag het gemeentepakket aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="gp-btn gp-btn--outline" href="tel:+31855055890">Bel 085 5055 890</a>
+<a class="gp-btn gp-btn--outline" href="tel:{{< feit contact.telefoon_tel >}}">Bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 <div class="gp-summary">
@@ -172,7 +172,7 @@ service:
 </div>
 <div class="gp-cta__side">
 <a class="gp-btn gp-btn--white" href="/contact/">Neem contact op</a>
-<a class="gp-cta__tel" href="tel:+31855055890">Of bel 085 5055 890</a>
+<a class="gp-cta__tel" href="tel:{{< feit contact.telefoon_tel >}}">Of bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 <p class="gp-cta__more"><a href="/digitale-toegankelijkheid-overheid/">Lees over digitale toegankelijkheid bij de overheid</a></p>

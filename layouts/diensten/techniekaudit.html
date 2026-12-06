@@ -21,7 +21,7 @@
 <p class="ta-lead">Laat de techniek van je platform handmatig testen aan WCAG 2.2. Voor softwareleveranciers, productteams en SaaS-partijen.</p>
 <div class="ta-actions">
 <a href="#contact" class="ta-btn ta-btn--primary">Vraag een techniekaudit aan {{ $arrow }}</a>
-<a href="tel:+31855055890" class="ta-btn ta-btn--outline">Bel 085 5055 890</a>
+<a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="ta-btn ta-btn--outline">Bel {{ partial "feit.html" "contact.telefoon" }}</a>
 </div>
 <ul class="ta-hero__checks">
 <li>{{ $check }}48 van 55 succescriteria</li>
@@ -242,7 +242,7 @@
 <div class="ta-cta">
 <div class="ta-cta__text">
 <h2 class="ta-cta__title">Vraag een techniekaudit aan</h2>
-<p class="ta-on-dark">Bel <a href="tel:+31855055890">085 5055 890</a> of mail <a href="mailto:info@properaccess.nl">info@properaccess.nl</a>. We reageren binnen twee werkdagen.</p>
+<p class="ta-on-dark">Bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a> of mail <a href="mailto:info@properaccess.nl">info@properaccess.nl</a>. We reageren binnen twee werkdagen.</p>
 </div>
 <div class="ta-actions">
 <a href="/contact/" class="ta-btn ta-btn--white">Neem contact op</a>

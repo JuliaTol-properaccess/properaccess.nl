@@ -161,4 +161,4 @@ Zoek je gereedschap dat wel werkt? We vergelijken [welke tools je gebruikt om je
 ## Volgende stap
 
 Het begint met een audit. Wil je weten wat Proper Access voor je kan doen?  
-Mail Julia Tol via info@properaccess.nl of bel 085 5055 890.
+Mail Julia Tol via info@properaccess.nl of bel {{< feit contact.telefoon >}}.

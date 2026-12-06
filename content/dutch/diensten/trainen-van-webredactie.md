@@ -196,7 +196,7 @@ paginanav:
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="/contact/" style="background: #ffffff; color: #1F2937; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 28px; min-height: 52px; display: flex; align-items: center; gap: 10px">Vraag een offerte aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<a href="tel:+31855055890" style="color: #ffffff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 26px; min-height: 52px; display: flex; align-items: center; border: 1.5px solid rgba(255,255,255,0.45)">Bel 085 5055 890</a>
+<a href="tel:{{< feit contact.telefoon_tel >}}" style="color: #ffffff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 26px; min-height: 52px; display: flex; align-items: center; border: 1.5px solid rgba(255,255,255,0.45)">Bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 </div>

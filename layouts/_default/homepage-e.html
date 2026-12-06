@@ -29,7 +29,7 @@
           <input class="he-form__veld" id="url-hero" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="jouwwebsite.nl">
           <button class="he-knop" type="submit">Vraag een offerte aan</button>
         </div>
-        <p class="he-label he-form__noot">Binnen 1 werkdag antwoord</p>
+        <p class="he-label he-form__noot">Binnen {{ partial "feit.html" "reactietermijn" }} antwoord</p>
       </form>
     </div>
 
@@ -202,13 +202,13 @@
     <div class="he-kennis__tekst">
       <p class="he-label he-magenta">Kennismaken</p>
       <h2 class="he-h2">Liever eerst even sparren?</h2>
-      <p class="he-lead">Plan een videocall of bel <a href="tel:+31855055890"><strong>085 5055 890</strong></a>.</p>
+      <p class="he-lead">Plan een videocall of bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a>.</p>
       <div><a class="he-knop he-knop--donker" href="/contact/">Plan een videocall</a></div>
     </div>
     <figure class="he-persoon">
       <img class="he-persoon__foto" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="120" height="120" loading="lazy">
       <div class="he-persoon__tekst">
-        <blockquote class="he-persoon__citaat">“Bel of mail me gerust. Binnen 1 werkdag heb je antwoord.”</blockquote>
+        <blockquote class="he-persoon__citaat">“Bel of mail me gerust. Binnen {{ partial "feit.html" "reactietermijn" }} heb je antwoord.”</blockquote>
         <figcaption class="he-label">Phi Pham, projectmanager</figcaption>
       </div>
     </figure>

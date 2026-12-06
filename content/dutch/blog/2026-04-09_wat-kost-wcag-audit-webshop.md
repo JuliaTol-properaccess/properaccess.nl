@@ -189,7 +189,7 @@ Mijn advies: vraag minimaal twee offertes aan. Vraag specifiek **wie de audit ui
 - Een overlay-tool is geen audit en lost het probleem niet op.
 - Vraag minimaal twee offertes aan en let op wie hem uitvoert, hoe het rapport er uit ziet en of een hercontrole erin zit.
 
-Wil je een concrete prijs voor jouw webshop? [Vraag een mini-audit aan](/webshop-quickscan/) of bel **085 5055 890**. Dan weet je precies waar je aan toe bent.
+Wil je een concrete prijs voor jouw webshop? [Vraag een mini-audit aan](/webshop-quickscan/) of bel **{{< feit contact.telefoon >}}**. Dan weet je precies waar je aan toe bent.
 
 ## Meer in deze serie
 

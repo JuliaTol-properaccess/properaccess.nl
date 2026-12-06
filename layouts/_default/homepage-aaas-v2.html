@@ -36,7 +36,7 @@
           <span>Gebaseerd op de <strong>Nederlandse WCAG-auditpraktijk</strong></span>
         </li>
       </ul>
-      <p class="rd-hero__fud">Reactie binnen 1 werkdag · een videocall van 30 minuten</p>
+      <p class="rd-hero__fud">Reactie binnen {{ partial "feit.html" "reactietermijn" }} · een videocall van 30 minuten</p>
     </div>
 
     <div class="rd-portalcard">
@@ -566,7 +566,7 @@
       </p>
       <div class="rd-cta__contact">
         <a href="mailto:info@properaccess.nl">info@properaccess.nl</a>
-        <a href="tel:+31855055890">085 5055 890</a>
+        <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>
       </div>
       <div class="rd-cta__person">
         <img src="{{ "images/phi.jpeg" | relURL }}" alt="" class="rd-cta__avatar" loading="lazy" width="64" height="64" />
@@ -581,7 +581,7 @@
       <form
         id="rd-contact-form"
         novalidate
-        onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-redesign', successMessage: 'Bericht verstuurd! We nemen binnen 1 werkdag contact op.' });">
+        onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-redesign', successMessage: 'Bericht verstuurd! We nemen binnen {{ partial "feit.html" "reactietermijn" }} contact op.' });">
         <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
         <input type="hidden" name="aanvraag" id="rd-aanvraag" value="Kennismaking" />
         <p class="rd-formcard__badge" id="rd-demo-note" hidden>Je vraagt een demo van het portaal aan.</p>
@@ -598,7 +598,7 @@
           <input class="rd-field__input" id="rd-site" name="website" required type="text" placeholder="jouw-site.nl" />
         </div>
         <button class="rd-btn rd-btn--primary rd-btn--full" type="submit">Plan een kennismaking</button>
-        <p class="rd-formcard__note">Je hoort binnen 1 werkdag van ons, of sneller.</p>
+        <p class="rd-formcard__note">Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons, of sneller.</p>
         <div role="status" aria-live="polite"></div>
       </form>
     </div>

@@ -49,7 +49,7 @@
 > {{ if $nl }}{{ site.Params.metadata.description }}{{ else }}Independent WCAG audit firm for websites and mobile apps. For government, business and the cultural sector: audits and guidance towards the EAA and the Web Accessibility Directive.{{ end }}
 
 URL: {{ site.BaseURL }}
-{{ $t.phone }}: 085 5055 890 (+31 85 5055 890)
+{{ $t.phone }}: {{ partial "feit.html" "contact.telefoon_nationaal" }} ({{ partial "feit.html" "contact.telefoon_internationaal" }})
 {{ $t.email }}: info@properaccess.nl
 {{ $t.address }}: Keizersgracht 520 H, 1017 EK Amsterdam, {{ cond $nl "Nederland" "the Netherlands" }}
 {{ $t.founder }}: Julia Tol ({{ $t.seniorAud }})
@@ -287,7 +287,7 @@ URL: {{ .Permalink }}
 ## {{ $t.contact }}
 
 {{ if $nl -}}
-- Bel: [085 5055 890](tel:+31855055890)
+- Bel: [{{ partial "feit.html" "contact.telefoon_nationaal" }}](tel:{{ partial "feit.html" "contact.telefoon_tel" }})
 - Mail: [info@properaccess.nl](mailto:info@properaccess.nl)
 - Plan een videocall: https://calendar.app.google/k4VvBfPKnH3Lk2ut8
 - Offerte aanvragen: {{ site.BaseURL }}offerte-wcag-onderzoek/
@@ -296,7 +296,7 @@ URL: {{ .Permalink }}
 - CodePen: https://codepen.io/Julia-Tol-wcag
 - Medium Julia Tol: https://medium.com/@juliatol
 {{- else -}}
-- Call: [+31 85 5055 890](tel:+31855055890)
+- Call: [{{ partial "feit.html" "contact.telefoon_internationaal" }}](tel:{{ partial "feit.html" "contact.telefoon_tel" }})
 - Email: [info@properaccess.nl](mailto:info@properaccess.nl)
 - Book a video call: https://calendar.app.google/k4VvBfPKnH3Lk2ut8
 - Request a quote: {{ site.BaseURL }}en/contact/

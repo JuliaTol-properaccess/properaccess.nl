@@ -1,0 +1,14 @@
+# Eén bron voor de bedrijfsfeiten van Proper Access. Begrippen: zie GLOSSARY.md.
+# Waarden staan hier kaal. De opmaak per taal zit in layouts/partials/feit.html.
+# Gebruik in een template: {{ partial "feit.html" "contact.telefoon" }}
+# Gebruik in Markdown en in front matter: {{< feit contact.telefoon >}}
+
+contact:
+  # Weergavevorm, nationaal. De Engelse site toont hem internationaal ("+31 85 5055 890").
+  telefoon: "085 5055 890"
+  # Vorm voor tel:-links en JSON-LD.
+  telefoon_tel: "+31855055890"
+  email: "info@properaccess.nl"
+
+# Reactietermijn: binnen zoveel werkdagen antwoord op een aanvraag of vraag.
+reactietermijn_werkdagen: 1

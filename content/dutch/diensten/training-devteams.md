@@ -81,7 +81,7 @@ Vertaal auditbevindingen naar concrete ontwikkelacties met codevoorbeelden en ch
 
 Binnen 2 werkdagen een offerte op maat. Of bel direct.
 
-[Vraag een offerte aan →](/contact/) · [Bel ons: 085 5055 890 →](tel:+31855055890)
+[Vraag een offerte aan →](/contact/) · [Bel ons: {{< feit contact.telefoon >}} →](tel:{{< feit contact.telefoon_tel >}})
 
 {{< /section-cta >}}
 

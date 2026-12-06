@@ -234,6 +234,6 @@ Heb je een technische vraag? Die wordt beantwoord door iemand die je code begrij
 
 We nemen 30 minuten om te horen wat jouw situatie is, een eerste inschatting te geven en uit te leggen hoe we werken. **Geen verplichtingen. Wel waardevol inzicht.**
 
-[Plan een kennismaking](/contact/) | [Bel ons: 085 5055 890](tel:+31855055890)
+[Plan een kennismaking](/contact/) | [Bel ons: {{< feit contact.telefoon >}}](tel:{{< feit contact.telefoon_tel >}})
 
 {{< /section-cta >}}

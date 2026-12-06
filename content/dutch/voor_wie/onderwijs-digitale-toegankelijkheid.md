@@ -71,7 +71,7 @@ sections:
       - "**Hercontrole en een uur nabespreking** zitten in de prijs"
     buttons:
       - { label: "Plan een kennismaking", link: "/contact/", pijl: true }
-      - { label: "Bel 085 5055 890", link: "tel:+31855055890", variant: "outline" }
+      - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "outline" }
     visual: "visual-toets"
 
   - type: trust
@@ -188,7 +188,7 @@ sections:
     text: "Plan een kennismaking. We kijken samen wat er in jullie leeromgeving zit en wat we onderzoeken."
     buttons:
       - { label: "Plan een kennismaking", link: "/contact/", variant: "licht", pijl: true }
-      - { label: "Bel 085 5055 890", link: "tel:+31855055890", variant: "spook" }
+      - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "spook" }
 
   - type: feiten
     peildatum: "7 augustus 2026"

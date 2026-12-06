@@ -21,7 +21,7 @@
       <p class="hc-lead">Belt de toezichthouder, moet je je toegankelijkheidsverklaring bijwerken of komt er een nieuwe release aan? Na één videocall weet je wat je moet regelen.</p>
       <div class="hc-acties">
         <a class="hc-knop hc-knop--groot" href="mailto:phi@properaccess.nl"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"></rect><path d="M16 10l5-3v10l-5-3"></path></svg>Mail Phi om een videocall te plannen</a>
-        <p class="hc-zacht">Liever bellen of mailen? Bel of app <a href="tel:+31855055890"><strong>085 5055 890</strong></a>, of mail <a href="mailto:info@properaccess.nl"><strong>info@properaccess.nl</strong></a>. Je hebt binnen 1 werkdag antwoord.</p>
+        <p class="hc-zacht">Liever bellen of mailen? Bel of app <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" (dict "sleutel" "contact.telefoon" "taal" "nl") }}</strong></a>, of mail <a href="mailto:info@properaccess.nl"><strong>info@properaccess.nl</strong></a>. Je hebt binnen {{ partial "feit.html" (dict "sleutel" "reactietermijn" "taal" "nl") }} antwoord.</p>
       </div>
     </div>
 
@@ -59,7 +59,7 @@
       {{ range $i, $faq := . }}
       <details class="hc-vraag"{{ if eq $i 0 }} open{{ end }}>
         <summary>{{ $faq.question }}</summary>
-        <p>{{ $faq.answer }}</p>
+        <p>{{ partial "feiten-invullen.html" $faq.answer }}</p>
       </details>
       {{ end }}
     </div>
@@ -70,7 +70,7 @@
 <section class="hc-band">
   <div class="hc-wrap hc-band__wrap">
     <h2 class="hc-h2">Weet je al wat je nodig hebt?</h2>
-    <p class="hc-lead">Vraag direct een offerte aan. Binnen 1 werkdag weet je wat je audit kost.</p>
+    <p class="hc-lead">Vraag direct een offerte aan. Binnen {{ partial "feit.html" (dict "sleutel" "reactietermijn" "taal" "nl") }} weet je wat je audit kost.</p>
     <a class="hc-knop hc-knop--wit" href="/offerte-wcag-onderzoek/">Vraag een offerte aan</a>
   </div>
 </section>

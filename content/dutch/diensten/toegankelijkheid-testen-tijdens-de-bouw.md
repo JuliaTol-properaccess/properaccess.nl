@@ -170,7 +170,7 @@ paginanav:
 </div>
 </div>
 <div class="tb-person__links">
-<a href="tel:+31855055890" class="tb-person__link">085 5055 890<span aria-hidden="true">→</span></a>
+<a href="tel:{{< feit contact.telefoon_tel >}}" class="tb-person__link">{{< feit contact.telefoon >}}<span aria-hidden="true">→</span></a>
 <a href="mailto:info@properaccess.nl" class="tb-person__link">info@properaccess.nl<span aria-hidden="true">→</span></a>
 <a href="/contact/" class="tb-btn">Vraag een offerte aan</a>
 </div>

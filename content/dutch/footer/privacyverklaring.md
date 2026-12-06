@@ -24,7 +24,7 @@ Proper Access, gevestigd aan Keizersgracht 520 H, 1017 EK te Amsterdam, is veran
 
 - Website: [properaccess.nl](https://www.properaccess.nl)
 - Postadres: Keizersgracht 520 H, 1017 EK Amsterdam
-- Telefoon: +31 (0)85 5055 890
+- Telefoon: {{< feit contact.telefoon >}}
 
 Julia Tol is de Functionaris Gegevensbescherming van Proper Access. Zij is te bereiken via [julia@properaccess.nl](mailto:julia@properaccess.nl).
 

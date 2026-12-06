@@ -51,7 +51,7 @@ sections:
     intro: "Een audit laat zien waar het mis was. Een hercontrole laat zien dat het is opgelost. Voor overheid én bedrijfsleven."
     buttons:
       - { label: "Plan een hercontrole", link: "#contact", pijl: true }
-      - { label: "Bel 085 5055 890", link: "tel:+31855055890", variant: "outline" }
+      - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "outline" }
     visual: "visual-hercontrole"
 
   - type: trust

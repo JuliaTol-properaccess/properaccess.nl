@@ -176,7 +176,7 @@ Dat is niet alleen een wettelijk risico. Het raakt de kern van waar onderwijs vo
 
 De eerste stap is klein: een mini-audit op je belangrijkste platform, klaar binnen vijf werkdagen. Dan weet je waar je staat. En als je verder wilt, helpen we je stap voor stap naar een toegankelijk resultaat.
 
-Advies nodig? Neem contact op voor een vrijblijvend gesprek: 085 5055 890 of mail naar info@properaccess.nl.
+Advies nodig? Neem contact op voor een vrijblijvend gesprek: {{< feit contact.telefoon >}} of mail naar info@properaccess.nl.
 
 ---
 
