@@ -90,7 +90,7 @@ target = 'assets/notwatching/hugo_stats.json'
 
 ############################# Outputs ############################
 [outputs]
-home = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "LLMsFull"]
+home = ["HTML", "RSS", "WebAppManifest", "SearchIndex", "LLMs", "LLMsFull"]
 
 ############################# Imaging ############################
 [imaging]
@@ -157,6 +157,12 @@ notAlternative = true
 [outputFormats.PlatformRapporten]
 mediaType = "application/json"
 baseName = "rapporten"
+isPlainText = true
+notAlternative = true
+
+[outputFormats.LLMs]
+mediaType = "text/plain"
+baseName = "llms"
 isPlainText = true
 notAlternative = true
 
