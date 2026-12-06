@@ -44,23 +44,23 @@ met de extra kostenfactoren van checkout, account en productfilters.
 <ul class="prijsbalken">
   <li class="prijsbalk">
     <span class="prijsbalk__label">Eenvoudig<span class="prijsbalk__toelichting">informatief, weinig interactie</span></span>
-    <span class="prijsbalk__prijs">circa 2.175 euro</span>
+    <span class="prijsbalk__prijs">circa {{< feit prijzen.audit.eenvoudig >}}</span>
     <span class="prijsbalk__spoor" aria-hidden="true"><span class="prijsbalk__vulling" style="width: 50%"></span></span>
   </li>
   <li class="prijsbalk prijsbalk--nadruk">
     <span class="prijsbalk__label">Gemiddeld<span class="prijsbalk__toelichting">formulieren, enige interactie</span></span>
-    <span class="prijsbalk__prijs">circa 2.850 euro</span>
+    <span class="prijsbalk__prijs">circa {{< feit prijzen.audit.gemiddeld >}}</span>
     <span class="prijsbalk__spoor" aria-hidden="true"><span class="prijsbalk__vulling" style="width: 66%"></span></span>
     <span class="prijsbalk__tag">Hier valt het merendeel van de websites in</span>
   </li>
   <li class="prijsbalk">
     <span class="prijsbalk__label">Gemiddeld-complex<span class="prijsbalk__toelichting">webshop, inlog, filters</span></span>
-    <span class="prijsbalk__prijs">circa 3.675 euro</span>
+    <span class="prijsbalk__prijs">circa {{< feit prijzen.audit.gemiddeld_complex >}}</span>
     <span class="prijsbalk__spoor" aria-hidden="true"><span class="prijsbalk__vulling" style="width: 84%"></span></span>
   </li>
   <li class="prijsbalk">
     <span class="prijsbalk__label">Complex<span class="prijsbalk__toelichting">maatwerkapplicatie, veel interactie</span></span>
-    <span class="prijsbalk__prijs">circa 4.350 euro</span>
+    <span class="prijsbalk__prijs">circa {{< feit prijzen.audit.complex >}}</span>
     <span class="prijsbalk__spoor" aria-hidden="true"><span class="prijsbalk__vulling" style="width: 100%"></span></span>
   </li>
 </ul>
@@ -69,9 +69,9 @@ met de extra kostenfactoren van checkout, account en productfilters.
 
 | Onderzoek | Prijs |
 |---|---|
-| Mini-audit: een senior auditor kijkt tot 5 uur met de hand | 495 euro |
-| Content-audit: teksten, afbeeldingen, video's, documenten | v.a. 1.650 euro |
-| Techniekaudit: HTML, ARIA, toetsenbord, formuliervalidatie | v.a. 1.995 euro |
+| Mini-audit: een senior auditor kijkt tot 5 uur met de hand | {{< feit prijzen.mini_audit >}} |
+| Content-audit: teksten, afbeeldingen, video's, documenten | v.a. {{< feit prijzen.contentaudit_vanaf >}} |
+| Techniekaudit: HTML, ARIA, toetsenbord, formuliervalidatie | v.a. {{< feit prijzen.techniekaudit_vanaf >}} |
 | Nabespreking van het rapport | in de prijs |
 | Eerste hercontrole, binnen 12 weken na oplevering | in de prijs |
 | Extra uur nabespreking | 250 euro |
@@ -113,7 +113,7 @@ Aan een bedrag zie je niet wat je ervoor krijgt. Deze zes vragen halen dat boven
   </li>
   <li>
     <strong>Mag ik vragen stellen na oplevering?</strong>
-    En zo ja, wat dat kost. Bij ons loopt dat via de strippenkaart, 25 euro per vraag.
+    En zo ja, wat dat kost. Bij ons loopt dat via de strippenkaart, {{< feit prijzen.strippenkaart.per_vraag_10 >}} per vraag.
   </li>
 </ul>
 

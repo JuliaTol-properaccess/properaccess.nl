@@ -182,6 +182,6 @@ Nee, de commerciële thema's die je voor 60 tot 80 dollar koopt zijn dat niet. D
 
 Wil je je huidige thema nakijken, dan kun je de vijf tests hierboven vandaag zelf doen met de gratis [WCAG Radar](/tools/wcag-radar/). Die draait volledig in je browser en stuurt niets door.
 
-Loop je bij een van de tests vast, dan kun je die ene vraag voorleggen via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip van 25 euro, en je krijgt binnen 3 tot 5 werkdagen antwoord van een auditor van Proper Access. Daar hoef je geen audit bij ons voor te hebben gehad.
+Loop je bij een van de tests vast, dan kun je die ene vraag voorleggen via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip van {{< feit prijzen.strippenkaart.per_vraag_10 >}}, en je krijgt binnen 3 tot 5 werkdagen antwoord van een auditor van Proper Access. Daar hoef je geen audit bij ons voor te hebben gehad.
 
 Wil je liever dat iemand met auditervaring ernaar kijkt voordat je een thema kiest? Bekijk dan de [mini-audit](/webshop-quickscan/) of [neem contact op](/contact/).

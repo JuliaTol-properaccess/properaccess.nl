@@ -68,7 +68,7 @@ De doorlooptijd is inclusief een nabespreking waarin we het rapport samen doorlo
 
 ## Wat kost het?
 
-De kosten hangen af van het type audit en de complexiteit. Voor de meeste websites ligt de prijs tussen de € 2.175 en € 4.350. Een volledige audit van een gemiddelde website kost bij ons circa € 2.850.
+De kosten hangen af van het type audit en de complexiteit. Voor de meeste websites ligt de prijs tussen de {{< feit prijzen.audit.eenvoudig >}} en {{< feit prijzen.audit.complex >}}. Een volledige audit van een gemiddelde website kost bij ons circa {{< feit prijzen.audit.gemiddeld >}}.
 
 Dat klinkt misschien als een investering, maar bedenk: zonder audit weet je niet wat je moet fixen. En zonder rapport kun je niet aantonen dat je aan de wet voldoet.
 
@@ -79,4 +79,4 @@ Dat klinkt misschien als een investering, maar bedenk: zonder audit weet je niet
 - Als je een **toegankelijkheidsverklaring** moet publiceren
 - Als je na een eerdere audit **verbeteringen hebt doorgevoerd** en wilt weten of je nu voldoet (hercontrole)
 
-Wil je eerst een globaal beeld? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Dan weet je waar je staat voordat je investeert in een volledige audit.
+Wil je eerst een globaal beeld? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Dan weet je waar je staat voordat je investeert in een volledige audit.

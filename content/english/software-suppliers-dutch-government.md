@@ -94,7 +94,7 @@ sections:
 steps_header: "From tender question to a report your customers can rely on"
 steps:
   - title: "Scope"
-    body: "In a 30-minute call we go through your product, the roles and flows your customers use, and which customer instance we test on. You get a quote within two working days. A web application costs from approximately €2,175 to around €4,350 excl. VAT depending on size; an [app](/en/app-accessibility-audit/) costs €2,150 per platform."
+    body: "In a 30-minute call we go through your product, the roles and flows your customers use, and which customer instance we test on. You get a quote within two working days. A web application costs from approximately {{< feit prijzen.audit.eenvoudig >}} to around {{< feit prijzen.audit.complex >}} excl. VAT depending on size; an [app](/en/app-accessibility-audit/) costs {{< feit prijzen.app_per_platform >}} per platform."
   - title: "Audit"
     body: "Three to five weeks. We test the sample WCAG-EM prescribes, by hand, and we tell you which findings you own and which belong to the content your customer puts in."
   - title: "Fix and retest"
@@ -104,7 +104,7 @@ faqs:
   - question: "Can one audit of our product serve all our government customers?"
     answer: "The audit covers your product: the technology, the components, the flows. That part is the same for every customer and they can all use it. What differs per customer is their own content and configuration, and the Register asks for evidence about the whole channel. A content audit of a customer's instance is a smaller, separate job that builds on the product audit. We only do a content audit alongside an audit of the technology, because a statement needs evidence about the whole website and not just the editorial layer."
   - question: "A customer's tender asks for proof of accessibility. What do we send?"
-    answer: "A current audit report following WCAG-EM, against EN 301 549 and WCAG, with a retest that shows what has been fixed. Our report is written to be used without a briefing, so a procurement officer can read it. If you do not have one yet, a [mini audit](/en/mini-audit/) of €495 gives you an overview of the biggest issues within five working days, so you know what you are promising."
+    answer: "A current audit report following WCAG-EM, against EN 301 549 and WCAG, with a retest that shows what has been fixed. Our report is written to be used without a briefing, so a procurement officer can read it. If you do not have one yet, a [mini audit](/en/mini-audit/) of {{< feit prijzen.mini_audit >}} gives you an overview of the biggest issues within five working days, so you know what you are promising."
   - question: "Do you test against WCAG 2.1 or 2.2?"
     answer: "Against WCAG 2.2 level AA. The legal standard, EN 301 549 V3.2.1, points to WCAG 2.1 level A and AA. ETSI published V4.1.1 of that standard in September 2026 and it adopts WCAG 2.2, but it has not been designated in the Official Journal of the EU, so 2.1 is still the floor. WCAG 2.2 adds nine criteria to 2.1 and drops 4.1.1 Parsing, so a product that meets 2.2 meets 2.1."
   - question: "Our product is a SaaS platform with hundreds of instances. Which one do you test?"

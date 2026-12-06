@@ -1,4 +1,6 @@
 {{ define "main" }}
+{{- $auditGem := site.Data.feiten.prijzen.audit.gemiddeld -}}
+{{- $commissie := printf "€\u00a0%s" (lang.FormatNumberCustom 0 (math.Round (mul $auditGem 0.07)) "- , .") -}}
 {{ $julia := resources.Get "images/julia.webp" }}
 <style>
 .rs{--m:#A30D4B;--mh:#8C0B40;--n:#1F2937;--t:#004050;--g:#F5F5F5;--b:#E5E7EB;--tx:#374151;--mu:#4B5563;--pink:#FF66A0;--h:"Plus Jakarta Sans","Nunito Sans",sans-serif;color:var(--n);font-family:Nunito,system-ui,sans-serif}
@@ -177,7 +179,7 @@
       <div class="rs-who__pay">
         <span class="k">Jij ontvangt</span>
         <span class="v">7%</span>
-        <span class="s">commissie per opdracht · ca. € 200 per audit</span>
+        <span class="s">commissie per opdracht · ca. {{ $commissie }} per audit</span>
       </div>
     </div>
   </div>
@@ -224,7 +226,7 @@
         <h3>Commissie</h3>
         <ul>
           <li>{{ $check }}7% van de opdrachtwaarde, het eerste jaar</li>
-          <li>{{ $check }}Gemiddeld circa € 200 per audit</li>
+          <li>{{ $check }}Gemiddeld circa {{ $commissie }} per audit</li>
           <li>{{ $check }}Geen minimum, geen commitment</li>
         </ul>
       </article>
@@ -246,16 +248,16 @@
     <div>
       <div class="rs-lbl">Rekenvoorbeeld</div>
       <h2 class="rs-h2">Wat levert het je op?</h2>
-      <p class="rs-p">Een gemiddelde audit kost circa € 2.850. Jij ontvangt 7% van de opdrachtwaarde, gedurende het eerste jaar.</p>
+      <p class="rs-p">Een gemiddelde audit kost circa {{ partial "feit.html" "prijzen.audit.gemiddeld" }}. Jij ontvangt 7% van de opdrachtwaarde, gedurende het eerste jaar.</p>
     </div>
     <div class="rs-calc__box">
       <label for="pa-audits">Doorverwezen audits per jaar<span class="rs-calc__n" id="pa-audits-n">6</span></label>
       <input id="pa-audits" type="range" min="1" max="24" step="1" value="6">
       <div class="rs-calc__res">
         <span class="k" id="pa-commissie-lbl">Jouw commissie</span>
-        <output for="pa-audits" id="pa-commissie" aria-labelledby="pa-commissie-lbl" aria-live="polite">€ 1.197</output>
+        <output for="pa-audits" id="pa-commissie" aria-labelledby="pa-commissie-lbl" aria-live="polite">€&nbsp;{{ lang.FormatNumberCustom 0 (math.Round (mul $auditGem 6 0.07)) "- , ." }}</output>
       </div>
-      <p class="rs-calc__note">Indicatie op basis van € 2.850 per audit. De werkelijke opdrachtwaarde verschilt per website.</p>
+      <p class="rs-calc__note">Indicatie op basis van {{ partial "feit.html" "prijzen.audit.gemiddeld" }} per audit. De werkelijke opdrachtwaarde verschilt per website.</p>
     </div>
   </div>
 </section>
@@ -308,7 +310,7 @@
       <div class="rs-faq">
         {{ $faqs := slice
           (slice "Wat kost het mij om mee te doen?" "Niets. Er zijn geen kosten, geen minimum aantal opdrachten en geen commitment. Je verwijst een klant door wanneer het je uitkomt.")
-          (slice "Hoeveel verdien ik per audit?" "7% van de opdrachtwaarde, gedurende het eerste jaar. Bij een gemiddelde audit van circa € 2.850 is dat ongeveer € 200 per opdracht.")
+          (slice "Hoeveel verdien ik per audit?" (printf "7%% van de opdrachtwaarde, gedurende het eerste jaar. Bij een gemiddelde audit van circa %s is dat ongeveer %s per opdracht." (partial "feit.html" "prijzen.audit.gemiddeld") $commissie))
           (slice "Moet ik zelf iets doen na het doorverwijzen?" "Nee. Wij nemen het volledig over: intake, planning, uitvoering, oplevering en nabespreking. Het enige wat jij doet is de factuur sturen naar je klant.")
           (slice "Gaat het rapport onder mijn naam?" "Nee, het rapport gaat onder de naam van Proper Access. Zo is voor iedereen duidelijk wie de audit heeft uitgevoerd en wie verantwoordelijk is voor de inhoud.")
           (slice "Kan ik het product eerst zelf testen?" "Ja. De eerste mini-audit voor een van je klanten is gratis. Zo kun je het product demonstreren zonder risico.")
@@ -352,7 +354,7 @@
     var n = document.getElementById('pa-audits-n'), o = document.getElementById('pa-commissie');
     r.addEventListener('input', function () {
       n.textContent = r.value;
-      o.textContent = '€ ' + Math.round(r.value * 2850 * 0.07).toLocaleString('nl-NL');
+      o.textContent = '€ ' + Math.round(r.value * {{ $auditGem }} * 0.07).toLocaleString('nl-NL');
     });
   }
   var btns = document.querySelectorAll('.rs-faq button');

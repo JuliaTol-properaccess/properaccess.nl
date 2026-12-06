@@ -79,7 +79,7 @@ faqs:
   - question: "Kunnen jullie ook hybride apps testen?"
     answer: "Ja. Of je app nu native, hybride (React Native, Flutter) of een webview-wrapper is: wij testen het eindresultaat op het apparaat. Het maakt voor de gebruiker niet uit hoe de app gebouwd is, het maakt uit of die werkt."
   - question: "Wat kost een app-audit?"
-    answer: "Een app-audit kost **€ 2.150 per platform** (excl. 21% BTW). Test je je app op zowel iOS als Android, dan reken je twee platformen."
+    answer: "Een app-audit kost **{{< feit prijzen.app_per_platform >}} per platform** (excl. 21% BTW). Test je je app op zowel iOS als Android, dan reken je twee platformen."
   - question: "Welke partij kan de toegankelijkheid van een mobiele app onderzoeken?"
     answer: "Bij Proper Access toetsen we iOS- en Android-apps handmatig op echte toestellen, met VoiceOver en TalkBack, aan WCAG 2.1 in combinatie met EN 301 549, de Europese norm die de European Accessibility Act voor apps hanteert. Je krijgt een apart rapport per platform, met per bevinding een user story, een screenshot en een oplossingsrichting. We bouwen zelf geen apps, dus we keuren nooit ons eigen werk. Apps die we onderzochten zijn onder meer die van het Rijksmuseum, Museumkaart en Eteck."
 translationKey: "app-audit"
@@ -139,7 +139,7 @@ je na een fout terug kunt naar het veld dat niet klopte.
 
 {{< section-full title="Wat een app-audit kost en oplevert" id="prijs" >}}
 
-Een app-audit kost € 2.150 per platform, exclusief 21% btw. Staat je app in beide winkels, dan
+Een app-audit kost {{< feit prijzen.app_per_platform >}} per platform, exclusief 21% btw. Staat je app in beide winkels, dan
 reken je twee platforms.
 
 Dat is geen dubbel werk om er dubbel voor te rekenen. iOS-apps en Android-apps zijn in

@@ -100,7 +100,7 @@ Gebruik de WebAIM Contrast Checker of de kleurenpipet in de [WCAG Radar](/tools/
 
 Op een gegeven moment loop je vast op één ding. De radar markeert een knop zonder toegankelijke naam en je weet niet welke van de drie oplossingen hier de goede is. Of je twijfelt of die alt-tekst klopt bij de afbeelding. Dat is precies het stuk dat geen enkele tool voor je beslist.
 
-Daarvoor is de strippenkaart. Je stelt een vraag over één onderwerp, een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen, en dat kost één strip. Vervolgvragen in dezelfde draad zijn gratis, en de strip gaat er pas af als wij antwoorden: valt je vraag buiten onze scope, dan kost hij niets. Een bundel van 10 strippen kost 250 euro exclusief btw, een losse vraag 37,50 euro. Je hoeft geen audit bij ons te hebben gehad om er een te kopen.
+Daarvoor is de strippenkaart. Je stelt een vraag over één onderwerp, een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen, en dat kost één strip. Vervolgvragen in dezelfde draad zijn gratis, en de strip gaat er pas af als wij antwoorden: valt je vraag buiten onze scope, dan kost hij niets. Een bundel van 10 strippen kost {{< feit prijzen.strippenkaart.strippen_10 >}} exclusief btw, een losse vraag {{< feit prijzen.strippenkaart.losse_vraag >}}. Je hoeft geen audit bij ons te hebben gehad om er een te kopen.
 
 [Zo werkt de strippenkaart](/strippenkaart/)
 
@@ -125,4 +125,4 @@ Zit die er niet, dan repareert [de PDF-tool van Proper Access](/tools/pdf-toegan
 
 Begin met stap 1 en 2, die kosten niets en geven je een eerste beeld. Als je serieus aan de slag wilt, laat dan een professionele audit uitvoeren.
 
-Wil je een snelle indicatie? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Een senior auditor bekijkt je website en geeft je een overzicht van de belangrijkste punten.
+Wil je een snelle indicatie? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Een senior auditor bekijkt je website en geeft je een overzicht van de belangrijkste punten.

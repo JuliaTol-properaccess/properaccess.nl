@@ -253,7 +253,7 @@
       <div class="ecx-mini">
         <div class="ecx-mini__head">
           <h3 class="ecx-h3 ecx-h3--sm">Eerst weten waar je staat?</h3>
-          <p class="ecx-mini__price">€ 495</p>
+          <p class="ecx-mini__price">{{ partial "feit.html" "prijzen.mini_audit" }}</p>
         </div>
         <p>Mini-audit: een senior auditor kijkt tot 5 uur handmatig naar je webshop. Binnen 5 werkdagen heb je de grootste knelpunten op een rij.</p>
         <a href="/webshop-quickscan/" class="ecx-more">Vraag een mini-audit aan <span aria-hidden="true">→</span></a>
@@ -264,10 +264,10 @@
         <caption>Indicatieprijzen volledige audit</caption>
         <thead><tr><th scope="col">Type webshop</th><th scope="col">Circa</th></tr></thead>
         <tbody>
-          <tr><td>Eenvoudig: standaardtemplate, één taal</td><td>€ 2.625</td></tr>
-          <tr><td>Gemiddeld: filters, account, meerdere betaalmethoden</td><td>€ 2.850</td></tr>
-          <tr><td>Complex: inlog, configurator of complexe filters</td><td>€ 3.675</td></tr>
-          <tr><td>Internationaal of maatwerk, veel interactie</td><td>€ 4.350</td></tr>
+          <tr><td>Eenvoudig: standaardtemplate, één taal</td><td>{{ partial "feit.html" "prijzen.webshop.eenvoudig" }}</td></tr>
+          <tr><td>Gemiddeld: filters, account, meerdere betaalmethoden</td><td>{{ partial "feit.html" "prijzen.webshop.gemiddeld" }}</td></tr>
+          <tr><td>Complex: inlog, configurator of complexe filters</td><td>{{ partial "feit.html" "prijzen.webshop.complex" }}</td></tr>
+          <tr><td>Internationaal of maatwerk, veel interactie</td><td>{{ partial "feit.html" "prijzen.webshop.maatwerk" }}</td></tr>
         </tbody>
       </table>
       <p class="ecx-table__note">Bedragen exclusief 21% btw. De eerste hercontrole zit in de prijs.</p>

@@ -164,18 +164,18 @@ sections:
     items:
       - kicker: "Volledige audit"
         vanaf: true
-        prijs: "€ 2.175"
+        prijs: "{{< feit prijzen.audit.eenvoudig >}}"
         text: "Inclusief de eerste hercontrole binnen twaalf weken na het rapport en een uur nabespreking."
         stijl: "accent"
         button: { label: "Vraag een offerte aan", link: "/offerte-wcag-onderzoek/" }
       - kicker: "Mini-audit"
-        prijs: "€ 495"
+        prijs: "{{< feit prijzen.mini_audit >}}"
         text: "Eerst weten waar je staat? Een senior auditor kijkt met de hand naar de belangrijkste onderdelen. Het rapport heb je binnen 5 werkdagen."
         stijl: "rand"
         button: { label: "Vraag een mini-audit aan", link: "/webshop-quickscan/", variant: "outline" }
       - kicker: "Vragen na het rapport"
         vanaf: true
-        prijs: "€ 20"
+        prijs: "{{< feit prijzen.strippenkaart.per_vraag_vanaf >}}"
         text: "Via de strippenkaart. Eén strip is één vraag."
         stijl: "grijs"
         button: { label: "Over de strippenkaart", link: "/strippenkaart/", variant: "tekst" }

@@ -19,7 +19,7 @@ source_context:
     - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
     - { label: "Proper Access: full accessibility audit", url: "/en/accessibility-audit/" }
 tldr: |
-  A mini audit is a manual check of your website or app by a senior accessibility auditor, up to five hours of work, for 495 euro excluding VAT. You get a report within five working days with the technical, design and content problems we found, advice on how to fix them, and an estimate of what a full audit and the repair work would take. An automated scan recognises about 30% of the WCAG success criteria, and that figure is an estimate from the field rather than a measurement of ours. The rest only surfaces when someone tests with a screen reader, with the keyboard alone and with zoom, which is what happens here.
+  A mini audit is a manual check of your website or app by a senior accessibility auditor, up to five hours of work, for {{< feit prijzen.mini_audit >}} excluding VAT. You get a report within five working days with the technical, design and content problems we found, advice on how to fix them, and an estimate of what a full audit and the repair work would take. An automated scan recognises about 30% of the WCAG success criteria, and that figure is an estimate from the field rather than a measurement of ours. The rest only surfaces when someone tests with a screen reader, with the keyboard alone and with zoom, which is what happens here.
 keywords:
   - accessibility mini audit
   - manual accessibility check
@@ -29,8 +29,8 @@ keywords:
   - EAA scan
 
 banner:
-  badge: "€495 · manual · senior auditor"
-  title: "You need to know how big the accessibility problem is before you commit a budget. A senior auditor tells you in five working days, for €495"
+  badge: "{{< feit prijzen.mini_audit >}} · manual · senior auditor"
+  title: "You need to know how big the accessibility problem is before you commit a budget. A senior auditor tells you in five working days, for {{< feit prijzen.mini_audit >}}"
   content: "A mini audit by a senior auditor. Not an automated tool that flags a fraction of the issues, but a person who spends up to five hours checking your site by hand for technical, design and content problems, and tells you exactly where you stand and what it takes to fix it."
   bullets:
     - "**A senior auditor, not a tool**: tested with a real screen reader and keyboard"
@@ -64,16 +64,16 @@ sections:
     card_list:
       - "We don't build websites"
       - "We never audit our own work"
-      - "One fixed price: €495 excl. VAT"
+      - "One fixed price: {{< feit prijzen.mini_audit >}} excl. VAT"
 
 faqs:
   - question: "What does the mini audit cost?"
-    answer: "€495 excl. VAT. One fixed price, no surprises afterwards. A senior auditor spends up to five hours reviewing your website or app by hand."
+    answer: "{{< feit prijzen.mini_audit >}} excl. VAT. One fixed price, no surprises afterwards. A senior auditor spends up to five hours reviewing your website or app by hand."
   - question: "How is this different from an automated scan?"
     answer: "Automated tools only detect a fraction of WCAG issues and never use assistive technology. Our mini audit is done by a senior auditor with a screen reader and keyboard, so you learn about the barriers that automated tools simply can't find."
   - question: "When do I get the report?"
     answer: "Within five working days. You receive an extensive, readable document with the most important findings, advice on how to fix them, and an estimate of the work involved."
   - question: "What happens after the mini audit?"
-    answer: "Nothing you don't ask for. If you want to go deeper, a full accessibility audit gives you a report per element with concrete solutions, and we carry the mini audit findings over so you don't pay twice. A full website audit starts from approximately €2,175 excl. VAT."
+    answer: "Nothing you don't ask for. If you want to go deeper, a full accessibility audit gives you a report per element with concrete solutions, and we carry the mini audit findings over so you don't pay twice. A full website audit starts from approximately {{< feit prijzen.audit.eenvoudig >}} excl. VAT."
 translationKey: "mini-audit"
 ---
