@@ -158,4 +158,4 @@ Een rapport dat op al die punten ja zegt, kost meer tijd om te maken. Dat versch
 
 ## Wat kost een audit voor jouw website?
 
-Dat hangt af van hoeveel unieke paginatypes je hebt en hoeveel interactie erin zit. [Vraag een offerte aan](/offerte-wcag-onderzoek/) en je krijgt binnen twee werkdagen een prijs die klopt met het werk. Liever eerst even overleggen? [Neem contact op](/contact/), we reageren binnen een werkdag.
+Dat hangt af van hoeveel unieke paginatypes je hebt en hoeveel interactie erin zit. [Vraag een offerte aan](/offerte-wcag-onderzoek/) en je krijgt binnen twee werkdagen een prijs die klopt met het werk. Liever eerst even overleggen? [Neem contact op](/contact/), we reageren binnen {{< feit reactietermijn >}}.

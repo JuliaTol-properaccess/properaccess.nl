@@ -14,7 +14,7 @@
           {{ range . }}
           <div class="hp-contrast__check">
             <span class="material-symbols-outlined hp-contrast__check-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">check_circle</span>
-            <span>{{ . | markdownify }}</span>
+            <span>{{ partial "feiten-invullen.html" . | markdownify }}</span>
           </div>
           {{ end }}
         </div>
@@ -27,8 +27,8 @@
             <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
           </a>
           {{ end }}
-          <a href="tel:+31855055890" class="hp-btn hp-btn--outline">
-            Call <span lang="nl">085 5055 890</span>
+          <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+            Call {{ partial "feit.html" "contact.telefoon" }}
           </a>
         </div>
       </div>
@@ -61,10 +61,10 @@
       <div class="hp-vp__content">
         {{ with $s.eyebrow }}<span class="hp-vp__eyebrow">{{ . }}</span>{{ end }}
         <h3 class="hp-vp__title">{{ $s.title | markdownify }}</h3>
-        {{ with $s.body }}<p class="hp-vp__body">{{ . | markdownify }}</p>{{ end }}
+        {{ with $s.body }}<p class="hp-vp__body">{{ partial "feiten-invullen.html" . | markdownify }}</p>{{ end }}
         {{ with $s.bullets }}
         <ul class="hp-vp__list">
-          {{ range . }}<li>{{ . | markdownify }}</li>{{ end }}
+          {{ range . }}<li>{{ partial "feiten-invullen.html" . | markdownify }}</li>{{ end }}
         </ul>
         {{ end }}
       </div>
@@ -79,7 +79,7 @@
           {{ with $s.card_title }}<h4 class="hp-pain-card__title">{{ . }}</h4>{{ end }}
           {{ with $s.card_list }}
           <ul class="hp-pain-card__list">
-            {{ range . }}<li>{{ . | markdownify }}</li>{{ end }}
+            {{ range . }}<li>{{ partial "feiten-invullen.html" . | markdownify }}</li>{{ end }}
           </ul>
           {{ end }}
         </div>
@@ -132,7 +132,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}

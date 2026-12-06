@@ -51,7 +51,7 @@ paginanav:
 <p class="ca-muted">Wij onderzoeken wat je redactie aan de website heeft toegevoegd. Je krijgt uitleg in gewone taal, screenshots en concrete tips om problemen op te lossen.</p>
 <div class="ca-actions">
 <a class="ca-btn ca-btn--primary" href="#contact">Vraag een contentaudit aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="ca-btn ca-btn--outline" href="tel:+31855055890">Bel 085 5055 890</a>
+<a class="ca-btn ca-btn--outline" href="tel:{{< feit contact.telefoon_tel >}}">Bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 <div class="ca-mock" role="img" aria-label="Illustratie: een webpagina met drie gemarkeerde contentbevindingen: alt-tekst ontbreekt, een overgeslagen kopniveau en een onduidelijke linktekst">
@@ -216,7 +216,7 @@ paginanav:
 </div>
 <div class="ca-cta__actions">
 <a class="ca-btn ca-btn--white" href="/contact/">Vraag een contentaudit aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="ca-cta__phone" href="tel:+31855055890">Of bel 085 5055 890</a>
+<a class="ca-cta__phone" href="tel:{{< feit contact.telefoon_tel >}}">Of bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 </div>

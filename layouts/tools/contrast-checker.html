@@ -272,11 +272,11 @@
       {{ if eq .Lang "nl" }}
       <p>Kleurcontrast is slechts een van de 55 WCAG-succescriteria. Wil je weten of je hele
       website voldoet aan de toegankelijkheidseisen?</p>
-      <p><a href="/contact">Vraag een audit aan</a> of bel 085 5055 890.</p>
+      <p><a href="/contact">Vraag een audit aan</a> of bel {{ partial "feit.html" "contact.telefoon" }}.</p>
       {{ else }}
       <p>Colour contrast is just one of the 55 WCAG success criteria. Want to know if your
       entire website meets accessibility requirements?</p>
-      <p><a href="/en/contact">Request an audit</a> or call +31 85 5055 890.</p>
+      <p><a href="/en/contact">Request an audit</a> or call {{ partial "feit.html" "contact.telefoon_internationaal" }}.</p>
       {{ end }}
     </div>
     </div><!-- /toolContent -->

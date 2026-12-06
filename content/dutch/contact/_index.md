@@ -24,7 +24,7 @@ faqs:
   - question: Hoe lang duurt een WCAG-audittraject?
     answer: "Gemiddeld duurt een audit 2 tot 4 weken, afhankelijk van de complexiteit van je website of app. Vragen daarna, en de begeleiding bij het oplossen, lopen via een strippenkaart: één strip is één vraag over één onderwerp."
   - question: Wat kost een toegankelijkheidsaudit?
-    answer: "Dat hangt af van de omvang en complexiteit van je website of app. De meeste audits van een website kosten tussen € 2.195 en € 2.795 exclusief btw, inclusief hercontrole. Een eenvoudige website zit aan de onderkant, een gemiddelde website aan de bovenkant. Voor een prijs op maat vraag je een offerte aan: binnen 1 werkdag heb je hem."
+    answer: "Dat hangt af van de omvang en complexiteit van je website of app. De meeste audits van een website kosten tussen € 2.195 en € 2.795 exclusief btw, inclusief hercontrole. Een eenvoudige website zit aan de onderkant, een gemiddelde website aan de bovenkant. Voor een prijs op maat vraag je een offerte aan: binnen {{< feit reactietermijn >}} heb je hem."
   - question: Hoe vaak moet ik een audit laten uitvoeren?
     answer: "Ben je een overheidsorganisatie? Dan vervalt je rapport in het Register van Toegankelijkheidsverklaringen na 36 maanden. Wij adviseren een nieuwe audit bij elke grote release."
 ---

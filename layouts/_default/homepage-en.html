@@ -39,7 +39,7 @@
           </a>
         </div>
         <p class="hp-hero__fud">
-          Reply within 1 business day &middot; 30 min &mdash; no obligations
+          Reply within {{ partial "feit.html" "reactietermijn" }} &middot; 30 min &mdash; no obligations
         </p>
       </div>
       <div class="hp-hero__visual">
@@ -590,7 +590,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}
@@ -609,7 +609,7 @@
         <p class="hp-contact-final__intro">
           Two ways to start: an intake call, or a <a href="/en/mini-audit/">mini audit</a> of &euro;495
           that gives you the biggest web accessibility problems within five working days.
-          We usually respond within one business day.
+          We usually respond within {{ partial "feit.html" "reactietermijn" }}.
         </p>
         <div class="hp-contact-final__info">
           <div class="hp-contact-final__info-row">
@@ -618,7 +618,7 @@
           </div>
           <div class="hp-contact-final__info-row">
             <span class="material-symbols-outlined" aria-hidden="true">phone_iphone</span>
-            <a href="tel:+31855055890">085 5055 890</a>
+            <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>
           </div>
         </div>
         <div class="cta-people">
@@ -636,7 +636,7 @@
           id="hp-contact-form-2"
           class="hp-form"
           novalidate
-          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-footer-en', successMessage: 'Message sent! We will get back to you within 1 business day.' });">
+          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-footer-en', successMessage: 'Message sent! We will get back to you within {{ partial "feit.html" "reactietermijn" }}.' });">
           <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
           <div class="hp-form__field">
             <label class="hp-form__label" for="hp-name2">Name</label>

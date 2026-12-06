@@ -1,0 +1,3 @@
+{{- /* Eén feit uit data/feiten.yaml. Gebruik: {{< feit contact.telefoon >}}. Zie layouts/partials/feit.html.
+       safeHTML: anders wordt "+" "&#43;", en dat breekt een tel:-link in Markdown. De waarden komen uit eigen data. */ -}}
+{{- partial "feit.html" (.Get 0) | safeHTML -}}

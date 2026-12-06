@@ -258,7 +258,7 @@ Het `<address>`-element markeert contactinformatie voor de auteur of eigenaar va
 ```html
 <address>
   <p>Proper Access</p>
-  <p>Telefoon: <a href="tel:+31855055890">085 5055 890</a></p>
+  <p>Telefoon: <a href="tel:{{< feit contact.telefoon_tel >}}">{{< feit contact.telefoon >}}</a></p>
   <p>E-mail: <a href="mailto:info@properaccess.nl">info@properaccess.nl</a></p>
 </address>
 ```

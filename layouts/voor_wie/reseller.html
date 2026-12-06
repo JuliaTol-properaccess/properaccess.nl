@@ -147,7 +147,7 @@
       <p class="rs-hero__p rs-hero__p--last">Je biedt de audit aan als onderdeel van je eigen dienstverlening. <b>Jij verdient 7% mee.</b></p>
       <div class="rs-actions">
         <a class="rs-btn" href="{{ "/contact/" | relLangURL }}">Plan een gesprek van 20 minuten</a>
-        <a class="rs-btn rs-btn--ghost" href="tel:+31855055890">Bel 085 5055 890</a>
+        <a class="rs-btn rs-btn--ghost" href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">Bel {{ partial "feit.html" "contact.telefoon" }}</a>
       </div>
       <div class="rs-person">
         {{ with $julia }}<img src="{{ .RelPermalink }}" alt="" width="52" height="52" loading="lazy">{{ end }}
@@ -338,7 +338,7 @@
     </div>
     <div class="rs-end__cta">
       <a class="rs-btn" href="{{ "/contact/" | relLangURL }}">Plan een gesprek van 20 minuten</a>
-      <span>Of bel direct: <a href="tel:+31855055890">085 5055 890</a></span>
+      <span>Of bel direct: <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a></span>
     </div>
   </div>
 </section>

@@ -39,7 +39,7 @@
           </a>
         </div>
         <p class="hp-hero__fud">
-          Antwoord binnen 1 werkdag &middot; Direct contact met de senior auditor &middot; 30 min &mdash; geen verplichtingen
+          Antwoord binnen {{ partial "feit.html" "reactietermijn" }} &middot; Direct contact met de senior auditor &middot; 30 min &mdash; geen verplichtingen
         </p>
       </div>
       <div class="hp-hero__visual">
@@ -635,7 +635,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}
@@ -653,7 +653,7 @@
         <h2 class="hp-heading-lg">Klaar om te weten waar je staat?</h2>
         <p class="hp-contact-final__intro">
           Twee manieren om te beginnen: een kennismaking of een mini-audit.
-          We reageren doorgaans binnen een werkdag.
+          We reageren doorgaans binnen {{ partial "feit.html" "reactietermijn" }}.
         </p>
         <div class="hp-contact-final__info">
           <div class="hp-contact-final__info-row">
@@ -662,7 +662,7 @@
           </div>
           <div class="hp-contact-final__info-row">
             <span class="material-symbols-outlined" aria-hidden="true">phone_iphone</span>
-            <a href="tel:+31855055890">085 5055 890</a>
+            <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>
           </div>
         </div>
         <div class="cta-people">
@@ -680,7 +680,7 @@
           id="hp-contact-form-2"
           class="hp-form"
           novalidate
-          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-footer', successMessage: 'Bericht verstuurd! We nemen binnen 1 werkdag contact op.' });">
+          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-footer', successMessage: 'Bericht verstuurd! We nemen binnen {{ partial "feit.html" "reactietermijn" }} contact op.' });">
           <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
           <div class="hp-form__field">
             <label class="hp-form__label" for="hp-name2">Naam</label>

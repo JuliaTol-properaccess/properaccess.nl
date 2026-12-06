@@ -62,7 +62,7 @@ Julia Tol staat vermeld als freelance partner bij Swink (toegankelijkheidsbureau
 
 ## Voor journalisten en redacteuren
 
-Neem contact op met [juliatol@properaccess.nl](mailto:juliatol@properaccess.nl) of bel [085 5055 890](tel:+31855055890). We zijn beschikbaar voor commentaar over WCAG, EAA, BDTO, en alles rond digitale toegankelijkheid in Nederland en Europa.
+Neem contact op met [juliatol@properaccess.nl](mailto:juliatol@properaccess.nl) of bel [{{< feit contact.telefoon >}}](tel:{{< feit contact.telefoon_tel >}}). We zijn beschikbaar voor commentaar over WCAG, EAA, BDTO, en alles rond digitale toegankelijkheid in Nederland en Europa.
 
 ---
 

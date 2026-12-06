@@ -39,8 +39,8 @@
                 {{ .label }}
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
-              <a href="tel:+31855055890" class="hp-btn hp-btn--outline">
-                Bel 085 5055 890
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Bel {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}
@@ -139,7 +139,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}

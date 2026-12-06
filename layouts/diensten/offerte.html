@@ -20,7 +20,7 @@
       <div class="ho-kop">
         <p class="ho-label ho-magenta">/ offerte</p>
         <h1 class="ho-h1">Stel je offerte samen</h1>
-        <p class="ho-lead">Weet binnen 1 werkdag wat je audit kost.</p>
+        <p class="ho-lead">Weet binnen {{ partial "feit.html" "reactietermijn" }} wat je audit kost.</p>
       </div>
 
       <ol class="ho-voortgang" aria-label="Voortgang">
@@ -92,7 +92,7 @@
         <li><span class="ho-label ho-label--klein" aria-hidden="true">01</span><div><p class="ho-reden">Onafhankelijk</p><p>We lossen niets zelf op. Ons oordeel hangt dus niet af van werk dat we daarna krijgen.</p></div></li>
         <li><span class="ho-label ho-label--klein" aria-hidden="true">02</span><div><p class="ho-reden">Concrete oplossingen</p><p>Per probleem de oorzaak en de code om het op te lossen. Een screenshot waar dat helpt.</p></div></li>
         <li><span class="ho-label ho-label--klein" aria-hidden="true">03</span><div><p class="ho-reden">Klaar voor de wet</p><p>Je vult er direct je toegankelijkheidsverklaring mee in.</p></div></li>
-        <li><span class="ho-label ho-label--klein" aria-hidden="true">04</span><div><p class="ho-reden">Vooraf duidelijk</p><p>Een vaste prijs en binnen 1 werkdag een offerte.</p></div></li>
+        <li><span class="ho-label ho-label--klein" aria-hidden="true">04</span><div><p class="ho-reden">Vooraf duidelijk</p><p>Een vaste prijs en binnen {{ partial "feit.html" "reactietermijn" }} een offerte.</p></div></li>
       </ul>
     </aside>
   </div>
@@ -122,7 +122,7 @@
     {{ range $i, $v := . }}
     <details class="ho-vraag"{{ if eq $i 0 }} open{{ end }}>
       <summary>{{ $v.question }}</summary>
-      <p>{{ $v.answer | markdownify }}</p>
+      <p>{{ partial "feiten-invullen.html" $v.answer | markdownify }}</p>
     </details>
     {{ end }}
   </div>
@@ -138,7 +138,7 @@
     <div class="ho-sparren__tekst">
       <p class="ho-label ho-magenta">/ kennismaken</p>
       <h2 class="ho-h2 ho-h2--groot">Liever eerst even sparren?</h2>
-      <p class="ho-lead">Plan een videocall met Phi of bel <a href="tel:+31855055890"><strong>085 5055 890</strong></a>. Je zit nergens aan vast. Na het gesprek weet je welke risico's je loopt.</p>
+      <p class="ho-lead">Plan een videocall met Phi of bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a>. Je zit nergens aan vast. Na het gesprek weet je welke risico's je loopt.</p>
       <div><a class="ho-knop ho-knop--donker" href="/contact/">Plan een videocall met Phi</a></div>
     </div>
   </div>

@@ -129,4 +129,4 @@ Dat is precies waarom de uitkomst van een scan zo weinig zegt. Een groen vinkje 
 
 De ACM heeft gelijk: het gaat niet alleen om de techniek. Het doel is geen perfecte score, maar een site die werkt voor iedereen.
 
-Wil je weten of jouw site niet alleen voldoet, maar ook echt te gebruiken is? Bel ons gerust op 085 5055 890, dan kijken we mee.
+Wil je weten of jouw site niet alleen voldoet, maar ook echt te gebruiken is? Bel ons gerust op {{< feit contact.telefoon >}}, dan kijken we mee.

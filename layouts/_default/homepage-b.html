@@ -134,7 +134,7 @@
       <p class="hb-vraag__disclaimer">
         Een AI-assistent antwoordt en kan zich vergissen. Zet geen persoonsgegevens in je vraag.
         <a href="/privacyverklaring/">Wat we met je vraag doen</a>.
-        Liever meteen een mens? Bel <a href="tel:+31855055890">085 5055 890</a>.
+        Liever meteen een mens? Bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>.
       </p>
     </div>
 
@@ -272,9 +272,9 @@
     <div>
       <h2 class="hb-contact__titel" id="hb-contact-titel">Kennismaken?</h2>
       <p class="hb-contact__tekst">
-        Bel <a href="tel:+31855055890">085 5055 890</a>, mail naar
+        Bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>, mail naar
         <a href="mailto:info@properaccess.nl">info@properaccess.nl</a> of laat hiernaast je gegevens achter.
-        Je hoort binnen 1 werkdag van ons.
+        Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons.
       </p>
       <div class="hb-contact__mensen">
         <div class="hb-persoon">
@@ -288,7 +288,7 @@
       class="hb-form"
       id="hb-contact-form"
       novalidate
-      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-b', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen 1 werkdag van ons.' });">
+      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-b', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons.' });">
       <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
       <div class="hb-veld">
         <label class="hb-veld__label" for="hb-naam">Naam</label>

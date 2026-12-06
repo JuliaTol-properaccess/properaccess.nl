@@ -195,7 +195,7 @@ Technisch kan dat. Maar het maakt je site niet conformer, en het kan voor een de
 - De juiste route is: audit → fixes in de code → hercontrole → blijven testen.
 - Begin met een [mini-audit](/webshop-quickscan/). Wat je niet weet kun je niet repareren.
 
-Wil je weten wat een echte audit voor jouw webshop oplevert? Bel **085 5055 890** of vraag een mini-audit aan.
+Wil je weten wat een echte audit voor jouw webshop oplevert? Bel **{{< feit contact.telefoon >}}** of vraag een mini-audit aan.
 
 ## Meer in deze serie
 

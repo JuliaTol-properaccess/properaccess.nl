@@ -26,13 +26,13 @@
                 {{ .label }}
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
-              <a href="tel:+31855055890" class="hp-btn hp-btn--outline">
-                Bel 085 5055 890
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Bel {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}
         {{ end }}
-        <p class="hp-hero__fud">Reactie binnen 1 werkdag &middot; offerte binnen 2 werkdagen &middot; de offerte is altijd maatwerk</p>
+        <p class="hp-hero__fud">Reactie binnen {{ partial "feit.html" "reactietermijn" }} &middot; offerte binnen 2 werkdagen &middot; de offerte is altijd maatwerk</p>
       </div>
       <div class="hp-hero__visual" aria-hidden="true">
         {{ partial "voor-wie/svg-financieel.html" . }}
@@ -557,7 +557,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}

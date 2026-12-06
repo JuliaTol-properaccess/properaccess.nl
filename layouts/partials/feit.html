@@ -1,0 +1,45 @@
+{{/* Geeft één feit uit data/feiten.yaml terug, opgemaakt in de taal van de pagina.
+     Context: de sleutel als string, bijvoorbeeld "contact.telefoon". Staat een template met vaste
+     Nederlandse tekst ook op Engelse pagina's, geef dan de taal mee: (dict "sleutel" "reactietermijn" "taal" "nl").
+     Opgemaakte sleutels:
+       contact.telefoon                  NL nationaal, EN internationaal (+31)
+       contact.telefoon_nationaal        altijd de nationale vorm (0..)
+       contact.telefoon_internationaal   altijd de internationale vorm (+31 ..)
+       reactietermijn                    NL "1 werkdag", EN "1 business day"
+     Elke andere sleutel geeft de kale waarde uit het bestand (bv. "contact.telefoon_tel").
+     Een onbekende sleutel laat de build falen. */}}
+{{- $sleutel := . -}}
+{{- $taal := site.Language.Lang -}}
+{{- if reflect.IsMap . -}}
+  {{- $sleutel = .sleutel -}}
+  {{- $taal = .taal | default $taal -}}
+{{- end -}}
+{{- $f := site.Data.feiten -}}
+{{- $en := eq $taal "en" -}}
+{{- $nationaal := $f.contact.telefoon -}}
+{{- $internationaal := printf "+31 %s" (strings.TrimPrefix "0" $nationaal) -}}
+{{- $waarde := "" -}}
+{{- if eq $sleutel "contact.telefoon" -}}
+  {{- $waarde = cond $en $internationaal $nationaal -}}
+{{- else if eq $sleutel "contact.telefoon_nationaal" -}}
+  {{- $waarde = $nationaal -}}
+{{- else if eq $sleutel "contact.telefoon_internationaal" -}}
+  {{- $waarde = $internationaal -}}
+{{- else if eq $sleutel "reactietermijn" -}}
+  {{- $n := $f.reactietermijn_werkdagen -}}
+  {{- if $en -}}
+    {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "business day" "business days") -}}
+  {{- else -}}
+    {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "werkdag" "werkdagen") -}}
+  {{- end -}}
+{{- else -}}
+  {{- $v := $f -}}
+  {{- range split $sleutel "." -}}
+    {{- if reflect.IsMap $v -}}{{- $v = index $v . -}}{{- else -}}{{- $v = nil -}}{{- end -}}
+  {{- end -}}
+  {{- if or (eq $v nil) (reflect.IsMap $v) (reflect.IsSlice $v) -}}
+    {{- errorf "feit.html: onbekende sleutel %q (zie data/feiten.yaml)" $sleutel -}}
+  {{- end -}}
+  {{- $waarde = string $v -}}
+{{- end -}}
+{{- return $waarde -}}

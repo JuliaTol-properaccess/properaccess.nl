@@ -10,7 +10,7 @@
   "logo": "{{ site.BaseURL }}images/logo_pa.png",
   "image": "{{ site.BaseURL }}images/og-image.png",
   "description": "{{ site.Params.metadata.description }}",
-  "telephone": "+31855055890",
+  "telephone": {{ printf "%q" (partial "feit.html" "contact.telefoon_tel") | safeJS }},
   "email": "info@properaccess.nl",
   "foundingDate": "2019-09",
   "priceRange": "€€",
@@ -50,7 +50,7 @@
   }],
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+31855055890",
+    "telephone": {{ printf "%q" (partial "feit.html" "contact.telefoon_tel") | safeJS }},
     "email": "info@properaccess.nl",
     "contactType": "customer service",
     "areaServed": ["NL", "BE"],
@@ -566,7 +566,7 @@
       "name": "{{ $faq.question }}",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "{{ $faq.answer }}"
+        "text": "{{ partial "feiten-invullen.html" $faq.answer }}"
       }
     }
     {{- end }}

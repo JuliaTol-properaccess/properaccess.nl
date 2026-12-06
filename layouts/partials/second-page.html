@@ -15,7 +15,7 @@
               {{ range . }}
                 <li class="relative mb-3 pl-6">
                   <i class="fa fa-check absolute left-0 top-1.5"></i>
-                  {{ . | markdownify }}
+                  {{ partial "feiten-invullen.html" . | markdownify }}
                 </li>
               {{ end }}
             </ul>
@@ -33,7 +33,7 @@
                   {{ .label }}
                   <i class="fa fa-arrow-right pl-2"></i>
                 </a>
-                <span class="ml-4 inline-block mt-3 lg:mt-0"> of bel 085 5055 890</span>
+                <span class="ml-4 inline-block mt-3 lg:mt-0"> of bel {{ partial "feit.html" "contact.telefoon" }}</span>
               </div>
             {{ end }}
           {{ end }}
@@ -73,7 +73,7 @@
             {{ range .bulletpoints }}
               <li class="relative mb-4 pl-6">
                 <i class="fa fa-check absolute left-0 top-1.5"></i>
-                {{ . | markdownify }}
+                {{ partial "feiten-invullen.html" . | markdownify }}
               </li>
             {{ end }}
           </ul>
@@ -83,7 +83,7 @@
                 {{ .label }}
                 <i class="fa fa-arrow-right pl-2"></i>
               </a>
-              <span class="ml-4 inline-block mt-3 lg:mt-0"> of bel 085 5055 890</span>
+              <span class="ml-4 inline-block mt-3 lg:mt-0"> of bel {{ partial "feit.html" "contact.telefoon" }}</span>
             {{ end }}
           {{ end }}
         </div>
@@ -102,7 +102,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}
