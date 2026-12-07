@@ -3,6 +3,7 @@ title: "Testen met NVDA: zo begin je op Windows"
 meta_title: "NVDA leren gebruiken om te testen | Proper Access"
 date: 2026-08-22
 slug: "testen-met-nvda-op-windows"
+translationKey: "testen-met-nvda"
 categories:
   - "tips-en-tools"
 doelgroepen:
@@ -156,6 +157,19 @@ Filters, winkelwagens, meldingen, zoeksuggesties. Verandert er iets op het scher
 | Stilte na een actie die het scherm verandert | De wijziging staat niet in een live region en krijgt geen focus |
 
 Wat je hoort is een signaal en geen conclusie. Kijk in de code voordat je iets opschrijft als bevinding, want een deel van wat je hoort komt door de combinatie van browser en schermlezer en niet door de pagina.
+
+## Test je met een team? Spreek de instellingen af
+
+Testen meer mensen dezelfde website, dan wil je dat een verschil in de uitkomst van de website komt en niet van de instellingen. De standaardinstellingen van NVDA zijn goed om mee te testen. Spreek deze punten af en laat de rest staan.
+
+- **Dezelfde versie van NVDA.** Het versienummer staat onder Help in het NVDA-menu.
+- **Eén browser.** Wat NVDA voorleest, hangt ook af van de browser. Kies er één voor het hele team, bijvoorbeeld de nieuwste versie van Firefox.
+- **Een stem in de taal van de website.** Een Engelse stem spreekt Nederlandse tekst verkeerd uit, en dan hoor je ook niet of de pagina de taal goed doorgeeft. De spraakinstellingen open je met <kbd>NVDA</kbd> + <kbd>Ctrl</kbd> + <kbd>V</kbd>.
+- **De taal van NVDA zelf.** Die stel je in bij de algemene instellingen, met <kbd>NVDA</kbd> + <kbd>Ctrl</kbd> + <kbd>G</kbd>. Hij bepaalt de taal van de menu's en meldingen van NVDA. Spreken je testers geen Nederlands, zet hem dan op Engels en houd de Nederlandse stem. Start NVDA daarna opnieuw.
+- **De spraakweergave altijd aan.** Vink in het venster van de spraakweergave de optie aan om hem bij het opstarten te tonen.
+- **Opslaan.** Met <kbd>NVDA</kbd> + <kbd>Ctrl</kbd> + <kbd>C</kbd> bewaar je de instellingen.
+
+Noteer bij elke bevinding de versie van NVDA, de browser met versie, de versie van Windows, de URL en de stappen die je zette. Kopieer erbij wat NVDA zei uit de spraakweergave. Zonder die gegevens kan niemand de bevinding nadoen.
 
 ## Waar een NVDA-test ophoudt
 
