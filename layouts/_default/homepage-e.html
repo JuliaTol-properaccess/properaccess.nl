@@ -33,33 +33,47 @@
       </form>
     </div>
 
-    <div class="he-paneel">
+    {{/* Voorbeeldbevinding in de opbouw van een echt rapport: #nummer, titel, Impact/Type/WCAG
+         (zoals in static/rapporten), met een geannoteerde schermafbeelding, wat de schermlezer
+         voorleest en de code-oplossing. De schermafbeelding is in HTML nagebouwd. */}}
+    <div class="he-paneel he-bev">
       <div class="he-paneel__kop">
         <span>Voorbeeld uit een rapport</span>
+        <span>Element: zoekknop</span>
       </div>
-      <div class="he-paneel__body">
-        <div class="he-paneel__titelrij">
-          <div>
-            <p class="he-label he-label--klein">Element</p>
-            <p class="he-paneel__element">Zoekknop in de header</p>
-          </div>
-          <span class="he-badge">Moet beter</span>
+
+      <figure class="he-bev__scherm" role="img" aria-label="Schermafbeelding van de header van een website. De zoekknop rechtsboven toont alleen een vergrootglas en is gemarkeerd met nummer 1.">
+        <div class="he-bev__site" aria-hidden="true">
+          <span class="he-bev__logo"></span>
+          <span class="he-bev__nav"><span></span><span></span><span></span></span>
+          <span class="he-bev__zoek">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span class="he-bev__pin">1</span>
+          </span>
         </div>
-        <div class="he-twee">
-          <div>
-            <p class="he-label he-label--klein">Wat er nu gebeurt</p>
-            <p class="he-klein">De knop toont alleen een vergrootglas. Een schermlezer leest "knop" zonder naam.</p>
-          </div>
-          <div>
-            <p class="he-label he-label--klein">Wat beter moet</p>
-            <p class="he-klein">Geef de knop een naam die je hoort, bijvoorbeeld "Zoeken".</p>
-          </div>
-        </div>
+        <div class="he-bev__sitebody" aria-hidden="true"><span></span><span></span><span></span></div>
+      </figure>
+
+      <div class="he-paneel__body he-bev__body">
         <div>
-          <p class="he-label he-label--klein">Wie hier last van heeft</p>
-          <p class="he-klein">Mensen met een schermlezer. Zij horen niet wat de knop doet en kunnen niet zoeken.</p>
+          <p class="he-bev__titel">#1 – De zoekknop heeft geen naam</p>
+          <p class="he-bev__meta"><span><b>Impact:</b> Groot</span><span><b>Type:</b> Techniek</span><span><b>WCAG:</b> 4.1.2 (A)</span></p>
         </div>
-        <p class="he-label he-label--klein he-paneel__voet">WCAG 4.1.2 Naam, rol, waarde · niveau A</p>
+
+        <div class="he-bev__hoor">
+          <p class="he-label he-label--klein">Wat een schermlezer voorleest</p>
+          <div class="he-bev__spraak">
+            <p class="he-bev__zin"><span class="he-bev__wanneer">Nu</span><span class="he-bev__citaat">“Knop”</span></p>
+            <p class="he-bev__zin he-bev__zin--goed"><span class="he-bev__wanneer">Na de oplossing</span><span class="he-bev__citaat">“Zoeken, knop”</span></p>
+          </div>
+        </div>
+
+        <div>
+          <p class="he-label he-label--klein">Oplossing</p>
+          <pre class="he-bev__code"><code><span class="he-bev__regel he-bev__regel--weg"><span class="sr-only">Nu: </span><span aria-hidden="true">− </span>&lt;button class="zoek"&gt;</span><span class="he-bev__regel he-bev__regel--erbij"><span class="sr-only">Wordt: </span><span aria-hidden="true">+ </span>&lt;button class="zoek" aria-label="Zoeken"&gt;</span></code></pre>
+        </div>
+
+        <p class="he-label he-label--klein he-paneel__voet">Wie hier last van heeft: mensen met een schermlezer. Zij horen niet wat de knop doet.</p>
       </div>
     </div>
   </div>
@@ -304,13 +318,38 @@
 .he-paneel { flex: 1 1 420px; min-width: 0; border: 1px solid var(--he-rand); border-radius: 12px; background: #fff; box-shadow: 0 12px 32px rgba(31,41,55,.08); overflow: hidden; }
 .he-paneel__kop { display: flex; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--he-rand); background: var(--he-grijs); font-family: var(--he-mono); font-size: 14px; color: var(--he-zacht); }
 .he-paneel__body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 18px; }
-.he-paneel__titelrij { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
-.he-paneel__element { margin-top: 2px !important; font-family: var(--he-kopfont); font-weight: 700; font-size: 20px; }
-.he-badge { font-family: var(--he-mono); font-size: 14px; font-weight: 500; color: var(--he-magenta); border: 1px solid var(--he-magenta); padding: 3px 10px; border-radius: 999px; }
-.he-twee { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.he-twee .he-label { margin-bottom: 4px; }
 .he-klein { font-size: 15px; }
 .he-paneel__voet { padding-top: 14px !important; border-top: 1px dashed var(--he-rand); }
+
+/* Hero: voorbeeldbevinding met nagebouwde schermafbeelding */
+.he-bev__scherm { margin: 0; padding: 18px 18px 0; background: var(--he-grijs); border-bottom: 1px solid var(--he-rand); }
+.he-bev__site { display: flex; align-items: center; gap: 16px; padding: 12px 14px; background: #fff; border: 1px solid var(--he-rand); border-bottom: 0; border-radius: 8px 8px 0 0; }
+.he-bev__logo { width: 64px; height: 18px; border-radius: 4px; background: var(--he-teal); }
+.he-bev__nav { display: flex; gap: 10px; flex: 1; }
+.he-bev__nav span { width: 38px; height: 8px; border-radius: 4px; background: rgba(31,41,55,.22); }
+.he-bev__zoek { position: relative; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; border: 1.5px solid var(--he-navy); color: var(--he-navy); outline: 2.5px dashed var(--he-magenta); outline-offset: 5px; }
+.he-bev__pin { position: absolute; top: -20px; right: -20px; width: 24px; height: 24px; border-radius: 50%; background: var(--he-magenta); color: #fff; font-family: var(--he-kopfont); font-weight: 800; font-size: 13px; line-height: 24px; text-align: center; }
+.he-bev__sitebody { display: flex; flex-direction: column; gap: 8px; padding: 16px 14px 18px; background: #fff; border: 1px solid var(--he-rand); border-top: 1px solid var(--he-rand); }
+.he-bev__sitebody span { height: 8px; border-radius: 4px; background: rgba(31,41,55,.12); }
+.he-bev__sitebody span:nth-child(1) { width: 55%; height: 12px; background: rgba(31,41,55,.22); }
+.he-bev__sitebody span:nth-child(2) { width: 85%; }
+.he-bev__sitebody span:nth-child(3) { width: 70%; }
+.he-bev__body { gap: 16px; }
+.he-bev__titel { margin: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: 20px; line-height: 1.3; }
+.he-bev__meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px !important; font-size: 14px; color: var(--he-zacht); }
+.he-bev__meta b { color: var(--he-navy); font-weight: 700; }
+.he-bev__hoor .he-label, .he-bev__body .he-label { margin-bottom: 6px; }
+.he-bev__spraak { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.he-bev__zin { margin: 0 !important; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--he-magenta); border-radius: 10px 10px 10px 2px; }
+.he-bev__zin--goed { border-color: var(--he-teal); }
+.he-bev__wanneer { font-size: 13px; font-weight: 600; color: var(--he-magenta); }
+.he-bev__zin--goed .he-bev__wanneer { color: var(--he-teal); }
+.he-bev__citaat { font-family: var(--he-kopfont); font-weight: 700; font-size: 17px; }
+.he-bev__code { margin: 0; padding: 10px 12px; border: 1px solid var(--he-rand); border-radius: 8px; background: #fff; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.7; color: var(--he-navy); }
+.he-bev__regel { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+.he-bev__regel--weg { color: var(--he-magenta); text-decoration: line-through; text-decoration-thickness: 1px; }
+.he-bev__regel--erbij { color: var(--he-teal); font-weight: 600; }
+@media (max-width: 420px) { .he-bev__spraak { grid-template-columns: 1fr; } }
 
 /* Klantcitaat in het bewijsblok */
 .he-citaat { margin: 0; max-width: 760px; border-left: 3px solid var(--he-magenta); padding-left: 24px; display: flex; flex-direction: column; gap: 12px; }
@@ -417,7 +456,6 @@
   .he-intro__wrap { padding-top: 56px; padding-bottom: 56px; gap: 40px; }
   .he-diensten__wrap { padding-top: 72px; padding-bottom: 64px; }
   .he-intro__tekst, .he-paneel { flex-basis: 100%; }
-  .he-twee { grid-template-columns: 1fr; }
   .he-dienst { padding-right: 0; }
   .he-diensten__rij { grid-template-columns: 1fr; }
 }
