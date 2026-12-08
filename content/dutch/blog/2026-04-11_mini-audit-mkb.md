@@ -36,7 +36,7 @@ Geautomatiseerde tools zoals WAVE, axe DevTools, de Lighthouse-audit in Chrome o
 - Ontbrekende taalattribuut op de HTML-tag
 - Lege knoppen of links
 
-Deze tools zijn gratis, direct beschikbaar en geven je een eerste indruk. Staan er PDF's op je site, dan tellen die mee voor de EAA. De codelaag daarvan repareer je met [onze PDF-tool](/tools/pdf-toegankelijk/), ook van ons, nu in besloten test.
+Deze tools zijn gratis, direct beschikbaar en geven je een eerste indruk. Staan er PDF's op je site, dan tellen die mee voor de EAA. De codelaag daarvan repareer je met [onze PDF-tool](https://pdf.properaccess.nl/), ook van ons, nu in besloten test.
 
 ## Wat kan een gratis automatische tool niet?
 

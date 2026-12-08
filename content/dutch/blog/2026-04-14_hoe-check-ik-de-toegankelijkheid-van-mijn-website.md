@@ -119,7 +119,7 @@ Dit is wat je nodig hebt als je moet aantonen dat je voldoet aan de wet, of als 
 
 Documenten op je site vallen onder dezelfde regels als de pagina's eromheen, en bij een zelftest worden ze bijna altijd overgeslagen. Open een PDF in [PAC](https://pac.pdf-accessibility.org/en/download): zie je daar tekst ontbreken die in het document wel staat, dan zit er geen tagstructuur in.
 
-Zit die er niet, dan repareert [de PDF-tool van Proper Access](/tools/pdf-toegankelijk/) de codelaag van het document, met tags, een titel en de taal erin, zonder dat er iets verandert aan hoe het eruitziet. Die tool is van ons en staat nu in besloten test.
+Zit die er niet, dan repareert [de PDF-tool van Proper Access](https://pdf.properaccess.nl/) de codelaag van het document, met tags, een titel en de taal erin, zonder dat er iets verandert aan hoe het eruitziet. Die tool is van ons en staat nu in besloten test.
 
 ## Onze aanbeveling
 
