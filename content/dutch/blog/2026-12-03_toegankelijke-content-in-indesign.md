@@ -101,7 +101,7 @@ Vul vóór de export bij File > File Info een titel in. Die neemt InDesign mee n
 
 ## Controleer je PDF met onze PDF-tool
 
-Een PDF uit InDesign is zelden in één keer klaar. Controleer daarom elke export voordat hij online gaat. Daarvoor hebben we de [PDF-tool van Proper Access](/tools/pdf-toegankelijk/) gebouwd. De controles komen uit dezelfde bevindingen die we in onze audits opschrijven.
+Een PDF uit InDesign is zelden in één keer klaar. Controleer daarom elke export voordat hij online gaat. Daarvoor hebben we de [PDF-tool van Proper Access](https://pdf.properaccess.nl/) gebouwd. De controles komen uit dezelfde bevindingen die we in onze audits opschrijven.
 
 Op [pdf.properaccess.nl/controleren](https://pdf.properaccess.nl/controleren) controleer je een PDF tot 10 MB, gratis en zonder account. De controle vindt de fouten uit dit artikel:
 
@@ -115,4 +115,4 @@ Op [pdf.properaccess.nl/controleren](https://pdf.properaccess.nl/controleren) co
 
 Daarnaast meet de controle het contrast per tekstkleur. Bij elk punt staat op welke pagina het zit, met een link naar de uitleg in onze kennisbank.
 
-Twee dingen beslist de tool niet voor je: of een alt-tekst beschrijft wat er te zien is, en of de leesvolgorde logisch is. Die loop je zelf na. Kom je er niet uit, dan kan ons team [je PDF repareren](/tools/pdf-toegankelijk/laten-repareren/).
+Twee dingen beslist de tool niet voor je: of een alt-tekst beschrijft wat er te zien is, en of de leesvolgorde logisch is. Die loop je zelf na. Kom je er niet uit, dan kan ons team [je PDF repareren](https://pdf.properaccess.nl/pdf-laten-repareren).

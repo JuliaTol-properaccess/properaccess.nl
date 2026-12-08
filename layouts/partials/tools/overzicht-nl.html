@@ -3,7 +3,6 @@
      Getallen op deze pagina komen uit de toolpagina's zelf: 50 checks en 29 gratis uit
      content/dutch/tools/wcag-radar.md, 55 succescriteria uit sc-per-beperking.md. */}}
 {{ $lens := .GetPage "wcag-radar" }}
-{{ $pdf := .GetPage "pdf-toegankelijk" }}
 {{ $bm := index hugo.Data.bookmarklets "lens" }}
 {{ $pijlOmlaag := `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/></svg>` | safeHTML }}
 
@@ -117,7 +116,7 @@
       <p class="tp-muted">Wil je weten welke fouten er in een PDF zitten? Gebruik de controle, gratis en zonder account. Wil je een PDF toegankelijk maken? Repareer hem en exporteer het resultaat als HTML, PDF of Word. Het repareren is nu in besloten test.</p>
       <div class="tp-actions">
         <a class="tp-btn" href="https://pdf.properaccess.nl/controleren">Controleer je PDF</a>
-        {{ with $pdf }}<a class="tp-link" href="{{ .RelPermalink }}">Alles over de PDF-tool</a>{{ end }}
+        <a class="tp-link" href="https://pdf.properaccess.nl/">Alles over de PDF-tool</a>
       </div>
     </div>
 

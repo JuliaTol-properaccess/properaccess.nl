@@ -35,7 +35,7 @@ kolommen:
   - titel: "Tools"
     links:
       - { naam: "WCAG Radar", url: "/tools/wcag-radar/" }
-      - { naam: "PDF-tool", url: "/tools/pdf-toegankelijk/" }
+      - { naam: "PDF-tool", url: "https://pdf.properaccess.nl/" }
       - { naam: "Toegankelijkheidsverklaring (EAA)", url: "/tools/toegankelijkheidsverklaring-generator/" }
       - { naam: "Toegankelijkheidsverklaring (BDTO)", url: "/tools/toegankelijkheidsverklaring-wdo/" }
       - { naam: "Alle tools en quizzen", url: "/tools/" }

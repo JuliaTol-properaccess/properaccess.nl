@@ -60,7 +60,7 @@
 - [Toegankelijkheidsverklaring opstellen (EAA)](https://www.properaccess.nl/tools/toegankelijkheidsverklaring-generator/)
 - [Toegankelijkheidsverklaring opstellen (BDTO)](https://www.properaccess.nl/tools/toegankelijkheidsverklaring-wdo/)
 - [Alt-tekst keuzehulp](https://www.properaccess.nl/tools/alt-tekst-keuzehulp/): welke alt-tekst hoort bij welk type afbeelding
-- [PDF-tool](https://www.properaccess.nl/tools/pdf-toegankelijk/)
+- [PDF-tool](https://pdf.properaccess.nl/)
 - [Foutmeldingen naslagwerk](https://www.properaccess.nl/tools/foutmeldingen/): voorbeelden van toegankelijke foutmeldingen
 - [ARIA referentie](https://www.properaccess.nl/tools/aria-referentie/): naslagwerk voor ARIA-attributen
 - [Succescriteria per beperking](https://www.properaccess.nl/tools/sc-per-beperking/)
