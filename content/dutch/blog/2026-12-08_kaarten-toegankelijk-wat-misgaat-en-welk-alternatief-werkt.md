@@ -136,7 +136,3 @@ Een toelichting die naar kleur verwijst. Verwijs niet naar kleur, vorm of locati
 ## Waar je begint
 
 Pak het toetsenbord en probeer door de kaart te navigeren. Lukt dat niet, zoek dan op de pagina naar dezelfde gegevens in tekst. Vind je ze niet, dan is dat je eerste bevinding.
-
-## P.S. WCAG 3
-
-De derde spreker bij dit event was Hidde de Vries van Logius. Hij vertelde over WCAG 3 en de plannen voor deze versie van de standaard.
