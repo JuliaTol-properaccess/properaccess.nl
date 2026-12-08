@@ -24,11 +24,11 @@ Het belangrijkste criterium is **succescriterium 1.3.1 Informatie en relaties**,
 <p>Information, structure, and relationships conveyed through presentation can be programmatically determined or are available in text.</p>
 </blockquote>
 
-Wat eruitziet als een kop, moet ook als kop zijn ingesteld. Wat eruitziet als een lijst, moet een lijst zijn. Bij onze audits is 1.3.1 de grootste bron van bevindingen op content, en koppen en lijsten zijn daar het grootste deel van.
+Wat eruitziet als een kop, moet ook als kop zijn ingesteld. Wat eruitziet als een lijst, moet een lijst zijn. Bij onze audits is 1.3.1 de grootste bron van bevindingen op content.
 
 Voor de tekst van een kop is er een tweede criterium: **succescriterium 2.4.6 Koppen en labels**, niveau AA. Een kop beschrijft het onderwerp van het stuk eronder.
 
-Dat zijn twee aparte eisen. Een kop kan aan de ene voldoen en de andere niet halen. Een nette "Kop 2" met de tekst "Overig" voldoet aan 1.3.1 en voldoet niet aan 2.4.6.
+Dat zijn twee aparte eisen. Een kop kan aan de ene voldoen en de andere niet halen. Een nette "Kop 2" met de tekst "Overig", boven een stuk over parkeren, voldoet aan 1.3.1 en niet aan 2.4.6.
 
 ## Koppen
 
@@ -58,14 +58,15 @@ De schermlezer zegt "kop niveau 2, Openingstijden". De bezoeker kan er met één
 
 Het omgekeerde komt ook voor. Een gewone zin krijgt "Kop 3", omdat de letter dan groter wordt. De schermlezer kondigt dan een kop aan, en er volgt geen nieuw onderdeel. In onze rapporten heet die bevinding "Gewone tekst staat tussen de koppen". Wil je dat een zin opvalt? Vraag de beheerder van de website om opmaak die daarvoor bedoeld is.
 
-### Begin bij Kop 2 en sla geen niveau over
+### Begin bij Kop 2 en zet geen twee koppen direct onder elkaar
 
 Meestal maakt het titelveld van de pagina de hoofdkop. Die typ je niet nog een keer in de tekst. Je eigen koppen beginnen bij "Kop 2".
 
-Koppen vormen samen de inhoudsopgave van de pagina. Onder Kop 2 komt Kop 3, en daaronder Kop 4. Twee fouten zien we vaak:
+Koppen vormen samen de inhoudsopgave van de pagina. Onder Kop 2 komt Kop 3, en daaronder Kop 4.
 
-- Een niveau overslaan, bijvoorbeeld van Kop 2 meteen naar Kop 4.
-- Twee koppen direct onder elkaar, zonder tekst ertussen. De eerste kop kondigt dan geen onderdeel aan. Vaak hoort de tweede een niveau lager.
+Staan er twee koppen van hetzelfde niveau direct onder elkaar, zonder tekst ertussen, dan is dat een fout. De eerste kop kondigt dan geen onderdeel aan. Vaak hoort de tweede een niveau lager.
+
+Sla bij voorkeur ook geen niveau over, zoals van Kop 2 meteen naar Kop 4. WCAG keurt een overgeslagen niveau niet af. Wie de koppenlijst gebruikt, denkt dan wel dat er een onderdeel ontbreekt.
 
 <div class="academy-tip">
 <p class="academy-tip__title">De voorleesproef</p>
@@ -152,7 +153,7 @@ De koppen en lijsten in het menu, de zijbalk en de voettekst zitten in het ontwe
 Je hebt hiervoor alleen je browser nodig.
 
 1. Klik in de tekstbewerker in elke tussenkop. Staat in de keuzelijst "Kop 2", "Kop 3" of lager? Staat er "Alinea", dan is het geen kop.
-2. Doe de voorleesproef: lees alleen de koppen achter elkaar. Sla je een niveau over, of hoor je een losse zin?
+2. Doe de voorleesproef: lees alleen de koppen achter elkaar. Staan er twee koppen direct onder elkaar, of hoor je een losse zin? Sla je een niveau over, pas dat dan bij voorkeur ook aan.
 3. Lees elke koptekst zonder de tekst eronder. Weet je waar het stuk over gaat?
 4. Klik in een lijst. Is de knop voor een lijst in de werkbalk actief? Zo niet, dan heb je losse regels getypt.
 5. Gebruik de [WCAG Radar](/tools/wcag-radar/) van Proper Access op de gepubliceerde pagina. Die laat alle koppen met hun niveau zien en waarschuwt als je een niveau overslaat.
@@ -162,7 +163,7 @@ Je hebt hiervoor alleen je browser nodig.
 
 - **Vette of grote tekst als kop**, zonder dat de kop in de keuzelijst is ingesteld.
 - **Een kop voor tekst die geen kop is**, alleen om de letter groter te maken.
-- **Een kopniveau overslaan**, bijvoorbeeld van Kop 2 naar Kop 4.
+- **Twee koppen van hetzelfde niveau direct onder elkaar**, zonder tekst ertussen.
 - **Een koptekst die niets zegt**, zoals "Meer informatie" of "Overig".
 - **Een lijst met getypte streepjes of nummers** in plaats van de knop voor een lijst.
 - **Een lange tekst met Shift+Enter**, waardoor alle alinea's één alinea worden.
@@ -246,7 +247,7 @@ Je hebt hiervoor alleen je browser nodig.
 </fieldset>
 
 <fieldset class="academy-quiz__question" data-question="3">
-<legend class="academy-quiz__q-text"><strong>Vraag 3.</strong> Een kop staat goed ingesteld als Kop 2, met de tekst "Overig". Voldoet dat?</legend>
+<legend class="academy-quiz__q-text"><strong>Vraag 3.</strong> Boven een stuk over parkeren staat een goed ingestelde Kop 2 met de tekst "Overig". Voldoet dat?</legend>
 <div class="academy-quiz__options">
 <label class="academy-quiz__option">
 <input type="radio" name="q3" value="a" />
@@ -270,7 +271,7 @@ Je hebt hiervoor alleen je browser nodig.
 <p>Goed. 1.3.1 gaat over het instellen van de kop, 2.4.6 over de tekst. Noem het onderwerp, bijvoorbeeld "Parkeren en bereikbaarheid".</p>
 </div>
 <div class="academy-quiz__feedback--incorrect" hidden>
-<p>Het antwoord is b. De kop is goed ingesteld, dus 1.3.1 is gehaald. Maar uit "Overig" kun je niet opmaken wat eronder staat. Dat is een fout op 2.4.6.</p>
+<p>Het antwoord is b. De kop is goed ingesteld, dus 1.3.1 is gehaald. Maar uit "Overig" kun je niet opmaken dat het stuk over parkeren gaat. Dat is een fout op 2.4.6.</p>
 </div>
 </div>
 </fieldset>
