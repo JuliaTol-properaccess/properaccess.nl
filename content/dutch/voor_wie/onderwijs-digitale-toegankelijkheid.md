@@ -17,19 +17,6 @@ keywords:
   - e-learning toegankelijkheid
   - EAA onderwijs
   - BDTO onderwijs
-source_context:
-  title: "Bron en actualiteit"
-  updated_label: "Laatst gecontroleerd"
-  date: "2026-11-06"
-  date_display: "6 november 2026"
-  expert: "De wettelijke informatie is gecontroleerd door de senior auditors van Proper Access."
-  sources_label: "Bronnen"
-  sources:
-    - { label: "Besluit digitale toegankelijkheid overheid (wetten.nl)", url: "https://wetten.overheid.nl/BWBR0040936" }
-    - { label: "European Accessibility Act, richtlijn (EU) 2019/882", url: "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32019L0882" }
-    - { label: "Register van toegankelijkheidsverklaringen", url: "https://www.toegankelijkheidsverklaring.nl/register" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
-
 trust:
   label: "Onderzoek gedaan voor onder meer"
   names:
