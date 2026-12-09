@@ -18,9 +18,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/rapporten/_assets/css/report.css?v=1796376442040">
-<link rel="stylesheet" href="/rapporten/_assets/css/icons.css?v=1796376442039">
-<script src="/rapporten/_assets/main.js?v=1796376442043"></script>
+<link rel="stylesheet" href="/rapporten/_assets/css/report.css?v=1796820395028">
+<link rel="stylesheet" href="/rapporten/_assets/css/icons.css?v=1796820395026">
+<script src="/rapporten/_assets/main.js?v=1796820395030"></script>
+
+
 
 
 
@@ -71,8 +73,8 @@
       <div class="dash-summary-text">
         <h2>Samenvatting</h2>
         <p>Wij hebben de hercontrole van de website pgbwijzer.svb.nl uitgevoerd op 30 november 2026. We hebben de bevindingen uit de techniekaudit van juli 2026 opnieuw getoetst.</p>
-<p>In juli voldeed de website niet aan 12 succescriteria. Dat zijn er nu 7.</p>
-<p>Van de 28 bevindingen uit de vorige audit zijn er 16 opgelost. De 12 bevindingen die nog openstaan, houden in dit rapport hun nummer uit de vorige audit, zodat je ze makkelijk terugvindt. Drie ervan zijn gedeeltelijk opgelost; in de beschrijving staat welk deel nog openstaat.</p>
+<p>In juli voldeed de website niet aan 12 succescriteria. Dat zijn er nu 6.</p>
+<p>Van de 28 bevindingen uit de vorige audit zijn er 17 opgelost. De 11 bevindingen die nog openstaan, houden in dit rapport hun nummer uit de vorige audit, zodat je ze makkelijk terugvindt. Drie ervan zijn gedeeltelijk opgelost; in de beschrijving staat welk deel nog openstaat.</p>
 <p>De pagina Tranche april 2026 is sinds juli flink aangepast. Bij twee bevindingen van die pagina staat op welke andere pagina het probleem nog speelt.</p>
 <p>Dit onderzoek richt zich op de techniek van de website. Contentaspecten zijn niet onderzocht.</p>
 
@@ -743,7 +745,10 @@
               <p></p>
             </div>
             <p>Link naar pagina: <a href="https://pgbwijzer.svb.nl/user/3f2bb596-03d4-4757-95dc-0c3da7e84d10/settings#general"><a href="https://pgbwijzer.svb.nl/user/3f2bb596-03d4-4757-95dc-0c3da7e84d10/settings#general">https://pgbwijzer.svb.nl/user/3f2bb596-03d4-4757-95dc-0c3da7e84d10/settings#general</a></a></p>
-<p>De 3 bevindingen uit de vorige audit staan op deze pagina nog open.</p>
+<p>Van de 3 bevindingen uit de vorige audit is er 1 opgelost:</p>
+<ul>
+<li>#26 Knop bestaat alleen uit een afbeelding zonder tekstalternatief</li>
+</ul>
 <div class="issue">
 <span class="issue-id" hidden>24</span>
 <h3>#24 - Bezoekers die inzoomen tot 400% kunnen niet meer alle tekst lezen</h3>
@@ -783,29 +788,6 @@
 <p>Navigeer met een schermlezer naar de selectievakjes en controleer of het groepslabel wordt aangekondigd bij het binnengaan van de groep. Controleer in de broncode of de velden gekoppeld zijn aan hun zichtbare groepslabel, bijvoorbeeld via een <code>&lt;fieldset&gt;</code>- en <code>&lt;legend&gt;</code>-element.</p>
 <h4>Oplossing</h4>
 <p>Plaats de groepen selectievakjes in een <code>&lt;fieldset&gt;</code>-element. Geef de fieldset daarnaast een <code>&lt;legend&gt;</code>-element met de tekst van het groepslabel, bijvoorbeeld &quot;Vermeldingen&quot;, zodat dit als naam van de groep dient. Zo ontstaat de juiste koppeling tussen het label en de gegroepeerde elementen.</p>
-</div>
-<div class="issue">
-<span class="issue-id" hidden>26</span>
-<h3>#26 - Knop bestaat alleen uit een afbeelding zonder tekstalternatief</h3>
-<div class="meta">
-	<span class="impact"><b>Impact</b>: Groot</span>
-	<span class="type"><b>Type</b>: Techniek</span>
-	<span class="type"><b>WCAG</b>: 1.1.1, 4.1.2</span>
-	<span class="type"><b>EN</b>: 9.1.1.1, 9.4.1.2</span>
-</div>
-<p>In het tabblad &quot;Mailing&quot; staat een knop met een tandwiel-icoon zonder tekstalternatief. Daardoor heeft de knop geen toegankelijke naam. Als een knop alleen uit een afbeelding bestaat, moet het tekstalternatief van de afbeelding de functie van de knop beschrijven.</p>
-<h4>User story</h4>
-<blockquote>
-<p><i>Ik lees de website met een schermlezer. Als ik een icoonknop tegenkom, hoor ik alleen &quot;knop&quot; zonder beschrijving van de functie. Ik verwacht dat mijn schermlezer duidelijk aankondigt wat de knop doet.</i></p>
-</blockquote>
-<h4>Hoe te testen</h4>
-<p>Snelle controle met onze <a href="https://www.properaccess.nl/tools/wcag-radar/">WCAG Radar</a>: zet de optie voor alt-teksten aan en bekijk elke afbeelding, elk icoon en elke SVG. Informatieve elementen hebben een toegankelijke naam nodig die de betekenis overbrengt: een <code>alt</code>-attribuut op een <code>&lt;img&gt;</code>, een <code>aria-label</code> of <code>&lt;title&gt;</code>-element op een SVG, of een toegankelijke naam op icoonfonts. Decoratieve elementen horen niet in de HTML thuis; gebruik dan een CSS-achtergrond. Staat een decoratief element toch in de HTML, verberg het dan voor hulpsoftware met <code>aria-hidden=&quot;true&quot;</code> (of <code>alt=&quot;&quot;</code> als het echt een <code>&lt;img&gt;</code> is). Controleer met een schermlezer dat er geen ruis (bestandsnaam, &quot;afbeelding&quot;) wordt voorgelezen.</p>
-<h4>Oplossing</h4>
-<p>Voeg de beschrijving op een van de volgende manieren toe:</p>
-<ul>
-<li><code>aria-label</code>: voeg een <code>aria-label</code>-attribuut toe aan het knop-element met een beknopte beschrijving van de functie.</li>
-<li>Visueel verborgen tekst: plaats beschrijvende tekst in het knop-element en verberg die visueel met CSS, terwijl de tekst beschikbaar blijft voor schermlezers.</li>
-</ul>
 </div>
 
           </article>
