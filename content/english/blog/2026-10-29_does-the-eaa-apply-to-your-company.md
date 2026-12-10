@@ -1,6 +1,6 @@
 ---
 title: "Does the European Accessibility Act apply to your company?"
-date: 2026-12-10
+date: 2026-10-29
 slug: "does-the-eaa-apply-to-your-company"
 categories:
   - "dutch-rules"

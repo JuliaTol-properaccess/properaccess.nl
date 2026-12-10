@@ -1,6 +1,6 @@
 ---
 title: "How web accessibility works in the Netherlands"
-date: 2026-12-10
+date: 2026-10-08
 slug: "how-web-accessibility-works-in-the-netherlands"
 categories:
   - "dutch-rules"
