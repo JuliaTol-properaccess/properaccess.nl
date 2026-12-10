@@ -46,11 +46,10 @@ prijzen:
     losse_vraag: 37.50
   uurtarief: 150
   # Training voor webredacteuren, per deelnemer. Dagdeel = één onderwerp; dag = beide dagdelen.
+  # Zelfde prijs online en op kantoor (Julia, 10 december 2026).
   training_webredactie:
-    dagdeel_online: 595
-    dagdeel_kantoor: 400
-    dag_online: 1195
-    dag_kantoor: 800
+    dagdeel: 595
+    dag: 1195
 
 # Hercontrole: één zit in de prijs van elke audit, binnen zoveel weken na oplevering van het rapport.
 # Gebruik: {{< feit hercontrole >}} geeft "12 weken" (NL) of "12 weeks" (EN).
