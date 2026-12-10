@@ -176,8 +176,8 @@ npx wrangler d1 execute pa-chat-vragen --remote --file schema.sql
 npx wrangler deploy && npx wrangler secret put RAPPORT_SLEUTEL
 ```
 
-De `database_id` in `wrangler.json` staat nu op een plaatshouder. Zonder de
-echte id weigert `wrangler deploy`, dus er kan niets halfwerkend live komen.
+De database staat sinds 10 december 2026 in Cloudflare en de `database_id` in
+`wrangler.json` is de echte. Stap 1 hoeft dus niet meer.
 
 Let op: `wrangler deploy` overschrijft secrets die in het dashboard zijn gezet.
 Controleer daarna of `ANTHROPIC_API_KEY` nog staat, anders geeft de chat een
