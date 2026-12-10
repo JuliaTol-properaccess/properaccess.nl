@@ -56,15 +56,14 @@ Both the ACM and the AFM ask companies to report when their service does not mee
 - When you find a problem, you start fixing it straight away.
 - A problem with a **critical or serious** impact on consumers you report within **one week**.
 - A problem with a **moderate or minor** impact you report within **one month**.
-- The AFM: a problem you have fixed before the deadline does not have to be reported.
-- The ACM: a problem you have fixed within a week does not have to be reported.
+- A problem you have fixed before the deadline does not have to be reported. Both the ACM and the AFM say so.
 
 The ACM distinguishes these four levels of impact on the consumer. The AFM gives a rule of thumb: a failure on a WCAG level A criterion has a serious or critical impact, a failure on a level AA criterion a moderate or minor one.
 
 Two more rules from the same pages:
 
 - **Several countries.** The ACM writes that if you are active in more than one EU country, you report to the regulator of each country where you are active.
-- **Invoking an exception.** If you conclude that meeting a requirement is a disproportionate burden, the AFM asks you to report that within a week of finishing your assessment. The directive itself says you inform the regulator when you rely on that exception (Article 14(8)).
+- **Invoking an exception.** If you conclude that meeting a requirement is a disproportionate burden, the AFM asks you to report that within a week of finishing your assessment. The directive itself says you inform the regulator when you rely on that exception (Article 14(8)). What goes in such a report is in [Reporting to your regulator under the European Accessibility Act](/en/blog/reporting-to-your-regulator-european-accessibility-act/).
 
 The directive behind these rules is shorter: a service provider that finds its service does not meet the requirements takes corrective measures and informs the authorities "immediately" (Article 13(4)). The one-week and one-month deadlines are how the ACM and the AFM fill that in.
 
@@ -103,7 +102,7 @@ Yes. Consumers can report an inaccessible website or app to the ACM. For passeng
 
 ### Do we have to report every accessibility problem?
 
-No. A critical or serious problem that you fix within a week does not have to be reported to the ACM or the AFM. For a moderate or minor problem, the AFM gives you a month to fix it before you have to report. The ACM writes that you do not have to report a problem you fixed within a week.
+No. A critical or serious problem that you fix within a week does not have to be reported to the ACM or the AFM. For a moderate or minor problem, both give you a month to fix it before you have to report.
 
 ### Does the regulator contact us after we report?
 
