@@ -1,6 +1,6 @@
 ---
 title: "Who enforces web accessibility in the Netherlands?"
-date: 2026-12-10
+date: 2026-11-19
 slug: "who-enforces-web-accessibility-in-the-netherlands"
 categories:
   - "dutch-rules"
