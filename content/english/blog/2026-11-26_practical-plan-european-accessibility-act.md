@@ -1,6 +1,6 @@
 ---
 title: "A practical plan for the European Accessibility Act: from first audit to closed file"
-date: 2027-01-21
+date: 2026-11-26
 slug: "practical-plan-european-accessibility-act"
 categories:
   - "dutch-rules"
