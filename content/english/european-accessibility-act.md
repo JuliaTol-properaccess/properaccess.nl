@@ -80,7 +80,7 @@ sections:
       - "**Inspectorate of Justice and Security:** the emergency number 112"
   - eyebrow: "Two exceptions"
     title: "Disproportionate burden is a file, not an opt-out"
-    body: "A company can argue that a specific requirement is a disproportionate burden, or would fundamentally alter the product. That is not an automatic exemption. The assessment must be documented, must be redone at least every five years (article 14(4) of the directive), and the regulator may ask for it. The ACM adds two limits: a lack of time or knowledge does not count, and a company that receives external funding to make its service accessible cannot use this exception at all. Both the ACM and the AFM require you to report to them when you rely on it."
+    body: "A company can argue that a specific requirement is a disproportionate burden, or would fundamentally alter the product. That is not an automatic exemption. The assessment must be documented, must be redone at least every five years (article 14(5) of the directive), and the regulator may ask for it. The ACM adds two limits: a lack of time or knowledge does not count, and a company that receives external funding to make its service accessible cannot use this exception at all. Both the ACM and the AFM require you to report to them when you rely on it."
     card_eyebrow: "Timing"
     card_icon: "schedule"
     card_title: "The dates that matter"
@@ -95,7 +95,7 @@ steps:
   - title: "Find out where you stand"
     body: "A manual audit following WCAG-EM shows which problems your service has and how severe they are. A [mini audit](/en/mini-audit/) of {{< feit prijzen.mini_audit >}} gives you the biggest issues within five working days; a [full audit](/en/accessibility-audit/) gives you every finding per component."
   - title: "Fix, and report where required"
-    body: "If the AFM supervises you, non-conformity has to be reported: within a week of finding it for problems with critical or serious impact, within a month for moderate and minor ones. Those are deadlines for reporting, not for fixing. Our report gives you the wording: which function, which WCAG criterion, which platform, what you are doing about it."
+    body: "If the ACM or the AFM supervises you, non-conformity has to be reported: within a week for problems with critical or serious impact, within a month for moderate and minor ones. Those are deadlines for reporting, not for fixing. A problem you fix in time does not have to be reported: the ACM says within a week, the AFM before the deadline. Our report gives you the wording: which function, which WCAG criterion, which platform, what you are doing about it."
   - title: "Prove it and publish it"
     body: "A retest records per finding that the problem is gone; that is what a regulator wants to see. Then publish information about the accessibility of your service on its own page on your website, so a visitor can find it without reading your terms and conditions."
 
