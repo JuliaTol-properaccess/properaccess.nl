@@ -22319,3 +22319,12 @@ pre.chroma {
   .tp-audience li { flex-direction: row; gap: 10px; align-items: baseline; }
   .tp-panel__body, .tp-functions { padding: 18px; }
 }
+
+/* Alle koppen in Fraunces (serif), 10 december 2026. Veel templates zetten
+   zelf Plus Jakarta Sans op hun kopklassen, daarom !important. Gewicht 600:
+   800 is in een serif te zwaar. Labels, knoppen en prijzen blijven sans. */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+}
