@@ -2,9 +2,9 @@
 # Alle home-formaten uit hugo.toml behalve Feiten: feiten.json bestaat alleen op de NL-site.
 outputs: ["HTML", "RSS", "WebAppManifest", "SearchIndex", "LLMs", "LLMsFull"]
 title: "Proper Access: digital accessibility that works"
-meta_title: "Proper Access: digital accessibility audits and advice"
+meta_title: "Web accessibility in the Netherlands: audits by Proper Access"
 date: 2026-01-24
-description: "Proper Access audits websites and apps for the Dutch market. You get concrete solutions and a report your developers can act on right away."
+description: "Web accessibility in the Netherlands: Proper Access audits websites and apps of companies that must meet the European Accessibility Act. You get a report your developers can act on right away."
 keywords:
   - WCAG
   - European Accessibility Act
