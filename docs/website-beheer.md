@@ -222,3 +222,7 @@ Google sitemap ping
        ↓
 Live op properaccess.nl
 ```
+
+### Deploy faalt met "in progress deployment"
+
+Twee pushes kort na elkaar geven twee runs. Loopt de deploy van de eerste nog, dan faalt de tweede met `Deployment request failed ... due to in progress deployment`. De site blijft dan op de stand van de eerste run staan. Wacht tot die klaar is en start de mislukte run opnieuw via GitHub.com (Re-run jobs). Een sessie van Claude mag dat niet: die pusht een nieuwe commit naar `main`, en die start een nieuwe run. Dit gebeurde op 10 december 2026 met #499.
