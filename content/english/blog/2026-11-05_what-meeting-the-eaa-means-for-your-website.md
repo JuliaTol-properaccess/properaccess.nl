@@ -1,6 +1,6 @@
 ---
 title: "What meeting the European Accessibility Act means for your website or app"
-date: 2026-12-31
+date: 2026-11-05
 slug: "what-meeting-the-eaa-means-for-your-website"
 categories:
   - "dutch-rules"
