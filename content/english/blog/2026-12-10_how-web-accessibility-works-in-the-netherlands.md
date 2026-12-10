@@ -80,7 +80,7 @@ Each sector has its own page: [webshops and the ACM](/en/eaa-acm-e-commerce/), [
 
 **Information about accessibility.** You publish information about the accessibility of your service on a separate page on your website.
 
-**A documented assessment if you invoke an exception.** You can invoke a disproportionate burden, or a fundamental alteration of your product. That is not an automatic exception. You document and justify the assessment, you repeat it every five years, and the regulator can ask to see it.
+**A documented assessment if you invoke an exception.** You can invoke a disproportionate burden, or a fundamental alteration of your product. That is not an automatic exception. You document and justify the assessment, and you renew it at least every five years. You also let the regulator know that you rely on the exception (Article 14(8) of the directive). The regulator can ask for a copy of the assessment itself.
 
 ## The Register: a government matter
 
