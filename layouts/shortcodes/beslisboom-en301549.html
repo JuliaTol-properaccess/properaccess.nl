@@ -1,0 +1,24 @@
+{{/*
+  Beslisboom "Wat vraagt de EN 301 549 naast WCAG?" (december 2026).
+
+  Gebruik: {{< beslisboom-en301549 >}}
+  Optioneel: id="..." (anker, standaard beslisboom), kop="3" als de widget onder
+  een h2 staat (standaard 2: vraag en uitkomst zijn een h2, groepen een h3).
+
+  De vragen en uitkomsten staan in data/beslisboom-en301549.json en gaan als JSON
+  mee in de pagina. Het script static/js/beslisboom-en301549.js bouwt de schermen;
+  de stijl staat onder "BESLISBOOM EN 301 549" in assets/css/custom.css.
+  Controle van alle paden: node scripts/beslisboom-paden.js
+*/}}
+{{- $id := .Get "id" | default "beslisboom" -}}
+{{- $kop := .Get "kop" | default "2" -}}
+{{- $data := index site.Data "beslisboom-en301549" -}}
+<div class="bb" id="{{ $id }}" data-beslisboom data-kop="{{ $kop }}">
+  <script type="application/json">{{ $data | jsonify | safeJS }}</script>
+  <div class="bb__scherm">
+    <noscript>
+      <p class="bb__inleiding">Deze keuzehulp werkt alleen met JavaScript. Zet JavaScript aan in je browser om hem te gebruiken.</p>
+    </noscript>
+  </div>
+</div>
+<script src="{{ "js/beslisboom-en301549.js" | relURL }}" defer></script>
