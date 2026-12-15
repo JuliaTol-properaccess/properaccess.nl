@@ -161,8 +161,7 @@ sections:
         stijl: "rand"
         button: { label: "Vraag een mini-audit aan", link: "/webshop-quickscan/", variant: "outline" }
       - kicker: "Vragen na het rapport"
-        vanaf: true
-        prijs: "{{< feit prijzen.strippenkaart.per_vraag_vanaf >}}"
+        prijs: "{{< feit prijzen.strippenkaart.per_vraag_10 >}}"
         text: "Via de strippenkaart. Eén strip is één vraag."
         stijl: "grijs"
         button: { label: "Over de strippenkaart", link: "/strippenkaart/", variant: "tekst" }
