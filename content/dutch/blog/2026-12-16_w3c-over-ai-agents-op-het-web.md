@@ -31,11 +31,10 @@ Het W3C zet in het stuk één regel voorop: toegankelijkheid voor mensen gaat vo
 
 ## Wat kun je er nu mee?
 
-Er komen nog geen nieuwe regels uit dit stuk. Twee punten raken wel aan het werk op een communicatieafdeling.
+Er komen nog geen nieuwe regels uit dit stuk. Twee punten raken wel aan het werk op een communicatieafdeling:
 
-Maak je alt-teksten met AI? Het W3C schrijft dat die niet altijd kloppen. Lees ze na voordat je ze publiceert.
-
-Werkt een webbureau of een developer aan je website? Vraag bij een aanpassing voor AI of die gevolgen heeft voor mensen met een screenreader.
+- **Lees alt-teksten van AI na voordat je ze publiceert.** Het W3C schrijft dat die niet altijd kloppen. Stel, je plaatst een foto van de opening van je nieuwe kantoor. De AI maakt er "Een groep mensen voor een gebouw" van. Wie de foto niet ziet, hoort dan niet wie het lint doorknipt en wat er wordt geopend.
+- **Vraag je webbureau naar de gevolgen voor screenreaders.** Zegt je bureau of developer dat ze de website "klaarmaken voor AI"? Vraag dan of een screenreader de pagina daarna nog net zo goed voorleest.
 
 ## Wie is het W3C?
 
@@ -51,11 +50,30 @@ Het is een discussiestuk. Het is geen standaard en geen officieel standpunt van 
 
 Het gaat over AI-agents. Een AI-agent is een programma dat namens iemand websites bezoekt en daar iets doet. Het zoekt informatie op, vult een formulier in of plaatst een bestelling. De persoon geeft de opdracht en de agent voert die uit.
 
+Stel, je vraagt een AI-assistent om een treinkaartje naar Utrecht te kopen. De assistent opent de website, zoekt een trein, vult je gegevens in en vraagt jou om de betaling goed te keuren. Jij hebt de website zelf niet gezien.
+
+![](/images/blog/w3c-agent-voert-opdracht-uit.svg)
+
 Het web is gebouwd met het idee dat er een mens achter het scherm zit. Het stuk heeft een hoofdstuk over aannames die al lang gelden voor het web en die nu veranderen, omdat steeds vaker een agent de pagina bezoekt.
 
 ## Hoeveel verkeer komt al van AI?
 
-Het stuk noemt cijfers van bedrijven die internetverkeer meten. Het cijfer van Cloudflare staat bovenaan dit artikel. Een ander voorbeeld: volgens HUMAN Security kwam in juni 2026 79% van de bezoeken van agents op product- en zoekpagina's terecht. Op pagina's om af te rekenen of te betalen was dat 2,3%.
+Het stuk noemt cijfers van bedrijven die internetverkeer meten. Het cijfer van Cloudflare staat bovenaan dit artikel. Een ander voorbeeld komt van HUMAN Security. Dat bedrijf keek waar de bezoeken van agents in juni 2026 terechtkwamen:
+
+<ul class="prijsbalken">
+  <li class="prijsbalk prijsbalk--nadruk">
+    <span class="prijsbalk__label">Product- en zoekpagina's</span>
+    <span class="prijsbalk__prijs">79%</span>
+    <span class="prijsbalk__spoor" aria-hidden="true"><span class="prijsbalk__vulling" style="width: 79%"></span></span>
+  </li>
+  <li class="prijsbalk">
+    <span class="prijsbalk__label">Pagina's om af te rekenen of te betalen</span>
+    <span class="prijsbalk__prijs">2,3%</span>
+    <span class="prijsbalk__spoor" aria-hidden="true"><span class="prijsbalk__vulling" style="width: 2.3%"></span></span>
+  </li>
+</ul>
+
+In die meting zochten agents dus vooral en bekeken ze producten. Afrekenen deden ze nog weinig.
 
 Het W3C schrijft er zelf bij dat de cijfers niet met elkaar te vergelijken zijn. Elk bedrijf meet een ander deel van het verkeer. Ook zijn landen in Azië en rond de Grote Oceaan te weinig vertegenwoordigd. De cijfers laten een richting zien. Een precies beeld geven ze niet.
 
@@ -76,6 +94,8 @@ De kern van het stuk is een lijst van 9 uitgangspunten voor het web. Ze vullen d
 ## Wat zegt het stuk over toegankelijkheid?
 
 Punt 7 is het duidelijkst. Het W3C schrijft: <span lang="en">"Accessibility for people comes first."</span> De opbouw van een pagina, de alt-teksten en wat de maker bedoelde, mogen niet voor machines worden aangepast als mensen daar last van krijgen.
+
+![](/images/blog/w3c-mens-gaat-voor.svg)
 
 Toegankelijkheid komt ook terug bij de risico's, de kansen en de aanbevelingen.
 
