@@ -25,7 +25,12 @@ keywords:
 image: "/images/blog/ai-wcag-serie.svg"
 ---
 
-Op 21 oktober 2026 publiceerde het W3C een stuk over het web in de tijd van AI-agents: AI-assistenten die namens mensen websites gebruiken. Bij Cloudflare werd in 2026 meer dan de helft van het verkeer niet door een mens gestart.
+Op 21 oktober 2026 publiceerde het W3C een stuk over het web in de tijd van AI-agents: AI-assistenten die namens mensen websites gebruiken. Een cijfer uit het stuk:
+
+<div class="kerncijfer">
+  <p class="kerncijfer__getal" aria-hidden="true">&gt;50%</p>
+  <p class="kerncijfer__tekst">Bij Cloudflare werd in 2026 meer dan de helft van het verkeer niet door een mens gestart.<span class="kerncijfer__bron">Bron: het stuk van het W3C, oktober 2026</span></p>
+</div>
 
 Het W3C zet in het stuk één regel voorop: toegankelijkheid voor mensen gaat voor. Het stuk is Engels en technisch. Hieronder staat de inhoud in gewone taal.
 
@@ -33,12 +38,12 @@ Het W3C zet in het stuk één regel voorop: toegankelijkheid voor mensen gaat vo
 
 Er komen nog geen nieuwe regels uit dit stuk. Twee punten raken wel aan het werk op een communicatieafdeling:
 
-- **Lees alt-teksten van AI na voordat je ze publiceert.** Het W3C schrijft dat die niet altijd kloppen. Stel, je plaatst een foto van de opening van je nieuwe kantoor. De AI maakt er "Een groep mensen voor een gebouw" van. Wie de foto niet ziet, hoort dan niet wie het lint doorknipt en wat er wordt geopend.
-- **Vraag je webbureau naar de gevolgen voor screenreaders.** Zegt je bureau of developer dat ze de website "klaarmaken voor AI"? Vraag dan of een screenreader de pagina daarna nog net zo goed voorleest.
+- **Lees alt-teksten van AI na voordat je ze publiceert.** Het W3C schrijft dat die niet altijd kloppen. Stel, je plaatst een foto van de opening van je nieuwe kantoor. De AI maakt er "Een groep mensen voor een gebouw" van. Wie de foto niet ziet, hoort dan niet wie het lint doorknipt en wat er wordt geopend. Hoe je zelf een goede alt-tekst schrijft, lees je in de [keuzehulp voor alt-teksten](/blog/alt-tekst-keuzehulp/).
+- **Vraag je webbureau naar de gevolgen voor screenreaders.** Zegt je bureau of developer dat ze de website "klaarmaken voor AI"? Vraag dan of een screenreader de pagina daarna nog net zo goed voorleest. Je kunt het ook zelf proberen: zo begin je met [testen met VoiceOver op de Mac](/blog/testen-met-voiceover-op-de-mac/) of [testen met NVDA op Windows](/blog/testen-met-nvda-op-windows/).
 
 ## Wie is het W3C?
 
-Het World Wide Web Consortium (W3C) is de internationale organisatie die de standaarden voor het web maakt. HTML komt van het W3C. De Web Content Accessibility Guidelines (WCAG) ook: de richtlijnen voor toegankelijke websites. Bedrijven, overheden en specialisten werken in werkgroepen van het W3C samen aan die standaarden.
+Het World Wide Web Consortium (W3C) is de internationale organisatie die de standaarden voor het web maakt. HTML komt van het W3C. De Web Content Accessibility Guidelines (WCAG) ook: de richtlijnen voor toegankelijke websites. Meer daarover lees je in [Wat is WCAG?](/blog/wat-is-wcag/) Bedrijven, overheden en specialisten werken in werkgroepen van het W3C samen aan die standaarden.
 
 ## Wat voor stuk is het?
 
@@ -52,7 +57,7 @@ Het gaat over AI-agents. Een AI-agent is een programma dat namens iemand website
 
 Stel, je vraagt een AI-assistent om een treinkaartje naar Utrecht te kopen. De assistent opent de website, zoekt een trein, vult je gegevens in en vraagt jou om de betaling goed te keuren. Jij hebt de website zelf niet gezien.
 
-![](/images/blog/w3c-agent-voert-opdracht-uit.svg)
+Een website kan zijn functies ook rechtstreeks aan zo'n agent aanbieden. Hoe dat werkt, en waarom het toegankelijkheid niet vervangt, lees je in ons artikel over [WebMCP](/blog/webmcp-en-toegankelijkheid/).
 
 Het web is gebouwd met het idee dat er een mens achter het scherm zit. Het stuk heeft een hoofdstuk over aannames die al lang gelden voor het web en die nu veranderen, omdat steeds vaker een agent de pagina bezoekt.
 
@@ -95,7 +100,10 @@ De kern van het stuk is een lijst van 9 uitgangspunten voor het web. Ze vullen d
 
 Punt 7 is het duidelijkst. Het W3C schrijft: <span lang="en">"Accessibility for people comes first."</span> De opbouw van een pagina, de alt-teksten en wat de maker bedoelde, mogen niet voor machines worden aangepast als mensen daar last van krijgen.
 
-![](/images/blog/w3c-mens-gaat-voor.svg)
+<div class="kerncijfer">
+  <p class="kerncijfer__getal">Punt 7</p>
+  <p class="kerncijfer__tekst">van de 9 uitgangspunten: toegankelijkheid voor mensen gaat voor.</p>
+</div>
 
 Toegankelijkheid komt ook terug bij de risico's, de kansen en de aanbevelingen.
 
@@ -104,10 +112,10 @@ Toegankelijkheid komt ook terug bij de risico's, de kansen en de aanbevelingen.
 **Code die voor AI wordt aangepast.** Een website bevat code die een screenreader vertelt wat er op de pagina staat. Het W3C waarschuwt dat developers die code kunnen gaan aanpassen voor agents. Dan werkt de pagina slechter voor mensen die een screenreader gebruiken. Ook kan iemand in die code een verborgen opdracht voor een AI zetten.
 
 {{< notice type="info" title="Voor wie meer wil weten: ARIA en prompt injection" >}}
-De code voor de screenreader heet ARIA. Die vertelt bijvoorbeeld dat iets een knop of een menu is. Een opdracht voor een AI die iemand in die code verstopt, heet prompt injection. Het W3C wil richtlijnen om dit te voorkomen.
+De code voor de screenreader heet ARIA. Die vertelt bijvoorbeeld dat iets een knop of een menu is. Een opdracht voor een AI die iemand in die code verstopt, heet prompt injection. Het W3C wil richtlijnen om dit te voorkomen. Wanneer je ARIA nodig hebt en wanneer niet, lees je in [ARIA-rollen en -attributen](/blog/aria-rollen-en-attributen/).
 {{< /notice >}}
 
-**Alt-teksten van AI.** AI kan alt-teksten maken: de beschrijving van een afbeelding voor wie de afbeelding niet ziet. Volgens het W3C mogen die een alt-tekst die iemand zelf schreef niet helemaal vervangen.
+**Alt-teksten van AI.** AI kan alt-teksten maken: de beschrijving van een afbeelding voor wie de afbeelding niet ziet. Volgens het W3C mogen die een alt-tekst die iemand zelf schreef niet helemaal vervangen. Of AI een website kan testen op toegankelijkheid, zochten we zelf uit in de serie [Kan AI jouw website testen op toegankelijkheid?](/blog/kan-ai-website-testen-op-toegankelijkheid/)
 
 **Vooroordelen.** AI leert van bestaande data. Daarin zitten vooroordelen. Daardoor kan AI de behoeften van gebruikers verkeerd inschatten.
 
@@ -134,7 +142,12 @@ Twee werkgroepen krijgen een opdracht over toegankelijkheid:
 - De werkgroep die over ARIA gaat, schrijft richtlijnen tegen het misbruik van ARIA voor agents. Daar horen ook opdrachten voor AI bij die in de code zijn verstopt.
 - De werkgroep <span lang="en">Accessible Platform Architectures</span> (APA) zoekt uit hoe agents en hulpmiddelen zoals een screenreader dezelfde informatie van een pagina kunnen gebruiken, zonder dat die informatie slechter wordt.
 
-Het W3C stuurde een vragenlijst over AI naar 48 werkgroepen. De helft gaf antwoord. In die antwoorden waarschuwden deelnemers van de ARIA-werkgroep al: pas ARIA niet aan voor agents als mensen daar last van krijgen.
+<div class="kerncijfer">
+  <p class="kerncijfer__getal">48</p>
+  <p class="kerncijfer__tekst">werkgroepen van het W3C kregen een vragenlijst over AI. De helft gaf antwoord.</p>
+</div>
+
+In die antwoorden waarschuwden deelnemers van de ARIA-werkgroep al: pas ARIA niet aan voor agents als mensen daar last van krijgen.
 
 ## Vragen over AI en je website?
 
