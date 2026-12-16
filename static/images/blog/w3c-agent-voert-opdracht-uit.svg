@@ -1,0 +1,44 @@
+<svg viewBox="0 0 600 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <g stroke="#1F2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- persoon op een stoel met telefoon -->
+    <circle cx="100" cy="150" r="26"/>
+    <path d="M84 146 q4 -4 8 0 M108 146 q4 -4 8 0"/>
+    <path d="M92 162 q8 6 16 0"/>
+    <path d="M66 270 v-60 q0 -30 34 -30 q34 0 34 30 v60"/>
+    <path d="M100 196 l38 22 l10 -10"/>
+    <rect x="146" y="188" width="18" height="30" rx="4" transform="rotate(-20 155 203)"/>
+    <path d="M50 270 h110 M60 270 v50 M150 270 v50 M66 270 v-6"/>
+    <path d="M44 220 v50"/>
+
+    <!-- robot -->
+    <rect x="300" y="128" width="64" height="52" rx="14"/>
+    <path d="M332 128 v-16"/>
+    <circle cx="332" cy="106" r="6"/>
+    <circle cx="318" cy="152" r="4" fill="#1F2937"/>
+    <circle cx="346" cy="152" r="4" fill="#1F2937"/>
+    <path d="M322 166 q10 6 20 0"/>
+    <rect x="296" y="190" width="72" height="80" rx="14"/>
+    <path d="M368 214 l44 -24"/>
+    <path d="M296 214 l-18 30"/>
+    <path d="M314 270 v46 M350 270 v46 M304 316 h20 M340 316 h20"/>
+
+    <!-- browservenster met formulier -->
+    <rect x="410" y="60" width="164" height="230" rx="10"/>
+    <path d="M410 88 h164"/>
+    <circle cx="426" cy="74" r="3"/>
+    <circle cx="438" cy="74" r="3"/>
+    <circle cx="450" cy="74" r="3"/>
+    <path d="M428 112 h70"/>
+    <rect x="428" y="122" width="128" height="22" rx="4"/>
+    <path d="M428 162 h54"/>
+    <rect x="428" y="172" width="128" height="22" rx="4"/>
+    <rect x="428" y="220" width="70" height="28" rx="6"/>
+  </g>
+
+  <!-- de opdracht gaat van telefoon naar robot -->
+  <path d="M176 196 C 220 150, 250 150, 288 160" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9"/>
+
+  <!-- magenta accent: vinkje bij de knop -->
+  <path d="M514 226 l8 9 l16 -18" stroke="#A30D4B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 176 q8 -8 0 -16 M184 182 q14 -14 0 -28" stroke="#A30D4B" stroke-width="3" stroke-linecap="round"/>
+</svg>
