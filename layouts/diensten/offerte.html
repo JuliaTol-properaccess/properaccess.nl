@@ -20,7 +20,7 @@
       <div class="ho-kop">
         <p class="ho-label ho-magenta">/ offerte</p>
         <h1 class="ho-h1">Stel je offerte samen</h1>
-        <p class="ho-lead">Weet binnen 1 werkdag wat je audit kost.</p>
+        <p class="ho-lead">Weet binnen {{ partial "feit.html" "reactietermijn" }} wat je audit kost.</p>
       </div>
 
       <ol class="ho-voortgang" aria-label="Voortgang">
@@ -60,7 +60,7 @@
           <input type="hidden" name="email" id="ho-email-2" value="">
           <div class="ho-veld">
             <label for="url">Adres van je website</label>
-            <input class="ho-invoer ho-invoer--mono" id="url" name="url" type="url" autocomplete="url" placeholder="https://jouwwebsite.nl">
+            <input class="ho-invoer ho-invoer--mono" id="url" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="jouwwebsite.nl">
           </div>
           <fieldset class="ho-groep">
             <legend>Wat mogen we voor je onderzoeken?</legend>
@@ -74,7 +74,7 @@
             <h2 class="ho-h2">Stap 3. Nog een optionele vraag</h2>
             <fieldset class="ho-groep">
               <legend>Extra's</legend>
-              <label class="ho-keuze ho-keuze--lang"><input type="checkbox" name="strippenkaart" value="ja"> <span>Hulp van een auditor terwijl je team oplost. Via de strippenkaart, vanaf € 20 per vraag.</span></label>
+              <label class="ho-keuze ho-keuze--lang"><input type="checkbox" name="strippenkaart" value="ja"> <span>Hulp van een auditor terwijl je team oplost. Via de strippenkaart: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag.</span></label>
             </fieldset>
           </div>
 
@@ -92,7 +92,7 @@
         <li><span class="ho-label ho-label--klein" aria-hidden="true">01</span><div><p class="ho-reden">Onafhankelijk</p><p>We lossen niets zelf op. Ons oordeel hangt dus niet af van werk dat we daarna krijgen.</p></div></li>
         <li><span class="ho-label ho-label--klein" aria-hidden="true">02</span><div><p class="ho-reden">Concrete oplossingen</p><p>Per probleem de oorzaak en de code om het op te lossen. Een screenshot waar dat helpt.</p></div></li>
         <li><span class="ho-label ho-label--klein" aria-hidden="true">03</span><div><p class="ho-reden">Klaar voor de wet</p><p>Je vult er direct je toegankelijkheidsverklaring mee in.</p></div></li>
-        <li><span class="ho-label ho-label--klein" aria-hidden="true">04</span><div><p class="ho-reden">Vooraf duidelijk</p><p>Een vaste prijs en binnen 1 werkdag een offerte.</p></div></li>
+        <li><span class="ho-label ho-label--klein" aria-hidden="true">04</span><div><p class="ho-reden">Vooraf duidelijk</p><p>Een vaste prijs en binnen {{ partial "feit.html" "reactietermijn" }} een offerte.</p></div></li>
       </ul>
     </aside>
   </div>
@@ -110,7 +110,7 @@
       <li>Provincie Noord-Holland</li>
       <li>Gemeente <span class="ho-nowrap">'s-Hertogenbosch</span></li>
     </ul>
-    <p class="ho-label ho-label--klein">950+ audits sinds 2019 · 63 opdrachtgevers · 40% komt terug (stand augustus 2026)</p>
+    <p class="ho-label ho-label--klein">{{ partial "feit.html" "track_record.audits" }}+ audits sinds {{ partial "feit.html" "track_record.sinds" }} · {{ partial "feit.html" "track_record.opdrachtgevers" }} opdrachtgevers · 40% komt terug (stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }})</p>
   </div>
 </section>
 
@@ -122,7 +122,7 @@
     {{ range $i, $v := . }}
     <details class="ho-vraag"{{ if eq $i 0 }} open{{ end }}>
       <summary>{{ $v.question }}</summary>
-      <p>{{ $v.answer | markdownify }}</p>
+      <p>{{ partial "feiten-invullen.html" $v.answer | markdownify }}</p>
     </details>
     {{ end }}
   </div>
@@ -138,7 +138,7 @@
     <div class="ho-sparren__tekst">
       <p class="ho-label ho-magenta">/ kennismaken</p>
       <h2 class="ho-h2 ho-h2--groot">Liever eerst even sparren?</h2>
-      <p class="ho-lead">Plan een videocall met Phi of bel <a href="tel:+31855055890"><strong>085 5055 890</strong></a>. Je zit nergens aan vast. Na het gesprek weet je welke risico's je loopt.</p>
+      <p class="ho-lead">Plan een videocall met Phi of bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a>. Je zit nergens aan vast. Na het gesprek weet je welke risico's je loopt.</p>
       <div><a class="ho-knop ho-knop--donker" href="/contact/">Plan een videocall met Phi</a></div>
     </div>
   </div>

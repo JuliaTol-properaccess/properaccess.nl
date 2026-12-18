@@ -51,7 +51,7 @@ paginanav:
 <p class="ca-muted">Wij onderzoeken wat je redactie aan de website heeft toegevoegd. Je krijgt uitleg in gewone taal, screenshots en concrete tips om problemen op te lossen.</p>
 <div class="ca-actions">
 <a class="ca-btn ca-btn--primary" href="#contact">Vraag een contentaudit aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="ca-btn ca-btn--outline" href="tel:+31855055890">Bel 085 5055 890</a>
+<a class="ca-btn ca-btn--outline" href="tel:{{< feit contact.telefoon_tel >}}">Bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 <div class="ca-mock" role="img" aria-label="Illustratie: een webpagina met drie gemarkeerde contentbevindingen: alt-tekst ontbreekt, een overgeslagen kopniveau en een onduidelijke linktekst">
@@ -133,8 +133,8 @@ paginanav:
 <div class="ca-split__main ca-stack ca-stack--sm">
 <span class="ca-eyebrow">Afbakening</span>
 <h2 class="ca-h2">Wat gebeurt er met technische problemen?</h2>
-<p class="ca-muted">Technische problemen nemen we als informatie op, zodat je ze kunt doorgeven aan de juiste partij.</p>
-<p class="ca-muted">Tijdens dit onderzoek kijken we ook in het techniekonderzoek dat je leverancier heeft laten opstellen. Daarom vragen we je om dat technische rapport met ons te delen. Zo voorkomen we dubbele bevindingen en kunnen we beter bepalen waar een probleem thuishoort.</p>
+<p class="ca-muted">Valt een technisch probleem binnen de scope van het systeemonderzoek van je leverancier, dan hoort het niet in de contentaudit. Het telt dan ook niet mee voor je nalevingsstatus. Zo staat het in de beleidslijn van Logius. We melden het je wel apart, zodat je het aan je leverancier kunt doorgeven.</p>
+<p class="ca-muted">Is niet duidelijk of het probleem binnen die scope valt, dan nemen we het op in de contentaudit. Daarom vragen we je om het rapport van het systeemonderzoek met ons te delen. Daarin staat wat er is onderzocht.</p>
 </div>
 <div class="ca-split__side ca-stack ca-stack--sm">
 <div class="ca-duo">
@@ -216,7 +216,7 @@ paginanav:
 </div>
 <div class="ca-cta__actions">
 <a class="ca-btn ca-btn--white" href="/contact/">Vraag een contentaudit aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="ca-cta__phone" href="tel:+31855055890">Of bel 085 5055 890</a>
+<a class="ca-cta__phone" href="tel:{{< feit contact.telefoon_tel >}}">Of bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 </div>

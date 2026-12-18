@@ -153,7 +153,7 @@ Wil je weten of je het echt doorhebt, doe dan onze [toegankelijkheidsquiz voor d
 
 ## Veelgestelde vragen
 
-### Is ARIA verplicht om aan WCAG te voldoen?
+### Is ARIA verplicht om aan EN 301 549 te voldoen?
 
 Nee. Native HTML brengt naam, rol en status al mee, en veel sites voldoen aan [4.1.2 Naam, rol, waarde](/blog/sc-4-1-2-wat-betekent-naam-rol-waarde/) zonder één ARIA-attribuut. ARIA is er voor patronen die HTML niet heeft.
 

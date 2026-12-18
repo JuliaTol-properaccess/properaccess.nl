@@ -22,7 +22,7 @@
           </div>
           <div class="hp-contact-final__info-row">
             <span class="material-symbols-outlined" aria-hidden="true">phone_iphone</span>
-            <a href="tel:+31855055890">085 5055 890</a>
+            <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>
           </div>
         </div>
         <div class="cta-people">
@@ -68,8 +68,8 @@
         <div class="hp-service-card__icon">
           <span class="material-symbols-outlined" aria-hidden="true">fact_check</span>
         </div>
-        <h3 class="hp-service-card__title">950+ audits</h3>
-        <p class="hp-service-card__desc">Websites en apps geaudit sinds 2019. IAAP-gecertificeerd team.</p>
+        <h3 class="hp-service-card__title">{{ partial "feit.html" "track_record.audits" }}+ audits</h3>
+        <p class="hp-service-card__desc">Websites en apps geaudit sinds {{ partial "feit.html" "track_record.sinds" }}. IAAP-gecertificeerd team.</p>
       </div>
       <div class="hp-service-card">
         <div class="hp-service-card__icon">
@@ -90,7 +90,7 @@
           <span class="material-symbols-outlined" aria-hidden="true">forum</span>
         </div>
         <h3 class="hp-service-card__title">Vragen stellen</h3>
-        <p class="hp-service-card__desc">Eén strip is één vraag over één onderwerp, vanaf &euro;&nbsp;20.</p>
+        <p class="hp-service-card__desc">Eén strip is één vraag over één onderwerp en kost {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }}.</p>
       </div>
     </div>
   </div>
@@ -107,7 +107,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}

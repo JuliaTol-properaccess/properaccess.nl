@@ -1,0 +1,11 @@
+{{/* Vult {{< feit sleutel >}} in een string uit front matter in. Shortcodes werken niet in
+     front matter, dus elk template dat zo'n veld toont, haalt het eerst hierdoor.
+     Context: de string. Geeft de string terug met de feiten ingevuld; een ander type ongewijzigd. */}}
+{{- $s := . -}}
+{{- if eq (printf "%T" $s) "string" -}}
+  {{- range findRE `\{\{<\s*feit\s+"?[a-z0-9_.]+"?\s*>\}\}` $s -}}
+    {{- $sleutel := replaceRE `^\{\{<\s*feit\s+"?([a-z0-9_.]+)"?\s*>\}\}$` "$1" . -}}
+    {{- $s = replace $s . (partial "feit.html" $sleutel) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $s -}}

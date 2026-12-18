@@ -146,7 +146,7 @@ Boekingssites, reisapps en de verkoop van vervoerbewijzen. Het toezicht op perso
 
 {{< section-card title="E-books, streaming en software" >}}
 E-boeken en lezers, streamingdiensten en software die je aan consumenten levert. EN 301 549 stelt ook eisen aan de documentatie die je meelevert.
-[Techniek- of systeemaudit](/techniekaudit/)
+[Techniekaudit](/techniekaudit/)
 {{< /section-card >}}
 
 {{< section-card title="Ben je overheid? Dan geldt het BDTO" >}} Een overheidsinstantie of publiekrechtelijke instelling valt onder het Besluit digitale toegankelijkheid overheid. Voor je eigen website geldt het ene of het andere, nooit allebei. [Toegankelijkheid voor de overheid](/digitale-toegankelijkheid-overheid/) {{< /section-card >}}
@@ -236,15 +236,15 @@ Wie niet voldoet krijgt drie maanden, daarna volgt een hertest. Ons verslag van 
 
 {{< section-diensten id="hoe-we-helpen" eyebrow="Hoe we helpen" title="Praktische hulp bij elke stap" subtitle="Je hoeft niet alles zelf te doen. Wat je wel zelf moet weten, is waar je staat." noot="Alle bedragen zijn exclusief btw. De definitieve prijs volgt na een gratis kennismaking." >}}
 
-{{< dienst-kaart title="WCAG-audit" prijs="Vanaf circa € 2.175 · 3 tot 5 weken" link="/toegankelijkheidsonderzoek/" cta="Bekijk de WCAG-audit" >}}
+{{< dienst-kaart title="WCAG-audit" prijs="Vanaf circa {{< feit prijzen.audit.eenvoudig >}} · 3 tot 5 weken" link="/toegankelijkheidsonderzoek/" cta="Bekijk de WCAG-audit" >}}
 Een handmatig onderzoek volgens WCAG-EM, getoetst aan WCAG 2.2 niveau AA. Je krijgt een rapport per element, met screenshots en code-voorbeelden, en een user story per bevinding.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Mini-audit" prijs="€ 495 · rapport binnen 5 werkdagen" link="/webshop-quickscan/" cta="Bekijk de mini-audit" >}}
+{{< dienst-kaart title="Mini-audit" prijs="{{< feit prijzen.mini_audit >}} · rapport binnen 5 werkdagen" link="/webshop-quickscan/" cta="Bekijk de mini-audit" >}}
 Tot 5 uur handmatige controle door een senior auditor. Voor als je eerst wilt weten hoe groot het probleem is voordat je een heel traject start.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Vragen tijdens het oplossen" prijs="€ 20 tot € 25 per vraag" link="/strippenkaart/" cta="Bekijk de strippenkaart" >}}
+{{< dienst-kaart title="Vragen tijdens het oplossen" prijs="{{< feit prijzen.strippenkaart.per_vraag_10 >}} per vraag" link="/strippenkaart/" cta="Bekijk de strippenkaart" >}}
 Kom je bij een bevinding niet verder, dan leg je de vraag voor aan een senior auditor. Eén strip is één vraag over één onderwerp; vervolgvragen in dezelfde draad kosten niets extra.
 {{< /dienst-kaart >}}
 

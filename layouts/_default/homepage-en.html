@@ -5,7 +5,7 @@
   <div class="hp-container">
     <div class="hp-hero__grid">
       <div class="hp-hero__text">
-        <span class="hp-hero__badge">Web accessibility audits since 2019 &middot; 950+ audits for Rijksmuseum, NRC, Plus and many others</span>
+        <span class="hp-hero__badge">Web accessibility audits since {{ partial "feit.html" "track_record.sinds" }} &middot; {{ partial "feit.html" "track_record.audits" }}+ audits for Rijksmuseum, NRC, Plus and many others</span>
         <h1 class="hp-hero__title">
           Web accessibility audits for companies that must meet the<br>
           <span class="hp-hero__title-accent hp-hero__title-sub">European Accessibility Act in the Netherlands</span>
@@ -39,7 +39,7 @@
           </a>
         </div>
         <p class="hp-hero__fud">
-          Reply within 1 business day &middot; 30 min &mdash; no obligations
+          Reply within {{ partial "feit.html" "reactietermijn" }} &middot; 30 min &middot; no obligations
         </p>
       </div>
       <div class="hp-hero__visual">
@@ -70,15 +70,17 @@
   <div class="hp-container">
     <p class="hp-trust__label">Trusted by</p>
     <div class="hp-trust__names">
+      <span>Rijksmuseum</span>
       <span>Jumbo</span>
-      <span lang="nl">Bijenkorf</span>
-      <span>Van Gogh Museum</span>
-      <span>Netherlands Judiciary</span>
-      <span>Q42</span>
-      <span>Dutch Safety Board</span>
-      <span lang="nl">Provincie Noord-Holland</span>
-      <span lang="nl">Museumvereniging</span>
+      <span lang="nl">De Bijenkorf</span>
+      <span>Plus Retail</span>
+      <span>NRC</span>
+      <span>Crisp</span>
+      <span>Eteck</span>
+      <span lang="nl">Eidra Groep</span>
+      <span>Hoplr</span>
       <span>ReadSpeaker</span>
+      <span lang="nl">Provincie Noord-Holland</span>
     </div>
   </div>
 </section>
@@ -105,7 +107,7 @@
         <p class="hp-pain__body">
           And that risk is concrete:
           <a href="/en/european-accessibility-act/" class="hp-pain__link">complaints to your regulator</a>,
-          claims from advocacy organisations, reputational damage &mdash; and a site your visitors
+          claims from advocacy organisations, reputational damage, and a site your visitors
           still cannot use.
         </p>
       </div>
@@ -137,10 +139,10 @@
 <section class="hp-proof">
   <div class="hp-container">
     <div class="hp-proof__header">
-      <h2 class="hp-proof__title">This is why 63 organisations choose us</h2>
+      <h2 class="hp-proof__title">Why {{ partial "feit.html" "track_record.opdrachtgevers" }} organisations choose us for web accessibility in the Netherlands</h2>
       <p class="hp-proof__intro">
-        From a Rijksmuseum app to a Jumbo checkout &mdash; we deliver reports
-        that teams actually get somewhere with.
+        From a Rijksmuseum app to a Jumbo checkout: we deliver reports
+        that teams can fix their website or app from.
       </p>
     </div>
 
@@ -148,9 +150,9 @@
       <!-- Card 1: Stats -->
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits of websites and apps</span>
-          <span class="hp-proof__stat-sub">since 2019</span>
+          <span class="hp-proof__stat-sub">since {{ partial "feit.html" "track_record.sinds" }}</span>
         </div>
         <div class="hp-proof__stat">
           <span class="hp-proof__stat-number">63</span>
@@ -161,7 +163,7 @@
           <span class="hp-proof__stat-number">4 in 10</span>
           <span class="hp-proof__stat-label">clients come back for a second audit</span>
         </div>
-        <p class="stats-peildatum">Measured 7 August 2026.</p>
+        <p class="stats-peildatum">Measured {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "en") }}.</p>
       </div>
 
       <!-- Card 2: Concrete work -->
@@ -175,7 +177,7 @@
           <li>A priority based on impact for your visitors</li>
         </ul>
         <p class="hp-proof__case-plus">
-          Plus an <strong>action plan per team</strong> &mdash; development, content, design.
+          Plus an <strong>action plan per team</strong>: development, content, design.
         </p>
         <p class="hp-proof__case-result">
           <span class="material-symbols-outlined hp-proof__case-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">ios_share</span>
@@ -191,16 +193,16 @@
             Finally a report my team understood. No WCAG codes, just concrete tickets.
           </p>
           <footer class="hp-proof__quote-attribution">
-            &mdash; Head of Development, cultural sector
+            Head of Development, cultural sector
           </footer>
         </blockquote>
         <blockquote class="hp-proof__quote">
           <p class="hp-proof__quote-text">
             They really think along. When we got stuck on an alternative solution,
-            we called &mdash; and we had an answer.
+            we called and we had an answer.
           </p>
           <footer class="hp-proof__quote-attribution">
-            &mdash; Product Owner, webshop
+            Product Owner, webshop
           </footer>
         </blockquote>
         <p class="hp-proof__quote-note">Out of respect for their privacy we leave out our clients' names.</p>
@@ -252,7 +254,7 @@
         <span class="hp-vp__eyebrow">The report</span>
         <h3 class="hp-vp__title">A report your team can start on tomorrow</h3>
         <p class="hp-vp__body">
-          Per element, not per WCAG criterion. Every finding gets a user story and a priority &mdash;
+          Per element, not per WCAG criterion. Every finding gets a user story and a priority,
           with a screenshot or code example where it helps. An action plan per team, a PDF analysis
           of the findings for the manager, and findings you can export to Jira or GitHub.
         </p>
@@ -279,7 +281,7 @@
             <span class="hp-vp-chat__avatar hp-vp-chat__avatar--auditor">PA</span>
             <div class="hp-vp-chat__bubble hp-vp-chat__bubble--auditor">
               <span class="hp-vp-chat__name">Proper Access</span>
-              <p>Good question. A <code>&lt;details&gt;</code> element works natively here &mdash; less code, accessible out of the box.</p>
+              <p>Good question. A <code>&lt;details&gt;</code> element works natively here. Less code, and accessible out of the box.</p>
               <span class="hp-vp-chat__time">14:05</span>
             </div>
           </div>
@@ -295,7 +297,7 @@
         <h3 class="hp-vp__title">Stuck? Your senior auditor is one message away</h3>
         <p class="hp-vp__body">
           Once your report is delivered, you speak to the auditor who wrote it. Before that, a relationship manager is your point of contact.
-          With our support bundle we join your sprints &mdash; reviewing code, coming up with
+          With our support bundle we join your sprints: reviewing code, coming up with
           alternatives, answering questions. We adapt to the way you work.
         </p>
       </div>
@@ -382,8 +384,8 @@
 
     <div class="hp-diff__header">
       <h2 class="hp-diff__title">
-        The approach you would expect from an audit bureau
-        &mdash; but rarely get
+        The approach you would expect from an audit bureau,
+        but rarely get
       </h2>
     </div>
 
@@ -392,8 +394,8 @@
         <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">widgets</span>
         <h3 class="hp-diff__card-title">Structured per component</h3>
         <p class="hp-diff__card-body">
-          The market sorts by WCAG success criterion. We sort by component
-          &mdash; which is what works for a team that has to fix things.
+          The market sorts by WCAG success criterion. We sort by component,
+          because that is what a team that has to fix things can work with.
         </p>
       </div>
 
@@ -402,7 +404,7 @@
         <h3 class="hp-diff__card-title">A user story per finding</h3>
         <p class="hp-diff__card-body">
           Every finding starts with a story from a visitor with a disability.
-          That way everyone on your team understands the impact &mdash; not just developers.
+          That way everyone on your team understands the impact, including the people who do not write code.
         </p>
       </div>
 
@@ -453,7 +455,7 @@
 
     <div class="hp-how__header">
       <h2 class="hp-how__title">
-        From first conversation to closed file &mdash; in 3 steps
+        From first conversation to closed file in 3 steps
       </h2>
     </div>
 
@@ -463,8 +465,8 @@
         <h3 class="hp-how__step-title">Intake call and quote</h3>
         <p class="hp-how__step-body">
           In 30 minutes we go through your site or app, your team, your deadlines and what you
-          already have. You get a clear quote within 2 working days &mdash; no standard price list,
-          but fixed hourly rates.
+          already have. You get a clear quote within 2 working days. We do not use a standard price list;
+          we use fixed hourly rates.
         </p>
       </li>
 
@@ -483,7 +485,7 @@
         <h3 class="hp-how__step-title">Report and retest</h3>
         <p class="hp-how__step-body">
           You receive the report per component, with user stories, an action plan per team
-          and export buttons. After your fixes we run the retest &mdash; to check everything
+          and export buttons. After your fixes we run the retest to check that everything
           works and the file can be closed.
         </p>
       </li>
@@ -511,8 +513,8 @@
   <div class="hp-container">
     <div class="hp-insights__header">
       <div class="hp-insights__header-text">
-        <h2 class="hp-heading-lg">What you need to know about digital accessibility</h2>
-        <p class="hp-insights__intro">Stay up to date with developments in digital accessibility.</p>
+        <h2 class="hp-heading-lg">Web accessibility in the Netherlands: what you need to know</h2>
+        <p class="hp-insights__intro">Articles on the Dutch rules, on testing and on fixing what we find.</p>
       </div>
       <a class="hp-insights__all-link" href="/en/blog/">View all articles</a>
     </div>
@@ -542,7 +544,7 @@
       <div class="hp-legal-cta__gradient" aria-hidden="true"></div>
       <div class="hp-legal-cta__columns">
         <div class="hp-legal-cta__content">
-          <h2 class="hp-heading-lg hp-legal-cta__title">Which law applies to you?</h2>
+          <h2 class="hp-heading-lg hp-legal-cta__title">Which accessibility law applies to you in the Netherlands?</h2>
           <p class="hp-legal-cta__desc">
             Companies serving consumers fall under the European Accessibility Act. Software you sell to
             Dutch government bodies has to meet the government decree they fall under. Read what each one asks.
@@ -584,13 +586,13 @@
 {{ with .Params.faqs }}
 <section class="hp-faq">
   <div class="hp-container">
-    <h2 class="hp-heading-lg hp-faq__title">Questions you probably have</h2>
+    <h2 class="hp-heading-lg hp-faq__title">Questions about web accessibility in the Netherlands</h2>
     <div class="hp-faq__container faq-container">
       {{ range . }}
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}
@@ -607,9 +609,9 @@
       <div class="hp-contact-final__text">
         <h2 class="hp-heading-lg">Ready to find out where you stand?</h2>
         <p class="hp-contact-final__intro">
-          Two ways to start: an intake call, or a <a href="/en/mini-audit/">mini audit</a> of &euro;495
+          Two ways to start: an intake call, or a <a href="/en/mini-audit/">mini audit</a> of {{ partial "feit.html" "prijzen.mini_audit" }}
           that gives you the biggest web accessibility problems within five working days.
-          We usually respond within one business day.
+          We usually respond within {{ partial "feit.html" "reactietermijn" }}.
         </p>
         <div class="hp-contact-final__info">
           <div class="hp-contact-final__info-row">
@@ -618,7 +620,7 @@
           </div>
           <div class="hp-contact-final__info-row">
             <span class="material-symbols-outlined" aria-hidden="true">phone_iphone</span>
-            <a href="tel:+31855055890">085 5055 890</a>
+            <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>
           </div>
         </div>
         <div class="cta-people">
@@ -636,7 +638,7 @@
           id="hp-contact-form-2"
           class="hp-form"
           novalidate
-          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-footer-en', successMessage: 'Message sent! We will get back to you within 1 business day.' });">
+          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-footer-en', successMessage: 'Message sent! We will get back to you within {{ partial "feit.html" "reactietermijn" }}.' });">
           <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
           <div class="hp-form__field">
             <label class="hp-form__label" for="hp-name2">Name</label>

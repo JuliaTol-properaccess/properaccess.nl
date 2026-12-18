@@ -110,6 +110,6 @@ Het kost ons meer schrijftijd, dat geven we toe. Maar dit is wat ons werk is. En
 
 We laten graag een geanonimiseerd voorbeeldrapport zien tijdens een kennismaking van 30 minuten. Je krijgt direct een gevoel voor hoe een user story per bevinding eruit ziet, en wat het verschil maakt voor het team dat ermee aan de slag gaat.
 
-[Plan een kennismaking](/contact/) of bel direct: [085 5055 890](tel:+31855055890).
+[Plan een kennismaking](/contact/) of bel direct: [{{< feit contact.telefoon >}}](tel:{{< feit contact.telefoon_tel >}}).
 
 {{< /case-section >}}

@@ -5,16 +5,6 @@ date: 2026-08-17
 slug: "accessibility-credits"
 layout: "service-en"
 description: "Buy a bundle of credits and ask a senior accessibility auditor a question whenever you need one. One credit is one question on one topic. No audit required."
-source_context:
-  title: "Sources and currency"
-  updated_label: "Last checked"
-  date: "2026-10-24"
-  date_display: "24 October 2026"
-  expert: "The service description is reviewed by Proper Access's senior accessibility auditors."
-  sources_label: "Sources"
-  sources:
-    - { label: "Proper Access: Julia Tol, founder and senior auditor", url: "/en/authors/julia/" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
 keywords:
   - accessibility question
   - WCAG advice
@@ -51,7 +41,7 @@ sections:
       - "A question about a finding in your report"
   - eyebrow: "What it costs"
     title: "What a bundle costs, and how long it lasts"
-    body: "Ten credits cost €250, twenty cost €470, fifty cost €1,100 and a hundred cost €2,000. A single question without a bundle costs €37.50, so a bundle is always cheaper. All prices exclude 21% Dutch VAT. Each bundle is valid for twelve months from the payment date, and we always spend the credits that expire first."
+    body: "Ten credits cost {{< feit prijzen.strippenkaart.strippen_10 >}}, twenty cost {{< feit prijzen.strippenkaart.strippen_20 >}}, fifty cost {{< feit prijzen.strippenkaart.strippen_50 >}} and a hundred cost {{< feit prijzen.strippenkaart.strippen_100 >}}. A single question without a bundle costs {{< feit prijzen.strippenkaart.losse_vraag >}}, so a bundle is always cheaper. All prices exclude 21% Dutch VAT. Each bundle is valid for twelve months from the payment date, and we always spend the credits that expire first."
     card_eyebrow: "In the portal"
     card_icon: "search"
     card_title: "What you can see"
@@ -62,7 +52,7 @@ sections:
       - "Every answer, kept together to read back later"
   - eyebrow: "The boundary"
     title: "Fifteen minutes is an average, not a stopwatch"
-    body: "Some questions take three minutes and some take three quarters of an hour. An aria-expanded on the wrong element is a short answer with a code example. A dropdown that behaves differently in four places on your site takes longer. We do not settle the difference, because then you would weigh up every question before asking it. What we do hold to is one topic per credit: if a second subject comes up halfway through, we say so and make it a new question. Without that line a €25 credit turns into half a day's work, and then the price has to go up for everyone."
+    body: "Some questions take three minutes and some take three quarters of an hour. An aria-expanded on the wrong element is a short answer with a code example. A dropdown that behaves differently in four places on your site takes longer. We do not settle the difference, because then you would weigh up every question before asking it. What we do hold to is one topic per credit: if a second subject comes up halfway through, we say so and make it a new question. Without that line a {{< feit prijzen.strippenkaart.per_vraag_10 >}} credit turns into half a day's work, and then the price has to go up for everyone."
     card_eyebrow: "Response time"
     card_icon: "search"
     card_title: "What to expect"
@@ -89,8 +79,8 @@ after the audit is delivered.
 
 ## Where the answers come from
 
-Your question goes to a senior auditor who knows your site or your report. Since 2019 we have run
-more than 950 audits, as of 7 August 2026, and that is what the answers are built on. You get
+Your question goes to a senior auditor who knows your site or your report. Since {{< feit track_record.sinds >}} we have run
+more than {{< feit track_record.audits >}} audits, as of {{< feit track_record.peildatum >}}, and that is what the answers are built on. You get
 explanation, code examples and context, pitched at your background: developers get code, product
 owners get plain language.
 

@@ -4,9 +4,9 @@
 {{ with . }}
 <div class="lp-knoppen">
   {{ range . }}
-  {{ $extern := hasPrefix .link "http" }}
-  <a class="lp-knop lp-knop--{{ .variant | default "primary" }}" href="{{ .link }}"{{ if $extern }} rel="noopener"{{ end }}>
-    {{- .label -}}
+  {{ $extern := hasPrefix (partial "feiten-invullen.html" .link) "http" }}
+  <a class="lp-knop lp-knop--{{ .variant | default "primary" }}" href="{{ partial "feiten-invullen.html" .link | safeURL }}"{{ if $extern }} rel="noopener"{{ end }}>
+    {{- partial "feiten-invullen.html" .label -}}
     {{ if .pijl }}<i class="fa-solid fa-arrow-right" aria-hidden="true"></i>{{ end }}
   </a>
   {{ end }}

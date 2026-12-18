@@ -46,6 +46,14 @@
   translation: "Alle artikelen"
 - id: blog_topics_label
   translation: "Onderwerpen"
+- id: blog_filter_visible
+  translation: "Artikelen voor"
+- id: blog_featured_label
+  translation: "Uitgelicht"
+- id: blog_search_label
+  translation: "Zoek in de artikelen"
+- id: blog_search_button
+  translation: "Zoeken"
 - id: tools_filter_all
   translation: "Alle tools"
 - id: tools_filter_webredactie

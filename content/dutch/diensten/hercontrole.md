@@ -10,16 +10,6 @@ url: "/hercontrole/"
 aliases:
   - "/zo-werken-wij/heronderzoek/"
 description: "Een hercontrole toetst of de bevindingen uit een eerdere audit correct zijn opgelost. De richtlijn is binnen 12 weken na de audit, later kan ook."
-source_context:
-  title: "Bron en actualiteit"
-  updated_label: "Laatst gecontroleerd"
-  date: "2026-10-24"
-  date_display: "24 oktober 2026"
-  expert: "De werkwijze is gecontroleerd door de senior auditors van Proper Access."
-  sources_label: "Bronnen"
-  sources:
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
-    - { label: "Proper Access: zo werken wij", url: "/zo-werken-wij/" }
 keywords:
   - hercontrole wcag
   - heronderzoek toegankelijkheid
@@ -51,7 +41,7 @@ sections:
     intro: "Een audit laat zien waar het mis was. Een hercontrole laat zien dat het is opgelost. Voor overheid én bedrijfsleven."
     buttons:
       - { label: "Plan een hercontrole", link: "#contact", pijl: true }
-      - { label: "Bel 085 5055 890", link: "tel:+31855055890", variant: "outline" }
+      - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "outline" }
     visual: "visual-hercontrole"
 
   - type: trust
@@ -88,13 +78,12 @@ sections:
     eyebrow: "Voor elke audit"
     title: "Voor welk type audit?"
     intro: "We doen hercontroles op alle audits die we eerder hebben uitgevoerd. Het type hercontrole volgt het type audit."
-    columns: 4
+    columns: 3
     stijl: "rand"
     items:
       - { kicker: "Na een", title: "Volledige audit", link: "/toegankelijkheidsonderzoek/", linklabel: "Volledige hercontrole" }
       - { kicker: "Na een", title: "Contentaudit", link: "/contentaudit/", linklabel: "Content-hercontrole" }
       - { kicker: "Na een", title: "Techniekaudit", link: "/techniekaudit/", linklabel: "Techniek-hercontrole" }
-      - { kicker: "Na een", title: "Systeemaudit", text: "Systeem-hercontrole" }
 
   - type: price-split
     id: "prijs"
@@ -104,7 +93,7 @@ sections:
     donker:
       kicker: "Eerste hercontrole"
       prijs: "Inbegrepen"
-      text: "De eerste hercontrole zit in de prijs van de audit. Je plant hem binnen twaalf weken na oplevering van het rapport."
+      text: "De eerste hercontrole zit in de prijs van de audit. Je plant hem binnen {{< feit hercontrole >}} na oplevering van het rapport."
     licht:
       kicker: "Daarna"
       prijs: "Op offerte"
@@ -112,17 +101,17 @@ sections:
     notitie:
       icon: "fa-regular fa-calendar"
       kop: "Audit besteld vóór 23 oktober 2026?"
-      text: "Dan geldt je offerte van toen en krijg je voor de hercontrole een aparte offerte. Meestal komt die uit tussen € 300 en € 1.100, exclusief 21% btw."
+      text: "Dan geldt je offerte van toen en krijg je voor de hercontrole een aparte offerte. Meestal komt die uit tussen {{< feit prijzen.hercontrole_extra.van >}} en {{< feit prijzen.hercontrole_extra.tot >}}, exclusief 21% btw."
 
   - type: timeline
     id: "wanneer"
     eyebrow: "Planning"
     title: "Wanneer plan je het in?"
-    intro: "Onze richtlijn: binnen twaalf weken na oplevering van het rapport. Hoe langer je wacht, hoe meer er op de website verandert. Op een gegeven moment is de oude steekproef niet meer representatief."
+    intro: "Onze richtlijn: binnen {{< feit hercontrole >}} na oplevering van het rapport. Hoe langer je wacht, hoe meer er op de website verandert. Op een gegeven moment is de oude steekproef niet meer representatief."
     items:
       - { title: "Audit start", text: "Werk je naar een EAA- of BDTO-deadline toe? Plan de hercontrole nu al in." }
       - { title: "Rapport opgeleverd", text: "Je team gaat aan de slag. In het portaal vink je per bevinding aan dat hij is opgelost." }
-      - { title: "Binnen 12 weken", text: "De hercontrole. Duurt het oplossen langer? Overleg dan even, het is geen harde grens.", accent: true }
+      - { title: "Binnen {{< feit hercontrole >}}", text: "De hercontrole. Duurt het oplossen langer? Overleg dan even, het is geen harde grens.", accent: true }
       - { title: "Aangepast rapport", text: "Het bewijs voor je toegankelijkheidsverklaring.", eind: true }
 
   - type: cards
@@ -171,7 +160,7 @@ sections:
       - { label: "Lees over de audit zelf", link: "/toegankelijkheidsonderzoek/", variant: "spook" }
 
   - type: feiten
-    peildatum: "7 augustus 2026"
+    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---

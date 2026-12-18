@@ -73,8 +73,8 @@ In de webshop-audits die we bij Proper Access uitvoeren, zien we steeds dezelfde
 
 ## Hoeveel kost het om aan de wet te voldoen?
 
-Dat hangt af van de staat en de omvang van je webshop. Een audit kost bij Proper Access vanaf circa € 2.625 exclusief btw; de meeste websites vallen in de categorie daarboven. Bekijk voor de volledige range en de factoren die de prijs bepalen de [prijsindicatie voor een webshop-audit](/blog/wat-kost-wcag-audit-webshop/). Het oplossen van de gevonden issues is afhankelijk van je platform, je development-team en de ernst van de problemen.
+Dat hangt af van de staat en de omvang van je webshop. Een audit kost bij Proper Access vanaf circa {{< feit prijzen.webshop.eenvoudig >}} exclusief btw; de meeste websites vallen in de categorie daarboven. Bekijk voor de volledige range en de factoren die de prijs bepalen de [prijsindicatie voor een webshop-audit](/blog/wat-kost-wcag-audit-webshop/). Het oplossen van de gevonden issues is afhankelijk van je platform, je development-team en de ernst van de problemen.
 
 Het goede nieuws: de meeste webshops hebben dezelfde soort issues, en die zijn vaak in een paar sprints op te lossen.
 
-Wil je weten waar jouw webshop staat? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Dan weet je precies wat er speelt.
+Wil je weten waar jouw webshop staat? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Dan weet je precies wat er speelt.

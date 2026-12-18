@@ -24,14 +24,14 @@
 {{- $gezien := slice -}}
 {{- $html := slice .Content -}}
 {{- range .Params.sections -}}
-{{- with .body }}{{ $html = $html | append (markdownify .) }}{{ end -}}
-{{- range .card_list }}{{ $html = $html | append (markdownify .) }}{{ end -}}
+{{- with .body }}{{ $html = $html | append (markdownify (partial "feiten-invullen.html" .)) }}{{ end -}}
+{{- range .card_list }}{{ $html = $html | append (markdownify (partial "feiten-invullen.html" .)) }}{{ end -}}
 {{- end -}}
 {{- range .Params.steps -}}
-{{- with .body }}{{ $html = $html | append (markdownify .) }}{{ end -}}
+{{- with .body }}{{ $html = $html | append (markdownify (partial "feiten-invullen.html" .)) }}{{ end -}}
 {{- end -}}
 {{- range .Params.faqs -}}
-{{- with .answer }}{{ $html = $html | append (markdownify .) }}{{ end -}}
+{{- with .answer }}{{ $html = $html | append (markdownify (partial "feiten-invullen.html" .)) }}{{ end -}}
 {{- end -}}
 {{- range findRESubmatch `<a[^>]*href="([^"]*)"[^>]*>(.*?)</a>` (delimit $html " ") -}}
   {{- $href := index . 1 -}}

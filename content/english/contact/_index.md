@@ -3,15 +3,6 @@ title: "Contact"
 meta_title: "Contact | Proper Access"
 date: 2021-08-27
 description: "Questions about WCAG, the EAA, or digital accessibility? Get in touch. We help with anything from a mini audit to a full audit."
-source_context:
-  title: "Sources and currency"
-  updated_label: "Last checked"
-  date: "2026-10-24"
-  date_display: "24 October 2026"
-  expert: "The information about our services and contact options is reviewed by Proper Access."
-  sources_label: "Sources"
-  sources:
-    - { label: "About Proper Access and our auditors", url: "/en/about-us/" }
 keywords:
   - contact digital accessibility
   - WCAG specialist
@@ -25,7 +16,7 @@ url: "/en/contact/"
 <div class="card">
   <div class="card__icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
   <h3 class="card__title">Call or message</h3>
-  <p><a href="tel:+31855055890"><strong>+31 85 5055 890</strong></a></p>
+  <p><a href="tel:{{< feit contact.telefoon_tel >}}"><strong>{{< feit contact.telefoon >}}</strong></a></p>
   <p><a href="https://wa.me/31628742275">WhatsApp or Signal</a></p>
   <p class="card__meta">We pick up right away, or call back the same day.</p>
 </div>
@@ -33,7 +24,7 @@ url: "/en/contact/"
   <div class="card__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
   <h3 class="card__title">Email us</h3>
   <p><a href="mailto:info@properaccess.nl"><strong>info@properaccess.nl</strong></a></p>
-  <p class="card__meta">Reply within 1 business day. Usually faster.</p>
+  <p class="card__meta">Reply within {{< feit reactietermijn >}}. Usually faster.</p>
 </div>
 <div class="card">
   <div class="card__icon"><i class="fa-solid fa-video" aria-hidden="true"></i></div>
@@ -46,7 +37,7 @@ url: "/en/contact/"
 
 {{< section-full title="Or send a message" id="formulier" >}}
 
-<form id="contact-form" class="contact-form" style="max-width: 600px;" onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'contactformulier-en', successMessage: 'Message sent! We will get back to you within 1 business day.' });">
+<form id="contact-form" class="contact-form" style="max-width: 600px;" onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'contactformulier-en', successMessage: 'Message sent! We will get back to you within {{< feit reactietermijn >}}.' });">
   <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
 
   <div style="margin-bottom: 1.25rem;">
@@ -75,7 +66,7 @@ url: "/en/contact/"
 {{< section-cards title="What happens when you reach out?" subtitle="No sales pitch. Just a clear conversation about what you need." columns="2" bg="light" >}}
 <div class="card">
   <div class="card__icon" style="font-size: 1.5rem; color: #A30D4B;">1</div>
-  <h3 class="card__title">We respond within 1 business day</h3>
+  <h3 class="card__title">We respond within {{< feit reactietermijn >}}</h3>
   <p>Usually faster. By email or phone, whichever you prefer.</p>
 </div>
 <div class="card">
@@ -138,7 +129,7 @@ Sometimes. Contact us directly and mention that it's urgent, and we'll see what'
 <summary class="faq-question">Where are you based?</summary>
 <div class="faq-answer">
 
-In Amsterdam, the Netherlands. But we work fully remote, so location doesn't matter. We support organisations throughout the Netherlands and internationally.
+In {{< feit kantoren.hoofdkantoor.plaats >}}, the Netherlands. But we work fully remote, so location doesn't matter. We support organisations throughout the Netherlands and internationally.
 
 </div>
 </details>
@@ -148,8 +139,8 @@ In Amsterdam, the Netherlands. But we work fully remote, so location doesn't mat
 
 {{< section-cta title="Still hesitating?" >}}
 
-**63 organisations** chose us, together accounting for more than **950 audits**. Measured 7 August 2026. From government institutions to online stores, from museums to digital agencies. They chose Proper Access because we don't just write reports: we think along, explain, and solve.
+**{{< feit track_record.opdrachtgevers >}} organisations** chose us, together accounting for more than **{{< feit track_record.audits >}} audits**. Measured {{< feit track_record.peildatum >}}. From government institutions to online stores, from museums to digital agencies. They chose Proper Access because we don't just write reports: we think along, explain, and solve.
 
-[Call us: +31 85 5055 890](tel:+31855055890) | [Email us](mailto:info@properaccess.nl) | [Schedule a video call](https://calendar.app.google/k4VvBfPKnH3Lk2ut8)
+[Call us: {{< feit contact.telefoon >}}](tel:{{< feit contact.telefoon_tel >}}) | [Email us](mailto:info@properaccess.nl) | [Schedule a video call](https://calendar.app.google/k4VvBfPKnH3Lk2ut8)
 
 {{< /section-cta >}}

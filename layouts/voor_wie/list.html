@@ -54,7 +54,7 @@
   <div class="container">
     <div class="vw-stats__grid">
       <div class="vw-stats__item">
-        <span class="vw-stats__number">950+</span>
+        <span class="vw-stats__number">{{ partial "feit.html" "track_record.audits" }}+</span>
         <span class="vw-stats__label">audits uitgevoerd</span>
       </div>
       <div class="vw-stats__item">
@@ -66,11 +66,11 @@
         <span class="vw-stats__label">herhalingsklanten</span>
       </div>
       <div class="vw-stats__item">
-        <span class="vw-stats__number">236</span>
+        <span class="vw-stats__number">{{ partial "feit.html" "track_record.opdrachten" }}</span>
         <span class="vw-stats__label">opdrachten</span>
       </div>
     </div>
-    <p class="stats-peildatum stats-peildatum--center">Peildatum 7 augustus 2026.</p>
+    <p class="stats-peildatum stats-peildatum--center">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
   </div>
 </section>
 

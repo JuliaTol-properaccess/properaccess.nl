@@ -8,16 +8,6 @@ llms_group: "sectors"
 aliases:
   - /en/digital-accessibility-government/
 description: "Your government customers must prove their digital channels are accessible. We audit your product against WCAG 2.2 and EN 301 549, in English, so they can."
-source_context:
-  title: "Sources and currency"
-  updated_label: "Last checked"
-  date: "2026-10-24"
-  date_display: "24 October 2026"
-  expert: "The explanation is reviewed by Proper Access's senior accessibility auditors."
-  sources_label: "Sources"
-  sources:
-    - { label: "ETSI: EN 301 549 V3.2.1", url: "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
 tldr: |
   Dutch government bodies and other public sector bodies fall under the Besluit digitale toegankelijkheid overheid, the Dutch decree that implements the EU Web Accessibility Directive. It has been in force since 1 July 2018. Every digital channel has to be covered by an accessibility statement in the Dutch Register of Accessibility Statements: the main website, subsites, application forms, portals behind a login, intranets and apps. Everything a statement covers has to be covered by the audit behind it. A statement with status A or B needs an audit report behind it, and that report expires after 36 months, after which the statement drops to status D. The standard is EN 301 549, which in version V3.2.1 points to WCAG 2.1 level A and AA. When one of those channels runs on your software, the evidence your customer needs is evidence about your product, so they will ask you for an audit or ask you to allow one. We audit products against WCAG 2.2 and EN 301 549 and report in English.
 keywords:
@@ -94,7 +84,7 @@ sections:
 steps_header: "From tender question to a report your customers can rely on"
 steps:
   - title: "Scope"
-    body: "In a 30-minute call we go through your product, the roles and flows your customers use, and which customer instance we test on. You get a quote within two working days. A web application costs from approximately €2,175 to around €4,350 excl. VAT depending on size; an [app](/en/app-accessibility-audit/) costs €2,150 per platform."
+    body: "In a 30-minute call we go through your product, the roles and flows your customers use, and which customer instance we test on. You get a quote within two working days. A web application costs from approximately {{< feit prijzen.audit.eenvoudig >}} to around {{< feit prijzen.audit.complex >}} excl. VAT depending on size; an [app](/en/app-accessibility-audit/) costs {{< feit prijzen.app_per_platform >}} per platform."
   - title: "Audit"
     body: "Three to five weeks. We test the sample WCAG-EM prescribes, by hand, and we tell you which findings you own and which belong to the content your customer puts in."
   - title: "Fix and retest"
@@ -104,7 +94,7 @@ faqs:
   - question: "Can one audit of our product serve all our government customers?"
     answer: "The audit covers your product: the technology, the components, the flows. That part is the same for every customer and they can all use it. What differs per customer is their own content and configuration, and the Register asks for evidence about the whole channel. A content audit of a customer's instance is a smaller, separate job that builds on the product audit. We only do a content audit alongside an audit of the technology, because a statement needs evidence about the whole website and not just the editorial layer."
   - question: "A customer's tender asks for proof of accessibility. What do we send?"
-    answer: "A current audit report following WCAG-EM, against EN 301 549 and WCAG, with a retest that shows what has been fixed. Our report is written to be used without a briefing, so a procurement officer can read it. If you do not have one yet, a [mini audit](/en/mini-audit/) of €495 gives you an overview of the biggest issues within five working days, so you know what you are promising."
+    answer: "A current audit report following WCAG-EM, against EN 301 549 and WCAG, with a retest that shows what has been fixed. Our report is written to be used without a briefing, so a procurement officer can read it. If you do not have one yet, a [mini audit](/en/mini-audit/) of {{< feit prijzen.mini_audit >}} gives you an overview of the biggest issues within five working days, so you know what you are promising."
   - question: "Do you test against WCAG 2.1 or 2.2?"
     answer: "Against WCAG 2.2 level AA. The legal standard, EN 301 549 V3.2.1, points to WCAG 2.1 level A and AA. ETSI published V4.1.1 of that standard in September 2026 and it adopts WCAG 2.2, but it has not been designated in the Official Journal of the EU, so 2.1 is still the floor. WCAG 2.2 adds nine criteria to 2.1 and drops 4.1.1 Parsing, so a product that meets 2.2 meets 2.1."
   - question: "Our product is a SaaS platform with hundreds of instances. Which one do you test?"

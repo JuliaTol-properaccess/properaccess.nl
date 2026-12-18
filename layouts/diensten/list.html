@@ -17,7 +17,7 @@
       <a href="/webshop-quickscan/" class="dn-card">
         <div class="dn-card__inner">
           <h2 class="dn-card__title">Mini-audit</h2>
-          <p class="dn-card__desc">Een senior auditor controleert je website handmatig op techniek, design en content. Ideaal als startpunt. 495 euro excl. btw.</p>
+          <p class="dn-card__desc">Een senior auditor controleert je website handmatig op techniek, design en content. Ideaal als startpunt. {{ partial "feit.html" "prijzen.mini_audit" }} excl. btw.</p>
           <span class="dn-card__link">
             Meer informatie <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </span>
@@ -62,7 +62,7 @@
   <div class="container">
     <div class="vw-stats__grid">
       <div class="vw-stats__item">
-        <span class="vw-stats__number">950+</span>
+        <span class="vw-stats__number">{{ partial "feit.html" "track_record.audits" }}+</span>
         <span class="vw-stats__label">audits uitgevoerd</span>
       </div>
       <div class="vw-stats__item">
@@ -78,7 +78,7 @@
         <span class="vw-stats__label">reactietijd</span>
       </div>
     </div>
-    <p class="stats-peildatum stats-peildatum--center">Peildatum 7 augustus 2026.</p>
+    <p class="stats-peildatum stats-peildatum--center">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
   </div>
 </section>
 

@@ -116,7 +116,7 @@ Je kunt pas een plan maken als je weet wat er aan de hand is. Er zijn twee manie
 - Draai Lighthouse in Chrome DevTools (maar weet dat dit maximaal 30 procent van de problemen vindt)
 
 **Een professionele audit laten doen:**
-Weet je nog niet of een volledig onderzoek nodig is, dan is een [mini-audit](/webshop-quickscan/) van 495 euro exclusief btw de kortste weg naar een eerste beeld: tot vijf uur handmatige controle, binnen een paar dagen. Een audit door een gespecialiseerd bureau geeft je een compleet beeld. Bij Proper Access toetsen we handmatig op alle 55 succescriteria van WCAG 2.2 op niveau A en AA, met echte hulpsoftware. Je krijgt een rapport met per pagina en per element precies wat er aan de hand is en hoe je het oplost.
+Weet je nog niet of een volledig onderzoek nodig is, dan is een [mini-audit](/webshop-quickscan/) van {{< feit prijzen.mini_audit >}} exclusief btw de kortste weg naar een eerste beeld: tot vijf uur handmatige controle, binnen een paar dagen. Een audit door een gespecialiseerd bureau geeft je een compleet beeld. Bij Proper Access toetsen we handmatig op alle 55 succescriteria van WCAG 2.2 op niveau A en AA, met echte hulpsoftware. Je krijgt een rapport met per pagina en per element precies wat er aan de hand is en hoe je het oplost.
 
 ### Stap 2: Prioriteer
 
@@ -145,7 +145,7 @@ Dit is de tweede vraag die ik het vaakst krijg. Het antwoord: dat verschilt enor
 
 ### De audit
 
-Een toegankelijkheidsaudit kost bij Proper Access **vanaf circa 2.175 euro** (excl. btw). De exacte prijs hangt af van de complexiteit van je website: hoeveel verschillende templates heb je, hoe complex zijn je formulieren, gebruik je een CMS of is het maatwerk?
+Een toegankelijkheidsaudit kost bij Proper Access **vanaf circa {{< feit prijzen.audit.eenvoudig >}}** (excl. btw). De exacte prijs hangt af van de complexiteit van je website: hoeveel verschillende templates heb je, hoe complex zijn je formulieren, gebruik je een CMS of is het maatwerk?
 
 ### Het oplossen van problemen
 
@@ -176,7 +176,7 @@ Ja. WCAG 2.1 is nog steeds een geldige standaard. Maar omdat WCAG 2.2 achterwaar
 Kort gezegd: ja, voor de meeste organisaties is WCAG verplicht. De wetgeving verschilt per sector:
 
 - **Bedrijfsleven:** de European Accessibility Act (EAA) is de WCAG-wet voor het bedrijfsleven. Heb je 10 of meer medewerkers, dan is de toegankelijkheid van je website verplicht sinds juni 2025. Ben je kleiner, dan geldt die plicht zodra je jaaromzet én je balanstotaal boven de 2 miljoen euro liggen. De EAA verwijst naar de Europese norm EN 301 549, die op haar beurt verwijst naar WCAG.
-- **Overheid:** het Besluit digitale toegankelijkheid overheid (BDTO) verplicht overheidswebsites al langer om aan WCAG te voldoen.
+- **Overheid:** het Besluit digitale toegankelijkheid overheid (BDTO) verplicht overheidswebsites al langer om aan EN 301 549 te voldoen.
 - **Semipublieke sector:** organisaties in het onderwijs, de zorg en de cultuursector vallen vaak onder de EAA of het BDTO, afhankelijk van hun financiering en rechtsvorm.
 
 De WCAG-wetgeving is dus geen optie meer; het is een verplichting. Hoe eerder je begint, hoe minder het kost.
@@ -197,8 +197,8 @@ Wil je weten waar jouw website staat? Neem [contact op](https://www.properaccess
 
 Liever eerst zelf checken? Gebruik onze [gratis tools](https://www.properaccess.nl/tools/) om de basis te controleren. Wil je een onderbouwing die standhoudt richting het Register of een toezichthouder, kijk dan bij de [toegankelijkheidsaudit](/toegankelijkheidsonderzoek/).
 
-Kom je bij het zelf verbeteren ergens niet uit, dan kun je die ene vraag voorleggen via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip, vanaf 20 euro, en een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen. Vervolgvragen in dezelfde draad zijn gratis.
+Kom je bij het zelf verbeteren ergens niet uit, dan kun je die ene vraag voorleggen via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip van {{< feit prijzen.strippenkaart.per_vraag_10 >}}, en een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen. Vervolgvragen in dezelfde draad zijn gratis.
 
 ---
 
-_Julia Tol is oprichter van Proper Access en voert sinds 2019 toegankelijkheidsaudits uit, met concrete oplossingen in plaats van dikke rapporten._
+_Julia Tol is oprichter van Proper Access en voert sinds {{< feit track_record.sinds >}} toegankelijkheidsaudits uit, met concrete oplossingen in plaats van dikke rapporten._

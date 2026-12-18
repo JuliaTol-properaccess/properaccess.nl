@@ -1,19 +1,20 @@
 ---
-title: "The PDF checker: what it checks and what it does not"
-meta_title: "PDF checker: check your PDF for accessibility | Proper Access"
+title: "The PDF tool: what it checks and what it does not"
+meta_title: "PDF tool: check your PDF for accessibility | Proper Access"
 translationKey: "pdf-checker"
-description: "Our PDF checker lives at pdf-toegankelijk.nl: free, no account needed. Read what the check tells you, what it does not, and when you need an auditor."
+description: "Our PDF tool runs at pdf.properaccess.nl: checking is free, no account needed. Read what the check tells you, what it does not, and when you need an auditor."
 layout: "pdf-tool-aankondiging"
+aliases: ["/tools/pdf-checker/"]
 weight: 10
 doelgroep:
   - "Web editors"
   - "Web developers"
 ---
 
-Our PDF checker has had its own site since 7 September 2026:
-[pdf-toegankelijk.nl](https://pdf-toegankelijk.nl/controleren). You can check a PDF there for free,
-without an account. The result page is in Dutch for now. Repairing sits in the same tool and is still
-in closed testing. Your document goes to our own server in Germany and leaves it as soon as the check
+You can check a PDF with our PDF tool at
+[pdf.properaccess.nl](https://pdf.properaccess.nl/controleren), for free and without an account. The
+tool is mostly in Dutch. Repairing a PDF and converting it to HTML sit in the same tool. The tool is
+ours and in closed testing at the moment. Your document goes to our own server in Germany and leaves it as soon as the check
 is done.
 
 Want to know whether your PDF has to be accessible in the Netherlands, or have an auditor look at
@@ -31,8 +32,8 @@ If your document is a scan without a text layer, the checker says so. A document
 for anyone using a screen reader, however well the rest is arranged, and the file itself does not
 show you that.
 
-Up to 10 MB and 20 pages, five documents a day. The 20 pages is a limit of the check itself: above
-that it no longer reads the whole text layer, and the result would say less than it appears to say.
+Up to 10 MB, five documents a day. In a document of more than 20 pages, part of the check only looks
+at the first 20 pages, and the contrast check at the first 12.
 
 ## What we keep
 
@@ -45,14 +46,12 @@ internet address, because the limit of five a day hangs on that. We do not store
 it: we compute an irreversible fingerprint of it, using a secret number that changes every day, and
 that counter expires after 24 hours. Our web server also keeps a log holding your internet address
 and the time, as every web server does. We keep that log for 14 days. What happens exactly is in the
-[privacy statement of pdf-toegankelijk.nl](https://pdf-toegankelijk.nl/privacy), which is in Dutch.
+[privacy statement of the PDF tool](https://pdf.properaccess.nl/privacy), which is in Dutch.
 
 Nothing about you goes to a US server when you use the tool. The pages of the tool load no script,
 no stylesheet and no font from another company. So your browser opens no connection to Google or to
 anyone else to display them, and your internet address does not reach them either. The server of the
-tool does not allow it either: it tells your browser to load files from our own server only. Two
-tests in the code of the tool check four pages and fail as soon as a script or a stylesheet from
-another company appears in one of them.
+tool does not allow it either: it tells your browser to load files from our own server only.
 
 ## The step after the check
 
@@ -82,7 +81,8 @@ Accessibility Directive. Your PDF counts as a downloadable document under it. If
 European Accessibility Act, it depends on the service your document belongs to. What we do deliver
 is a list of the problems that are still there, and a person can work from that.
 
-In a document that has tags we write the PDF/UA identifier into the metadata. That is the line in
+In a repaired document we write the PDF/UA identifier into the metadata, but only if veraPDF finds
+nothing more after the repair. That is the line in
 which your file states it was made according to PDF/UA-1. We write it because checkers such as PAC
 and veraPDF report a missing one as an error. It says nothing about the content of your document:
 whether that really meets PDF/UA follows from the check and not from this line.

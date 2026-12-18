@@ -33,7 +33,7 @@ Deze tools scannen je pagina en rapporteren technische fouten:
 - De gratis versie doet 29 van de 50 checks, zonder account
 - [Bekijk wat de WCAG Radar controleert](/tools/wcag-radar/)
 
-Deze bouwen we zelf bij Proper Access, op basis van wat we in 950 audits sinds 2019 zijn tegengekomen. Onder elke check zit een link waarmee je de bevinding voorlegt aan een van onze auditors.
+Deze bouwen we zelf bij Proper Access, op basis van wat we in {{< feit track_record.audits >}} audits sinds {{< feit track_record.sinds >}} zijn tegengekomen. Onder elke check zit een link waarmee je de bevinding voorlegt aan een van onze auditors.
 
 ### WAVE (web accessibility evaluation tool)
 - Browser-extensie voor Chrome en Firefox
@@ -100,7 +100,7 @@ Gebruik de WebAIM Contrast Checker of de kleurenpipet in de [WCAG Radar](/tools/
 
 Op een gegeven moment loop je vast op één ding. De radar markeert een knop zonder toegankelijke naam en je weet niet welke van de drie oplossingen hier de goede is. Of je twijfelt of die alt-tekst klopt bij de afbeelding. Dat is precies het stuk dat geen enkele tool voor je beslist.
 
-Daarvoor is de strippenkaart. Je stelt een vraag over één onderwerp, een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen, en dat kost één strip. Vervolgvragen in dezelfde draad zijn gratis, en de strip gaat er pas af als wij antwoorden: valt je vraag buiten onze scope, dan kost hij niets. Een bundel van 10 strippen kost 250 euro exclusief btw, een losse vraag 37,50 euro. Je hoeft geen audit bij ons te hebben gehad om er een te kopen.
+Daarvoor is de strippenkaart. Je stelt een vraag over één onderwerp, een auditor van Proper Access antwoordt binnen 3 tot 5 werkdagen, en dat kost één strip. Vervolgvragen in dezelfde draad zijn gratis, en de strip gaat er pas af als wij antwoorden: valt je vraag buiten onze scope, dan kost hij niets. Een bundel van 10 strippen kost {{< feit prijzen.strippenkaart.strippen_10 >}} exclusief btw, een losse vraag {{< feit prijzen.strippenkaart.losse_vraag >}}. Je hoeft geen audit bij ons te hebben gehad om er een te kopen.
 
 [Zo werkt de strippenkaart](/strippenkaart/)
 
@@ -119,10 +119,10 @@ Dit is wat je nodig hebt als je moet aantonen dat je voldoet aan de wet, of als 
 
 Documenten op je site vallen onder dezelfde regels als de pagina's eromheen, en bij een zelftest worden ze bijna altijd overgeslagen. Open een PDF in [PAC](https://pac.pdf-accessibility.org/en/download): zie je daar tekst ontbreken die in het document wel staat, dan zit er geen tagstructuur in.
 
-Zit die er niet, dan repareert [pdf-toegankelijk.nl](https://pdf-toegankelijk.nl) de codelaag van het document, met tags, een titel en de taal erin, zonder dat er iets verandert aan hoe het eruitziet. Die tool is van ons en staat nu in besloten test.
+Zit die er niet, dan repareert [de PDF-tool van Proper Access](https://pdf.properaccess.nl/) de codelaag van het document, met tags, een titel en de taal erin, zonder dat er iets verandert aan hoe het eruitziet. Die tool is van ons en staat nu in besloten test.
 
 ## Onze aanbeveling
 
 Begin met stap 1 en 2, die kosten niets en geven je een eerste beeld. Als je serieus aan de slag wilt, laat dan een professionele audit uitvoeren.
 
-Wil je een snelle indicatie? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Een senior auditor bekijkt je website en geeft je een overzicht van de belangrijkste punten.
+Wil je een snelle indicatie? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Een senior auditor bekijkt je website en geeft je een overzicht van de belangrijkste punten.

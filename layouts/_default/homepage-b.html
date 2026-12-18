@@ -37,7 +37,7 @@
   <div class="hb-container">
     <p class="hb-hero__kenmerken">
       <span>Onafhankelijk auditbureau</span>
-      <span class="hb-hero__kenmerk-grijs">Sinds 2019</span>
+      <span class="hb-hero__kenmerk-grijs">Sinds {{ partial "feit.html" "track_record.sinds" }}</span>
       <span class="hb-hero__kenmerk-grijs">IAAP-gecertificeerd</span>
     </p>
     <h1 class="hb-hero__titel">
@@ -53,7 +53,7 @@
       <a class="hb-cta" href="/contact/">Plan een kennismaking</a>
     </p>
     <ul class="hb-bewijs" role="list" aria-label="Wat we gedaan hebben en voor wie">
-      <li class="hb-bewijs__cijfer">950+ audits</li>
+      <li class="hb-bewijs__cijfer">{{ partial "feit.html" "track_record.audits" }}+ audits</li>
       <li>Rijksmuseum</li>
       <li>De Bijenkorf</li>
       <li>Provincie Noord-Holland</li>
@@ -134,7 +134,7 @@
       <p class="hb-vraag__disclaimer">
         Een AI-assistent antwoordt en kan zich vergissen. Zet geen persoonsgegevens in je vraag.
         <a href="/privacyverklaring/">Wat we met je vraag doen</a>.
-        Liever meteen een mens? Bel <a href="tel:+31855055890">085 5055 890</a>.
+        Liever meteen een mens? Bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>.
       </p>
     </div>
 
@@ -158,8 +158,8 @@
   <div class="hb-container">
     <h2 class="sr-only" id="hb-cijfers-titel">WCAG-audits in cijfers</h2>
     <ul class="hb-cijfers__rij">
-      <li><span class="hb-cijfer">950+</span><span class="hb-cijfer__uitleg">audits van websites en apps</span></li>
-      <li><span class="hb-cijfer">236</span><span class="hb-cijfer__uitleg">opdrachten uitgevoerd</span></li>
+      <li><span class="hb-cijfer">{{ partial "feit.html" "track_record.audits" }}+</span><span class="hb-cijfer__uitleg">audits van websites en apps</span></li>
+      <li><span class="hb-cijfer">{{ partial "feit.html" "track_record.opdrachten" }}</span><span class="hb-cijfer__uitleg">opdrachten uitgevoerd</span></li>
       <li><span class="hb-cijfer">63</span><span class="hb-cijfer__uitleg">opdrachtgevers</span></li>
       <li><span class="hb-cijfer hb-cijfer--woord">1 werkdag</span><span class="hb-cijfer__uitleg">reactie op je aanvraag</span></li>
     </ul>
@@ -213,7 +213,7 @@
           </ul>
         </div>
       </div>
-      <p class="hb-klanten__voet">Cijfers per 7 augustus 2026.</p>
+      <p class="hb-klanten__voet">Cijfers per {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
     </div>
   </div>
 </section>
@@ -249,7 +249,7 @@
         <p>Met de WCAG Radar check je contrast, koppen en alt-teksten in je eigen browser. De PDF-checker laat zien welke toegankelijkheidsfouten er in je PDF zitten.</p>
         <span class="hb-dienst__links">
           <a class="hb-dienst__link" href="/tools/wcag-radar/">WCAG Radar <span aria-hidden="true">→</span></a>
-          <a class="hb-dienst__link" href="/tools/pdf-checker/">PDF-checker <span aria-hidden="true">→</span></a>
+          <a class="hb-dienst__link" href="https://pdf.properaccess.nl/">PDF-tool <span aria-hidden="true">→</span></a>
         </span>
       </li>
       <li class="hb-dienst">
@@ -272,9 +272,9 @@
     <div>
       <h2 class="hb-contact__titel" id="hb-contact-titel">Kennismaken?</h2>
       <p class="hb-contact__tekst">
-        Bel <a href="tel:+31855055890">085 5055 890</a>, mail naar
+        Bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>, mail naar
         <a href="mailto:info@properaccess.nl">info@properaccess.nl</a> of laat hiernaast je gegevens achter.
-        Je hoort binnen 1 werkdag van ons.
+        Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons.
       </p>
       <div class="hb-contact__mensen">
         <div class="hb-persoon">
@@ -288,7 +288,7 @@
       class="hb-form"
       id="hb-contact-form"
       novalidate
-      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-b', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen 1 werkdag van ons.' });">
+      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'homepage-b', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons.' });">
       <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
       <div class="hb-veld">
         <label class="hb-veld__label" for="hb-naam">Naam</label>

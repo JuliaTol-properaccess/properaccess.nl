@@ -32,7 +32,7 @@ Wil je het zelf doen, dan werkt deze combinatie het beste: een tool die de meetb
 
 ## Wat een geautomatiseerde tool wel en niet ziet
 
-WCAG 2.2 telt op niveau A en AA samen 55 succescriteria. Een geautomatiseerde scan herkent daar ongeveer 30% van. Dat cijfer is een schatting uit het vakgebied en geen meting van ons, dus neem het als orde van grootte. In 950 audits sinds 2019 klopt het aardig met wat we zien.
+WCAG 2.2 telt op niveau A en AA samen 55 succescriteria. Een geautomatiseerde scan herkent daar ongeveer 30% van. Dat cijfer is een schatting uit het vakgebied en geen meting van ons, dus neem het als orde van grootte. In {{< feit track_record.audits >}} audits sinds {{< feit track_record.sinds >}} klopt het aardig met wat we zien.
 
 Waar de scheidslijn ligt, is wel goed te beschrijven. Een tool kan meten wat meetbaar is: ontbreekt er een alt-attribuut, is de contrastverhouding lager dan 4,5:1, heeft een knop een toegankelijke naam, klopt de nesting van de HTML. Wat een tool niet kan beoordelen is betekenis. Of die alt-tekst klopt bij de afbeelding. Of de volgorde waarin een schermlezer voorleest logisch is. Of je met het toetsenbord weer uit een dialoogvenster komt. Of een foutmelding wordt aangekondigd op het moment dat hij verschijnt.
 
@@ -61,7 +61,7 @@ Elk checkpoint verwijst naar een artikel waarin in niet-technische taal staat wa
 
 Eén ding zit in geen van de andere tools in dit artikel: onder elke check staat een link waarmee je een vraag stelt aan een auditor. Kom je een probleem tegen dat je zelf niet opgelost krijgt, dan gaat de vraag mee met de context waarin je hem stelde, dus het tabblad, het thema, de check, de versie van de Radar en het pad van de pagina waar je op stond. Je ziet eerst wat er verstuurd wordt, en query strings met tokens of sessie-ID's blijven eruit. De andere tools laten je op dat moment alleen met een melding zitten waar je zelf uit moet komen.
 
-Die vraag loopt via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip, vervolgvragen in dezelfde draad zijn gratis en je krijgt binnen 3 tot 5 werkdagen antwoord van een auditor van Proper Access. De strip gaat er pas af als wij antwoorden. Een bundel van 10 kost 250 euro exclusief btw, een losse vraag 37,50 euro, en je hoeft geen audit bij ons te hebben gehad om er een te kopen.
+Die vraag loopt via de [strippenkaart](/strippenkaart/). Eén vraag over één onderwerp kost één strip, vervolgvragen in dezelfde draad zijn gratis en je krijgt binnen 3 tot 5 werkdagen antwoord van een auditor van Proper Access. De strip gaat er pas af als wij antwoorden. Een bundel van 10 kost {{< feit prijzen.strippenkaart.strippen_10 >}} exclusief btw, een losse vraag {{< feit prijzen.strippenkaart.losse_vraag >}}, en je hoeft geen audit bij ons te hebben gehad om er een te kopen.
 
 Twee dingen die hem praktisch maken: alles rekent lokaal in je browser, dus er gaat geen pagina-inhoud naar een server, en hij werkt achter een login en op localhost. Daarmee kun je een besloten omgeving of een staging-site testen, wat met een online scanner niet lukt.
 
@@ -159,4 +159,4 @@ De norm waar beide wetten naar wijzen is EN 301 549. Die staat in versie V3.2.1 
 
 De tools maken ons sneller. Het oordeel blijft mensenwerk, en bij ons kijkt er altijd een tweede auditor naar elke bevinding.
 
-Wil je weten waar je staat zonder meteen een volledig onderzoek te laten doen? Een [mini-audit](/webshop-quickscan/) kost € 495 exclusief btw en combineert deze tools met handmatig onderzoek.
+Wil je weten waar je staat zonder meteen een volledig onderzoek te laten doen? Een [mini-audit](/webshop-quickscan/) kost {{< feit prijzen.mini_audit >}} exclusief btw en combineert deze tools met handmatig onderzoek.

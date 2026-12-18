@@ -27,8 +27,8 @@
                 {{ .label }}
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
-              <a href="tel:+31855055890" class="hp-btn hp-btn--outline">
-                Bel 085 5055 890
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Bel {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}
@@ -307,8 +307,8 @@
         <h3 class="hp-how__step-title">Verklaring + hercontrole</h3>
         <p class="hp-how__step-body">
           Na jouw fixes doen we de hercontrole. We helpen bij de toegankelijkheidsverklaring
-          en begeleiden in DigiToegankelijk. Vragen onderweg stel je met een strippenkaart, vanaf
-          &euro;&nbsp;20 per vraag.
+          en begeleiden in DigiToegankelijk. Vragen onderweg stel je met een strippenkaart:
+          {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag.
         </p>
       </li>
     </ol>
@@ -339,7 +339,7 @@
     <div class="hp-proof__grid">
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits van websites</span>
         </div>
         <div class="hp-proof__stat">
@@ -352,10 +352,10 @@
           <span class="hp-proof__stat-sub">Provincie NH &amp; ZH &middot; Gemeenten &middot; Rijksmuseum</span>
         </div>
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">Sinds 2019</span>
+          <span class="hp-proof__stat-number">Sinds {{ partial "feit.html" "track_record.sinds" }}</span>
           <span class="hp-proof__stat-label">actief voor de overheidssector</span>
         </div>
-        <p class="stats-peildatum">Peildatum 7 augustus 2026.</p>
+        <p class="stats-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
       </div>
 
       <div class="hp-proof__card hp-proof__card--case">
@@ -419,7 +419,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}

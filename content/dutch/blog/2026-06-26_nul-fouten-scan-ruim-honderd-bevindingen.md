@@ -138,4 +138,4 @@ Een automatische scan is een prima eerste filter. Gebruik hem, laat hem meedraai
 
 Wil je zelf beginnen bij de dingen die een scanner overslaat, dan is de [WCAG Radar van Proper Access](/tools/wcag-radar/) daarvoor gemaakt. Die zet je aan op de pagina die je bekijkt. Hij forceert een zichtbare focusrand en waarschuwt als het contrast daarvan onder 3:1 zakt, hij toont de tabvolgorde, en hij laat per element de toegankelijke naam en de rol zien. Van de bevindingen hierboven zaten de focusproblemen, de contrastrand van 1,3 op 1 en de namen die nergens op sloegen precies in die hoek.
 
-Wil je weten wat een scan op jouw site mist? Wij testen het met de hand, met een screenreader en met het toetsenbord, en je krijgt een rapport waarin per element staat wat er aan de hand is en hoe je het oplost. Bel ons gerust op 085 5055 890, dan kijken we mee.
+Wil je weten wat een scan op jouw site mist? Wij testen het met de hand, met een screenreader en met het toetsenbord, en je krijgt een rapport waarin per element staat wat er aan de hand is en hoe je het oplost. Bel ons gerust op {{< feit contact.telefoon >}}, dan kijken we mee.

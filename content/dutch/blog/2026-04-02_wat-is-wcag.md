@@ -70,4 +70,4 @@ onderbouwen. Welke wet voor je geldt en waar WCAG in dat geheel past, staat op [
 
 Het klinkt misschien overweldigend, 55 criteria op A en AA, maar in de praktijk komen dezelfde problemen steeds terug. Ontbrekende alt-teksten, te laag contrast, formulieren zonder labels, focusindicators die zijn uitgeschakeld. De meeste websites hebben vijf tot tien terugkerende patronen die 80% van de issues veroorzaken.
 
-Wil je weten welke patronen op jouw website spelen? [Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw) en je krijgt een helder overzicht.
+Wil je weten welke patronen op jouw website spelen? [Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw) en je krijgt een helder overzicht.

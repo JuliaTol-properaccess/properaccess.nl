@@ -27,8 +27,8 @@
                 {{ .label }}
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
-              <a href="tel:+31855055890" class="hp-btn hp-btn--outline">
-                Bel 085 5055 890
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Bel {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}
@@ -242,7 +242,7 @@
         <p class="hp-vp__body">
           Praktische workshops voor developers, designers en contentteams, gericht op jullie
           stack. Hands-on, met code-voorbeelden. Tijdens de implementatie stel je je vragen met een
-          strippenkaart: één strip is één vraag, vanaf &euro;&nbsp;20 per vraag.
+          strippenkaart: één strip is één vraag: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag.
         </p>
         <a href="/contact/" class="hp-btn hp-btn--primary">
           Plan een kennismaking
@@ -352,8 +352,8 @@
         <h3 class="hp-how__step-title">Rapport + support tijdens fix</h3>
         <p class="hp-how__step-body">
           Rapport per component, per user story, met codevoorbeelden in jullie framework.
-          Tijdens de implementatie staan we klaar voor vragen, met een strippenkaart vanaf
-          &euro;&nbsp;20 per vraag. Na de fixes doen we de retest.
+          Tijdens de implementatie staan we klaar voor vragen, met een strippenkaart:
+          {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag. Na de fixes doen we de retest.
         </p>
       </li>
     </ol>
@@ -383,7 +383,7 @@
     <div class="hp-proof__grid">
       <div class="hp-proof__card hp-proof__card--stats">
         <div class="hp-proof__stat">
-          <span class="hp-proof__stat-number">950+</span>
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
           <span class="hp-proof__stat-label">audits van websites</span>
         </div>
         <div class="hp-proof__stat">
@@ -399,7 +399,7 @@
           <span class="hp-proof__stat-number">4 op de 10</span>
           <span class="hp-proof__stat-label">klanten komt terug voor een tweede audit</span>
         </div>
-        <p class="stats-peildatum">Peildatum 7 augustus 2026.</p>
+        <p class="stats-peildatum">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
       </div>
 
       <div class="hp-proof__card hp-proof__card--case">
@@ -412,8 +412,8 @@
           <li>Eindaudit zonder verrassingen</li>
         </ul>
         <p class="hp-proof__case-plus">
-          Plus <strong>vragen tijdens implementatie</strong> met een strippenkaart, vanaf
-          &euro;&nbsp;20 per vraag.
+          Plus <strong>vragen tijdens implementatie</strong> met een strippenkaart:
+          {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag.
         </p>
         <p class="hp-proof__case-result">
           <span class="material-symbols-outlined hp-proof__case-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">verified</span>
@@ -464,7 +464,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            <p>{{ .answer | markdownify }}</p>
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
           </div>
         </details>
       {{ end }}

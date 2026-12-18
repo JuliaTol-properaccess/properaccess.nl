@@ -7,16 +7,6 @@ date: 2026-02-28
 slug: "strippenkaart"
 url: "/strippenkaart/"
 description: "Stel een korte vraag over digitale toegankelijkheid aan een senior auditor. Eén strip is één vraag over één onderwerp. Geen audit nodig."
-source_context:
-  title: "Bron en actualiteit"
-  updated_label: "Laatst gecontroleerd"
-  date: "2026-10-24"
-  date_display: "24 oktober 2026"
-  expert: "De uitleg over deze dienst is gecontroleerd door de senior auditors van Proper Access."
-  sources_label: "Bronnen"
-  sources:
-    - { label: "Proper Access: over onze auditors", url: "/auditbureau-digitale-toegankelijkheid/" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
 keywords:
   - strippenkaart toegankelijkheid
   - wcag vraag stellen
@@ -77,12 +67,12 @@ Wat je met een strip kunt doen:
 
 | Bundel | Prijs | Per vraag |
 | --- | --- | --- |
-| 10 strippen | € 250 | € 25,00 |
-| 20 strippen | € 470 | € 23,50 |
-| 50 strippen | € 1.100 | € 22,00 |
-| 100 strippen | € 2.000 | € 20,00 |
+| 10 strippen | {{< feit prijzen.strippenkaart.strippen_10 >}} | {{< feit centen.prijzen.strippenkaart.per_vraag_10 >}} |
+| 20 strippen | {{< feit prijzen.strippenkaart.strippen_20 >}} | {{< feit centen.prijzen.strippenkaart.per_vraag_20 >}} |
+| 50 strippen | {{< feit prijzen.strippenkaart.strippen_50 >}} | {{< feit centen.prijzen.strippenkaart.per_vraag_50 >}} |
+| 100 strippen | {{< feit prijzen.strippenkaart.strippen_100 >}} | {{< feit centen.prijzen.strippenkaart.per_vraag_100 >}} |
 
-Eén losse vraag zonder strippenkaart kost € 37,50. Dat is ons uurtarief van € 150 gedeeld door
+Eén losse vraag zonder strippenkaart kost {{< feit prijzen.strippenkaart.losse_vraag >}}. Dat is ons uurtarief van {{< feit prijzen.uurtarief >}} gedeeld door
 vier, want we rekenen een kwartier per vraag. In een bundel ben je dus altijd voordeliger uit.
 
 Alle prijzen zijn exclusief 21% btw. Een bundel is 12 maanden geldig vanaf de betaaldatum. Raakt
@@ -101,7 +91,7 @@ verrekenen we niet, want dan zit je bij elke vraag te bedenken of hij het waard 
 Waar het misgaat: één strip is één onderwerp. Kaart je halverwege een gesprek iets anders aan,
 dan zeggen we dat en maken we er een nieuwe vraag van. Dat leest streng, en in de praktijk is het
 juist het tegenovergestelde: zonder die grens zou een gesprek over de datepicker doorlopen in een
-gesprek over het menu, het formulier en de zoekfunctie, en dan is een strip van € 25 een halve
+gesprek over het menu, het formulier en de zoekfunctie, en dan is een strip van {{< feit prijzen.strippenkaart.per_vraag_10 >}} een halve
 werkdag geworden. Dan moeten we de prijs omhoog doen voor iedereen.
 
 We reageren binnen 3 tot 5 werkdagen. Moet er iets live voor een deadline, laat het weten en we
@@ -148,7 +138,7 @@ tussenlaag die je vraag doorstuurt.
 
 - Antwoorden met uitleg, codevoorbeelden en context
 - We stemmen af op je achtergrond: developers krijgen code, product owners krijgen duidelijke taal
-- Sinds 2019 deden we meer dan 950 audits, stand 7 augustus 2026. Dat is waar de antwoorden uit
+- Sinds {{< feit track_record.sinds >}} deden we meer dan {{< feit track_record.audits >}} audits, stand {{< feit track_record.peildatum >}}. Dat is waar de antwoorden uit
   komen
 - Je kunt bijlagen meesturen, zoals een screenshot of een PDF
 - Alle gesprekken staan bij elkaar in het portaal, dus je kunt later teruglezen wat er is

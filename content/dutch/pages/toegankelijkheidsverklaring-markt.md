@@ -106,7 +106,7 @@ AA. We toetsen handmatig met twee schermlezers, alleen toetsenbord en zoom tot 4
 maakt zichtbaar waar je dienst nog niet toegankelijk is, welke bevindingen het grootste bereik hebben
 en welke verbeteringen je eerst kunt uitvoeren.
 
-Een volledig onderzoek begint bij circa € 2.175. Welk type onderzoek bij je dienst past staat op de
+Een volledig onderzoek begint bij circa {{< feit prijzen.audit.eenvoudig >}}. Welk type onderzoek bij je dienst past staat op de
 pagina over [toegankelijkheidsonderzoek](/toegankelijkheidsonderzoek/). Wil je eerst zelf aan de
 slag, dan kun je met onze [EAA-generator](/tools/toegankelijkheidsverklaring-generator/) een eerste
 verklaring maken.

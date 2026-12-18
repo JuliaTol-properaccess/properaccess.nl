@@ -18,7 +18,7 @@ keywords:
   - app accessibility Netherlands
 
 banner:
-  badge: "€2,150 per platform · real devices"
+  badge: "{{< feit prijzen.app_per_platform >}} per platform · real devices"
   title: "Your app has to meet the European Accessibility Act, and nobody on your team can see what a screen reader user runs into. We can"
   content: "An app fails in different places than a website: screens instead of pages, gestures instead of a mouse, system settings instead of browser settings. We test on real devices, with the screen reader built into the operating system, and give you a report per component your developers can act on."
   bullets:
@@ -76,7 +76,7 @@ sections:
 steps_header: "From quote to a report per platform"
 steps:
   - title: "Quote"
-    body: "€2,150 per platform excl. 21% VAT. iOS and Android count separately, because they are written in different languages, VoiceOver and TalkBack behave differently, and even a hybrid app renders its own components on each platform. What passes on one can be a finding on the other."
+    body: "{{< feit prijzen.app_per_platform >}} per platform excl. 21% VAT. iOS and Android count separately, because they are written in different languages, VoiceOver and TalkBack behave differently, and even a hybrid app renders its own components on each platform. What passes on one can be a finding on the other."
   - title: "Audit on real devices"
     body: "Three to five weeks, planned around your release cycle. A senior auditor tests, a second auditor reviews, and every report is checked by three people before delivery."
   - title: "Report and retest"
@@ -92,6 +92,6 @@ faqs:
   - question: "Do we have to share the source code?"
     answer: "No. We use the app the way a user does, through TestFlight or the App Store on iOS and through an APK or the Play Store on Android. A code review can be added if you want it."
   - question: "What does it cost?"
-    answer: "€2,150 per platform, excl. 21% VAT. Two platforms is two audits and two reports. For the Rijksmuseum we audited two apps this way, each with its own report."
+    answer: "{{< feit prijzen.app_per_platform >}} per platform, excl. 21% VAT. Two platforms is two audits and two reports. For the Rijksmuseum we audited two apps this way, each with its own report."
 translationKey: "app-audit"
 ---

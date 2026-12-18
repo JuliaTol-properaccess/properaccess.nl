@@ -20,68 +20,119 @@
 <section class="he-intro">
   <div class="he-wrap he-intro__wrap">
     <div class="he-intro__tekst">
-      <p class="he-label">/ onafhankelijk auditbureau voor digitale toegankelijkheid</p>
+      <p class="he-label">Onafhankelijk auditbureau voor digitale toegankelijkheid</p>
       <h1 class="he-intro__titel">Digitale toegankelijkheid voor je <span class="he-magenta">website of app</span></h1>
       <p class="he-intro__lead">Voldoet je website aan de wet? Binnen een paar weken weet je het zeker.</p>
       <form class="he-form" action="/offerte-wcag-onderzoek/" method="get">
         <label class="he-form__label" for="url-hero">Adres van je website</label>
         <div class="he-form__rij">
-          <input class="he-form__veld" id="url-hero" name="url" type="url" autocomplete="url" placeholder="https://jouwwebsite.nl">
+          <input class="he-form__veld" id="url-hero" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="jouwwebsite.nl">
           <button class="he-knop" type="submit">Vraag een offerte aan</button>
         </div>
-        <p class="he-label he-form__noot">binnen 1 werkdag antwoord</p>
+        <p class="he-label he-form__noot">Binnen {{ partial "feit.html" "reactietermijn" }} antwoord</p>
       </form>
     </div>
 
-    <div class="he-paneel">
+    {{/* Voorbeeldbevinding in de opbouw van een echt rapport: #nummer, titel, Impact/Type/WCAG
+         (zoals in static/rapporten), met een geannoteerde schermafbeelding, wat de schermlezer
+         voorleest en de code-oplossing. De schermafbeelding is in HTML nagebouwd. */}}
+    <div class="he-paneel he-bev">
       <div class="he-paneel__kop">
-        <span>voorbeeld uit een rapport</span>
-        <span>/contact</span>
+        <span>Voorbeeld uit een rapport</span>
+        <span>Element: zoekknop</span>
       </div>
-      <div class="he-paneel__body">
-        <div class="he-paneel__titelrij">
-          <div>
-            <p class="he-label he-label--klein">element</p>
-            <p class="he-paneel__element">Zoekknop in de header</p>
-          </div>
-          <span class="he-badge">moet beter</span>
+
+      <figure class="he-bev__scherm" role="img" aria-label="Schermafbeelding van de header van een website. De zoekknop rechtsboven toont alleen een vergrootglas en is gemarkeerd met nummer 1.">
+        <div class="he-bev__site" aria-hidden="true">
+          <span class="he-bev__logo"></span>
+          <span class="he-bev__nav"><span></span><span></span><span></span></span>
+          <span class="he-bev__zoek">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span class="he-bev__pin">1</span>
+          </span>
         </div>
-        <div class="he-twee">
-          <div>
-            <p class="he-label he-label--klein">wat de pagina doet</p>
-            <p class="he-klein">De knop toont alleen een vergrootglas. Een schermlezer leest "knop" zonder naam.</p>
-          </div>
-          <div>
-            <p class="he-label he-label--klein">wat beter moet</p>
-            <p class="he-klein">Geef de knop een naam die je hoort, bijvoorbeeld "Zoeken".</p>
-          </div>
-        </div>
+        <div class="he-bev__sitebody" aria-hidden="true"><span></span><span></span><span></span></div>
+      </figure>
+
+      <div class="he-paneel__body he-bev__body">
         <div>
-          <p class="he-label he-label--klein">bewijs uit je code</p>
-          <pre class="he-code">&lt;button class="search"&gt;
-  &lt;svg viewBox="0 0 24 24"&gt;…&lt;/svg&gt;
-&lt;/button&gt;</pre>
+          <p class="he-bev__titel">#1 – De zoekknop heeft geen naam</p>
+          <p class="he-bev__meta"><span><b>Impact:</b> Groot</span><span><b>Type:</b> Techniek</span><span><b>WCAG:</b> 4.1.2 (A)</span></p>
         </div>
-        <p class="he-label he-label--klein he-paneel__voet">WCAG 4.1.2 Naam, rol, waarde · niveau A</p>
+
+        <div class="he-bev__hoor">
+          <p class="he-label he-label--klein">Wat een schermlezer voorleest</p>
+          <div class="he-bev__spraak">
+            <p class="he-bev__zin"><span class="he-bev__wanneer">Nu</span><span class="he-bev__citaat">“Knop”</span></p>
+            <p class="he-bev__zin he-bev__zin--goed"><span class="he-bev__wanneer">Na de oplossing</span><span class="he-bev__citaat">“Zoeken, knop”</span></p>
+          </div>
+        </div>
+
+        <div>
+          <p class="he-label he-label--klein">Oplossing</p>
+          <pre class="he-bev__code"><code><span class="he-bev__regel he-bev__regel--weg"><span class="sr-only">Nu: </span><span aria-hidden="true">− </span>&lt;button class="zoek"&gt;</span><span class="he-bev__regel he-bev__regel--erbij"><span class="sr-only">Wordt: </span><span aria-hidden="true">+ </span>&lt;button class="zoek" aria-label="Zoeken"&gt;</span></code></pre>
+        </div>
+
+        <p class="he-label he-label--klein he-paneel__voet">Wie hier last van heeft: mensen met een schermlezer. Zij horen niet wat de knop doet.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 2. Klantcitaat -->
-<section class="he-citaat" aria-label="Ervaring van een klant">
-  <div class="he-wrap he-citaat__wrap">
-    <figure class="he-citaat__figuur">
-      <svg class="he-citaat__icoon" aria-hidden="true" focusable="false" viewBox="0 0 64 48" width="72" height="54">
-        <path d="M0 48V28C0 12.5 7.6 3.2 22.6 0l3 6.3C17.4 9 13.4 14 13 21h11v27H0Zm38 0V28c0-15.5 7.6-24.8 22.6-28l3 6.3C55.4 9 51.4 14 51 21h11v27H38Z"/>
-      </svg>
-      <blockquote class="he-citaat__tekst">
-        <p class="he-citaat__eerste">Wij hebben onlangs een audit van onze website laten uitvoeren door Proper Access. Het rapport was duidelijk en overzichtelijk met een duidelijk plan van aanpak.</p>
-        <p>De bevindingen werden helder uitgelegd, waardoor we direct inzicht kregen in de verbeterpunten en prioriteiten. Wat wij vooral waardeerden, waren de concrete aanbevelingen en het plan van aanpak en de communicatie met Julia. Hierdoor wisten we precies welke stappen nodig waren om de toegankelijkheid en gebruiksvriendelijkheid van onze website te verbeteren.</p>
-        <p>Wij zijn zeer tevreden over de samenwerking en bevelen Proper Access aan organisaties die hun website professioneel willen laten toetsen en verbeteren.</p>
-      </blockquote>
-      <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Dionne</span><span class="he-label">Kixx</span></figcaption>
-    </figure>
+<!-- 2. Pakket vierde kwartaal -->
+<section class="he-pakket" aria-labelledby="he-pakket-titel">
+  <div class="he-wrap he-pakket__wrap">
+    <div class="he-kop he-kop--smal">
+      <p class="he-label he-magenta">/ pakket vierde kwartaal</p>
+      <h2 class="he-h2" id="he-pakket-titel">Van audit tot hercontrole, voor één vaste prijs</h2>
+    </div>
+
+    <div class="he-pakket__rij">
+      <div class="he-pakket__inhoud">
+        <h3 class="he-pakket__h3">Dit zit in het pakket</h3>
+        <ul class="he-vinkjes">
+          <li>We testen op WCAG 2.2, niveau A en AA</li>
+          <li>Een rapport dat je gebruikt voor je toegankelijkheidsverklaring</li>
+          <li>Je kunt ons vragen stellen over de bevindingen</li>
+          <li>Toegang tot de Community voor webredactie</li>
+          <li>Een jaar de WCAG Radar, zodat je daarna zelf je website controleert<span class="sr-only">, </span> <span class="he-waarde">waarde € 119 per persoon per jaar</span></li>
+        </ul>
+
+        <div class="he-prijs">
+          <div>
+            <p class="he-prijs__bedrag"><s class="he-prijs__oud"><span class="sr-only">Van </span>€ 3.764</s> <span class="sr-only">voor </span>€ 2.795</p>
+            <p class="he-prijs__noot">exclusief btw, tot en met 31 december 2026</p>
+          </div>
+          <a class="he-knop" href="/offerte-wcag-onderzoek/">Vraag het pakket aan</a>
+        </div>
+      </div>
+
+      <div class="he-pakket__tekst">
+        <h3 class="he-pakket__h3">Zo gaat het, in vijf stappen</h3>
+        <ol class="he-stappen">
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">01</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Intake</p><p>We bespreken wat jij precies nodig hebt.</p></div>
+          </li>
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">02</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Audit</p><p>We testen je website en schrijven het rapport.</p><p class="he-waarde">waarde € 2.795</p></div>
+          </li>
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">03</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Plan van aanpak</p><p>Per probleem de oplossing, met code en een screenshot waar dat helpt.</p></div>
+          </li>
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">04</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Nabespreking</p><p>We lopen de bevindingen door met je team.</p><p class="he-waarde">waarde € 250</p></div>
+          </li>
+          <li class="he-stap he-stap--laatste">
+            <div class="he-stap__as"><span class="he-stap__nr he-stap__nr--accent">05</span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Hercontrole</p><p>We checken of alles is opgelost.</p><p class="he-waarde">waarde € 600</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -89,32 +140,32 @@
 <section class="he-diensten">
   <div class="he-wrap he-diensten__wrap">
     <div class="he-kop he-kop--smal">
-      <p class="he-label he-magenta">/ diensten</p>
+      <p class="he-label he-magenta">Diensten</p>
       <h2 class="he-h2">Zo krijg je je digitale toegankelijkheid op orde</h2>
     </div>
     <div class="he-diensten__rij">
       <article class="he-dienst">
-        <p class="he-label he-label--klein he-dienst__label"><span>[ wcag-audit ]</span><span aria-hidden="true">01</span></p>
+        <p class="he-label he-label--klein he-dienst__label"><span>WCAG-audit</span><span aria-hidden="true">01</span></p>
         <h3 class="he-dienst__titel">Weet precies wat je team moet oplossen</h3>
         <p class="he-dienst__tekst">Je website of app getest op WCAG 2.2 AA. Je krijgt een rapport per element, met screenshots en code-voorbeelden, en we denken mee terwijl je team de bevindingen oplost.</p>
         <a class="he-dienst__link" href="/toegankelijkheidsonderzoek/">Meer over de WCAG-audit</a>
       </article>
       <article class="he-dienst">
-        <p class="he-label he-label--klein he-dienst__label"><span>[ monitoring ]</span><span aria-hidden="true">02</span></p>
+        <p class="he-label he-label--klein he-dienst__label"><span>Monitoring</span><span aria-hidden="true">02</span></p>
         <h3 class="he-dienst__titel">Blijf toegankelijk, ook na nieuwe releases</h3>
         <p class="he-dienst__tekst">Elke maand meten we je hele website automatisch na. Je ziet in één dashboard of je website beter of slechter wordt, wat er nieuw is en wat er is opgelost.</p>
         <a class="he-dienst__link" href="/automatische-monitoring/">Meer over monitoring</a>
       </article>
       <article class="he-dienst">
-        <p class="he-label he-label--klein he-dienst__label"><span>[ tools ]</span><span aria-hidden="true">03</span></p>
+        <p class="he-label he-label--klein he-dienst__label"><span>Tools</span><span aria-hidden="true">03</span></p>
         <h3 class="he-dienst__titel">Check zelf hoe toegankelijk je website is, zonder te wachten</h3>
         <p class="he-dienst__tekst">Met de WCAG Radar check je contrast, koppen en alt-teksten in je eigen browser. De PDF-checker laat zien welke toegankelijkheidsfouten er in je PDF zitten.</p>
         <a class="he-dienst__link" href="/tools/">Meer over onze tools</a>
       </article>
       <article class="he-dienst">
-        <p class="he-label he-label--klein he-dienst__label"><span>[ begeleiding ]</span><span aria-hidden="true">04</span></p>
+        <p class="he-label he-label--klein he-dienst__label"><span>Begeleiding</span><span aria-hidden="true">04</span></p>
         <h3 class="he-dienst__titel">Hulp van een auditor terwijl je team oplost</h3>
-        <p class="he-dienst__tekst">Je ontwikkelaars lossen op, wij denken mee over alternatieven. Vragen lopen via de strippenkaart, vanaf € 20 per vraag.</p>
+        <p class="he-dienst__tekst">Je ontwikkelaars lossen op, wij denken mee over alternatieven. Vragen lopen via de strippenkaart: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag.</p>
         <a class="he-dienst__link" href="/strippenkaart/">Meer over de strippenkaart</a>
       </article>
     </div>
@@ -125,24 +176,21 @@
 <section class="he-rapporten">
   <div class="he-wrap he-rapporten__wrap">
     <div class="he-kop he-kop--smal">
-      <p class="he-label he-magenta">/ onze rapporten</p>
+      <p class="he-label he-magenta">Onze rapporten</p>
       <h2 class="he-h2">We schrijven rapporten voor mensen die problemen moeten oplossen.</h2>
       <p class="he-lead">Een rapport zegt wat er nu mis is. Wij zorgen dat je het de volgende keer zelf ziet.</p>
     </div>
 
     <div class="he-rapporten__rij">
       <div class="he-punt">
-        <p class="he-label he-label--klein">[ per element ]</p>
         <h3 class="he-punt__titel">Rapport per element</h3>
         <p>Je leest per knop, formulier of menu wat er speelt. Bij de meeste bureaus staat dat per succescriterium.</p>
       </div>
       <div class="he-punt">
-        <p class="he-label he-label--klein">[ voorbeelden ]</p>
         <h3 class="he-punt__titel">Veel visuele voorbeelden</h3>
         <p>Screenshots en code uit je eigen website, in taal die past bij wie het rapport leest.</p>
       </div>
       <div class="he-punt">
-        <p class="he-label he-label--klein">[ oplossen ]</p>
         <h3 class="he-punt__titel">Hulp tijdens het oplossen</h3>
         <p>We denken mee over alternatieven terwijl je team de bevindingen oplost.</p>
       </div>
@@ -150,7 +198,7 @@
 
     <div class="he-vergelijk">
       <div class="he-vergelijk__vak">
-        <div class="he-paneel__kop"><span>klassiek rapport</span><span>per succescriterium</span></div>
+        <div class="he-paneel__kop"><span>Klassiek rapport</span><span>Per succescriterium</span></div>
         <div class="he-vergelijk__body">
           <h3 class="he-punt__titel">Eén onderdeel, verspreid over het hele rapport.</h3>
           <p>Degene die het oplost, zoekt eerst alle stukken bij elkaar.</p>
@@ -163,7 +211,7 @@
         </div>
       </div>
       <div class="he-vergelijk__vak he-vergelijk__vak--pa">
-        <div class="he-paneel__kop he-paneel__kop--donker"><span>rapport van Proper Access</span><span>per element</span></div>
+        <div class="he-paneel__kop he-paneel__kop--donker"><span>Rapport van Proper Access</span><span>Per element</span></div>
         <div class="he-vergelijk__body">
           <h3 class="he-punt__titel">Alles over het datumveld op één plek.</h3>
           <p>Je team pakt één onderdeel op en lost het in één keer op.</p>
@@ -179,26 +227,56 @@
         </div>
       </div>
     </div>
-    <p class="he-label he-label--klein he-vergelijk__noot">voorbeeld</p>
+    <p class="he-label he-label--klein he-vergelijk__noot">Voorbeeld</p>
   </div>
 </section>
 
-<!-- 4. Bewijs. Het NRC-citaat uit het prototype staat er niet in tot er een echte quote is. -->
+<!-- 4. Bewijs: klantcitaat, cijfers en opdrachtgevers in één blok. -->
 <section class="he-bewijs">
   <div class="he-wrap he-bewijs__wrap">
     <div class="he-kop he-kop--smal">
-      <p class="he-label he-bewijs__label">/ bewijs</p>
+      <p class="he-label he-bewijs__label">Klanten</p>
       <h2 class="he-h2">Vertrouwd door overheid en bedrijfsleven</h2>
       <p class="he-lead he-bewijs__lead">Onafhankelijk auditbureau. We bouwen geen websites, dus we keuren nooit ons eigen werk.</p>
     </div>
 
+    {{/* Klantcitaten: letterlijke zinnen uit de testimonials die Phi verzamelde.
+         Kixx (Dionne, 19-06-2026), Gemeente Koggenland (Jennifer, 16-12-2026),
+         Gemeente Meppel (Fernanda, 17-12-2026). Afgesproken: alleen voornaam en organisatie. */}}
+    <ul class="he-citaten" aria-label="Wat klanten zeggen">
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p>Deskundig, persoonlijk en korte lijntjes. Dankzij de overzichtelijke presentatie van het rapport in het online portaal kunnen we de bevindingen goed begrijpen en gericht verbeteringen doorvoeren.</p>
+          </blockquote>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Fernanda</span>, Gemeente Meppel</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p>Proper Access werkt snel en erg zorgvuldig. Het rapport dat ze meesturen is heel prettig opgebouwd.</p>
+          </blockquote>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Jennifer</span>, Gemeente Koggenland</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p>De bevindingen werden helder uitgelegd, waardoor we direct inzicht kregen in de verbeterpunten en prioriteiten. Wij zijn zeer tevreden over de samenwerking.</p>
+          </blockquote>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Dionne</span>, Kixx</figcaption>
+        </figure>
+      </li>
+    </ul>
+
     {{/* Cijfers: ~/.claude/proper-access-merk.md, "Track record", stand 7 augustus 2026. */}}
     <dl class="he-cijfers">
-      <div class="he-cijfer"><dt>audits sinds 2019</dt><dd>950+</dd></div>
-      <div class="he-cijfer"><dt>opdrachtgevers</dt><dd>63</dd></div>
-      <div class="he-cijfer"><dt>van onze klanten komt terug</dt><dd>40%</dd></div>
+      <div class="he-cijfer"><dt>Audits sinds {{ partial "feit.html" "track_record.sinds" }}</dt><dd>{{ partial "feit.html" "track_record.audits" }}+</dd></div>
+      <div class="he-cijfer"><dt>Opdrachtgevers</dt><dd>63</dd></div>
+      <div class="he-cijfer"><dt>Van onze klanten komt terug</dt><dd>40%</dd></div>
     </dl>
-    <p class="he-label he-label--klein he-bewijs__peil">Stand augustus 2026</p>
+    <p class="he-label he-label--klein he-bewijs__peil">Stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }}</p>
 
     <ul class="he-klanten" aria-label="Opdrachtgevers">
       <li>Rijksmuseum</li>
@@ -215,15 +293,15 @@
 <section class="he-kennis">
   <div class="he-wrap he-kennis__wrap">
     <div class="he-kennis__tekst">
-      <p class="he-label he-magenta">/ kennismaken</p>
+      <p class="he-label he-magenta">Kennismaken</p>
       <h2 class="he-h2">Liever eerst even sparren?</h2>
-      <p class="he-lead">Plan een videocall of bel <a href="tel:+31855055890"><strong>085 5055 890</strong></a>.</p>
+      <p class="he-lead">Plan een videocall of bel <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a>.</p>
       <div><a class="he-knop he-knop--donker" href="/contact/">Plan een videocall</a></div>
     </div>
     <figure class="he-persoon">
       <img class="he-persoon__foto" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="120" height="120" loading="lazy">
       <div class="he-persoon__tekst">
-        <blockquote class="he-persoon__citaat">“Bel of mail me gerust. Binnen 1 werkdag heb je antwoord.”</blockquote>
+        <blockquote class="he-persoon__citaat">“Bel of mail me gerust. Binnen {{ partial "feit.html" "reactietermijn" }} heb je antwoord.”</blockquote>
         <figcaption class="he-label">Phi Pham, projectmanager</figcaption>
       </div>
     </figure>
@@ -233,7 +311,7 @@
 <!-- 6. Assistent. Ids en hb-klassen zijn haakjes voor static/js/homepage-b.js. -->
 <section class="he-assistent" id="vraag" aria-labelledby="he-assistent-titel">
   <div class="he-wrap he-assistent__wrap">
-    <p class="he-label">/ AI-assistent</p>
+    <p class="he-label">AI-assistent</p>
     <h2 class="he-h2 he-h2--klein" id="he-assistent-titel">Wat wil je weten over digitale toegankelijkheid?</h2>
     <p>Ik ben de AI-assistent van Proper Access. Je praat met een computerprogramma, niet met een medewerker. Stel je vraag over digitale toegankelijkheid, WCAG, de EAA, een audit of monitoring. Je krijgt meteen antwoord.</p>
 
@@ -276,7 +354,7 @@
 .he {
   --he-navy: #1F2937; --he-magenta: #A30D4B; --he-teal: #004050;
   --he-grijs: #f5f5f5; --he-zacht: rgba(31,41,55,.78); --he-rand: rgba(31,41,55,.15);
-  --he-mono: "JetBrains Mono", ui-monospace, monospace;
+  --he-mono: Nunito, system-ui, sans-serif; /* was JetBrains Mono; te technisch (feedback Lotte, 30-11-2026) */
   --he-kopfont: "Plus Jakarta Sans", system-ui, sans-serif;
   font-family: Nunito, system-ui, sans-serif; color: var(--he-navy);
   font-size: 17px; line-height: 1.6; background: #fff;
@@ -287,9 +365,9 @@
 .he a:focus-visible, .he button:focus-visible, .he input:focus-visible { outline: 3px solid var(--he-teal); outline-offset: 2px; }
 .he-wrap { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
 .he-magenta { color: var(--he-magenta); }
-.he-label { font-family: var(--he-mono); font-size: 14px; color: var(--he-zacht); }
+.he-label { font-family: var(--he-mono); font-size: 15px; font-weight: 600; color: var(--he-zacht); }
 .he-label.he-magenta { color: var(--he-magenta); }
-.he-label--klein { font-size: 13px; }
+.he-label--klein { font-size: 14px; }
 .he-label--mini { font-size: 12px; margin-bottom: 4px !important; }
 .he-kop { display: flex; flex-direction: column; gap: 14px; }
 .he-kop--smal { max-width: 760px; }
@@ -311,33 +389,85 @@
 .he-form__rij { display: flex; flex-wrap: wrap; gap: 8px; }
 .he-form__veld {
   flex: 1 1 260px; min-width: 0; min-height: 52px; box-sizing: border-box; padding: 0 16px;
-  border: 1.5px solid var(--he-navy); border-radius: 10px; font-family: var(--he-mono); font-size: 15px; color: var(--he-navy); background: #fff;
+  border: 1.5px solid var(--he-navy); border-radius: 10px; font-family: inherit; font-size: 16px; color: var(--he-navy); background: #fff;
 }
 .he-form__veld::placeholder { color: var(--he-zacht); opacity: 1; }
 .he-form__noot { margin-top: 4px !important; }
 
 .he-paneel { flex: 1 1 420px; min-width: 0; border: 1px solid var(--he-rand); border-radius: 12px; background: #fff; box-shadow: 0 12px 32px rgba(31,41,55,.08); overflow: hidden; }
-.he-paneel__kop { display: flex; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--he-rand); background: var(--he-grijs); font-family: var(--he-mono); font-size: 13px; color: var(--he-zacht); }
+.he-paneel__kop { display: flex; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--he-rand); background: var(--he-grijs); font-family: var(--he-mono); font-size: 14px; color: var(--he-zacht); }
 .he-paneel__body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 18px; }
-.he-paneel__titelrij { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
-.he-paneel__element { margin-top: 2px !important; font-family: var(--he-kopfont); font-weight: 700; font-size: 20px; }
-.he-badge { font-family: var(--he-mono); font-size: 13px; font-weight: 500; color: var(--he-magenta); border: 1px solid var(--he-magenta); padding: 3px 10px; border-radius: 999px; }
-.he-twee { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.he-twee .he-label { margin-bottom: 4px; }
 .he-klein { font-size: 15px; }
-.he-code { margin: 6px 0 0; padding: 14px 16px; background: var(--he-navy); color: #fff; border-radius: 8px; font-family: var(--he-mono); font-size: 13px; line-height: 1.6; white-space: pre-wrap; overflow-x: auto; }
 .he-paneel__voet { padding-top: 14px !important; border-top: 1px dashed var(--he-rand); }
 
-/* 2. Klantcitaat */
-.he-citaat { background: var(--he-grijs); border-bottom: 1px solid var(--he-rand); }
-.he-citaat__wrap { padding-top: 104px; padding-bottom: 104px; }
-.he-citaat__figuur { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
-.he-citaat__icoon { display: block; width: clamp(56px, 6vw, 72px); height: auto; fill: var(--he-magenta); }
-.he-citaat__tekst { margin: 0; display: flex; flex-direction: column; gap: 16px; font-size: 18px; }
-.he .he-citaat__eerste { font-family: var(--he-kopfont); font-weight: 700; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.3; letter-spacing: -0.01em; }
-.he-citaat__bron { display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid rgba(31,41,55,.25); }
-.he-citaat__naam { font-family: var(--he-kopfont); font-weight: 800; font-size: 18px; }
-.he-citaat__naam::after { content: ""; display: inline-block; width: 24px; height: 2px; margin-left: 14px; vertical-align: middle; background: var(--he-magenta); }
+/* Hero: voorbeeldbevinding met nagebouwde schermafbeelding */
+.he-bev__scherm { margin: 0; padding: 18px 18px 0; background: var(--he-grijs); border-bottom: 1px solid var(--he-rand); }
+.he-bev__site { display: flex; align-items: center; gap: 16px; padding: 12px 14px; background: #fff; border: 1px solid var(--he-rand); border-bottom: 0; border-radius: 8px 8px 0 0; }
+.he-bev__logo { width: 64px; height: 18px; border-radius: 4px; background: var(--he-teal); }
+.he-bev__nav { display: flex; gap: 10px; flex: 1; }
+.he-bev__nav span { width: 38px; height: 8px; border-radius: 4px; background: rgba(31,41,55,.22); }
+.he-bev__zoek { position: relative; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; border: 1.5px solid var(--he-navy); color: var(--he-navy); outline: 2.5px dashed var(--he-magenta); outline-offset: 5px; }
+.he-bev__pin { position: absolute; top: -20px; right: -20px; width: 24px; height: 24px; border-radius: 50%; background: var(--he-magenta); color: #fff; font-family: var(--he-kopfont); font-weight: 800; font-size: 13px; line-height: 24px; text-align: center; }
+.he-bev__sitebody { display: flex; flex-direction: column; gap: 8px; padding: 16px 14px 18px; background: #fff; border: 1px solid var(--he-rand); border-top: 1px solid var(--he-rand); }
+.he-bev__sitebody span { height: 8px; border-radius: 4px; background: rgba(31,41,55,.12); }
+.he-bev__sitebody span:nth-child(1) { width: 55%; height: 12px; background: rgba(31,41,55,.22); }
+.he-bev__sitebody span:nth-child(2) { width: 85%; }
+.he-bev__sitebody span:nth-child(3) { width: 70%; }
+.he-bev__body { gap: 16px; }
+.he-bev__titel { margin: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: 20px; line-height: 1.3; }
+.he-bev__meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px !important; font-size: 14px; color: var(--he-zacht); }
+.he-bev__meta b { color: var(--he-navy); font-weight: 700; }
+.he-bev__hoor .he-label, .he-bev__body .he-label { margin-bottom: 6px; }
+.he-bev__spraak { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.he-bev__zin { margin: 0 !important; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--he-magenta); border-radius: 10px 10px 10px 2px; }
+.he-bev__zin--goed { border-color: var(--he-teal); }
+.he-bev__wanneer { font-size: 13px; font-weight: 600; color: var(--he-magenta); }
+.he-bev__zin--goed .he-bev__wanneer { color: var(--he-teal); }
+.he-bev__citaat { font-family: var(--he-kopfont); font-weight: 700; font-size: 17px; }
+.he-bev__code { margin: 0; padding: 10px 12px; border: 1px solid var(--he-rand); border-radius: 8px; background: #fff; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.7; color: var(--he-navy); }
+.he-bev__regel { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+.he-bev__regel--weg { color: var(--he-magenta); text-decoration: line-through; text-decoration-thickness: 1px; }
+.he-bev__regel--erbij { color: var(--he-teal); font-weight: 600; }
+@media (max-width: 420px) { .he-bev__spraak { grid-template-columns: 1fr; } }
+
+/* Klantcitaat in het bewijsblok */
+.he-citaten { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 32px; }
+.he-citaten li { margin: 0; }
+.he-citaat { margin: 0; height: 100%; border-left: 3px solid var(--he-magenta); padding-left: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+.he-citaat__tekst { margin: 0; padding: 0; border: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.4; font-style: normal; color: #fff; }
+.he-citaat__bron { color: rgba(255,255,255,.88); }
+.he-citaat__naam { font-weight: 800; color: #fff; }
+
+/* 2. Pakket. Donker, zodat het aanbod opvalt. */
+.he-pakket { background: var(--he-navy); color: #fff; }
+.he-pakket .he-label.he-magenta { color: #fff; }
+.he-pakket .he-h2 { color: #fff; }
+.he-pakket__wrap { padding-top: 104px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 48px; }
+.he-pakket__rij { display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch; }
+.he-pakket__inhoud { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 32px; padding: 32px; border: 1px solid rgba(255,255,255,.6); border-radius: 12px; }
+.he-pakket__tekst { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.he-pakket__h3 { margin: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: 22px; line-height: 1.3; color: #fff; }
+.he-pakket__inhoud .he-pakket__h3 { margin-bottom: -12px; }
+.he-pakket__tekst { padding-top: 33px; }
+.he-vinkjes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; font-size: 18px; }
+.he-vinkjes li { position: relative; padding-left: 36px; }
+.he-vinkjes li::before { content: ""; position: absolute; left: 0; top: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A30D4B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center / 14px no-repeat; }
+.he-stappen { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.he-stap { display: flex; gap: 20px; }
+.he-stap__as { display: flex; flex-direction: column; align-items: center; }
+.he-stap__nr { width: 40px; height: 40px; flex: none; border: 1px solid #fff; background: #fff; color: var(--he-navy); display: flex; align-items: center; justify-content: center; font-family: var(--he-mono); font-size: 14px; }
+.he-stap__nr--accent { border-color: #fff; background: var(--he-magenta); color: #fff; }
+.he-stap__lijn { width: 1px; flex-grow: 1; min-height: 20px; background: rgba(255,255,255,.6); }
+.he-stap__tekst { padding: 6px 0 24px; }
+.he-stap--laatste .he-stap__tekst { padding-bottom: 0; }
+.he-stap__titel { font-family: var(--he-kopfont); font-weight: 700; font-size: 18px; }
+.he-stap__titel + p { margin-top: 2px; }
+.he-waarde { display: block; width: fit-content; margin-top: 6px !important; padding: 1px 8px; border: 1px solid rgba(255,255,255,.6); border-radius: 6px; font-family: var(--he-mono); font-size: 14px; font-weight: 600; }
+.he-prijs { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.35); }
+.he-pakket .he-knop:hover { background: #fff; color: var(--he-navy); }
+.he-prijs__bedrag { font-family: var(--he-kopfont); font-weight: 800; font-size: 44px; line-height: 1; }
+.he-prijs__oud { margin-right: 12px; font-size: 26px; font-weight: 700; color: rgba(255,255,255,.85); text-decoration-thickness: 2px; }
+.he-prijs__noot { margin-top: 6px !important; font-size: 15px; color: rgba(255,255,255,.85); }
 
 /* 3. Diensten */
 .he-diensten__wrap { padding-top: 120px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 48px; }
@@ -371,7 +501,7 @@
 .he-vergelijk__vak--pa { border-color: var(--he-navy); }
 .he-paneel__kop--donker { background: var(--he-navy); color: #fff; border-bottom-color: var(--he-navy); }
 .he-vergelijk__body { padding: 24px; display: flex; flex-direction: column; gap: 16px; }
-.he-sc-lijst { list-style: none; margin: 0; padding: 0; font-family: var(--he-mono); font-size: 13px; }
+.he-sc-lijst { list-style: none; margin: 0; padding: 0; font-family: var(--he-mono); font-size: 14px; }
 .he-sc-lijst li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--he-rand); margin: 0; }
 .he-sc-lijst li:last-child { border-bottom: 1px solid var(--he-rand); }
 .he-element { border: 1px solid var(--he-rand); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
@@ -388,7 +518,7 @@
 .he-bewijs__lead { color: rgba(255,255,255,.88); }
 .he-cijfers { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
 .he-cijfer { border-top: 1px solid rgba(255,255,255,.35); padding-top: 20px; }
-.he-cijfer dt { font-family: var(--he-mono); font-size: 13px; color: rgba(255,255,255,.85); }
+.he-cijfer dt { font-family: var(--he-mono); font-size: 14px; color: rgba(255,255,255,.85); }
 .he-cijfer dd { margin: 8px 0 0; font-family: var(--he-kopfont); font-weight: 800; font-size: 52px; line-height: 1; }
 .he-bewijs__peil { color: rgba(255,255,255,.85); margin-top: -32px !important; }
 .he-klanten { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
@@ -410,7 +540,7 @@
 .he-vraagform__veld { font-family: inherit; font-size: 16px; }
 .he-vraagchips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .he-vraagchips li { margin: 0; }
-.he-vraagchips .hb-chip { min-height: 44px; padding: 0 16px; border: 1px solid var(--he-navy); border-radius: 999px; background: #fff; color: var(--he-navy); font-family: var(--he-mono); font-size: 13px; cursor: pointer; }
+.he-vraagchips .hb-chip { min-height: 44px; padding: 0 16px; border: 1px solid var(--he-navy); border-radius: 999px; background: #fff; color: var(--he-navy); font-family: var(--he-mono); font-size: 14px; cursor: pointer; }
 .he-vraagchips .hb-chip:hover { border-color: var(--he-magenta); color: var(--he-magenta); }
 .he-vraagchips .hb-chip:disabled { opacity: .6; cursor: wait; }
 .he-opnieuw { align-self: flex-start; background: none; border: 0; padding: 10px 0; min-height: 44px; font: inherit; font-weight: 700; color: var(--he-teal); text-decoration: underline; cursor: pointer; }
@@ -436,10 +566,12 @@
   .he-punt { padding-right: 0; }
   .he-cijfer dd { font-size: 40px; }
   .he-intro__wrap { padding-top: 56px; padding-bottom: 56px; gap: 40px; }
-  .he-citaat__wrap { padding-top: 64px; padding-bottom: 64px; }
+  .he-pakket__wrap { padding-top: 64px; padding-bottom: 64px; gap: 32px; }
+  .he-pakket__inhoud { padding: 24px; }
+  .he-pakket__inhoud, .he-pakket__tekst { flex-basis: 100%; }
+  .he-pakket__tekst { padding-top: 0; }
   .he-diensten__wrap { padding-top: 72px; padding-bottom: 64px; }
   .he-intro__tekst, .he-paneel { flex-basis: 100%; }
-  .he-twee { grid-template-columns: 1fr; }
   .he-dienst { padding-right: 0; }
   .he-diensten__rij { grid-template-columns: 1fr; }
 }

@@ -29,7 +29,7 @@ service:
 <p class="gp-hero__lead">Je laat je websites onderzoeken en je webredactie leert hoe ze de content toegankelijk houdt. Audits, hercontroles, een tool voor je webredactie en een Community met trainingen, in één pakket.</p>
 <div class="gp-actions">
 <a class="gp-btn gp-btn--primary" href="#aanvragen">Vraag het gemeentepakket aan<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="gp-btn gp-btn--outline" href="tel:+31855055890">Bel 085 5055 890</a>
+<a class="gp-btn gp-btn--outline" href="tel:{{< feit contact.telefoon_tel >}}">Bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 <div class="gp-summary">
@@ -139,12 +139,12 @@ service:
 <section class="gp-section gp-section--grey">
 <div class="gp-wrap">
 <div class="gp-stats">
-<div><p class="gp-stats__num">950+</p><p class="gp-stats__label">audits sinds 2019</p></div>
+<div><p class="gp-stats__num">{{< feit track_record.audits >}}+</p><p class="gp-stats__label">audits sinds {{< feit track_record.sinds >}}</p></div>
 <div><p class="gp-stats__num">236</p><p class="gp-stats__label">opdrachten</p></div>
 <div><p class="gp-stats__num">63</p><p class="gp-stats__label">opdrachtgevers</p></div>
 <div><p class="gp-stats__num">40%</p><p class="gp-stats__label">komt terug voor een tweede opdracht</p></div>
 </div>
-<p class="gp-peildatum">Peildatum 7 augustus 2026.</p>
+<p class="gp-peildatum">Peildatum {{< feit track_record.peildatum >}}.</p>
 <h2 class="gp-clients__title">Wij werken onder meer voor</h2>
 <ul class="gp-clients">
 <li>Provincie Noord-Holland</li>
@@ -172,7 +172,7 @@ service:
 </div>
 <div class="gp-cta__side">
 <a class="gp-btn gp-btn--white" href="/contact/">Neem contact op</a>
-<a class="gp-cta__tel" href="tel:+31855055890">Of bel 085 5055 890</a>
+<a class="gp-cta__tel" href="tel:{{< feit contact.telefoon_tel >}}">Of bel {{< feit contact.telefoon >}}</a>
 </div>
 </div>
 <p class="gp-cta__more"><a href="/digitale-toegankelijkheid-overheid/">Lees over digitale toegankelijkheid bij de overheid</a></p>

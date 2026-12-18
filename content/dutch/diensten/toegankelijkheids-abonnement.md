@@ -90,7 +90,7 @@ Beide trainingen zijn interactief en hands-on. Na de trainingen maakt je team aa
 
 Benieuwd wat een abonnement voor jouw organisatie kan betekenen? Neem contact op voor een vrijblijvend gesprek.
 
-[Neem contact op →](/contact/) · [Bel ons: 085 5055 890 →](tel:+31855055890)
+[Neem contact op →](/contact/) · [Bel ons: {{< feit contact.telefoon >}} →](tel:{{< feit contact.telefoon_tel >}})
 
 {{< /section-cta >}}
 

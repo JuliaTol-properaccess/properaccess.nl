@@ -1,5 +1,5 @@
 {{- $title := .Get "title" -}}
-{{- $prijs := .Get "prijs" -}}
+{{- $prijs := partial "feiten-invullen.html" (.Get "prijs") -}}
 {{- $link := .Get "link" -}}
 {{- $cta := .Get "cta" -}}
 <article class="dienst-kaart">

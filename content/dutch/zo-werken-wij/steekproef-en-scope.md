@@ -35,7 +35,7 @@ trust:
 
 {{< section-full >}}
 
-De meeste audits beginnen met een mail. Je beschrijft wat er getest moet worden, welke deadline er staat, en of er eerder iemand naar gekeken heeft. Wij vragen door waar nodig en sturen binnen 1 werkdag een offerte met scope, type audit, prijs en doorlooptijd. Een kennismakingsgesprek hoeft niet, maar mag wel.
+De meeste audits beginnen met een mail. Je beschrijft wat er getest moet worden, welke deadline er staat, en of er eerder iemand naar gekeken heeft. Wij vragen door waar nodig en sturen binnen {{< feit reactietermijn >}} een offerte met scope, type audit, prijs en doorlooptijd. Een kennismakingsgesprek hoeft niet, maar mag wel.
 
 Scope en steekproef leggen we expliciet vast. Een audit van "de website" klinkt simpel, maar bij elke website komen we situaties tegen die om een keuze vragen. Hieronder leggen we uit welke keuzes dat zijn.
 
@@ -57,16 +57,16 @@ De standaard. We toetsen alle 55 succescriteria van WCAG 2.2 op niveau A en AA, 
 {{< /section-card >}}
 {{< section-card title="Contentaudit" >}}
 
-Alleen de content, niet de techniek. Geschikt als de techniek bij een externe leverancier ligt en je daar zelf niets aan kunt veranderen. We toetsen 33 succescriteria. Eventuele technische problemen schrijven we wel op, zodat je leverancier ermee aan de slag kan.
+Alleen de content, niet de techniek. Geschikt als de techniek bij een externe leverancier ligt en je daar zelf niets aan kunt veranderen. We toetsen 33 succescriteria. Een technisch probleem dat binnen het systeemonderzoek van je leverancier valt, melden we je apart, buiten het rapport.
 
 [Lees over de contentaudit →](/contentaudit/)
 
 {{< /section-card >}}
-{{< section-card title="Techniek- of systeemaudit" >}}
+{{< section-card title="Techniekaudit" >}}
 
 Voor softwareleveranciers en productteams die een component, plug-in of compleet platform laten toetsen. We toetsen 48 succescriteria: alles behalve de criteria die over multimedia en pure content gaan.
 
-[Lees over de techniek- of systeemaudit →](/techniekaudit/)
+[Lees over de techniekaudit →](/techniekaudit/)
 
 {{< /section-card >}}
 {{< section-card title="Hercontrole" >}}
@@ -126,7 +126,7 @@ Test je een app? Dan stellen we een aparte steekproef en een apart rapport op pe
 {{< section-full title="Waarom een steekproef genoeg is" >}}
 
 We krijgen geregeld de vraag of tien pagina's genoeg zijn op een site met tweeduizend URL's. In
-ruim 950 audits sinds 2019 zagen we dat de problemen vrijwel altijd in de templates zitten. Een
+ruim {{< feit track_record.audits >}} audits sinds {{< feit track_record.sinds >}} zagen we dat de problemen vrijwel altijd in de templates zitten. Een
 pagina toevoegen die dezelfde template gebruikt, levert dan dezelfde bevinding nog een keer op.
 Die tijd besteed je beter aan het uitwerken van oplossingen. Zitten er uitzonderingen tussen,
 zoals een kaartmodule of een pdf-viewer, dan nemen we die er apart bij.
@@ -137,7 +137,7 @@ zoals een kaartmodule of een pdf-viewer, dan nemen we die er apart bij.
 
 ## Klaar voor stap 1?
 
-Stuur een mail met wat je wilt laten testen en je deadline. Binnen 1 werkdag sturen we een offerte met scope, steekproef en prijs.
+Stuur een mail met wat je wilt laten testen en je deadline. Binnen {{< feit reactietermijn >}} sturen we een offerte met scope, steekproef en prijs.
 
 [Stuur ons een mail](/contact/) [Bekijk wat een audit kost](/toegankelijkheidsonderzoek/#prijzen)
 

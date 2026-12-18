@@ -39,7 +39,7 @@ Het **Besluit digitale toegankelijkheid overheid (BDTO)** is al sinds 2018 van k
 Dat laatste is een juridisch begrip uit het aanbestedingsrecht, en geen kwestie van subsidie. Er gelden drie voorwaarden, die allemaal moeten kloppen: de organisatie is opgericht om te voorzien in behoeften van algemeen belang zonder industrieel of commercieel karakter, ze heeft rechtspersoonlijkheid, en ze wordt in hoofdzaak door de overheid gefinancierd, staat onder toezicht van de overheid of heeft een bestuur waarvan de overheid meer dan de helft benoemt. Een museum met een subsidie valt er dus niet automatisch onder. Twijfel je, leg het dan voor aan een jurist.
 
 **Wat moet je doen?**
-- Voldoen aan WCAG 2.1 niveau AA (via de EN 301 549-norm)
+- Voldoen aan EN 301 549 (met daarin WCAG 2.1 niveau AA)
 - Een toegankelijkheidsverklaring publiceren op je website
 - Die verklaring registreren bij DigiToegankelijk
 
@@ -91,6 +91,6 @@ Ook als je organisatie formeel niet onder deze wetten valt, zijn er goede redene
 
 Ongeacht welke wet voor jou geldt: de eerste stap is inzicht. Laat je website testen, zodat je weet wat er moet gebeuren.
 
-[Vraag een mini-audit aan](/webshop-quickscan/) (495 euro exclusief btw). Dan weet je binnen een paar dagen waar je staat en welke wet op jouw organisatie van toepassing is.
+[Vraag een mini-audit aan](/webshop-quickscan/) ({{< feit prijzen.mini_audit >}} exclusief btw). Dan weet je binnen een paar dagen waar je staat en welke wet op jouw organisatie van toepassing is.
 
 Heb je een onderbouwing nodig die standhoudt richting het Register of een toezichthouder, dan is een [toegankelijkheidsaudit](/toegankelijkheidsonderzoek/) de volgende stap.

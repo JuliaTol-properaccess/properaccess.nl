@@ -181,7 +181,7 @@ Zet de zoom van je browser op 400%, met Ctrl en + of met Cmd en + op een Mac. Va
 
 {{< route-stap n="03" title="Laat een gratis tool meekijken" >}}
 
-Met de [WCAG Radar van Proper Access](/tools/wcag-radar/) loop je 50 checks langs, waarvan er 29 gratis zijn en zonder account werken. Voor pdf's is er de [pdf-checker](/tools/pdf-checker/). Een tool herkent ongeveer 30% van de succescriteria, dus je ziet hiermee de grofste dingen.
+Met de [WCAG Radar van Proper Access](/tools/wcag-radar/) loop je 50 checks langs, waarvan er 29 gratis zijn en zonder account werken. Voor pdf's is er de [PDF-tool](https://pdf.properaccess.nl/). Een tool herkent ongeveer 30% van de succescriteria, dus je ziet hiermee de grofste dingen.
 
 {{< /route-stap >}}
 
@@ -197,7 +197,7 @@ Of een foutmelding echt wordt voorgelezen, of je met alleen het toetsenbord door
 
 {{< kolom-tekst >}}
 
-De prijs volgt de omvang en de complexiteit van je site, want het werk is handwerk. Een mini-audit levert binnen een paar dagen een eerste beeld op. Een volledig onderzoek begint bij ongeveer € 2.175 voor een eenvoudige site, en de meeste websites vallen in de categorie gemiddeld. Alle bedragen zijn exclusief btw.
+De prijs volgt de omvang en de complexiteit van je site, want het werk is handwerk. Een mini-audit levert binnen een paar dagen een eerste beeld op. Een volledig onderzoek begint bij ongeveer {{< feit prijzen.audit.eenvoudig >}} voor een eenvoudige site, en de meeste websites vallen in de categorie gemiddeld. Alle bedragen zijn exclusief btw.
 
 Wat de prijs bepaalt is het aantal unieke paginatypes en de hoeveelheid interactie, niet het aantal pagina's. Een webshop met vijfduizend productpagina's kan goedkoper uitvallen dan een gemeentesite met veertig formulieren.
 
@@ -211,11 +211,11 @@ De hele lijst, plus zes vragen die je aan elk bureau kunt stellen voordat je een
 
 | Onderzoek | Indicatieprijs |
 | --- | --- |
-| Mini-audit, tot 5 uur | € 495 |
-| Eenvoudige website | circa € 2.175 |
-| Gemiddelde website | circa € 2.850 |
-| Gemiddeld-complexe website | circa € 3.675 |
-| Complexe website | circa € 4.350 |
+| Mini-audit, tot 5 uur | {{< feit prijzen.mini_audit >}} |
+| Eenvoudige website | circa {{< feit prijzen.audit.eenvoudig >}} |
+| Gemiddelde website | circa {{< feit prijzen.audit.gemiddeld >}} |
+| Gemiddeld-complexe website | circa {{< feit prijzen.audit.gemiddeld_complex >}} |
+| Complexe website | circa {{< feit prijzen.audit.complex >}} |
 
 {{< /kolom-naast >}}
 
@@ -223,8 +223,8 @@ De hele lijst, plus zes vragen die je aan elk bureau kunt stellen voordat je een
 
 {{< section-split title="Weten waar jouw website staat?" photos="/images/julia.webp,/images/phi.jpeg" contact="true" >}}
 
-We doen dit sinds 2019 en we bouwen of beheren zelf geen websites, dus we keuren nooit ons eigen werk. Elk rapport wordt door drie mensen bekeken voordat het de deur uit gaat.
+We doen dit sinds {{< feit track_record.sinds >}} en we bouwen of beheren zelf geen websites, dus we keuren nooit ons eigen werk. Elk rapport wordt door drie mensen bekeken voordat het de deur uit gaat.
 
-[Vraag een offerte aan](/offerte-wcag-onderzoek/) en je krijgt binnen 1 werkdag een prijs die klopt met het werk. Liever eerst overleggen? Bel of mail, we reageren binnen een werkdag.
+[Vraag een offerte aan](/offerte-wcag-onderzoek/) en je krijgt binnen {{< feit reactietermijn >}} een prijs die klopt met het werk. Liever eerst overleggen? Bel of mail, we reageren binnen {{< feit reactietermijn >}}.
 
 {{< /section-split >}}

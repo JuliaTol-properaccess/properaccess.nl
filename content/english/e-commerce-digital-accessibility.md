@@ -6,16 +6,6 @@ slug: "e-commerce-digital-accessibility"
 layout: "service-en"
 llms_group: "sectors"
 description: "Is your webshop ready for the European Accessibility Act? We test the whole buying journey, report per element and help your team fix what we find."
-source_context:
-  title: "Sources and currency"
-  updated_label: "Last checked"
-  date: "2026-10-24"
-  date_display: "24 October 2026"
-  expert: "The guidance is reviewed by Proper Access's senior accessibility auditors."
-  sources_label: "Sources"
-  sources:
-    - { label: "European Union: European Accessibility Act (Directive (EU) 2019/882)", url: "https://eur-lex.europa.eu/eli/dir/2019/882/oj" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
 keywords:
   - e-commerce accessibility
   - webshop WCAG
@@ -103,6 +93,6 @@ faqs:
   - question: "How long until my webshop is accessible?"
     answer: "A mini audit gives you results within a week. A full audit takes three to five weeks. Implementation depends on your development capacity, and we're happy to help you plan realistically."
   - question: "What does an audit cost?"
-    answer: "It depends on the size and complexity of your webshop. A simple shop on a standard template starts from approximately €2,625, a medium shop with filters, accounts and several payment methods is around €2,850, a shop with login, a configurator or complex filters around €3,675, and an international or custom shop around €4,350. A webshop starts higher than a plain website because we test the full checkout. All prices exclude 21% VAT; you get a quote with the scope and the hours before we start."
+    answer: "It depends on the size and complexity of your webshop. A simple shop on a standard template starts from approximately {{< feit prijzen.webshop.eenvoudig >}}, a medium shop with filters, accounts and several payment methods is around {{< feit prijzen.webshop.gemiddeld >}}, a shop with login, a configurator or complex filters around {{< feit prijzen.webshop.complex >}}, and an international or custom shop around {{< feit prijzen.webshop.maatwerk >}}. A webshop starts higher than a plain website because we test the full checkout. All prices exclude 21% VAT; you get a quote with the scope and the hours before we start."
 translationKey: "e-commerce"
 ---

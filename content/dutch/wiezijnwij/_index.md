@@ -25,7 +25,7 @@ features:
     image: "/images/logos.webp"
     content: "Hoe kies je de beste partner voor zoiets belangrijk en omvangrijk als digitale toegankelijkheid? Ervaring, reputatie, continuïteit en certificering zijn de belangrijkste argumenten."
     bulletpoints:
-      - "950+ audits uitgevoerd sinds 2019"
+      - "{{< feit track_record.audits >}}+ audits uitgevoerd sinds {{< feit track_record.sinds >}}"
       - "Duidelijke tarieven"
       - "Sterk technisch team"
       - "IAAP-gecertificeerd sinds 2023: WAS en CPACC"

@@ -17,19 +17,6 @@ keywords:
   - e-learning toegankelijkheid
   - EAA onderwijs
   - BDTO onderwijs
-source_context:
-  title: "Bron en actualiteit"
-  updated_label: "Laatst gecontroleerd"
-  date: "2026-11-06"
-  date_display: "6 november 2026"
-  expert: "De wettelijke informatie is gecontroleerd door de senior auditors van Proper Access."
-  sources_label: "Bronnen"
-  sources:
-    - { label: "Besluit digitale toegankelijkheid overheid (wetten.nl)", url: "https://wetten.overheid.nl/BWBR0040936" }
-    - { label: "European Accessibility Act, richtlijn (EU) 2019/882", url: "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32019L0882" }
-    - { label: "Register van toegankelijkheidsverklaringen", url: "https://www.toegankelijkheidsverklaring.nl/register" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
-
 trust:
   label: "Onderzoek gedaan voor onder meer"
   names:
@@ -71,7 +58,7 @@ sections:
       - "**Hercontrole en een uur nabespreking** zitten in de prijs"
     buttons:
       - { label: "Plan een kennismaking", link: "/contact/", pijl: true }
-      - { label: "Bel 085 5055 890", link: "tel:+31855055890", variant: "outline" }
+      - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "outline" }
     visual: "visual-toets"
 
   - type: trust
@@ -164,18 +151,17 @@ sections:
     items:
       - kicker: "Volledige audit"
         vanaf: true
-        prijs: "€ 2.175"
-        text: "Inclusief de eerste hercontrole binnen twaalf weken na het rapport en een uur nabespreking."
+        prijs: "{{< feit prijzen.audit.eenvoudig >}}"
+        text: "Inclusief de eerste hercontrole binnen {{< feit hercontrole >}} na het rapport en een uur nabespreking."
         stijl: "accent"
         button: { label: "Vraag een offerte aan", link: "/offerte-wcag-onderzoek/" }
       - kicker: "Mini-audit"
-        prijs: "€ 495"
+        prijs: "{{< feit prijzen.mini_audit >}}"
         text: "Eerst weten waar je staat? Een senior auditor kijkt met de hand naar de belangrijkste onderdelen. Het rapport heb je binnen 5 werkdagen."
         stijl: "rand"
         button: { label: "Vraag een mini-audit aan", link: "/webshop-quickscan/", variant: "outline" }
       - kicker: "Vragen na het rapport"
-        vanaf: true
-        prijs: "€ 20"
+        prijs: "{{< feit prijzen.strippenkaart.per_vraag_10 >}}"
         text: "Via de strippenkaart. Eén strip is één vraag."
         stijl: "grijs"
         button: { label: "Over de strippenkaart", link: "/strippenkaart/", variant: "tekst" }
@@ -188,10 +174,10 @@ sections:
     text: "Plan een kennismaking. We kijken samen wat er in jullie leeromgeving zit en wat we onderzoeken."
     buttons:
       - { label: "Plan een kennismaking", link: "/contact/", variant: "licht", pijl: true }
-      - { label: "Bel 085 5055 890", link: "tel:+31855055890", variant: "spook" }
+      - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "spook" }
 
   - type: feiten
-    peildatum: "7 augustus 2026"
+    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---

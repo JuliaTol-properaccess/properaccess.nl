@@ -48,7 +48,7 @@
         <details class="faq-item">
           <summary class="faq-question">{{ .question }}</summary>
           <div class="faq-answer">
-            {{ $page.RenderString (dict "display" "block") .answer }}
+            {{ $page.RenderString (dict "display" "block") (partial "feiten-invullen.html" .answer) }}
           </div>
         </details>
       {{ end }}

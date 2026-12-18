@@ -3,9 +3,11 @@
   Staat op elke Nederlandse pagina (zie baseof.html). De vorige header,
   header-minimaal.html, blijft bestaan: terugzetten is één regel in baseof.
 
-  Logo, zes links, de knop "Zoeken" en de knop "Offerte audit". Niet sticky,
-  net als het prototype. Geen link naar de Engelse site en geen portaallink:
-  zo staat het in het prototype (Julia, 22-11-2026).
+  Logo, zes links, de link "English", de knop "Zoeken" en de knop "Offerte
+  audit". Niet sticky, net als het prototype. Geen portaallink: zo staat het in
+  het prototype (Julia, 22-11-2026). "English" stond er ook niet in en is er op
+  10-12-2026 op verzoek van Julia bij gekomen. Hij gaat naar de Engelse versie
+  van deze pagina als die bestaat, anders naar /en/.
 
   "Zoeken" stond niet in het prototype en is er op 22-11-2026 op verzoek van
   Julia bij gekomen. De knop opent het zoekvenster van partials/search-modal.html;
@@ -15,9 +17,9 @@
 
   Actieve link: aria-current="page" als de link precies naar deze pagina gaat,
   aria-current="true" als deze pagina eronder valt (een blogartikel onder
-  "/ kennis"). Beide krijgen de stijl uit het prototype: magenta, onderstreept.
+  "Kennis"). Beide krijgen de stijl uit het prototype: magenta, onderstreept.
 
-  Onder 960 pixels past de lijst niet in de balk (gemeten: vanaf 930 past
+  Onder 1040 pixels past de lijst niet in de balk (gemeten met "English": vanaf 1030 past
   hij op één regel). Dan verschijnt een knop
   "Menu" die de lijst toont en verbergt (disclosure, geen modaal venster).
   Escape sluit de lijst en zet de focus terug op de knop. Zonder JavaScript
@@ -25,12 +27,12 @@
 */}}
 {{ $hier := .RelPermalink }}
 {{ $links := slice
-  (dict "label" "/ onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
-  (dict "label" "/ training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
-  (dict "label" "/ tools" "href" "/tools/" "onder" (slice "/tools/"))
-  (dict "label" "/ kennis" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/academy/" "/eaa/"))
-  (dict "label" "/ over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
-  (dict "label" "/ contact" "href" "/contact/" "onder" (slice "/contact/"))
+  (dict "label" "Onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
+  (dict "label" "Training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
+  (dict "label" "Tools" "href" "/tools/" "onder" (slice "/tools/"))
+  (dict "label" "Kennis" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/academy/" "/eaa/"))
+  (dict "label" "Over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
+  (dict "label" "Contact" "href" "/contact/" "onder" (slice "/contact/"))
 }}
 <header class="hn" id="hn">
   <div class="hn__bar">
@@ -58,6 +60,9 @@
           {{ end }}
           <li><a class="hn__link" href="{{ .href }}"{{ with $huidig }} aria-current="{{ . }}"{{ end }}>{{ .label }}</a></li>
         {{ end }}
+        {{- $en := "/en/" -}}
+        {{- range .Translations -}}{{- if eq .Language.Name "en" -}}{{- $en = .RelPermalink -}}{{- end -}}{{- end }}
+        <li><a class="hn__link" href="{{ $en }}" lang="en" hreflang="en">English</a></li>
       </ul>
     </nav>
     <div class="hn__acties">
@@ -80,7 +85,7 @@
   .hn__logo img { height: 2rem; width: auto; max-width: none; flex: none; }
   .hn__lijst {
     list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 24px;
-    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 14px;
+    font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 600;
   }
   .hn__lijst li { margin: 0; padding: 0; }
   .hn__lijst li::before { content: none; }
@@ -90,7 +95,7 @@
   .hn__acties { display: flex; align-items: center; gap: 12px; flex: none; }
   .hn__zoek {
     display: inline-flex; align-items: center; gap: 8px; cursor: pointer; min-height: 44px;
-    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 14px; color: #1F2937;
+    font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 600; color: #1F2937;
     background: none; border: 0; padding: 8px 6px;
   }
   .hn__zoek:hover { color: #A30D4B; text-decoration: underline; text-underline-offset: 6px; }
@@ -105,7 +110,7 @@
   .hn__cta[aria-current]:hover { background: #A30D4B; color: #fff; }
   .hn__toggle {
     display: inline-flex; align-items: center; gap: 10px; cursor: pointer; min-height: 44px;
-    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 14px; color: #1F2937;
+    font-family: Nunito, system-ui, sans-serif; font-size: 16px; font-weight: 600; color: #1F2937;
     background: #fff; border: 1.5px solid #1F2937; border-radius: 10px; padding: 8px 14px;
   }
   .hn__toggle[hidden] { display: none; }
@@ -115,9 +120,9 @@
   .hn__toggle[aria-expanded="true"] .hn__streepjes span:last-child { transform: translateY(-3px) rotate(-45deg); }
   .hn a:focus-visible, .hn button:focus-visible { outline: 3px solid #A30D4B; outline-offset: 3px; }
 
-  /* Onder 960 pixels: logo, Menu en Offerte audit op één regel. De lijst
+  /* Onder 1040 pixels: logo, Menu en Offerte audit op één regel. De lijst
      klapt open onder de balk, over de volle breedte. */
-  @media (max-width: 960px) {
+  @media (max-width: 1040px) {
     .hn__nav { margin-left: auto; }
     .hn--js .hn__lijst {
       display: none; position: absolute; left: 0; right: 0; top: 100%;
@@ -163,8 +168,8 @@
   header.classList.add("hn--js");
   knop.hidden = false;
 
-  // Boven 960 pixels staat de lijst altijd in de balk en is de knop weg.
-  var smal = window.matchMedia("(max-width: 960px)");
+  // Boven 1040 pixels staat de lijst altijd in de balk en is de knop weg.
+  var smal = window.matchMedia("(max-width: 1040px)");
   function zetKnop() {
     knop.style.display = smal.matches ? "" : "none";
     if (!smal.matches) zet(false);

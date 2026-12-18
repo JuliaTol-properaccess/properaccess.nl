@@ -8,18 +8,8 @@ slug: "about-us"
 aliases:
   - /en/proper_access_in_english/
 description: "Proper Access is an independent accessibility audit firm in Amsterdam. We audit websites and apps against WCAG 2.2 and EN 301 549, in English or Dutch."
-source_context:
-  title: "Sources and currency"
-  updated_label: "Last checked"
-  date: "2026-10-24"
-  date_display: "24 October 2026"
-  expert: "Reviewed by Proper Access's senior accessibility auditors."
-  sources_label: "Sources"
-  sources:
-    - { label: "Proper Access: Julia Tol, founder and senior auditor", url: "/en/authors/julia/" }
-    - { label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url: "https://www.w3.org/TR/WCAG22/" }
 tldr: |
-  Proper Access is an independent accessibility audit firm in Amsterdam. We audit websites and apps against WCAG 2.2 and EN 301 549, and we report per component: every finding sits with the element it belongs to, with a user story, a screenshot and a fix. We do not build websites and do not manage content, so we never audit our own work. Since 2019 we have done more than 950 audits, 236 assignments for 63 organisations, measured on 7 August 2026. Four in ten clients come back for a second audit. We report in English or Dutch at no extra cost.
+  Proper Access is an independent accessibility audit firm in {{< feit kantoren.hoofdkantoor.plaats >}}. We audit websites and apps against WCAG 2.2 and EN 301 549, and we report per component: every finding sits with the element it belongs to, with a user story, a screenshot and a fix. We do not build websites and do not manage content, so we never audit our own work. Since {{< feit track_record.sinds >}} we have done more than {{< feit track_record.audits >}} audits, {{< feit track_record.opdrachten >}} assignments for {{< feit track_record.opdrachtgevers >}} organisations, measured on {{< feit track_record.peildatum >}}. Four in ten clients come back for a second audit. We report in English or Dutch at no extra cost.
 keywords:
   - accessibility audit firm Netherlands
   - web accessibility auditors Amsterdam
@@ -28,11 +18,11 @@ keywords:
   - Proper Access
 
 banner:
-  badge: "Independent · Amsterdam · IAAP WAS-certified"
+  badge: "Independent · {{< feit kantoren.hoofdkantoor.plaats >}} · IAAP WAS-certified"
   title: "You need an auditor whose report your team can fix from, and whose findings hold up when a regulator asks"
   content: "Proper Access audits websites and apps for digital accessibility, against WCAG 2.2 and EN 301 549, for companies that serve consumers in the Netherlands and must comply with the European Accessibility Act, and for public sector bodies. Our clients are in the Netherlands, Sweden and Germany. We report in English or Dutch at no extra cost."
   bullets:
-    - "**More than 950 audits** of websites and apps since 2019, for 63 organisations (measured 7 August 2026)"
+    - "**More than {{< feit track_record.audits >}} audits** of websites and apps since {{< feit track_record.sinds >}}, for {{< feit track_record.opdrachtgevers >}} organisations (measured {{< feit track_record.peildatum >}})"
     - "**Independent:** we do not build websites, do not manage content and never audit our own work"
     - "**A report per component**, with a user story, a screenshot and a fix per finding"
   button:
@@ -85,13 +75,13 @@ sections:
       - "Questions run through [accessibility credits](/en/accessibility-credits/): one credit is one question, follow-ups in the same thread are free"
   - eyebrow: "Contact"
     title: "Send us your URL and you get a project estimate, with no obligations"
-    body: "Use the [contact page](/en/contact/), e-mail [info@properaccess.nl](mailto:info@properaccess.nl), or [schedule a video call](https://calendar.app.google/RhfgoqVD81WuFjVbA). We reply within one business day."
+    body: "Use the [contact page](/en/contact/), e-mail [info@properaccess.nl](mailto:info@properaccess.nl), or [schedule a video call](https://calendar.app.google/RhfgoqVD81WuFjVbA). We reply within {{< feit reactietermijn >}}."
     card_eyebrow: "Proper Access bv"
     card_icon: "location_on"
-    card_title: "Amsterdam"
+    card_title: "{{< feit kantoren.hoofdkantoor.plaats >}}"
     card_list:
-      - "Keizersgracht 520 H, 1017 EK Amsterdam, the Netherlands"
-      - "Phone or WhatsApp: [+31 85 5055 890](tel:+31855055890)"
+      - "{{< feit kantoren.hoofdkantoor.straat >}}, {{< feit kantoren.hoofdkantoor.postcode >}} {{< feit kantoren.hoofdkantoor.plaats >}}, the Netherlands"
+      - "Phone or WhatsApp: [{{< feit contact.telefoon >}}](tel:{{< feit contact.telefoon_tel >}})"
       - "[LinkedIn page of Proper Access](https://www.linkedin.com/company/proper-access-nl)"
       - "[Julia Tol on Medium](https://medium.com/@juliatol)"
       - "Chamber of Commerce (KVK): 95350985"

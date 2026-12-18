@@ -1,0 +1,94 @@
+{{/* Geeft één feit uit data/feiten.yaml terug, opgemaakt in de taal van de pagina.
+     Context: de sleutel als string, bijvoorbeeld "contact.telefoon". Staat een template met vaste
+     Nederlandse tekst ook op Engelse pagina's, geef dan de taal mee: (dict "sleutel" "reactietermijn" "taal" "nl").
+     Opgemaakte sleutels:
+       contact.telefoon                  NL nationaal, EN internationaal (+31)
+       contact.telefoon_nationaal        altijd de nationale vorm (0..)
+       contact.telefoon_internationaal   altijd de internationale vorm (+31 ..)
+       reactietermijn                    NL "1 werkdag", EN "1 business day"
+       hercontrole                       NL "12 weken", EN "12 weeks"
+       track_record.peildatum            NL "7 augustus 2026", EN "7 August 2026"
+       track_record.peildatum_maand      NL "augustus 2026", EN "August 2026"
+       prijzen.*                         bedrag: NL "€ 2.175" (vaste spatie), EN "€2,175"; met centen "€ 37,50" / "€37.50"
+       getal.prijzen.*                   alleen het getal in de notatie van de taal: "2.175" / "2,175"
+       centen.prijzen.*                  altijd met centen, voor een kolom bedragen: "€ 25,00"
+       prijzen.strippenkaart.per_vraag_N bundelprijs gedeeld door N strippen; per_vraag_vanaf = de laagste
+     Elke andere sleutel geeft de kale waarde uit het bestand (bv. "contact.telefoon_tel").
+     Een onbekende sleutel laat de build falen. */}}
+{{- $sleutel := . -}}
+{{- $taal := site.Language.Lang -}}
+{{- if reflect.IsMap . -}}
+  {{- $sleutel = .sleutel -}}
+  {{- $taal = .taal | default $taal -}}
+{{- end -}}
+{{- $f := site.Data.feiten -}}
+{{- $en := eq $taal "en" -}}
+{{- $nationaal := $f.contact.telefoon -}}
+{{- $internationaal := printf "+31 %s" (strings.TrimPrefix "0" $nationaal) -}}
+{{- $waarde := "" -}}
+{{- if eq $sleutel "contact.telefoon" -}}
+  {{- $waarde = cond $en $internationaal $nationaal -}}
+{{- else if eq $sleutel "contact.telefoon_nationaal" -}}
+  {{- $waarde = $nationaal -}}
+{{- else if eq $sleutel "contact.telefoon_internationaal" -}}
+  {{- $waarde = $internationaal -}}
+{{- else if eq $sleutel "reactietermijn" -}}
+  {{- $n := $f.reactietermijn_werkdagen -}}
+  {{- if $en -}}
+    {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "business day" "business days") -}}
+  {{- else -}}
+    {{- $waarde = printf "%d %s" $n (cond (eq $n 1) "werkdag" "werkdagen") -}}
+  {{- end -}}
+{{- else if eq $sleutel "hercontrole" -}}
+  {{- $n := $f.hercontrole_weken -}}
+  {{- $waarde = printf "%d %s" $n (cond $en (cond (eq $n 1) "week" "weeks") (cond (eq $n 1) "week" "weken")) -}}
+{{- else if or (eq $sleutel "track_record.peildatum") (eq $sleutel "track_record.peildatum_maand") -}}
+  {{- $d := time.AsTime $f.track_record.peildatum -}}
+  {{- $maanden := cond $en (slice "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December") (slice "januari" "februari" "maart" "april" "mei" "juni" "juli" "augustus" "september" "oktober" "november" "december") -}}
+  {{- $waarde = printf "%d %s %d" $d.Day (index $maanden (sub (int $d.Month) 1)) $d.Year -}}
+  {{- if eq $sleutel "track_record.peildatum_maand" -}}{{- $waarde = printf "%s %d" (index $maanden (sub (int $d.Month) 1)) $d.Year -}}{{- end -}}
+{{- else if or (hasPrefix $sleutel "prijzen.") (hasPrefix $sleutel "getal.prijzen.") (hasPrefix $sleutel "centen.prijzen.") -}}
+  {{- $pad := strings.TrimPrefix "centen." (strings.TrimPrefix "getal." $sleutel) -}}
+  {{- $bedrag := 0 -}}
+  {{- $sk := $f.prijzen.strippenkaart -}}
+  {{- if eq $pad "prijzen.strippenkaart.per_vraag_vanaf" -}}
+    {{- $bedrag = div (float $sk.strippen_100) 100 -}}
+    {{- range $k, $v := $sk -}}
+      {{- if hasPrefix $k "strippen_" -}}
+        {{- $per := div (float $v) (int (strings.TrimPrefix "strippen_" $k)) -}}
+        {{- if lt $per $bedrag -}}{{- $bedrag = $per -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else if hasPrefix $pad "prijzen.strippenkaart.per_vraag_" -}}
+    {{- $n := strings.TrimPrefix "prijzen.strippenkaart.per_vraag_" $pad -}}
+    {{- $bundel := index $sk (printf "strippen_%s" $n) -}}
+    {{- if not $bundel -}}{{- errorf "feit.html: geen strippenkaart van %s strippen (%q)" $n $sleutel -}}{{- end -}}
+    {{- $bedrag = div (float $bundel) (int $n) -}}
+  {{- else -}}
+    {{- $v := $f -}}
+    {{- range split $pad "." -}}
+      {{- if reflect.IsMap $v -}}{{- $v = index $v . -}}{{- else -}}{{- $v = nil -}}{{- end -}}
+    {{- end -}}
+    {{- if or (eq $v nil) (reflect.IsMap $v) (reflect.IsSlice $v) -}}
+      {{- errorf "feit.html: onbekende sleutel %q (zie data/feiten.yaml)" $sleutel -}}
+    {{- end -}}
+    {{- $bedrag = float $v -}}
+  {{- end -}}
+  {{- $decimalen := cond (and (eq $bedrag (math.Floor $bedrag)) (not (hasPrefix $sleutel "centen."))) 0 2 -}}
+  {{- $getal := lang.FormatNumberCustom $decimalen $bedrag (cond $en "- . ," "- , .") -}}
+  {{- if hasPrefix $sleutel "getal." -}}
+    {{- $waarde = $getal -}}
+  {{- else -}}
+    {{- $waarde = printf (cond $en "€%s" "€\u00a0%s") $getal -}}
+  {{- end -}}
+{{- else -}}
+  {{- $v := $f -}}
+  {{- range split $sleutel "." -}}
+    {{- if reflect.IsMap $v -}}{{- $v = index $v . -}}{{- else -}}{{- $v = nil -}}{{- end -}}
+  {{- end -}}
+  {{- if or (eq $v nil) (reflect.IsMap $v) (reflect.IsSlice $v) -}}
+    {{- errorf "feit.html: onbekende sleutel %q (zie data/feiten.yaml)" $sleutel -}}
+  {{- end -}}
+  {{- $waarde = string $v -}}
+{{- end -}}
+{{- return $waarde -}}

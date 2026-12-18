@@ -1,0 +1,3 @@
+{{- /* feiten.json: alle bedrijfsfeiten uit data/feiten.yaml, kaal en taalneutraal. De chatbot
+       (tools/chat-worker/worker.js) haalt dit op en maakt de opmaak zelf. Alleen op de NL-site. */ -}}
+{{- site.Data.feiten | jsonify (dict "indent" "  ") -}}

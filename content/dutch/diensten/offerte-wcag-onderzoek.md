@@ -19,7 +19,7 @@ keywords:
 # De vroegere features en vragen staan in de git-historie (vóór 22-11-2026).
 faqs:
   - question: Wat kost een toegankelijkheidsaudit?
-    answer: "De kosten hangen af van de omvang en complexiteit van je digitale product. Tot en met 31 december kost ons complete pakket voor een website € 2.795 exclusief btw, inclusief hercontrole. Voor een prijs op maat vul je het formulier hierboven in: binnen 1 werkdag heb je een offerte."
+    answer: "De kosten hangen af van de omvang en complexiteit van je digitale product. De meeste audits van een website kosten tussen € 2.195 en € 2.795 exclusief btw, inclusief hercontrole. Een eenvoudige website zit aan de onderkant, een gemiddelde website aan de bovenkant. Voor een prijs op maat vul je het formulier hierboven in: binnen {{< feit reactietermijn >}} heb je een offerte."
   - question: Hoe lang duurt een audit?
     answer: "Meestal 1 tot 4 weken. Dat hangt af van de omvang en complexiteit van je website."
   - question: Kan het ook sneller?
@@ -29,7 +29,7 @@ faqs:
   - question: Zijn de bevindingen openbaar?
     answer: "Dat kies je zelf. Je krijgt een besloten dashboard in ons klantportaal, waar alleen je eigen team in kan. Daarnaast is er een openbare HTML-versie van het rapport. Daar kun je in je toegankelijkheidsverklaring naar linken."
   - question: Wat gebeurt er na het rapport?
-    answer: "We bespreken het rapport een uur met je na. Daarna lost je team de problemen op, en binnen 12 weken doen we één hercontrole. Allebei zitten in de prijs. Vragen tijdens het oplossen lopen via de strippenkaart."
+    answer: "We bespreken het rapport een uur met je na. Daarna lost je team de problemen op, en binnen {{< feit hercontrole >}} doen we één hercontrole. Allebei zitten in de prijs. Vragen tijdens het oplossen lopen via de strippenkaart."
   - question: Lossen jullie de problemen ook op?
     answer: "Nee. We zijn onafhankelijk: ons oordeel hangt niet af van werk dat we daarna krijgen. Je eigen team of bureau lost de problemen op, met de oplossingen uit het rapport."
   - question: Kunnen jullie ook een app of PDF's onderzoeken?

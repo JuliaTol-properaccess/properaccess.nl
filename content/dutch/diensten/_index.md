@@ -18,7 +18,7 @@ techniek ook is onderzocht, door ons of door iemand anders.
 | --- | --- | --- | --- |
 | Volledig toegankelijkheidsonderzoek | Techniek en content samen, volgens WCAG-EM | 55 van de 55 | Organisaties die moeten aantonen dat ze voldoen aan de European Accessibility Act of het Besluit digitale toegankelijkheid overheid |
 | [Contentaudit](/contentaudit/) | Alleen wat je redactie beheert: teksten, koppenstructuur, alt-teksten, linkteksten, taal-attributen en PDF's | 33 van de 55 | Organisaties waar de techniek bij een externe leverancier ligt. Alleen mogelijk als de techniek ook is onderzocht |
-| [Techniek- of systeemaudit](/techniekaudit/) | De bouwstenen van je product: componenten, code en interactiepatronen, los van de content | 48 van de 55 | Softwareleveranciers, productteams en SaaS-partijen |
+| [Techniekaudit](/techniekaudit/) | De bouwstenen van je product: componenten, code en interactiepatronen, los van de content | 48 van de 55 | Softwareleveranciers, productteams en SaaS-partijen |
 | [App-audit](/app-toegankelijkheid-testen/) | Een iOS- of Android-app op echte toestellen, met VoiceOver en TalkBack | WCAG 2.1 met EN 301 549 | Organisaties met een mobiele app |
 | [Mini-audit](/webshop-quickscan/) | Een handmatige eerste blik op techniek, design en content | Steekproef, tot 5 uur | Organisaties die nog niet weten waar ze staan |
 
@@ -54,7 +54,7 @@ je site en zeggen wat we zouden doen.
 - Screenshots en code-voorbeelden bij de bevindingen.
 - Een CSV met alle bevindingen, zodat je ze in je eigen projectmanagement kunt inlezen.
 
-Een [hercontrole](/hercontrole/) doe je wanneer je zover bent. De richtlijn is binnen 12 weken na
+Een [hercontrole](/hercontrole/) doe je wanneer je zover bent. De richtlijn is binnen {{< feit hercontrole >}} na
 de audit, want hoe langer je wacht, hoe meer er in de tussentijd verandert. Later kan ook.
 
 Proper Access bouwt en beheert zelf geen websites. We keuren dus nooit ons eigen werk.

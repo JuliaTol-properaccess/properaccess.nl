@@ -14135,6 +14135,53 @@ html.dark .notice.info .notice-body {
   }
 }
 
+/* ── Kerncijfer: één getal uit een artikel als visual, met echte tekst ── */
+
+.case__body > .kerncijfer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.5rem 1.5rem;
+  align-items: center;
+  margin: 2rem 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #1F2937;
+  border-left: 6px solid #A30D4B;
+  border-radius: 0.5rem;
+}
+
+.kerncijfer__getal {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 3.5rem;
+  line-height: 1;
+  color: #A30D4B;
+  white-space: nowrap;
+}
+
+.kerncijfer__tekst {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #1F2937;
+}
+
+.kerncijfer__bron {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #4b5563;
+}
+
+@media (max-width: 30rem) {
+  .case__body > .kerncijfer {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ── Checklist ── */
 
 .case__body > ul.checklist:not(.case-section) {
@@ -14814,12 +14861,29 @@ body.pa-chat--open {
   margin: 0.75rem auto 0;
 }
 
+/* Rolfilters en zoekveld op één rij boven de lijst (feedback Lotte, dec 2026). */
+.blog-list__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+  margin: 0 0 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #1F2937;
+}
 .blog-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.75rem;
-  margin: 0 0 3rem;
-  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+.blog-filter__label {
+  width: 100%;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+  color: #1F2937;
 }
 /* Zelfde letter als het eyebrow-label op de homepagina (.hb-label). */
 .blog-filter__btn,
@@ -14831,19 +14895,108 @@ body.pa-chat--open {
   text-transform: uppercase;
 }
 .blog-filter__btn {
-  padding: 0.5rem 0;
-  border-bottom: 2px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
+  border: 1px solid #1F2937;
+  border-radius: 999px;
+  font-size: 0.8125rem;
   color: #1F2937;
   text-decoration: none;
 }
 .blog-filter__btn:hover,
 .blog-filter__btn:focus-visible {
   color: #A30D4B;
-  border-bottom-color: #A30D4B;
+  border-color: #A30D4B;
 }
 .blog-filter__btn--active {
   color: #A30D4B;
-  border-bottom-color: #A30D4B;
+  border: 2px solid #A30D4B;
+}
+
+.blog-search {
+  flex: 0 1 22rem;
+}
+.blog-search__label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  color: #1F2937;
+}
+.blog-search__row {
+  display: flex;
+  gap: 0.5rem;
+}
+.blog-search__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0 0.875rem;
+  border: 1px solid #1F2937;
+  border-radius: 0.375rem;
+  color: #1F2937;
+  background: #ffffff;
+}
+.blog-search__btn {
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
+  border: 1px solid #1F2937;
+  border-radius: 0.375rem;
+  background: #1F2937;
+  color: #ffffff;
+  font-weight: 700;
+}
+.blog-search__btn:hover,
+.blog-search__btn:focus-visible {
+  background: #A30D4B;
+  border-color: #A30D4B;
+}
+
+/* Uitgelichte artikelen bovenaan /blog/ */
+.blog-featured {
+  margin: 0 0 4.5rem;
+}
+.blog-featured__title {
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-weight: 800;
+  font-size: 0.6875rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #1F2937;
+  margin: 0 0 1.25rem;
+}
+.blog-featured__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem 3rem;
+}
+@media (min-width: 64rem) { .blog-featured__grid { grid-template-columns: repeat(3, 1fr); } }
+.blog-featured .blog-item--featured {
+  border-top: 3px solid #A30D4B;
+}
+.blog-featured .blog-item__title {
+  font-size: 1.625rem;
+}
+
+/* CTA-blok halverwege de artikellijst */
+.blog-cta-inline {
+  grid-column: 1 / -1;
+  border: 1px solid #1F2937;
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+.blog-cta-inline__title {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+.blog-cta-inline__text {
+  margin: 0 0 1.25rem;
+  color: #454D57;
+}
+.blog-cta-inline .btn {
+  text-transform: none;
 }
 .blog-filter__count {
   font-weight: 600;
@@ -18558,6 +18711,89 @@ html.dark .contrast-voorbeeld__swatch {
   margin-bottom: 0;
 }
 
+/* Sinds 4 december 2026: drie punten onder de h1, drie punten naast elkaar onder de knoppen, en
+   de screenshot van de editor als beeld. */
+.pdfann-hero__intro ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.pdfann-hero__intro li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: #4B5563;
+}
+
+.pdfann-hero__intro li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.55em;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #A30D4B;
+}
+
+.pdfann-hero__intro strong {
+  color: #1F2937;
+}
+
+.pdfann-hero__punten {
+  list-style: none;
+  padding: 1.5rem 0 0;
+  margin: 2.5rem 0 0;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+}
+
+.pdfann-hero__punten li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.pdfann-hero__punten svg {
+  color: #A30D4B;
+  flex-shrink: 0;
+}
+
+@media (min-width: 900px) {
+  .pdfann-hero__grid:has(.pdfann-hero__beeld) {
+    grid-template-columns: 5fr 7fr;
+    gap: 3rem;
+  }
+}
+
+.pdfann-hero__beeld {
+  margin: 0;
+}
+
+.pdfann-hero__beeld img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #1F2937;
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 40px -15px rgba(31, 41, 55, 0.25);
+}
+
+.pdfann-hero__beeld figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: #4B5563;
+}
+
 /* ─── De secties uit de content ─── */
 
 .pdfann-blok {
@@ -18646,6 +18882,385 @@ html.dark .contrast-voorbeeld__swatch {
   color: #fff;
 }
 
+/* ─── Sinds de verhuizing van de PDF-tool (december 2026): lijsten, links, tabel en vragen in
+   de secties, en secties zonder tekening over de volle breedte. ─── */
+
+.pdfann-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pdfann-blok--breed .pdfann-blok__grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pdfann-blok--breed .pdfann-blok__tekst {
+  max-width: 64rem;
+}
+
+/* Leesbare regellengte in brede secties; de kaarten, routes en stappen blijven over de volle breedte
+   (4 december 2026). */
+.pdfann-blok--breed .pdfann-blok__tekst > p,
+.pdfann-blok--breed:not(.pdfann-blok--kaarten):not(.pdfann-blok--routes):not(.pdfann-blok--stappen) .pdfann-blok__tekst > ul {
+  max-width: 48rem;
+}
+
+.pdfann-blok__tekst ul,
+.pdfann-blok__tekst ol {
+  margin: 0 0 1rem;
+  padding-left: 1.4em;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: #4B5563;
+}
+
+.pdfann-blok__tekst ul { list-style: disc; }
+.pdfann-blok__tekst ol { list-style: decimal; }
+
+.pdfann-blok__tekst li {
+  margin-bottom: 0.5rem;
+}
+
+.pdfann-blok__tekst a:not(.btn):not(.hp-btn) {
+  color: #A30D4B;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.pdfann-blok--donker .pdfann-blok__tekst a:not(.btn):not(.hp-btn) {
+  color: #fff;
+}
+
+.pdfann-blok--donker .pdfann-blok__tekst li {
+  color: #d1d5db;
+}
+
+/* ─── Vormen uit de landingspagina van de app (4 december 2026). De layout zet
+   pdfann-blok--kaarten, --routes of --stappen op een sectie; de lijst uit de content krijgt
+   daarmee de opmaak. Kaarten hebben alleen een rand, geen achtergrondkleur. ─── */
+
+.pdfann-blok--kaarten .pdfann-blok__tekst,
+.pdfann-blok--routes .pdfann-blok__tekst,
+.pdfann-blok--stappen .pdfann-blok__tekst {
+  max-width: none;
+}
+
+.pdfann-blok--kaarten .pdfann-blok__tekst > p,
+.pdfann-blok--stappen .pdfann-blok__tekst > p {
+  max-width: 48rem;
+}
+
+/* Kaarten: elk lijstitem een kaart, de vette tekst aan het begin is de titel */
+.pdfann-blok--kaarten .pdfann-blok__tekst ul,
+.pdfann-blok--routes .pdfann-blok__tekst ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.pdfann-blok--kaarten .pdfann-blok__tekst li,
+.pdfann-blok--routes .pdfann-blok__tekst li {
+  margin: 0;
+  padding: 1.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #4B5563;
+}
+
+.pdfann-blok--kaarten .pdfann-blok__tekst li > strong:first-child,
+.pdfann-blok--routes .pdfann-blok__tekst li > strong:first-child {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: #1F2937;
+}
+
+/* De eerste kaart onder "Herken je dit?" gaat over een scan, en die valt op met een donkere
+   achtergrond (Julia, 4 december 2026). Het id komt van de kop in de content. */
+#herken-je-dit .pdfann-blok__tekst li:first-child {
+  background: #1F2937;
+  border-color: #1F2937;
+  color: #e5e7eb;
+}
+
+#herken-je-dit .pdfann-blok__tekst li:first-child > strong:first-child {
+  color: #fff;
+}
+
+/* Routes: vier kaarten naast elkaar; de link onderaan maakt de hele kaart klikbaar */
+@media (min-width: 600px) {
+  .pdfann-blok--routes .pdfann-blok__tekst ul { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) {
+  .pdfann-blok--routes .pdfann-blok__tekst ul { grid-template-columns: repeat(4, 1fr); }
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-color: #1F2937;
+  transition: border-color 0.15s;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li:hover {
+  border-color: #A30D4B;
+}
+
+/* De twee kaarten over de tool zelf hebben een dikkere rand */
+.pdfann-blok--routes .pdfann-blok__tekst li:nth-child(2),
+.pdfann-blok--routes .pdfann-blok__tekst li:nth-child(3) {
+  border-width: 2px;
+  padding: calc(1.75rem - 1px);
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li > strong:first-child {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child {
+  display: block;
+  margin-top: auto;
+  padding-top: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li:hover a:last-child,
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child:focus-visible {
+  outline: none;
+}
+
+.pdfann-blok--routes .pdfann-blok__tekst li a:last-child:focus-visible::after {
+  outline: 3px solid #A30D4B;
+  outline-offset: 3px;
+}
+
+/* Kolommen: twee lijsten naast elkaar, elk met de zin erboven als kopje, en magenta vinkjes.
+   Volgorde in de content: h2, zin, lijst, zin, lijst, slotzin. */
+.pdfann-blok--kolommen .pdfann-blok__tekst {
+  max-width: none;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > p:not(:last-child) {
+  margin: 0 0 0.75rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > ul {
+  list-style: none;
+  padding: 1.25rem 0 0;
+  margin: 0 0 1.5rem;
+  border-top: 2px solid #1F2937;
+  max-width: none;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > ul > li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.pdfann-blok--kolommen .pdfann-blok__tekst > ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='%23A30D4B' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+@media (min-width: 900px) {
+  .pdfann-blok--kolommen .pdfann-blok__tekst {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 4rem;
+  }
+
+  .pdfann-blok--kolommen .pdfann-blok__kop,
+  .pdfann-blok--kolommen .pdfann-blok__tekst > p:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .pdfann-blok--kolommen .pdfann-blok__tekst > p:nth-of-type(1) { grid-column: 1; grid-row: 2; }
+  .pdfann-blok--kolommen .pdfann-blok__tekst > ul:nth-of-type(1) { grid-column: 1; grid-row: 3; }
+  .pdfann-blok--kolommen .pdfann-blok__tekst > p:nth-of-type(2) { grid-column: 2; grid-row: 2; }
+  .pdfann-blok--kolommen .pdfann-blok__tekst > ul:nth-of-type(2) { grid-column: 2; grid-row: 3; }
+}
+
+/* Stappen: grote magenta nummers boven een lijn */
+.pdfann-blok--stappen .pdfann-blok__tekst ol {
+  list-style: none;
+  counter-reset: stap;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 2.5rem;
+  border-top: 2px solid #1F2937;
+}
+
+.pdfann-blok--stappen .pdfann-blok__tekst ol > li {
+  counter-increment: stap;
+  margin: 0;
+  padding-top: 2rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: #4B5563;
+}
+
+.pdfann-blok--stappen .pdfann-blok__tekst ol > li::before {
+  content: counter(stap);
+  display: block;
+  margin-bottom: 0.75rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: #A30D4B;
+}
+
+.pdfann-blok--stappen .pdfann-blok__tekst ol > li > strong:first-child {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.35rem;
+  color: #1F2937;
+}
+
+.pdftool-beeld {
+  margin: 1.5rem 0 0;
+}
+
+.pdftool-beeld img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #1F2937;
+  border-radius: 0.75rem;
+}
+
+.pdftool-beeld figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #4B5563;
+}
+
+.pdftool-tabel {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid #1F2937;
+  border-radius: 0.75rem;
+}
+
+.pdftool-tabel:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 2px;
+}
+
+.pdftool-tabel table {
+  width: 100%;
+  min-width: 48rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #1F2937;
+}
+
+.pdftool-tabel caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.pdftool-tabel th,
+.pdftool-tabel td {
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid #d1d5db;
+  text-align: left;
+  vertical-align: top;
+}
+
+.pdftool-tabel thead th {
+  background: #1F2937;
+  color: #fff;
+}
+
+.pdftool-tabel th[scope="rowgroup"] {
+  background: #f5f5f5;
+  font-weight: 800;
+}
+
+.pdftool-tabel th[scope="row"] {
+  font-weight: 600;
+}
+
+.pdftool-tabel td:nth-child(2) {
+  font-weight: 700;
+}
+
+.pdftool-vraag {
+  background: #fff;
+  border-radius: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding: 0 1.25rem;
+}
+
+.pdftool-vraag summary {
+  cursor: pointer;
+  padding: 1rem 0;
+  font-weight: 700;
+  color: #1F2937;
+}
+
+.pdftool-vraag summary:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 2px;
+}
+
+.pdfann-blok--donker .pdftool-vraag p,
+.pdfann-blok--donker .pdftool-vraag li {
+  color: #1F2937;
+}
+
+.pdfann-blok--donker .pdfann-blok__tekst .pdftool-vraag a:not(.btn):not(.hp-btn) {
+  color: #A30D4B;
+}
+
+.pdftool-vraag[open] {
+  padding-bottom: 1rem;
+}
+
 /* ─── Wachtlijst ─── */
 
 .pdfann-wachtlijst {
@@ -18729,6 +19344,12 @@ html.dark .contrast-voorbeeld__swatch {
   .pdfann-slot__actie {
     justify-self: end;
   }
+}
+
+.pdfann-slot__actie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
 .pdfann-slot__kop {
@@ -21826,8 +22447,8 @@ pre.chroma {
 .tp-functions > li { flex: 1 1 200px; min-width: 0; border: 1px solid #1F2937; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
 
 /* Gratis tools */
-.tp-section#gratis-tools { border-bottom: 0; }
-.tp-section#gratis-tools > .tp-wrap { padding-top: 120px; padding-bottom: 104px; }
+.tp-section#gratis-tools, .tp-section#free-tools { border-bottom: 0; }
+.tp-section#gratis-tools > .tp-wrap, .tp-section#free-tools > .tp-wrap { padding-top: 120px; padding-bottom: 104px; }
 .tp-section#quizzes > .tp-wrap { padding-top: 104px; padding-bottom: 104px; }
 .tp-freegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 32px; border-top: 1px solid #1F2937; }
 .tp-free { padding: 28px 0 24px; border-bottom: 1px solid #D1D5DB; display: flex; flex-direction: column; gap: 12px; }
@@ -21841,7 +22462,7 @@ pre.chroma {
 @media (max-width: 47.99rem) {
   .tp-intro__grid { padding-top: 48px; padding-bottom: 48px; gap: 32px; }
   .tp-split { padding-top: 64px; padding-bottom: 64px; gap: 40px; }
-  .tp-section#gratis-tools > .tp-wrap,
+  .tp-section#gratis-tools > .tp-wrap, .tp-section#free-tools > .tp-wrap,
   .tp-section#quizzes > .tp-wrap { padding-top: 64px; padding-bottom: 64px; }
   .tp-wrap { padding-left: 16px; padding-right: 16px; }
   .tp-intro__text, .tp-intro__cards, .tp-split__col, .tp-note > p { flex-basis: 100%; }
@@ -22029,3 +22650,269 @@ html.dark .bc-list__item,
 html.dark .bc-limits { background: var(--color-darkmode-light); border-color: var(--color-darkmode-border); }
 html.dark .bc-list__item { border-left-color: #A30D4B; }
 html.dark .bc-list__el { color: var(--color-darkmode-text-dark); }
+/* Alle koppen in Fraunces (serif), 10 december 2026. Veel templates zetten
+   zelf Plus Jakarta Sans op hun kopklassen, daarom !important. Gewicht 600:
+   800 is in een serif te zwaar. Labels, knoppen en prijzen blijven sans. */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* ─── BESLISBOOM EN 301 549 ──────────────────────────────────────────
+   Shortcode beslisboom-en301549, script static/js/beslisboom-en301549.js.
+   Eén vraag per scherm. De radioknoppen en selectievakjes blijven de
+   native elementen; de label eromheen is het klikvlak. Alles in rem, zodat
+   de widget bij 400% zoom en op 320 px breed onder elkaar valt. */
+
+.bb {
+  max-width: 46rem;
+  margin: 2rem 0;
+  color: #1F2937;
+}
+
+.bb__form,
+.bb__fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.bb__legend {
+  padding: 0;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.bb__kop {
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0 0 1rem;
+}
+
+.bb__kop:focus {
+  outline: none;
+}
+
+.bb__kop:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 4px;
+}
+
+.bb__voortgang {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #A30D4B;
+  margin-bottom: 0.5rem;
+}
+
+.bb__vraag {
+  display: block;
+}
+
+.bb__toelichting,
+.bb__inleiding {
+  margin: 0 0 1rem;
+}
+
+.bb__fout {
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid #A30D4B;
+  background: #fdf2f6;
+  color: #7a0a38;
+  font-weight: 700;
+}
+
+.bb__opties {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bb__optie {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border: 2px solid #6b7280;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.bb__optie:hover {
+  border-color: #A30D4B;
+}
+
+.bb__optie:has(.bb__invoer:checked) {
+  border-color: #1F2937;
+  background: #f6f6f6;
+}
+
+.bb__invoer {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0.15rem 0 0;
+  accent-color: #1F2937;
+}
+
+.bb__invoer:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 2px;
+}
+
+.bb__optie-label {
+  flex: 1;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+/* Het hele vak is klikbaar: de label rekt uit over de optie. */
+.bb__optie-label::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.bb__knoppen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.bb__knop {
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  border: 2px solid #1F2937;
+  cursor: pointer;
+}
+
+.bb__knop--verder {
+  background: #1F2937;
+  color: #ffffff;
+}
+
+.bb__knop--verder:hover {
+  background: #A30D4B;
+  border-color: #A30D4B;
+}
+
+.bb__knop--terug {
+  background: #ffffff;
+  color: #1F2937;
+}
+
+.bb__knop--terug:hover {
+  border-color: #A30D4B;
+  color: #A30D4B;
+}
+
+.bb__knop:focus-visible {
+  outline: 3px solid #A30D4B;
+  outline-offset: 3px;
+}
+
+.bb__samenvatting {
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+}
+
+.bb__groep {
+  margin-top: 2rem;
+}
+
+.bb__groep-kop {
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+  color: #1F2937;
+}
+
+.bb__lijst {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bb__item {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid #d1d5db;
+  border-left: 6px solid #6b7280;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
+.bb__item--naast { border-left-color: #A30D4B; }
+.bb__item--wcag { border-left-color: #1F2937; }
+.bb__item--wet { border-left-color: #1d4ed8; }
+.bb__item--advies { border-left-color: #6b7280; }
+
+.bb__label {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4b5563;
+}
+
+.bb__item--naast .bb__label { color: #A30D4B; }
+.bb__item--wet .bb__label { color: #1d4ed8; }
+
+.bb__item-kop {
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 0.5rem;
+  color: #1F2937;
+  overflow-wrap: anywhere;
+}
+
+.bb__item p {
+  margin: 0 0 0.5rem;
+}
+
+.bb__item p:last-child {
+  margin-bottom: 0;
+}
+
+.bb__lezing,
+.bb__voor {
+  font-style: italic;
+}
+
+.bb__citaat {
+  margin: 0.5rem 0;
+  padding: 0 0 0 0.875rem;
+  border-left: 3px solid #d1d5db;
+  color: #374151;
+  overflow-wrap: anywhere;
+}
+
+.bb__v4,
+.bb__bron {
+  font-size: 0.9rem;
+  color: #4b5563;
+  overflow-wrap: anywhere;
+}

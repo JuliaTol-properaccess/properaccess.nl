@@ -12,7 +12,7 @@
       {{ range $s.items }}
       <li class="lp-prijskaart lp-prijskaart--{{ .stijl | default "rand" }}">
         <h3 class="lp-prijskaart__kicker">{{ .kicker }}</h3>
-        <p class="lp-prijskaart__bedrag">{{ if .vanaf }}<span class="lp-prijskaart__vanaf">vanaf</span> {{ end }}{{ .prijs }}</p>
+        <p class="lp-prijskaart__bedrag">{{ if .vanaf }}<span class="lp-prijskaart__vanaf">vanaf</span> {{ end }}{{ partial "feiten-invullen.html" .prijs }}</p>
         {{ with .text }}<p class="lp-prijskaart__tekst">{{ . | markdownify }}</p>{{ end }}
         {{ with .button }}
           {{ if eq .variant "tekst" }}

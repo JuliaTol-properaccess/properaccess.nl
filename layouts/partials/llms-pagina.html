@@ -103,7 +103,7 @@ URL: {{ $p.Permalink }}
 {{ range . }}
 #### {{ .question | safeHTML }}
 
-{{ .answer | plainify | replaceRE "\\s+" " " | safeHTML }}
+{{ partial "feiten-invullen.html" .answer | plainify | replaceRE "\\s+" " " | safeHTML }}
 {{ end -}}
 {{- end -}}
 {{- end }}

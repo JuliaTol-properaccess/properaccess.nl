@@ -1,0 +1,8 @@
+---
+title: "Dutch rules"
+meta_title: "Web accessibility in the Netherlands: the rules | Proper Access"
+description: "How the Dutch rules on web accessibility work: the European Accessibility Act, the standard behind it, the regulators and what the law asks of a company."
+indexable: true
+---
+
+Articles about web accessibility in the Netherlands for companies that sell to Dutch consumers: which law applies, which standard counts, who enforces it and what you have to do.
