@@ -1,5 +1,6 @@
 {{/*
-  Zijkolom met onderwerpen (categories). Vaste volgorde; een onderwerp zonder
+  Zijkolom met onderwerpen (categories). Vaste volgorde, met de onderwerpen
+  voor beslissers (wet, audits, cases) bovenaan; een onderwerp zonder
   artikelen in deze taal verschijnt niet. De Engelse slugs staan er ook in.
   Parameters:
     - active: slug van het actieve onderwerp, of ""
@@ -8,7 +9,7 @@
 {{ $active := .active }}
 {{ $ctx := .Context }}
 {{ $order := slice
-  "wcag-uitgelegd" "cases" "de-eaa" "e-commerce-eaa" "audits" "tips-en-tools"
+  "de-eaa" "audits" "cases" "e-commerce-eaa" "wcag-uitgelegd" "tips-en-tools"
   "teksten-en-documenten" "afbeeldingen-en-media" "kleur-en-contrast"
   "toetsenbord-en-focus" "formulieren" "html-en-aria" "structuur-en-navigatie"
   "zoom-en-mobiel"
