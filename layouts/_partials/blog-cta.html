@@ -151,7 +151,25 @@
 {{ if not .Params.hide_cta }}
   {{ $block := false }}
 
-  {{ if eq .Lang "en" }}
+  {{ if and (eq .Lang "en") (in (.Params.categories | default slice) "pdf") }}
+    {{/* Engelse PDF-artikelen linken naar de PDF-tool. Via /taal/en opent de tool in het
+         Engels; die route zet de taal en stuurt door naar het pad achter terug=. */}}
+    {{ $block = dict
+      "heading" "Make your PDF accessible with the PDF tool from Proper Access"
+      "items" (slice
+        (dict
+          "url" "https://pdf.properaccess.nl/taal/en?terug=/controleren"
+          "title" "Check your PDF"
+          "text" "Free and without an account. You see per topic what is missing in your PDF.")
+        (dict
+          "url" "https://pdf.properaccess.nl/taal/en?terug=/aanvragen"
+          "title" "Repair your PDF yourself"
+          "text" "The tool adds tags, the title and the language to your PDF, and you check the content. The tool is ours and in closed testing at the moment.")
+        (dict
+          "url" "https://pdf.properaccess.nl/taal/en?terug=/pdf-laten-repareren"
+          "title" "Have your PDF repaired"
+          "text" "Our team repairs your PDF. No subscription to the tool needed.")) }}
+  {{ else if eq .Lang "en" }}
     {{ $items := slice }}
     {{ range $enDoelen }}
       {{ with site.GetPage . }}

@@ -10,7 +10,7 @@ tags:
 description: "Tags zeggen wat een kop is, wat een lijst en wat een tabel. Zonder tags weet een schermlezer dat niet. Aan de pagina zie je het verschil niet."
 ---
 
-**WCAG-succescriterium:** Bijgewerkt op 14 oktober 2026 · 4 minuten lezen
+Tags zeggen wat een kop is, wat een lijst en wat een tabel. Zonder tags weet een schermlezer dat niet. Aan de pagina zie je het verschil niet.
 
 ## Het makkelijkst: tags uit het bronbestand
 
