@@ -240,13 +240,35 @@
       <p class="he-lead he-bewijs__lead">Onafhankelijk auditbureau. We bouwen geen websites, dus we keuren nooit ons eigen werk.</p>
     </div>
 
-    {{/* Citaat ingekort tot twee letterlijke zinnen uit Dionnes tekst (feedback Lotte, 30-11-2026). */}}
-    <figure class="he-citaat">
-      <blockquote class="he-citaat__tekst">
-        <p>De bevindingen werden helder uitgelegd, waardoor we direct inzicht kregen in de verbeterpunten en prioriteiten. Wij zijn zeer tevreden over de samenwerking.</p>
-      </blockquote>
-      <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Dionne</span>, Kixx</figcaption>
-    </figure>
+    {{/* Klantcitaten: letterlijke zinnen uit de testimonials die Phi verzamelde.
+         Kixx (Dionne, 19-06-2026), Gemeente Koggenland (Jennifer, 16-12-2026),
+         Gemeente Meppel (Fernanda, 17-12-2026). Afgesproken: alleen voornaam en organisatie. */}}
+    <ul class="he-citaten" aria-label="Wat klanten zeggen">
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p>Deskundig, persoonlijk en korte lijntjes. Dankzij de overzichtelijke presentatie van het rapport in het online portaal kunnen we de bevindingen goed begrijpen en gericht verbeteringen doorvoeren.</p>
+          </blockquote>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Fernanda</span>, Gemeente Meppel</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p>Proper Access werkt snel en erg zorgvuldig. Het rapport dat ze meesturen is heel prettig opgebouwd.</p>
+          </blockquote>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Jennifer</span>, Gemeente Koggenland</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p>De bevindingen werden helder uitgelegd, waardoor we direct inzicht kregen in de verbeterpunten en prioriteiten. Wij zijn zeer tevreden over de samenwerking.</p>
+          </blockquote>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Dionne</span>, Kixx</figcaption>
+        </figure>
+      </li>
+    </ul>
 
     {{/* Cijfers: ~/.claude/proper-access-merk.md, "Track record", stand 7 augustus 2026. */}}
     <dl class="he-cijfers">
@@ -409,8 +431,10 @@
 @media (max-width: 420px) { .he-bev__spraak { grid-template-columns: 1fr; } }
 
 /* Klantcitaat in het bewijsblok */
-.he-citaat { margin: 0; max-width: 760px; border-left: 3px solid var(--he-magenta); padding-left: 24px; display: flex; flex-direction: column; gap: 12px; }
-.he-citaat__tekst { margin: 0; padding: 0; border: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: clamp(20px, 2vw, 24px); line-height: 1.4; font-style: normal; color: #fff; }
+.he-citaten { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 32px; }
+.he-citaten li { margin: 0; }
+.he-citaat { margin: 0; height: 100%; border-left: 3px solid var(--he-magenta); padding-left: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+.he-citaat__tekst { margin: 0; padding: 0; border: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.4; font-style: normal; color: #fff; }
 .he-citaat__bron { color: rgba(255,255,255,.88); }
 .he-citaat__naam { font-weight: 800; color: #fff; }
 
