@@ -1,6 +1,6 @@
 ---
 title: "Formulieren in een toegankelijke PDF"
-date: 2026-12-18
+date: 2026-08-28
 slug: "formulieren-in-een-pdf"
 categories:
   - "pdf"

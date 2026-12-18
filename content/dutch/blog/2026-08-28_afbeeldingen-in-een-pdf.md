@@ -1,6 +1,6 @@
 ---
 title: "Afbeeldingen in een toegankelijke PDF"
-date: 2026-12-18
+date: 2026-08-28
 slug: "afbeeldingen-in-een-pdf"
 categories:
   - "pdf"

@@ -1,6 +1,6 @@
 ---
 title: "Zwartgelakte tekst in een toegankelijke PDF"
-date: 2026-12-18
+date: 2026-12-15
 slug: "zwartgelakte-tekst-in-een-pdf"
 categories:
   - "pdf"

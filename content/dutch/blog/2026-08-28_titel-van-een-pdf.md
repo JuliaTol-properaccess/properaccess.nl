@@ -1,6 +1,6 @@
 ---
 title: "De titel van een toegankelijke PDF"
-date: 2026-12-18
+date: 2026-08-28
 slug: "titel-van-een-pdf"
 categories:
   - "pdf"

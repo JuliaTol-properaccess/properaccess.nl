@@ -1,6 +1,6 @@
 ---
 title: "Kleur en contrast in een toegankelijke PDF"
-date: 2026-12-18
+date: 2026-08-28
 slug: "kleur-en-contrast-in-een-pdf"
 categories:
   - "pdf"

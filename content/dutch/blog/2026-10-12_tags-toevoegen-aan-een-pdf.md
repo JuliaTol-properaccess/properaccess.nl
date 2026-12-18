@@ -1,6 +1,6 @@
 ---
 title: "Tags toevoegen aan een PDF"
-date: 2026-12-18
+date: 2026-10-12
 slug: "tags-toevoegen-aan-een-pdf"
 categories:
   - "pdf"
