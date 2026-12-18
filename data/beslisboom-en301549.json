@@ -1,0 +1,1640 @@
+{
+  "_uitleg": "Beslisboom 'Wat vraagt de EN 301 549 naast WCAG?'. Inhoud uit proper-access-marketing/content/Werkmateriaal/2026-12-09_beslisboom-en301549-inhoud.md (stap 1 en 2). Een vraag of uitkomst met 'als' telt alleen als alle termen kloppen. Een term is de naam van een voorwaarde (een lijst objecten), een lijst objecten, of een object {vraag-id: [antwoord-ids]}. Bij een lijst objecten is één genoeg; binnen een object moeten alle vragen kloppen; binnen een lijst antwoorden is één antwoord genoeg. Een antwoord met 'stop' beëindigt de boom; dan tellen alleen uitkomsten met 'stop'. 'voor' (website of app) is een extra voorwaarde die ook in de uitkomst staat als iemand allebei koos. {product} en {op_product} worden ingevuld na vraag 0a. Controle: node scripts/beslisboom-paden.js. Een citaat is Engels, tenzij citaat_taal 'nl' is; titel_taal 'en' zet de Engelse naam van een eis in lang=en.",
+  "norm": "EN 301 549 V3.2.1",
+  "labels": {
+    "naast": "Eis naast WCAG",
+    "wcag": "WCAG-eis",
+    "wet": "Eis uit de wet",
+    "advies": "Advies"
+  },
+  "telling": [
+    {
+      "label": "naast",
+      "een": "eis naast WCAG",
+      "meer": "eisen naast WCAG"
+    },
+    {
+      "label": "wcag",
+      "een": "WCAG-eis",
+      "meer": "WCAG-eisen"
+    },
+    {
+      "label": "wet",
+      "een": "eis uit de wet",
+      "meer": "eisen uit de wet"
+    },
+    {
+      "label": "advies",
+      "een": "advies",
+      "meer": "adviezen"
+    }
+  ],
+  "lezing_zin": "Dit is onze uitleg van de norm.",
+  "product": {
+    "website": {
+      "product": "je website",
+      "op_product": "op je website"
+    },
+    "app": {
+      "product": "je app",
+      "op_product": "in je app"
+    },
+    "allebei": {
+      "product": "je website en app",
+      "op_product": "op je website of in je app"
+    }
+  },
+  "voorwaarden": {
+    "website": [
+      {
+        "0a": [
+          "website",
+          "allebei"
+        ]
+      }
+    ],
+    "app": [
+      {
+        "0a": [
+          "app",
+          "allebei"
+        ]
+      }
+    ],
+    "bdto": [
+      {
+        "0b": [
+          "overheid"
+        ]
+      },
+      {
+        "0c": [
+          "overheid"
+        ]
+      }
+    ],
+    "eaa": [
+      {
+        "0b": [
+          "bedrijf"
+        ]
+      },
+      {
+        "0c": [
+          "bedrijf"
+        ]
+      }
+    ],
+    "video_geldt": [
+      {
+        "1": [
+          "ja",
+          "weetniet"
+        ],
+        "1b-bdto": [
+          "nee"
+        ]
+      },
+      {
+        "1": [
+          "ja",
+          "weetniet"
+        ],
+        "1b-eaa": [
+          "nee"
+        ]
+      }
+    ],
+    "docs_geldt": [
+      {
+        "5": [
+          "toegankelijk",
+          "alternatief",
+          "ontoegankelijk"
+        ],
+        "5a-bdto": [
+          "nee"
+        ]
+      },
+      {
+        "5": [
+          "toegankelijk",
+          "alternatief",
+          "ontoegankelijk"
+        ],
+        "5a-eaa": [
+          "nee"
+        ]
+      }
+    ]
+  },
+  "vragen": [
+    {
+      "id": "0a",
+      "vraag": "Gaat het om een website of om een app voor telefoon of tablet?",
+      "antwoorden": [
+        {
+          "id": "website",
+          "label": "Een website"
+        },
+        {
+          "id": "app",
+          "label": "Een app"
+        },
+        {
+          "id": "allebei",
+          "label": "Allebei"
+        }
+      ]
+    },
+    {
+      "id": "0b",
+      "vraag": "Van wie is {product}?",
+      "antwoorden": [
+        {
+          "id": "overheid",
+          "label": "Van een overheidsorganisatie of publiekrechtelijke instelling"
+        },
+        {
+          "id": "bedrijf",
+          "label": "Van een bedrijf dat diensten aan consumenten aanbiedt"
+        },
+        {
+          "id": "weetniet",
+          "label": "Weet ik niet"
+        }
+      ]
+    },
+    {
+      "id": "0c",
+      "als": [
+        {
+          "0b": [
+            "weetniet"
+          ]
+        }
+      ],
+      "vraag": "Wat past het best bij je organisatie?",
+      "toelichting": "Welke wet geldt, hangt af van wat je organisatie is. Niet van wat ze aanbiedt. Een publiekrechtelijke instelling is een juridisch begrip. Twijfel je, leg het dan voor aan een jurist. Kies nu wat het best past.",
+      "antwoorden": [
+        {
+          "id": "overheid",
+          "label": "Een overheidsorganisatie of publiekrechtelijke instelling"
+        },
+        {
+          "id": "bedrijf",
+          "label": "Een bedrijf dat diensten aan consumenten aanbiedt"
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "als": [
+        "eaa"
+      ],
+      "vraag": "Wat bied je via {product} aan consumenten aan?",
+      "antwoorden": [
+        {
+          "id": "webshop",
+          "label": "Verkoop, zoals een webshop of het boeken van een dienst"
+        },
+        {
+          "id": "bank",
+          "label": "Bankdiensten"
+        },
+        {
+          "id": "eboek",
+          "label": "E-boeken"
+        },
+        {
+          "id": "telecom",
+          "label": "Telefonie, internet of berichtendiensten"
+        },
+        {
+          "id": "media",
+          "label": "Toegang tot tv, film of video op afroep"
+        },
+        {
+          "id": "vervoer",
+          "label": "Personenvervoer per vliegtuig, bus, trein of boot"
+        },
+        {
+          "id": "streekvervoer",
+          "label": "Stads-, voorstads- of streekvervoer",
+          "stop": true
+        },
+        {
+          "id": "anders",
+          "label": "Iets anders",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "E1a",
+      "als": [
+        {
+          "E1": [
+            "webshop"
+          ]
+        }
+      ],
+      "vraag": "Verkoop je producten waarvan de fabrikant informatie over de toegankelijkheid geeft?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "als": [
+        "eaa"
+      ],
+      "vraag": "Heeft je bedrijf minder dan 10 werknemers?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "E2b",
+      "als": [
+        {
+          "E2": [
+            "ja"
+          ]
+        }
+      ],
+      "vraag": "Is je jaaromzet of je balanstotaal hoogstens 2 miljoen euro?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "vraag": "Staan er video's met geluid {op_product}?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "alleen",
+          "label": "Alleen geluid of alleen beeld, zoals een podcast of een video zonder geluid"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        },
+        {
+          "id": "weetniet",
+          "label": "Weet ik niet"
+        }
+      ]
+    },
+    {
+      "id": "1b-bdto",
+      "als": [
+        "bdto",
+        {
+          "1": [
+            "ja",
+            "weetniet"
+          ]
+        }
+      ],
+      "vraag": "Zijn alle video's gepubliceerd vóór 23 september 2020?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja, allemaal"
+        },
+        {
+          "id": "nee",
+          "label": "Nee, of een deel"
+        }
+      ]
+    },
+    {
+      "id": "1b-eaa",
+      "als": [
+        "eaa",
+        {
+          "1": [
+            "ja",
+            "weetniet"
+          ]
+        }
+      ],
+      "vraag": "Zijn alle video's gepubliceerd vóór 28 juni 2025?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja, allemaal"
+        },
+        {
+          "id": "nee",
+          "label": "Nee, of een deel"
+        }
+      ]
+    },
+    {
+      "id": "1a",
+      "als": [
+        {
+          "1": [
+            "ja",
+            "weetniet"
+          ]
+        }
+      ],
+      "vraag": "Kunnen bezoekers {op_product} zelf video uploaden, opnemen of omzetten?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "vraag": "Beweegt er iets vanzelf {op_product}, zoals een carrousel, een nieuwsticker of een animatie? Of ververst er iets vanzelf?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "vraag": "Moet een bezoeker iets binnen een bepaalde tijd doen? Bijvoorbeeld een formulier invullen voordat de sessie stopt.",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        },
+        {
+          "id": "weetniet",
+          "label": "Weet ik niet"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "vraag": "Staan er kaarten, grafieken of dashboards {op_product}? Bijvoorbeeld een dashboard van Power BI.",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "4a",
+      "als": [
+        {
+          "4": [
+            "ja"
+          ]
+        }
+      ],
+      "meerdere": true,
+      "vraag": "Wat staat er {op_product}?",
+      "toelichting": "Kies alles wat past.",
+      "antwoorden": [
+        {
+          "id": "navigatiekaart",
+          "label": "Een kaart die laat zien waar iets is of hoe je er komt"
+        },
+        {
+          "id": "anderekaart",
+          "label": "Een andere kaart, bijvoorbeeld met cijfers per gemeente"
+        },
+        {
+          "id": "grafiek",
+          "label": "Een grafiek of dashboard"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "vraag": "Staan er documenten {op_product} die bezoekers kunnen downloaden, zoals pdf's of Word-bestanden?",
+      "antwoorden": [
+        {
+          "id": "toegankelijk",
+          "label": "Ja, en ze zijn toegankelijk gemaakt"
+        },
+        {
+          "id": "alternatief",
+          "label": "Ja, ze zijn niet toegankelijk, maar dezelfde informatie staat ook op een toegankelijke webpagina"
+        },
+        {
+          "id": "ontoegankelijk",
+          "label": "Ja, ze zijn niet toegankelijk en er is geen alternatief"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "5a-bdto",
+      "als": [
+        "bdto",
+        {
+          "5": [
+            "toegankelijk",
+            "alternatief",
+            "ontoegankelijk"
+          ]
+        }
+      ],
+      "vraag": "Zijn alle documenten gepubliceerd vóór 23 september 2018, en zijn ze niet meer nodig om iets bij je organisatie te regelen?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja, allemaal"
+        },
+        {
+          "id": "nee",
+          "label": "Nee, of een deel"
+        }
+      ]
+    },
+    {
+      "id": "5a-eaa",
+      "als": [
+        "eaa",
+        {
+          "5": [
+            "toegankelijk",
+            "alternatief",
+            "ontoegankelijk"
+          ]
+        }
+      ],
+      "vraag": "Zijn alle documenten gepubliceerd vóór 28 juni 2025?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja, allemaal"
+        },
+        {
+          "id": "nee",
+          "label": "Nee, of een deel"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "vraag": "Kunnen bezoekers hulp krijgen bij het gebruik van {product}? Bijvoorbeeld via een helpdesk, telefoon, chat of e-mail.",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "vraag": "Kunnen bezoekers {op_product} zelf bellen of videobellen?",
+      "toelichting": "Het gaat om bellen in de website of app zelf. Een telefoonnummer dat de bezoeker met de eigen telefoon belt, telt niet mee.",
+      "antwoorden": [
+        {
+          "id": "bellen",
+          "label": "Ja, bellen"
+        },
+        {
+          "id": "videobellen",
+          "label": "Ja, videobellen"
+        },
+        {
+          "id": "chat",
+          "label": "Nee, alleen een chat met tekst"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "vraag": "Kan de bezoeker {op_product} zelf de kleur, het contrast, het lettertype of de lettergrootte instellen? Bijvoorbeeld met een knop voor een donkere weergave of grotere letters.",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "A1",
+      "als": [
+        "app"
+      ],
+      "vraag": "Moet de gebruiker in je app iets doen met twee of meer vingers tegelijk, of met twee knoppen tegelijk?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "als": [
+        "app"
+      ],
+      "vraag": "Kan de gebruiker in je app inloggen of iets bevestigen met een vingerafdruk of gezichtsherkenning?",
+      "antwoorden": [
+        {
+          "id": "ja",
+          "label": "Ja"
+        },
+        {
+          "id": "nee",
+          "label": "Nee"
+        }
+      ]
+    }
+  ],
+  "inleidingen": [
+    {
+      "als": [
+        "eaa"
+      ],
+      "tekst": "Onder de EAA is EN 301 549 de maatstaf waar iedereen mee werkt. Een aangewezen norm onder de EAA is er nog niet. Deze uitkomst volgt EN 301 549 V3.2.1."
+    },
+    {
+      "als": [
+        "bdto"
+      ],
+      "tekst": "Het BDTO wijst EN 301 549 V3.2.1 aan. Deze uitkomst volgt die versie."
+    }
+  ],
+  "groepen": [
+    {
+      "id": "organisatie",
+      "titel": "Je organisatie en de wet"
+    },
+    {
+      "id": "altijd",
+      "titel": "Geldt altijd"
+    },
+    {
+      "id": "video",
+      "titel": "Video en geluid"
+    },
+    {
+      "id": "bewegend",
+      "titel": "Bewegende inhoud"
+    },
+    {
+      "id": "tijd",
+      "titel": "Tijdslimiet"
+    },
+    {
+      "id": "kaart",
+      "titel": "Kaarten, grafieken en dashboards"
+    },
+    {
+      "id": "documenten",
+      "titel": "Documenten"
+    },
+    {
+      "id": "hulp",
+      "titel": "Hulp en klantenservice"
+    },
+    {
+      "id": "bellen",
+      "titel": "Bellen en videobellen"
+    },
+    {
+      "id": "instellingen",
+      "titel": "Eigen instellingen"
+    },
+    {
+      "id": "app",
+      "titel": "Alleen voor apps"
+    }
+  ],
+  "uitkomsten": [
+    {
+      "id": "stop-streekvervoer",
+      "stop": true,
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA artikel 2 lid 2 onder c",
+      "titel": "Stads- en streekvervoer",
+      "tekst": "De website en app van stads-, voorstads- en streekvervoer vallen niet onder de EAA. Voor dit vervoer gelden alleen de eisen aan interactieve zelfbedieningsterminals.",
+      "citaat": "except for urban, suburban and regional transport services for which only the elements under point (v) apply",
+      "bron": "Richtlijn (EU) 2019/882, artikel 2 lid 2 onder c",
+      "als": [
+        {
+          "E1": [
+            "streekvervoer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stop-anders",
+      "stop": true,
+      "groep": "organisatie",
+      "label": "advies",
+      "titel": "Mogelijk niet onder de EAA",
+      "tekst": "De EAA geldt voor de diensten in artikel 2 lid 2 van de richtlijn, als je ze aan consumenten aanbiedt. Je website of app valt mogelijk niet onder de EAA. Laat het juridisch toetsen.",
+      "bron": "Richtlijn (EU) 2019/882, artikel 2 lid 2",
+      "als": [
+        {
+          "E1": [
+            "anders"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weetniet-jurist",
+      "groep": "organisatie",
+      "label": "advies",
+      "titel": "Twijfel je welke wet geldt?",
+      "tekst": "Welke wet geldt, hangt af van wat je organisatie is. Publiekrechtelijke instelling is een juridisch begrip met drie voorwaarden. Twijfel je of je organisatie eronder valt, leg het dan voor aan een jurist.",
+      "bron": "Richtlijn 2014/24/EU, artikel 2",
+      "als": [
+        {
+          "0b": [
+            "weetniet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdto-verklaring",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "BDTO artikel 4",
+      "titel": "Toegankelijkheidsverklaring",
+      "tekst": "Je publiceert een actuele toegankelijkheidsverklaring volgens het model van de minister. Voor een app doe je dat bij het downloaden van de app.",
+      "citaat": "Overheidsinstanties publiceren op hun website of bij het downladen van een mobiele applicatie, volgens het daartoe door Onze Minister vastgestelde en gepubliceerde model, een actuele verklaring over de conformiteit van hun website of mobiele applicatie met dit besluit.",
+      "bron": "Besluit digitale toegankelijkheid overheid, artikel 4 (Stb. 2018, 141)",
+      "als": [
+        "bdto"
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "eaa-informatie",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA artikel 13 lid 2 en bijlage V",
+      "titel": "Informatie over de toegankelijkheid van je dienst",
+      "tekst": "Je legt uit hoe je dienst aan de toegankelijkheidseisen voldoet. Die informatie is openbaar, schriftelijk en mondeling, en zelf toegankelijk. Je zet haar in je algemene voorwaarden of een gelijkwaardig document, zoals een aparte pagina over toegankelijkheid.",
+      "citaat": "De dienstverlener neemt in de algemene voorwaarden of een gelijkwaardig document de informatie op waaruit blijkt dat de dienst aan de in artikel 4 vermelde toegankelijkheidsvoorschriften voldoet.",
+      "bron": "Richtlijn (EU) 2019/882, artikel 13 lid 2 en bijlage V punt 1 (Nederlandse tekst uit Kamerstukken 36380, nr. 3)",
+      "als": [
+        "eaa"
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "eaa-werking",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling III",
+      "titel": "Informatie over hoe je dienst werkt",
+      "tekst": "Informatie over de werking van je dienst is via meer dan één zintuig waar te nemen en begrijpelijk. Ze is beschikbaar als tekst die hulpmiddelen kunnen omzetten, met een geschikte letter, voldoende contrast en aanpasbare ruimte tussen letters, regels en alinea's. Inhoud die geen tekst is, heeft een alternatief.",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling III",
+      "als": [
+        "eaa"
+      ]
+    },
+    {
+      "id": "eaa-website-app",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling III",
+      "titel": "Website en app",
+      "tekst": "Websites en apps zijn waarneembaar, bedienbaar, begrijpelijk en robuust. Dat zijn de vier principes van WCAG. De uitwerking staat in de EN 301 549.",
+      "citaat": "making websites, including the related online applications, and mobile device-based services, including mobile applications, accessible in a consistent and adequate way by making them perceivable, operable, understandable and robust",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling III",
+      "als": [
+        "eaa"
+      ]
+    },
+    {
+      "id": "eaa-micro",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA artikel 4 lid 5",
+      "titel": "Mogelijk een micro-onderneming",
+      "tekst": "Een micro-onderneming die diensten levert, is vrijgesteld van de toegankelijkheidseisen. Een micro-onderneming heeft minder dan 10 werknemers en een jaaromzet of een jaarlijks balanstotaal van ten hoogste 2 miljoen euro. Je bedrijf is daarmee mogelijk een micro-onderneming. Laat het juridisch toetsen. De ACM noemt in haar uitleg het balanstotaal niet.",
+      "citaat": "Microenterprises providing services shall be exempt from complying with the accessibility requirements referred to in paragraph 3 of this Article and any obligations relating to the compliance with those requirements.",
+      "bron": "Richtlijn (EU) 2019/882, artikel 4 lid 5 en artikel 3 punt 23",
+      "als": [
+        {
+          "E2b": [
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eaa-betalen",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling IV",
+      "titel": "Inloggen, beveiliging en betalen",
+      "tekst": "Identificatie, beveiliging, elektronische handtekeningen en betalen zijn waarneembaar, bedienbaar, begrijpelijk en robuust.",
+      "citaat": "providing identification methods, electronic signatures, and payment services which are perceivable, operable, understandable and robust",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling IV, e-handelsdiensten",
+      "als": [
+        {
+          "E1": [
+            "webshop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advies-betaalpagina",
+      "groep": "organisatie",
+      "label": "advies",
+      "titel": "Toets ook de betaalpagina",
+      "tekst": "Toets ook de betaalpagina van je betaalprovider. Die hoort bij het betalen in je webshop.",
+      "als": [
+        {
+          "E1": [
+            "webshop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eaa-productinfo",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling IV",
+      "titel": "Informatie over de producten die je verkoopt",
+      "tekst": "Geeft de fabrikant informatie over de toegankelijkheid van een product, dan toon je die in je webshop.",
+      "citaat": "providing the information concerning accessibility of the products and services being sold when this information is provided by the responsible economic operator",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling IV, e-handelsdiensten",
+      "als": [
+        {
+          "E1a": [
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eaa-bank",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling IV",
+      "titel": "Bankdiensten",
+      "tekst": "Identificatie, elektronische handtekeningen, beveiliging en betalen zijn waarneembaar, bedienbaar, begrijpelijk en robuust. De informatie is begrijpelijk, en niet moeilijker dan taalniveau B2 van het Europees Referentiekader voor talen.",
+      "citaat": "ensuring that the information is understandable, without exceeding a level of complexity superior to level B2 (upper intermediate) of the Council of Europe's Common European Framework of Reference for Languages",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling IV, bankdiensten voor consumenten",
+      "als": [
+        {
+          "E1": [
+            "bank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eaa-dienst-overig",
+      "groep": "organisatie",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling IV",
+      "titel": "Extra eisen voor je soort dienst",
+      "tekst": "Bijlage I, afdeling IV stelt extra eisen aan jouw soort dienst. Die gaan vooral over de dienst zelf, zoals realtime tekst, programmagidsen, het bestand van een e-boek of reisinformatie. Deze uitkomst gaat over de website en app.",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling IV",
+      "als": [
+        {
+          "E1": [
+            "eboek",
+            "telecom",
+            "media",
+            "vervoer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9.6",
+      "groep": "altijd",
+      "voor": "website",
+      "label": "wcag",
+      "nummer": "9.6",
+      "titel": "WCAG conformance requirements",
+      "tekst": "Elke webpagina voldoet als geheel aan WCAG 2.1 niveau AA, en een proces voldoet in alle stappen. Vier criteria gelden voor alle inhoud op de pagina, ook voor een onderdeel dat verder niet hoeft te voldoen: 1.4.2 Audio Control, 2.1.2 No Keyboard Trap, 2.2.2 Pause, Stop, Hide en 2.3.1 Three Flashes or Below Threshold.",
+      "bron": "EN 301 549 V3.2.1, 9.6 en Note 3; tabel A.1 rij 81",
+      "titel_taal": "en"
+    },
+    {
+      "id": "11-wcag",
+      "groep": "altijd",
+      "voor": "app",
+      "label": "wcag",
+      "nummer": "11.1 tot en met 11.4",
+      "titel": "WCAG-criteria voor een app",
+      "tekst": "Voor een app komen de WCAG-criteria uit hoofdstuk 11 van de norm. Zes criteria op niveau A en AA gelden niet voor een app: 2.4.1 Bypass Blocks, 2.4.2 Page Titled, 2.4.5 Multiple Ways, 3.1.2 Language of Parts, 3.2.3 Consistent Navigation en 3.2.4 Consistent Identification.",
+      "bron": "EN 301 549 V3.2.1, 11.0 Note 6; tabel A.2 rij 84 tot en met 136"
+    },
+    {
+      "id": "11.5.2",
+      "groep": "altijd",
+      "voor": "app",
+      "label": "naast",
+      "nummer": "11.5.2.3 en 11.5.2.5 tot en met 11.5.2.17",
+      "titel": "Use of accessibility services",
+      "tekst": "De app werkt via de toegankelijkheidsfuncties van iOS en Android. Zo kunnen VoiceOver en TalkBack de knoppen, velden en hun status uitlezen en bedienen. De eisen noemen wat de app doorgeeft, zoals labels, waarden, de focus, rijen en kolommen van tabellen, en wijzigingen.",
+      "citaat": "Where the software provides a user interface it shall use the applicable documented platform accessibility services.",
+      "bron": "EN 301 549 V3.2.1, 11.5.2.3; tabel A.2 rij 137 tot en met 150",
+      "titel_taal": "en"
+    },
+    {
+      "id": "11.6.2",
+      "groep": "altijd",
+      "voor": "app",
+      "label": "naast",
+      "nummer": "11.6.2",
+      "titel": "No disruption of accessibility features",
+      "tekst": "De app zet de toegankelijkheidsfuncties van het besturingssysteem niet buiten werking, behalve als de gebruiker daarom vraagt.",
+      "citaat": "it shall not disrupt those documented accessibility features that are defined in platform documentation except when requested to do so by the user during the operation of the software",
+      "bron": "EN 301 549 V3.2.1, 11.6.2; tabel A.2 rij 151",
+      "titel_taal": "en"
+    },
+    {
+      "id": "12.1.1",
+      "groep": "altijd",
+      "label": "naast",
+      "lezing": true,
+      "nummer": "12.1.1",
+      "titel": "Accessibility and compatibility features",
+      "tekst": "De informatie over de toegankelijkheid van {product} noemt de toegankelijkheidsfuncties en legt uit hoe je ze gebruikt. De norm noemt een toegankelijkheidsverklaring als voorbeeld van zulke productinformatie. De norm geeft geen lijst van functies.",
+      "citaat": "The accessibility statement and help pages are both examples of the provision of product information.",
+      "bron": "EN 301 549 V3.2.1, 12.1.1 en Note 3; tabel A.1 rij 133, tabel A.2 rij 158",
+      "v4": "V4.1.1 herschrijft hoofdstuk 12. Eis 12.3 vraagt daar informatie over de toegankelijkheidsfuncties, hoe je ze gebruikt en hoe je hulp krijgt, direct of via een link naar een webpagina.",
+      "titel_taal": "en"
+    },
+    {
+      "id": "12.1.2",
+      "groep": "altijd",
+      "label": "naast",
+      "lezing": true,
+      "nummer": "12.1.2",
+      "titel": "Accessible documentation",
+      "tekst": "Die informatie staat op een webpagina die voldoet aan hoofdstuk 9 van de norm, of in een document dat voldoet aan hoofdstuk 10.",
+      "bron": "EN 301 549 V3.2.1, 12.1.2; tabel A.1 rij 134, tabel A.2 rij 159",
+      "titel_taal": "en"
+    },
+    {
+      "id": "advies-overlay",
+      "groep": "altijd",
+      "label": "advies",
+      "titel": "Geen overlay nodig",
+      "tekst": "Een overlay of een toegankelijkheidsknop is geen toegankelijkheidsfunctie die je hier nodig hebt. De norm vraagt geen aparte weergave voor mensen met een beperking. Beschrijf wat {product} zelf doet."
+    },
+    {
+      "id": "video-weetniet",
+      "groep": "video",
+      "label": "advies",
+      "titel": "Kijk of er video's zijn",
+      "tekst": "Kijk of er video's {op_product} staan. Ook een ingesloten video van YouTube of Vimeo telt mee. De uitkomsten hieronder gelden als er video met geluid is.",
+      "als": [
+        {
+          "1": [
+            "weetniet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.2.1",
+      "groep": "video",
+      "label": "wcag",
+      "nummer": "1.2.1",
+      "titel": "Audio-only and Video-only (Prerecorded)",
+      "tekst": "Bij alleen geluid is er een tekstversie met dezelfde informatie. Bij alleen beeld is er een tekstversie of een geluidsspoor. Hoofdstuk 7 van de norm geldt hier niet; dat gaat over video met geluid.",
+      "bron": "WCAG 2.1, 1.2.1; EN 301 549 V3.2.1, 9.1.2.1",
+      "als": [
+        {
+          "1": [
+            "alleen"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "1.2.2",
+      "groep": "video",
+      "label": "wcag",
+      "nummer": "1.2.2",
+      "titel": "Captions (Prerecorded)",
+      "tekst": "Vooraf opgenomen video met geluid heeft ondertiteling.",
+      "bron": "WCAG 2.1, 1.2.2; EN 301 549 V3.2.1, 9.1.2.2",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "1.2.3-1.2.5",
+      "groep": "video",
+      "label": "wcag",
+      "nummer": "1.2.3 en 1.2.5",
+      "titel": "Audio Description (Prerecorded)",
+      "tekst": "Vooraf opgenomen video heeft audiodescriptie. Op niveau AA is een transcript alleen niet genoeg. Behalve bij een video waarin het beeld niets toevoegt aan wat je hoort.",
+      "citaat": "Where all of the video information is already provided in existing audio, no additional audio description is necessary.",
+      "bron": "WCAG 2.1, 1.2.3, 1.2.5 en de definitie van audio description; EN 301 549 V3.2.1, 9.1.2.3 en 9.1.2.5",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "1.4.2",
+      "groep": "video",
+      "label": "wcag",
+      "nummer": "1.4.2",
+      "titel": "Audio Control",
+      "tekst": "Start er vanzelf geluid dat langer dan 3 seconden duurt, dan kan de bezoeker het pauzeren of stoppen, of het volume apart regelen.",
+      "bron": "WCAG 2.1, 1.4.2; EN 301 549 V3.2.1, 9.1.4.2",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "7.1.1",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.1.1",
+      "titel": "Captioning playback",
+      "tekst": "De videospeler kan ondertiteling tonen, en de bezoeker kan die aanzetten.",
+      "citaat": "Clause 7.1.1 refers to the ability of the player to display captions.",
+      "bron": "EN 301 549 V3.2.1, 7.1.1 Note 3; tabel A.1 rij 23",
+      "v4": "In V4.1.1 heet ondertiteling 'subtitles', bijvoorbeeld 7.1.1 Subtitle playback.",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "7.1.2",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.1.2",
+      "titel": "Captioning synchronization",
+      "tekst": "De ondertiteling loopt gelijk met het beeld en het geluid, binnen 100 milliseconden.",
+      "bron": "EN 301 549 V3.2.1, 7.1.2; tabel A.1 rij 24",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "7.1.4",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.1.4",
+      "titel": "Captions characteristics",
+      "tekst": "De bezoeker kan het uiterlijk van de ondertiteling aanpassen, zoals de kleur van tekst en achtergrond, het lettertype en de grootte. Behalve als de ondertiteling in het beeld zelf staat.",
+      "bron": "EN 301 549 V3.2.1, 7.1.4 en Note 1; tabel A.1 rij 26",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "7.1.5",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.1.5",
+      "titel": "Spoken subtitles",
+      "tekst": "De speler kan de ondertiteling laten voorlezen. Behalve als de tekst van de ondertiteling niet uit te lezen is, bijvoorbeeld omdat hij in het beeld staat.",
+      "bron": "EN 301 549 V3.2.1, 7.1.5; tabel A.1 rij 27",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "7.2.1-7.2.2",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.2.1 en 7.2.2",
+      "titel": "Audio description playback and synchronization",
+      "tekst": "De bezoeker kan audiodescriptie kiezen en afspelen. Kan de speler dat niet apart, dan is het genoeg als de bezoeker tussen meerdere geluidssporen kan kiezen. De audiodescriptie loopt gelijk met het beeld.",
+      "bron": "EN 301 549 V3.2.1, 7.2.1 en 7.2.2; tabel A.1 rij 28 en 29",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "7.3",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.3",
+      "titel": "User controls for captions and audio description",
+      "tekst": "De knoppen voor ondertiteling en audiodescriptie zijn met even veel stappen te bereiken als de knoppen om af te spelen.",
+      "citaat": "at the same level of interaction (i.e. the number of steps to complete the task) as the primary media controls",
+      "bron": "EN 301 549 V3.2.1, 7.3; tabel A.1 rij 31",
+      "als": [
+        "video_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "advies-speler",
+      "groep": "video",
+      "label": "advies",
+      "titel": "Kies een speler die dit kan",
+      "tekst": "Gebruik je een ingesloten speler van YouTube of Vimeo, dan gelden de eisen van hoofdstuk 7 ook voor die speler. Ook als je de code van de speler niet kunt aanpassen. Kies een speler die dit kan.",
+      "citaat": "Bijvoorbeeld door een toegankelijke videospeler te gebruiken",
+      "bron": "DigiToegankelijk, Omgaan met inhoud van derden",
+      "als": [
+        "video_geldt"
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "advies-live-bdto",
+      "groep": "video",
+      "label": "advies",
+      "titel": "Livevideo",
+      "tekst": "Het BDTO zondert live uitgezonden video uit. Zet bij een livestream toch ondertiteling aan. Blijft de opname daarna {op_product} staan, dan geldt die als vooraf opgenomen video en gelden de eisen hierboven.",
+      "bron": "BDTO artikel 2 lid 2 onder c en de toelichting bij artikel 2 (Stb. 2018, 141)",
+      "als": [
+        "bdto",
+        {
+          "1": [
+            "ja",
+            "weetniet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advies-live-eaa",
+      "groep": "video",
+      "label": "advies",
+      "titel": "Livevideo",
+      "tekst": "De EAA noemt geen uitzondering voor livevideo. Zet bij een livestream ondertiteling aan.",
+      "bron": "Richtlijn (EU) 2019/882, artikel 2 lid 4",
+      "als": [
+        "eaa",
+        {
+          "1": [
+            "ja",
+            "weetniet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uitz-video-bdto",
+      "groep": "video",
+      "label": "wet",
+      "nummer": "BDTO artikel 2 lid 2 onder b",
+      "titel": "Uitzondering voor video van vóór 23 september 2020",
+      "tekst": "Video die vóór 23 september 2020 is gepubliceerd, valt buiten het BDTO. De eisen voor video gelden niet voor die video's.",
+      "citaat": "vooraf opgenomen, op tijd gebaseerde media die zijn gepubliceerd voor 23 september 2020",
+      "bron": "Besluit digitale toegankelijkheid overheid, artikel 2 lid 2 onder b (Stb. 2018, 141)",
+      "als": [
+        {
+          "1b-bdto": [
+            "ja"
+          ]
+        }
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "uitz-video-eaa",
+      "groep": "video",
+      "label": "wet",
+      "nummer": "EAA artikel 2 lid 4 onder a",
+      "titel": "Uitzondering voor video van vóór 28 juni 2025",
+      "tekst": "Video die vóór 28 juni 2025 is gepubliceerd, valt buiten de EAA. De eisen voor video gelden niet voor die video's.",
+      "citaat": "pre-recorded time-based media published before 28 June 2025",
+      "bron": "Richtlijn (EU) 2019/882, artikel 2 lid 4 onder a",
+      "als": [
+        {
+          "1b-eaa": [
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7.1.3-7.2.3",
+      "groep": "video",
+      "label": "naast",
+      "nummer": "7.1.3 en 7.2.3",
+      "titel": "Preservation of captioning and audio description",
+      "tekst": "Uploadt, neemt of zet een bezoeker video om, dan blijven de ondertiteling en de audiodescriptie bewaard.",
+      "bron": "EN 301 549 V3.2.1, 7.1.3 en 7.2.3; tabel A.1 rij 25 en 30",
+      "als": [
+        {
+          "1a": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "2.2.2",
+      "groep": "bewegend",
+      "label": "wcag",
+      "nummer": "2.2.2",
+      "titel": "Pause, Stop, Hide",
+      "tekst": "Iets dat vanzelf start, langer dan vijf seconden beweegt en naast andere inhoud staat, kan de bezoeker pauzeren, stoppen of verbergen. Inhoud die vanzelf ververst, kan de bezoeker pauzeren, stoppen of verbergen, of de bezoeker stelt in hoe vaak het ververst.",
+      "bron": "WCAG 2.1, 2.2.2; EN 301 549 V3.2.1, 9.2.2.2 en 11.2.2.2",
+      "als": [
+        {
+          "2": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "2.3.1",
+      "groep": "bewegend",
+      "label": "wcag",
+      "nummer": "2.3.1",
+      "titel": "Three Flashes or Below Threshold",
+      "tekst": "Niets flitst vaker dan drie keer per seconde, tenzij de flitsen onder de drempel blijven.",
+      "bron": "WCAG 2.1, 2.3.1; EN 301 549 V3.2.1, 9.2.3.1",
+      "als": [
+        {
+          "2": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "2.2.1",
+      "groep": "tijd",
+      "label": "wcag",
+      "nummer": "2.2.1",
+      "titel": "Timing Adjustable",
+      "tekst": "Voor elke tijdslimiet geldt één van deze drie. De bezoeker kan de limiet uitzetten. Of de bezoeker kan hem instellen tot minstens tien keer de standaardtijd. Of de bezoeker krijgt een waarschuwing en minstens 20 seconden om met één handeling meer tijd te vragen, en dat minstens tien keer. WCAG noemt drie uitzonderingen, zoals een tijdslimiet die hoort bij een live gebeurtenis.",
+      "bron": "WCAG 2.1, 2.2.1; EN 301 549 V3.2.1, 9.2.2.1 en 11.2.2.1",
+      "als": [
+        {
+          "3": [
+            "ja",
+            "weetniet"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "kaart-navigatie",
+      "groep": "kaart",
+      "label": "wet",
+      "nummer": "BDTO artikel 2 lid 2 onder d / EAA artikel 2 lid 4 onder c",
+      "titel": "Kaart om de weg te vinden",
+      "tekst": "De kaart zelf is uitgezonderd. De essentiële informatie staat wel op een toegankelijke, digitale manier {op_product}. Bijvoorbeeld het adres of de dichtstbijzijnde halte van het openbaar vervoer.",
+      "citaat": "onlinekaarten en onlinekarteringsdiensten, mits essentiële informatie op navigatiekaarten op een toegankelijke, digitale wijze wordt verstrekt",
+      "bron": "Besluit digitale toegankelijkheid overheid, artikel 2 lid 2 onder d; richtlijn (EU) 2019/882, artikel 2 lid 4 onder c",
+      "als": [
+        {
+          "4a": [
+            "navigatiekaart"
+          ]
+        }
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "kaart-ander",
+      "groep": "kaart",
+      "label": "wet",
+      "nummer": "BDTO artikel 2 lid 2 onder d / EAA artikel 2 lid 4 onder c",
+      "titel": "Andere kaart",
+      "tekst": "De kaart valt onder de uitzondering voor kaarten. De wet stelt alleen bij een kaart om de weg te vinden een voorwaarde.",
+      "bron": "Besluit digitale toegankelijkheid overheid, artikel 2 lid 2 onder d; richtlijn (EU) 2019/882, artikel 2 lid 4 onder c",
+      "als": [
+        {
+          "4a": [
+            "anderekaart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advies-kaart-tabel",
+      "groep": "kaart",
+      "label": "advies",
+      "titel": "Geef de cijfers ook als tabel",
+      "tekst": "Staan er cijfers op de kaart, zet ze dan ook in een tabel.",
+      "als": [
+        {
+          "4a": [
+            "anderekaart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.1.1-grafiek",
+      "groep": "kaart",
+      "label": "wcag",
+      "nummer": "1.1.1",
+      "titel": "Non-text Content",
+      "tekst": "Een grafiek heeft een tekstversie met dezelfde informatie, bijvoorbeeld een tabel met de cijfers. De uitzondering voor kaarten geldt niet voor grafieken.",
+      "bron": "WCAG 2.1, 1.1.1; EN 301 549 V3.2.1, 9.1.1.1 en 11.1.1.1",
+      "als": [
+        {
+          "4a": [
+            "grafiek"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "dashboard-wcag",
+      "groep": "kaart",
+      "label": "wcag",
+      "nummer": "Alle criteria",
+      "titel": "Een dashboard waarmee je iets doet",
+      "tekst": "Kan de bezoeker in het dashboard iets doen, zoals filteren, dan gelden alle WCAG-criteria. Bijvoorbeeld 2.1.1 Keyboard: alles werkt met het toetsenbord.",
+      "bron": "WCAG 2.1, 2.1.1; EN 301 549 V3.2.1, hoofdstuk 9 en 11",
+      "als": [
+        {
+          "4a": [
+            "grafiek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hfst10",
+      "groep": "documenten",
+      "label": "wcag",
+      "nummer": "Hoofdstuk 10",
+      "titel": "Non-web documents",
+      "tekst": "Documenten om te downloaden voldoen aan hoofdstuk 10 van de norm. Dat zijn de WCAG-criteria, toegepast op documenten.",
+      "citaat": "documents that are provided with web pages but are neither embedded nor rendered together with the web page from which they are provided",
+      "bron": "EN 301 549 V3.2.1, 10.0; tabel A.1 rij 82 tot en met 126, tabel A.2 rij 39 tot en met 83",
+      "als": [
+        "docs_geldt"
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "doc-alternatief",
+      "groep": "documenten",
+      "label": "advies",
+      "lezing": true,
+      "titel": "Document met een toegankelijke webpagina",
+      "tekst": "Het document mag blijven staan, omdat dezelfde informatie op een toegankelijke webpagina staat. Zet de link naar die webpagina bij de link naar het document. Dan is hij te vinden zonder het document eerst te openen. Noem het alternatief ook in je toegankelijkheidsverklaring.",
+      "als": [
+        "docs_geldt",
+        {
+          "5": [
+            "alternatief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doc-ontoegankelijk",
+      "groep": "documenten",
+      "label": "advies",
+      "titel": "Document zonder alternatief",
+      "tekst": "Het document voldoet niet aan hoofdstuk 10. Maak het toegankelijk, of zet dezelfde informatie op een toegankelijke webpagina.",
+      "als": [
+        "docs_geldt",
+        {
+          "5": [
+            "ontoegankelijk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uitz-docs-bdto",
+      "groep": "documenten",
+      "label": "wet",
+      "nummer": "BDTO artikel 2 lid 2 onder a",
+      "titel": "Uitzondering voor documenten van vóór 23 september 2018",
+      "tekst": "Documenten die vóór 23 september 2018 zijn gepubliceerd en niet meer nodig zijn om iets bij je organisatie te regelen, vallen buiten het BDTO.",
+      "citaat": "kantoorbestandsformaten die zijn gepubliceerd voor 23 september 2018, tenzij dergelijke content nodig is voor actieve administratieve processen met betrekking tot de door de betrokken overheidsinstantie vervulde taken",
+      "bron": "Besluit digitale toegankelijkheid overheid, artikel 2 lid 2 onder a (Stb. 2018, 141)",
+      "als": [
+        {
+          "5a-bdto": [
+            "ja"
+          ]
+        }
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "uitz-docs-eaa",
+      "groep": "documenten",
+      "label": "wet",
+      "nummer": "EAA artikel 2 lid 4 onder b",
+      "titel": "Uitzondering voor documenten van vóór 28 juni 2025",
+      "tekst": "Documenten die vóór 28 juni 2025 zijn gepubliceerd, vallen buiten de EAA.",
+      "citaat": "office file formats published before 28 June 2025",
+      "bron": "Richtlijn (EU) 2019/882, artikel 2 lid 4 onder b",
+      "als": [
+        {
+          "5a-eaa": [
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advies-uitz-verklaring",
+      "groep": "organisatie",
+      "label": "advies",
+      "titel": "Noem uitzonderingen in je toegankelijkheidsverklaring",
+      "tekst": "Doe je een beroep op een uitzondering, noem dan in je toegankelijkheidsverklaring om welke video's of documenten het gaat en waar ze staan.",
+      "citaat": "Zorg dat je in je toegankelijkheidsverklaring benoemt om welke content het gaat en waar deze op je website of app staat.",
+      "bron": "DigiToegankelijk, Uitzonderingen",
+      "als": [
+        "bdto",
+        [
+          {
+            "1b-bdto": [
+              "ja"
+            ]
+          },
+          {
+            "5a-bdto": [
+              "ja"
+            ]
+          }
+        ]
+      ],
+      "citaat_taal": "nl"
+    },
+    {
+      "id": "12.2.2",
+      "groep": "hulp",
+      "label": "naast",
+      "nummer": "12.2.2",
+      "titel": "Information on accessibility and compatibility features",
+      "tekst": "Je klantenservice kan informatie geven over de toegankelijkheidsfuncties die in je documentatie staan.",
+      "citaat": "ICT support services shall provide information on the accessibility and compatibility features that are mentioned in the product documentation.",
+      "bron": "EN 301 549 V3.2.1, 12.2.2; tabel A.1 rij 135, tabel A.2 rij 160",
+      "als": [
+        {
+          "6": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "12.2.3",
+      "groep": "hulp",
+      "label": "naast",
+      "nummer": "12.2.3",
+      "titel": "Effective communication",
+      "tekst": "Je klantenservice houdt rekening met wat mensen met een beperking nodig hebben om te communiceren. Zelf, of door hen door te verwijzen.",
+      "citaat": "ICT support services shall accommodate the communication needs of individuals with disabilities either directly or through a referral point.",
+      "bron": "EN 301 549 V3.2.1, 12.2.3; tabel A.1 rij 136, tabel A.2 rij 161",
+      "v4": "In V4.1.1 bestaat deze eis niet meer.",
+      "als": [
+        {
+          "6": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "12.2.4",
+      "groep": "hulp",
+      "label": "naast",
+      "nummer": "12.2.4",
+      "titel": "Accessible documentation",
+      "tekst": "Geeft je klantenservice documentatie, dan is dat een webpagina die voldoet aan hoofdstuk 9, of een document dat voldoet aan hoofdstuk 10.",
+      "bron": "EN 301 549 V3.2.1, 12.2.4; tabel A.1 rij 137, tabel A.2 rij 162",
+      "als": [
+        {
+          "6": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "eaa-support",
+      "groep": "hulp",
+      "label": "wet",
+      "nummer": "EAA bijlage I, afdeling III",
+      "titel": "Klantenservice onder de EAA",
+      "tekst": "Je klantenservice geeft informatie over de toegankelijkheid van je dienst en de werking met hulpmiddelen, via kanalen die toegankelijk zijn.",
+      "citaat": "where available, support services (help desks, call centres, technical support, relay services and training services) providing information on the accessibility of the service and its compatibility with assistive technologies, in accessible modes of communication",
+      "bron": "Richtlijn (EU) 2019/882, bijlage I, afdeling III",
+      "als": [
+        "eaa",
+        {
+          "6": [
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advies-kanalen",
+      "groep": "hulp",
+      "label": "advies",
+      "titel": "Bied meer dan één kanaal",
+      "tekst": "Bied meer dan één kanaal, zodat iemand die niet kan bellen of niet kan typen toch hulp krijgt. Noem de kanalen in je toegankelijkheidsverklaring of in de informatie over je dienst.",
+      "als": [
+        {
+          "6": [
+            "ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hfst6",
+      "groep": "bellen",
+      "label": "naast",
+      "nummer": "6.1 tot en met 6.4",
+      "titel": "ICT with two-way voice communication",
+      "tekst": "Het geluid gaat tot minstens 7.000 Hz. Naast spraak kan de bezoeker ook met realtime tekst communiceren, tegelijk met spraak. Voor de weergave en snelheid van die tekst gelden eisen. Laat je zien wie er belt, of heb je voicemail of een keuzemenu, dan gelden daar ook eisen voor.",
+      "citaat": "the ICT shall provide a means for two-way RTT communication",
+      "bron": "EN 301 549 V3.2.1, 6.1 tot en met 6.4; tabel A.1 vanaf rij 4",
+      "als": [
+        {
+          "7": [
+            "bellen",
+            "videobellen"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "6.5",
+      "groep": "bellen",
+      "label": "naast",
+      "nummer": "6.5.2 tot en met 6.5.6",
+      "titel": "Video communication",
+      "tekst": "Voor videobellen gelden eisen aan de beeldkwaliteit, de beeldsnelheid en de synchronisatie van geluid en beeld. En er is een zichtbaar teken als er geluid is.",
+      "bron": "EN 301 549 V3.2.1, 6.5.2 tot en met 6.5.6; tabel A.1 rij 18 tot en met 22",
+      "als": [
+        {
+          "7": [
+            "videobellen"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "11.7-website",
+      "groep": "instellingen",
+      "voor": "website",
+      "label": "naast",
+      "nummer": "11.7",
+      "titel": "User preferences",
+      "tekst": "Je website volgt standaard de instellingen die de bezoeker in de browser heeft gezet: eenheden, kleur, contrast, lettertype, lettergrootte en focus. Behalve als de bezoeker ze op je website zelf anders instelt.",
+      "citaat": "that user interface shall follow the values of the user preferences for platform settings for: units of measurement, colour, contrast, font type, font size, and focus cursor except where they are overridden by the user.",
+      "bron": "EN 301 549 V3.2.1, 11.7 en C.11.7; tabel A.1 rij 127",
+      "v4": "In V4.1.1 geldt 11.7 alleen voor software die geen website is. Voor een website valt de eis dan weg.",
+      "als": [
+        {
+          "8": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "11.7-app",
+      "groep": "instellingen",
+      "voor": "app",
+      "label": "naast",
+      "nummer": "11.7",
+      "titel": "User preferences",
+      "tekst": "Je app volgt standaard de instellingen van de telefoon of tablet, zoals de tekstgrootte en de donkere modus. Behalve als de gebruiker ze in de app zelf anders instelt.",
+      "citaat": "that user interface shall follow the values of the user preferences for platform settings for: units of measurement, colour, contrast, font type, font size, and focus cursor except where they are overridden by the user.",
+      "bron": "EN 301 549 V3.2.1, 11.7 en C.11.7; tabel A.2 rij 152",
+      "als": [
+        {
+          "8": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "5.9",
+      "groep": "app",
+      "voor": "app",
+      "label": "naast",
+      "nummer": "5.9",
+      "titel": "Simultaneous user actions",
+      "tekst": "Er is altijd een manier om de app te bedienen zonder twee handelingen tegelijk. Dus ook zonder twee vingers of twee knoppen tegelijk.",
+      "citaat": "such ICT shall provide at least one mode of operation that does not require simultaneous user actions to operate the ICT.",
+      "bron": "EN 301 549 V3.2.1, 5.9; tabel A.2 rij 10",
+      "als": [
+        {
+          "A1": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    },
+    {
+      "id": "5.3",
+      "groep": "app",
+      "voor": "app",
+      "label": "naast",
+      "nummer": "5.3",
+      "titel": "Biometrics",
+      "tekst": "Inloggen of bevestigen kan ook zonder vingerafdruk of gezichtsherkenning, bijvoorbeeld met een pincode.",
+      "citaat": "Where ICT uses biological characteristics, it shall not rely on the use of a particular biological characteristic as the only means of user identification or for control of ICT.",
+      "bron": "EN 301 549 V3.2.1, 5.3; tabel A.2 rij 2",
+      "als": [
+        {
+          "A2": [
+            "ja"
+          ]
+        }
+      ],
+      "titel_taal": "en"
+    }
+  ]
+}
