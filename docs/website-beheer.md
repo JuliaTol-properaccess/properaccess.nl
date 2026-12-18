@@ -92,7 +92,7 @@ image: "/images/blog/pad-naar-afbeelding.png"
 
 ### Engelse blogpost maken
 
-Zelfde proces, maar in `content/english/blog/`. Engelse en Nederlandse artikelen worden apart geschreven (geen vertalingen).
+Zelfde proces, maar in `content/english/blog/`. Een Engels artikel mag een vertaling zijn van een Nederlands artikel.
 
 ### Afbeeldingen toevoegen
 

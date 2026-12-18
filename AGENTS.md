@@ -35,7 +35,7 @@ push zelf doen.
 
 ## Wat je niet kunt raden
 
-- Content staat in `content/dutch/` en `content/english/`, met submappen `blog/`, `diensten/`, `voor_wie/`, `pages/` en `contact/`. NL en EN worden apart geschreven, nooit vertaald.
+- Content staat in `content/dutch/` en `content/english/`, met submappen `blog/`, `diensten/`, `voor_wie/`, `pages/` en `contact/`. Een Engelse tekst mag een vertaling zijn van de Nederlandse, en hoeft het niet te zijn (Julia, 18 december 2026).
 - Naamconventie voor artikelen: `YYYY-MM-DD_slug.md`, soms met `_nl_` of `_en_` ertussen.
 - Blogcategorieën: `wcag-uitgelegd`, `webdeveloper`, `webredactie`, `ai-en-wcag`, `de-eaa`, `tips-en-tools`, `achtergrond_wcag`.
 - Shortcodes: `{{< button label="" link="" >}}`, `{{< notice "type" >}}…{{< /notice >}}`, `{{< case-section >}}`.
