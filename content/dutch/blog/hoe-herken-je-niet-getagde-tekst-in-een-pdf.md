@@ -3,6 +3,7 @@ title: "Hoe herken je niet-getagde tekst in een PDF"
 date: 2025-03-18
 slug: "hoe-herken-je-niet-getagde-tekst-in-een-pdf"
 categories:
+  - "pdf"
   - "teksten-en-documenten"
 doelgroepen:
   - "webredactie"

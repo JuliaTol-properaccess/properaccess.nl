@@ -3,6 +3,7 @@ title: "Toegankelijke PDF's maken in InDesign: wat ik in audits tegenkom"
 date: 2026-12-03
 slug: "toegankelijke-content-in-indesign"
 categories:
+  - "pdf"
   - "webredactie"
   - "tips-en-tools"
 tags:

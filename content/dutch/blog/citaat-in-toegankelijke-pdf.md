@@ -3,6 +3,7 @@ title: "Hoe maak je een citaat in een PDF-document (en waarom dat belangrijk is 
 date: 2025-08-19
 slug: "citaat-in-toegankelijke-pdf"
 categories:
+  - "pdf"
   - "teksten-en-documenten"
 doelgroepen:
   - "webredactie"
