@@ -43,6 +43,21 @@
 }}
 
 {{ $map := dict
+  "pdf" (dict
+    "heading" "Je PDF toegankelijk maken met de PDF-tool van Proper Access"
+    "items" (slice
+      (dict
+        "url" "https://pdf.properaccess.nl/controleren"
+        "title" "Controleer je PDF"
+        "text" "Gratis en zonder account. Je ziet per onderwerp wat er in je PDF ontbreekt.")
+      (dict
+        "url" "https://pdf.properaccess.nl/aanvragen"
+        "title" "Repareer je PDF zelf"
+        "text" "De tool zet tags, titel en taal in je PDF, en jij kijkt de inhoud na. De tool is van ons en nu in besloten test.")
+      (dict
+        "url" "https://pdf.properaccess.nl/pdf-laten-repareren"
+        "title" "Laat je PDF repareren"
+        "text" "Ons team maakt je PDF toegankelijk, ook zonder abonnement.")))
   "webredactie" (dict
     "heading" "Zelf verder met je content"
     "items" (slice
@@ -154,7 +169,7 @@
   {{ else }}
     {{/* Vaste prioriteit: een artikel heeft vaak meerdere categorieën, en de volgorde
          in de front matter is willekeurig. De specifieke doelgroep wint van de algemene. */}}
-    {{ $priority := slice "webredactie" "webdeveloper" "e-commerce-eaa" "de eaa" "de-eaa" "wcag-vragen" "tips-en-tools" "wcag-uitgelegd" "achtergrond_wcag" }}
+    {{ $priority := slice "pdf" "webredactie" "webdeveloper" "e-commerce-eaa" "de eaa" "de-eaa" "wcag-vragen" "tips-en-tools" "wcag-uitgelegd" "achtergrond_wcag" }}
     {{ $cats := slice }}
     {{ range .Params.categories }}
       {{ $cats = $cats | append (. | lower) }}
