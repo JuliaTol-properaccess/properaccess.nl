@@ -16,7 +16,8 @@ weight = 2
 # hugo-module. Die is taalbewust, dus deze regel overschrijft alleen voor /en/
 # de Nederlandse waarde uit params.toml.
 [en.params]
-logo_text = "Proper Access, digital accessibility"
+logo = "images/logo_pa_en.png"
+logo_text = "Proper Access, web accessibility"
 
 [en.params.navigation_button]
 enable = true
