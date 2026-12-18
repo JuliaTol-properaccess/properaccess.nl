@@ -1,6 +1,14 @@
+{{/* Aan te roepen met een pagina, of met (dict "Page" <pagina> "ZonderBeeld" true) voor een
+     kaart zonder afbeelding. Dat laatste sinds 18 december 2026, bij de gerelateerde posts
+     onder een PDF-artikel (Julia). */}}
+{{ $zonderBeeld := false }}
+{{ $p := . }}
+{{ if reflect.IsMap . }}{{ $p = .Page }}{{ $zonderBeeld = .ZonderBeeld }}{{ end }}
+{{ with $p }}
 <div class="bg-body">
   {{ $image:= .Params.image }}
-  {{ if $image }}
+  {{ if $zonderBeeld }}
+  {{ else if $image }}
     {{ partial "image" (dict "Src" $image "Context" .Page "Alt" .Title "Class" "mb-6 w-full rounded") }}
   {{ else }}
     {{/* Posts zonder eigen afbeelding krijgen een aquarel-placeholder.
@@ -36,3 +44,4 @@
     </div>
   </div>
 </div>
+{{ end }}

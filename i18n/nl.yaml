@@ -196,3 +196,5 @@
   translation: "Oudere weken"
 - id: nieuws_paginering_pagina
   translation: "Pagina"
+- id: related_posts
+  translation: "Gerelateerde artikelen"
