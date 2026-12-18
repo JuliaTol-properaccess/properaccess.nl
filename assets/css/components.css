@@ -97,3 +97,18 @@
   font-size: 0.9375rem;
   line-height: 1.6;
 }
+
+/* Variant met achtergrond, zodat het blok opvalt. Sinds 18 december 2026 onder elk
+   PDF-artikel (Julia). Donkerblauw met witte kaarten, net als de FAQ-secties. */
+.blog-cta--accent {
+  background-color: #1f2937;
+}
+
+.blog-cta--accent #blog-cta-heading {
+  color: #ffffff;
+}
+
+.blog-cta--accent .blog-cta__item {
+  border-color: #ffffff;
+  border-left-color: #a30d4b;
+}

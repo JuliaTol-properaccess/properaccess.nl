@@ -44,6 +44,7 @@
 
 {{ $map := dict
   "pdf" (dict
+    "variant" "accent"
     "heading" "Je PDF toegankelijk maken met de PDF-tool van Proper Access"
     "items" (slice
       (dict
@@ -155,6 +156,7 @@
     {{/* Engelse PDF-artikelen linken naar de PDF-tool. Via /taal/en opent de tool in het
          Engels; die route zet de taal en stuurt door naar het pad achter terug=. */}}
     {{ $block = dict
+      "variant" "accent"
       "heading" "Make your PDF accessible with the PDF tool from Proper Access"
       "items" (slice
         (dict
@@ -201,7 +203,7 @@
   {{ end }}
 
   {{ with $block }}
-    <section class="section-sm blog-cta" aria-labelledby="blog-cta-heading">
+    <section class="section-sm blog-cta{{ with .variant }} blog-cta--{{ . }}{{ end }}" aria-labelledby="blog-cta-heading">
       <div class="container">
         <h2 class="h3 mb-8" id="blog-cta-heading">{{ .heading }}</h2>
         <ul class="blog-cta__list">
