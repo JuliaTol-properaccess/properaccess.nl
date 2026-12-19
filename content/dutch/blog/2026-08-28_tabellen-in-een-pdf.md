@@ -29,10 +29,16 @@ Gebruik een tabel alleen voor gegevens. Een tabel om tekst op de pagina te schik
 - De tabel is complex: samengevoegde cellen, of koppen boven én links. Of een kopcel zegt bij welke kolom of rij hij hoort, ziet de controle. Of elke cel aan de juiste kop hangt, is een oordeel.
 - Een tabel heeft kopcellen boven en links, en een kopcel zegt niet of hij bij zijn kolom of bij zijn rij hoort. Bij zo'n tabel volgt dat niet uit de vorm, dus weet een schermlezer niet welke kop bij een cel hoort.
 - De hoekcel linksboven is leeg en staat als kopcel. Volgens documenten-en-toegankelijkheid.nl mag je geen lege kopcel aanbieden: die cel hoort een gewone cel te zijn.
-- Een tabel die doorloopt op de volgende pagina staat als twee tabellen in de structuur. Volgens documenten-en-toegankelijkheid.nl is dat niet handig: een tabel die doorloopt hoort als één tabel getagd te zijn. In onze toetsbank van 33 documenten: 2 van de 55 tabellen.
-- De tabel staat in een alineatag. Volgens documenten-en-toegankelijkheid.nl is dat niet juist, en komt het regelmatig voor bij tabellen uit InDesign. In onze toetsbank staan alle 6 gevallen in één document, dat met InDesign is gemaakt.
+- Een tabel die doorloopt op de volgende pagina staat als twee tabellen in de structuur. Volgens documenten-en-toegankelijkheid.nl is dat niet handig: een tabel die doorloopt hoort als één tabel getagd te zijn. In onze eerste toetsset van 33 documenten: 2 van de 55 tabellen.
+- De tabel staat in een alineatag. Volgens documenten-en-toegankelijkheid.nl is dat niet juist, en komt het regelmatig voor bij tabellen uit InDesign. In die toetsset staan alle 6 gevallen in één document, dat met InDesign is gemaakt.
 - Een tabel dient alleen om tekst naast elkaar te zetten. Een schermlezer kondigt een tabel aan terwijl er geen gegevens zijn.
+- Een rij heeft minder cellen dan de andere rijen, bijvoorbeeld een titel- of tussenrij in één cel. Een cel kan dan onder de verkeerde kolomkop vallen. In onze testverzameling van 694 PDF's konden we 670 documenten lezen. Daarin hebben 292 van de 3.975 tabellen een rij met minder cellen. Ze hebben allemaal tags van het programma waarmee de PDF gemaakt is. Eén tabel mist 325 cellen.
+- Op het oog heeft de tabel tientallen rijen, maar in de tags staat één rij. Elke cel bevat de waarden van alle rijen onder elkaar.
+- Na tekstherkenning of automatisch taggen staat elke cel soms als losse alinea, zonder tabel eromheen. Je hoort losse woorden en getallen, zonder kolomkop.
+- Twee tabellen staan als één tabel getagd, met bovenaan een rij van één cel. De kolomkoppen kloppen dan niet of ontbreken.
 
 ## Waar je het oplost
 
 Maak de tabel met de tabelfunctie en wijs de kopregel aan: in Word bij Tabelontwerp, Veldnamenrij. Een tabel van tabs of een afbeelding van een tabel wordt nooit een tabel. Wil je alleen tekst naast elkaar, gebruik dan kolommen in de opmaak en geen tabel.
+
+Zet een titel boven de tabel en niet als rij van één cel in de tabel. Maak van twee tabellen ook twee tabellen, met een alinea ertussen, bijvoorbeeld de titel van de tweede tabel. Elke tabel krijgt een eigen kopregel.

@@ -25,6 +25,17 @@ Klopt die opbouw, dan meldt een schermlezer "lijst met 7 items" en kun je erdoor
 - Een opsomming is niet als lijst gemarkeerd. De streepjes staan alleen als teken in de tekst.
 - Een lijst zonder items: er staat een /L-tag zonder /LI erin.
 - Niet alle items hebben een inhoudstag, dus het /LBody ontbreekt.
+- Een lijst in een lijstpunt staat niet meer in dat punt. Alle punten staan dan op één niveau, en je hoort niet welk subpunt bij welk punt hoort.
+
+Geneste lijsten komen veel voor. In onze testverzameling van 694 PDF's konden we 670 documenten lezen, en 154 daarvan hebben een lijst in een lijst (23%). 40 documenten hebben drie niveaus of meer. Bij 606 van de 1.524 binnenste lijsten is de soort anders dan die van de lijst eromheen: een genummerde lijst in een opsomming, of omgekeerd.
+
+## Als je de PDF omzet naar HTML
+
+In HTML telt een genummerde lijst zelf. Dat geeft fouten die in de PDF niet voorkomen:
+
+- Een genummerde lijst gaat verder na een tussenzin: 1 tot 3, een alinea, dan 4 en 5. In HTML moet de tweede lijst bij 4 beginnen. Telt de HTML de punten zelf, dan worden het 1 en 2. De schermlezer moet het nummer voorlezen dat op de pagina staat.
+- Een alinea die met "4." begint, wordt een lijstpunt. De lijst telt zelf ook, en dan staat er "4. 4. Tekst".
+- Twee lijsten van dezelfde soort staan direct onder elkaar. Software kan er bij het omzetten één lijst van maken. Een schermlezer meldt dan het verkeerde aantal punten.
 
 ## Waar je het oplost
 
