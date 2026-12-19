@@ -9,7 +9,9 @@
       </header>
 
       {{ if $isBlogTaxonomy }}
-        {{ partial "blog-filters.html" (dict "active" (cond (eq .Type "doelgroepen") $slug "-") "Context" .) }}
+        <div class="blog-list__toolbar">
+          {{ partial "blog-filters.html" (dict "active" (cond (eq .Type "doelgroepen") $slug "-") "Context" .) }}
+        </div>
       {{ end }}
 
       {{ $paginator := .Paginate .Pages.ByDate.Reverse }}
