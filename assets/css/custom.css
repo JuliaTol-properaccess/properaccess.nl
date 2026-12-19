@@ -23001,6 +23001,7 @@ body [class*="eyebrow"]:not(.tp-eyebrow):not(.hp-pain-card__eyebrow):not(.ecx-ey
   content: "/ " / "";
 }
 
+/* ==========================================================================
    Koppen zonder marge, 19 december 2026
    Tailwind preflight zet de marges van koppen en lijsten op 0. Deze blokken
    krijgen Markdown of een losse kop, maar hadden zelf geen marges, waardoor
