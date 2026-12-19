@@ -27,7 +27,7 @@ Een link hoort in een /Link-tag te staan en een naam te hebben waar een lezer ie
 - De naam van de link zegt niets: "lees meer", "\>\>", of er is helemaal geen naam. Staat er "Annotation", dan had de link geen tekst en heeft het taggen dat woord ingevuld. Geef de link in je bronbestand een tekst.
 - De tabvolgorde van de pagina volgt de structuur van het document niet. Bij een invulbaar formulier merk je dat het snelst: je vult veld 1 in, drukt op tab en komt in veld 4. 7 van 33 documenten in onze meting.
 - Een document van meer dan één pagina heeft geen bladwijzers. Wie alleen het toetsenbord gebruikt, loopt het document dan op volgorde door om een hoofdstuk te vinden. Met een schermlezer kan dat alleen via de koppen, als die er zijn.
-- De inhoudsopgave heeft geen verwijstags, en voetnoten hangen niet aan hun verwijzing. Allebei mensenwerk.
+- De inhoudsopgave heeft geen verwijstags, en voetnoten hangen niet aan hun verwijzing. Een deel van de noten kan software koppelen, de rest is mensenwerk. Meer over noten staat in [Voetnoten in een toegankelijke PDF](/blog/voetnoten-in-een-pdf/).
 
 ## Waar je het oplost
 
