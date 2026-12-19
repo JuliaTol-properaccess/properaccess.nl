@@ -2,7 +2,6 @@
 title: "Waarom een PDF toegankelijk maken zo lastig is"
 date: 2026-12-19
 slug: "waarom-een-pdf-toegankelijk-maken-lastig-is"
-draft: true
 categories:
   - "pdf"
 tags:
