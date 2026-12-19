@@ -64,7 +64,7 @@ Een inhoudsopgave ziet eruit als een lijst met hoofdstukken en paginanummers. In
 
 ## Een scan tussen getypte pagina's
 
-Een rapport is getypt, maar het voorblad of de pagina met handtekeningen is gescand. Die pagina is een afbeelding en een schermlezer slaat hem over. In onze testverzameling vonden we dit in 43 documenten, op 186 pagina's. Staat er een logo of QR-code in de scan, dan is er geen los object om een tekstalternatief aan te geven.
+Een rapport is getypt, maar het voorblad of de pagina met handtekeningen is gescand. Die pagina is een afbeelding en een schermlezer slaat hem over. In onze testverzameling vonden we 43 documenten met getypte pagina's en pagina's die alleen een afbeelding zijn, samen 186 van zulke pagina's. Niet elke pagina is een scan; er zitten ook foto's tussen. Staat er een logo of QR-code in de scan, dan is er geen los object om een tekstalternatief aan te geven. Lees meer in [Tags in een toegankelijke PDF](/blog/tags-in-een-pdf/).
 
 ## Zwartgelakte tekst
 
