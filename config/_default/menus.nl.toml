@@ -133,7 +133,3 @@ name = "Privacy"
 url = "/privacyverklaring/"
 weight = 2
 
-[[footer]]
-name = "Samenwerken"
-url = "/samenwerken-proper-access/"
-weight = 3
