@@ -25,8 +25,12 @@ Een verkeerd ingestelde taal is erger dan een ontbrekende, want dan gaat het mis
 - Er is geen taal ingesteld. 9 keer in 43 documenten in onze audits.
 - De ingestelde taal klopt niet met de tekst, bijvoorbeeld en-US op een Nederlands document.
 - De waarde is geen geldige taalcode, zoals nl_NL met een liggend streepje. Een schermlezer doet daar niets mee, dus de uitkomst is die van een leeg veld.
-- De taal van het document klopt, maar de meeste tekst staat gemarkeerd als een andere taal, terwijl die tekst in de taal van het document is. Een oorzaak is Word: de taal van de spellingcontrole gaat mee naar de PDF.
+- De taal van het document klopt, maar de meeste tekst staat gemarkeerd als een andere taal, terwijl die tekst in de taal van het document is. Een oorzaak is Word: de taal van de spellingcontrole gaat mee naar de PDF. PowerPoint doet hetzelfde, per woord. In een klant-PDF uit PowerPoint stond Engels op 135 stukken Nederlandse tekst. Een schermlezer leest die tekst met een Engelse uitspraak.
 
 ## Waar je het oplost
 
-Stel de taal in het bronbestand in, en apart voor een stuk tekst in een andere taal. In Word gaat dat via Controleren, Taal; in InDesign staat de taal in het tekenvenster.
+Stel de taal in het bronbestand in, en apart voor een stuk tekst in een andere taal. In Word gaat dat via Controleren, Taal; in InDesign staat de taal in het tekenvenster. In PowerPoint stel je de taal ook in, voor alle tekst in de presentatie.
+
+## Zo doe je het in onze tool
+
+Bij de omzetting naar HTML kijkt de tool of tekst met een andere taal eigenlijk in de taal van het document is. Zo ja, dan haalt hij die andere taal weg. Een stuk dat echt in een andere taal is, houdt zijn taal. Dit werkt voor Nederlands en Engels. Een document dat je al eerder hebt omgezet, houdt de talen die het had.
