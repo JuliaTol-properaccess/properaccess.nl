@@ -34,7 +34,7 @@ Gebruik een tabel alleen voor gegevens. Een tabel om tekst op de pagina te schik
 - Een tabel dient alleen om tekst naast elkaar te zetten. Een schermlezer kondigt een tabel aan terwijl er geen gegevens zijn.
 - Een rij heeft minder cellen dan de andere rijen, bijvoorbeeld een titel- of tussenrij in één cel. Een cel kan dan onder de verkeerde kolomkop vallen. In onze testverzameling van 694 PDF's konden we 670 documenten lezen. Daarin hebben 292 van de 3.975 tabellen een rij met minder cellen. Ze hebben allemaal tags van het programma waarmee de PDF gemaakt is. Eén tabel mist 325 cellen.
 - Op het oog heeft de tabel tientallen rijen, maar in de tags staat één rij. Elke cel bevat de waarden van alle rijen onder elkaar.
-- Na tekstherkenning of automatisch taggen staat elke cel soms als losse alinea, zonder tabel eromheen. Je hoort losse woorden en getallen, zonder kolomkop.
+- Elke cel staat als losse alinea, zonder tabel eromheen. Je hoort losse woorden en getallen, zonder kolomkop. Dat zien we na tekstherkenning en automatisch taggen, maar ook in een PDF die Word zelf heeft getagd. In een rapport uit Word met 14 tabellen waren er 9 zo getagd.
 - Twee tabellen staan als één tabel getagd, met bovenaan een rij van één cel. De kolomkoppen kloppen dan niet of ontbreken.
 
 ## Waar je het oplost
