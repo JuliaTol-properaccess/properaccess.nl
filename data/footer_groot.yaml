@@ -30,6 +30,7 @@ kolommen:
       - { naam: "Digital agencies", url: "/digital-agency/" }
       - { naam: "Onderwijs", url: "/onderwijs-digitale-toegankelijkheid/" }
       - { naam: "Resellers", url: "/reseller-programma/" }
+      - { naam: "Gemeenten", url: "/gemeentepakket-digitale-toegankelijkheid/" }
       - { naam: "Alle sectoren op een rij", url: "/sectoren/" }
 
   - titel: "Tools"
