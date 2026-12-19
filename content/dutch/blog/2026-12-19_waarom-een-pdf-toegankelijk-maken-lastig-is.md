@@ -44,7 +44,7 @@ Een ander probleem: het cijfer in de tekst en de noot onderaan de pagina zijn tw
 
 Een stroomschema uit PowerPoint bestaat uit blokken tekst en getekende lijnen. Wie kijkt, ziet welke stap na welke beslissing komt. In het bestand staan de blokken in willekeurige volgorde en de lijnen zijn alleen tekeningen. De verbanden zijn voor een schermlezer niet te vinden.
 
-Zo'n schema moet iemand opnieuw opschrijven, bijvoorbeeld als tabel met een rij per stap. Welke tabel klopt, kan alleen iemand bepalen die het schema begrijpt.
+Zo'n schema moet iemand opnieuw opschrijven, bijvoorbeeld als tabel met een rij per stap. Welke tabel klopt, kan alleen iemand bepalen die het schema begrijpt. Hoe dat in onze tool gaat, en wat er met kaarten misgaat, staat in [Schema's en stroomschema's in een toegankelijke PDF](/blog/schemas-en-stroomschemas-in-een-pdf/).
 
 ## Tekst en tekens
 
