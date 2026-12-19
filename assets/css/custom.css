@@ -1399,6 +1399,11 @@ html.dark .section-cards--dark {
   text-align: center;
 }
 
+/* Kop en ondertitel in de kop van section-cards plakten tegen elkaar. */
+.section-cards__header-text h2 {
+  margin-bottom: 1rem;
+}
+
 .section-cards__subtitle {
   font-size: 1.1rem;
   color: #4b5563;
@@ -13825,6 +13830,18 @@ a.tool-link__href-url:hover {
   margin-bottom: 0.5rem;
 }
 
+/* Geneste lijsten in een artikel. Preflight van Tailwind zet list-style op
+   none, en de regels hierboven gelden alleen voor lijsten op het eerste
+   niveau. Zonder dit verloren sublijsten hun opsommingstekens. */
+.case__body li > ul:not([class]),
+.case__body li > ol:not([class]) {
+  margin: 0.5rem 0 0;
+  padding-left: 1.5rem;
+}
+
+.case__body li > ul:not([class]) { list-style: circle; }
+.case__body li > ol:not([class]) { list-style: lower-alpha; }
+
 /* Contactkaart in artikel (bv. Phi onderaan): alleen border, geen vlak. */
 .case__body > .article-contact:not(.case-section):not(.protected-section) {
   display: flex;
@@ -16214,6 +16231,47 @@ html.dark .content .kernzin {
 
 .zwj-intro__inner p:last-child {
   margin-bottom: 0;
+}
+
+/* Achtergrond-sectie uit de front matter (achtergrond:): Markdown met koppen
+   en lijsten, die zonder deze regels zonder marges en nummers renderden. */
+.zwj-intro--achtergrond {
+  padding-top: clamp(3rem, 5vw, 4.5rem);
+}
+
+.zwj-intro__inner h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  line-height: 1.2;
+  margin: 2.75rem 0 0.875rem;
+}
+
+.zwj-intro__inner h3 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin: 2rem 0 0.625rem;
+}
+
+.zwj-intro__inner > :first-child {
+  margin-top: 0;
+}
+
+.zwj-intro__inner ol,
+.zwj-intro__inner ul {
+  margin: 0 0 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.zwj-intro__inner ol { list-style: decimal; }
+.zwj-intro__inner ul { list-style: disc; }
+
+.zwj-intro__inner li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
+}
+
+.zwj-intro__inner li::marker {
+  color: #A30D4B;
+  font-weight: 700;
 }
 
 .zwj-process {
@@ -22923,3 +22981,34 @@ h1, h2, h3, h4, h5, h6 {
   color: #4b5563;
   overflow-wrap: anywhere;
 }
+
+/* ==========================================================================
+   Koppen zonder marge, 19 december 2026
+   Tailwind preflight zet de marges van koppen en lijsten op 0. Deze blokken
+   krijgen Markdown of een losse kop, maar hadden zelf geen marges, waardoor
+   de kop tegen de tekst eronder plakte. Gevonden met een scan over alle
+   pagina's van de gebouwde site.
+   ========================================================================== */
+
+/* Tekst onder de Engelse dienstpagina's (service-en.html), bv. /en/accessibility-credits/ */
+.service-en__prose { max-width: 760px; }
+.service-en__prose h2 { margin: 2.5rem 0 0.875rem; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; }
+.service-en__prose h3 { margin: 2rem 0 0.625rem; }
+.service-en__prose > :first-child { margin-top: 0; }
+.service-en__prose p { margin: 0 0 1.25rem; }
+.service-en__prose ul:not([class]),
+.service-en__prose ol:not([class]) { margin: 0 0 1.25rem; padding-left: 1.5rem; }
+.service-en__prose ul:not([class]) { list-style: disc; }
+.service-en__prose ol:not([class]) { list-style: decimal; }
+.service-en__prose li { margin-bottom: 0.5rem; }
+
+/* Uitleg boven de tools (contrast-checker.html, text-spacing-check.html) */
+.tool-seo-content h2 { margin: 2rem 0 0.75rem; }
+.tool-seo-content p + p { margin-top: 0.75rem; }
+
+/* Kop in de section-cta-shortcode (o.a. de stappen onder /zo-werken-wij/) */
+.section-cta__content h2,
+.section-cta__content h3 { margin-bottom: 0.75rem; }
+
+/* CTA onderaan /tools/blokkadecheck/ */
+.bc-cta__text h2 { margin-bottom: 0.75rem; }
