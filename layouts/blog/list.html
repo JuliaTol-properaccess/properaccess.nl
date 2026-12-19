@@ -11,10 +11,10 @@
         {{ partial "blog-search.html" . }}
       </div>
 
-      {{/* Let op: partials/basic-seo.html roept .Paginator al in de head aan, met de
-           standaardvolgorde (weight eerst). Die wint van de sortering hier. Geef een
-           blogartikel daarom geen weight. */}}
-      {{ $paginator := .Paginate .RegularPages.ByDate.Reverse }}
+      {{/* Let op: partials/basic-seo.html pagineert al in de head, met dezelfde lijst
+           uit blog-lijst-pages.html. De eerste aanroep wint, dus pas de lijst daar aan.
+           Uitgelichte artikelen staan niet in de algemene lijst. */}}
+      {{ $paginator := .Paginate (partial "blog-lijst-pages.html" .) }}
 
       {{/* Uitgelichte artikelen: lijst `uitgelicht` in _index.md, alleen op pagina 1. */}}
       {{ if eq $paginator.PageNumber 1 }}

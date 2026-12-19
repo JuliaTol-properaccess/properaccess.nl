@@ -1,0 +1,11 @@
+{{/* Artikelen voor de algemene lijst op /blog/: alle artikelen, nieuwste eerst, zonder
+     de artikelen uit `uitgelicht` in _index.md. Die staan al bovenaan pagina 1.
+     Zowel basic-seo.html als blog/list.html pagineren met deze lijst; de eerste
+     .Paginate-aanroep wint, dus ze moeten dezelfde lijst gebruiken. */}}
+{{ $uitgelicht := slice }}
+{{ range .Params.uitgelicht }}
+  {{ with site.GetPage (printf "/blog/%s" .) }}{{ $uitgelicht = $uitgelicht | append . }}{{ end }}
+{{ end }}
+{{ $pages := .RegularPages.ByDate.Reverse }}
+{{ with $uitgelicht }}{{ $pages = $pages | complement . }}{{ end }}
+{{ return $pages }}
