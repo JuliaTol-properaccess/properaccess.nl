@@ -252,7 +252,7 @@
 .cm-rollen{display:flex;flex-wrap:wrap;gap:10px}
 .cm-rollen li{flex:1 1 auto;border:1.5px solid #1F2937;border-radius:10px;padding:10px 14px}
 .cm-rollen .cm-nr{font-size:12px}
-.cm-inhoud{border:1px solid #D1D5DB;border-radius:14px;background:#fff;box-shadow:0 1px 0 #E5E7EB,0 12px 32px rgba(31,41,55,.08);overflow:hidden}
+.cm-inhoud{margin-top:48px;border:1px solid #D1D5DB;border-radius:14px;background:#fff;box-shadow:0 1px 0 #E5E7EB,0 12px 32px rgba(31,41,55,.08);overflow:hidden}
 .cm-inhoud__balk{display:flex;justify-content:space-between;gap:12px;padding:14px 24px;background:#F5F5F5;border-bottom:1px solid #E5E7EB;font-size:13px}
 .cm-inhoud__body{padding:24px 24px 8px}
 .cm-inhoud__kop{margin:0 0 8px!important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.01em;line-height:1.3}
@@ -332,6 +332,7 @@
 .cm-cta__kop{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:28px;letter-spacing:-0.01em}
 .cm a.cm-cta__knop{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:#A30D4B;color:#fff;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;text-decoration:none}
 .cm a.cm-cta__knop:hover{background:#1F2937;color:#fff}
+@media (max-width:1000px){.cm-inhoud{margin-top:0}}
 @media (max-width:600px){.cm-weken{grid-template-columns:1fr}.cm-twee{grid-template-columns:1fr}}
 </style>
 {{ end }}
