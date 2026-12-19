@@ -7,6 +7,7 @@ slug: "digital-agency"
 url: "/digital-agency/"
 aliases:
   - /digital_agency/
+  - /samenwerken-proper-access/
 layout: "agency"
 description: "Jouw klanten moeten voldoen aan EN 301 549. Wij helpen je team met audits, code reviews en trainingen. 950+ audits uitgevoerd. Samen bouwen we toegankelijke websites."
 keywords:
