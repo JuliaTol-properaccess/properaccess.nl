@@ -22923,3 +22923,22 @@ h1, h2, h3, h4, h5, h6 {
   color: #4b5563;
   overflow-wrap: anywhere;
 }
+
+/* ==========================================================================
+   Eyebrows site-breed in de stijl van /tools/ (.tp-eyebrow), 19 december 2026
+   JetBrains Mono, geen hoofdletters, met "/ " ervoor. Kleur en marges blijven
+   per pagina. "body" erbij zodat de regel ook wint van <style>-blokken in
+   layouts. De Nederlandse homepage (homepage-e, .he-label) valt erbuiten:
+   die ging op 30-11-2026 bewust van JetBrains Mono af.
+   ========================================================================== */
+body [class*="eyebrow"] {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+body [class*="eyebrow"]:not(.tp-eyebrow):not(.hp-pain-card__eyebrow):not(.ecx-eyebrow--dot)::before {
+  content: "/ ";
+  content: "/ " / "";
+}
