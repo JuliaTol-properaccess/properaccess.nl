@@ -75,7 +75,14 @@
   {{ $noindex = true }}
 {{ end }}
 {{ if in (slice "section" "taxonomy" "term") .Kind }}
-  {{ with .Paginator }}
+  {{/* /blog/ pagineert zonder de uitgelichte artikelen; zie blog-lijst-pages.html. */}}
+  {{ $pager := false }}
+  {{ if and (eq .Kind "section") (eq .Section "blog") }}
+    {{ $pager = .Paginate (partial "blog-lijst-pages.html" .) }}
+  {{ else }}
+    {{ $pager = .Paginator }}
+  {{ end }}
+  {{ with $pager }}
     {{ if gt .PageNumber 1 }}{{ $noindex = true }}{{ end }}
   {{ end }}
 {{ end }}
