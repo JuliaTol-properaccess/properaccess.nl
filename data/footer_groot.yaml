@@ -30,7 +30,6 @@ kolommen:
       - { naam: "Financiële instellingen", url: "/financiele-instellingen-digitale-toegankelijkheid/" }
       - { naam: "Digital agencies", url: "/digital-agency/" }
       - { naam: "Onderwijs", url: "/onderwijs-digitale-toegankelijkheid/" }
-      - { naam: "Resellers", url: "/reseller-programma/" }
       - { naam: "Alle sectoren op een rij", url: "/sectoren/" }
 
   - titel: "Tools"
@@ -66,6 +65,7 @@ kolommen:
       # te zetten; zie content/dutch/bijzondere-initiatieven/_index.md.
       # - { naam: "Bijzondere initiatieven", url: "/bijzondere-initiatieven/" }
       - { naam: "Samenwerken", url: "/samenwerken-proper-access/" }
+      - { naam: "Resellers", url: "/reseller-programma/" }
       - { naam: "Contact", url: "/contact/" }
       - { naam: "Portaal", url: "https://portaal.properaccess.nl/" }
 
