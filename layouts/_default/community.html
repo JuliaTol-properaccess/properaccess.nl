@@ -1,0 +1,337 @@
+{{ define "main" }}
+{{/* Community: eigen layout, naar het ontwerp "Community pagina in Tools-stijl"
+     (december 2026). Header en footer zijn die van de site. De schetsen van de
+     portaalpagina's zijn decoratief (aria-hidden); de tekst ernaast beschrijft
+     wat je op die pagina doet. */}}
+{{ $pijlOmlaag := `<svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M6 13l6 6 6-6"/></svg>` | safeHTML }}
+
+<div class="cm">
+
+<section aria-labelledby="cm-top" class="cm-wrap cm-top">
+<div class="cm-split cm-split--start">
+<div class="cm-intro">
+<p class="cm-m cm-crumb">/ community</p>
+<h1 id="cm-top" class="cm-h1">Community</h1>
+<p class="cm-lead">Een besloten website van Proper Access voor iedereen die aan digitale toegankelijkheid werkt.</p>
+<p>Je stelt je vraag op het forum, zoekt een antwoord in de kennisbank en volgt online trainingen.</p>
+<div class="cm-voor">
+<p class="cm-m cm-klein">gemaakt voor</p>
+<ul class="cm-rollen">
+<li><span class="cm-m cm-nr">[ 01 ]</span><br><span class="cm-sans">Webredacteuren</span></li>
+<li><span class="cm-m cm-nr">[ 02 ]</span><br><span class="cm-sans">Developers</span></li>
+<li><span class="cm-m cm-nr">[ 03 ]</span><br><span class="cm-sans">Designers</span></li>
+<li><span class="cm-m cm-nr">[ 04 ]</span><br><span class="cm-sans">Testers</span></li>
+</ul>
+</div>
+<p class="cm-grijs">Ook wie de toegankelijkheidsverklaring opstelt, vindt hier antwoorden.</p>
+</div>
+<nav aria-labelledby="cm-vind" class="cm-inhoud">
+<div class="cm-inhoud__balk"><span class="cm-m">portaal.properaccess.nl</span><span class="cm-m cm-grijs">5 onderdelen</span></div>
+<div class="cm-inhoud__body">
+<h2 id="cm-vind" class="cm-inhoud__kop">Wat je in de Community vindt</h2>
+<ul>
+<li class="cm-row"><span class="cm-m cm-num">01</span><a href="#startpagina" class="cm-lk">Startpagina</a><span class="cm-m cm-grijs">wat er speelt</span></li>
+<li class="cm-row"><span class="cm-m cm-num">02</span><a href="#forum" class="cm-lk">Forum</a><span class="cm-m cm-grijs">vraag en antwoord</span></li>
+<li class="cm-row"><span class="cm-m cm-num">03</span><a href="#maandthema" class="cm-lk">Maandthema</a><span class="cm-m cm-grijs">een programma per week</span></li>
+<li class="cm-row"><span class="cm-m cm-num">04</span><a href="#agenda" class="cm-lk">Agenda</a><span class="cm-m cm-grijs">trainingen en vragenuren</span></li>
+<li class="cm-row cm-row--last"><span class="cm-m cm-num">05</span><a href="#kennisbank" class="cm-lk">Kennisbank</a><span class="cm-m cm-grijs">artikelen en opnames</span></li>
+</ul>
+</div>
+<div class="cm-inhoud__voet"><a href="#aanmelden" class="cm-naar">Naar aanmelden {{ $pijlOmlaag }}</a></div>
+</nav>
+</div>
+</section>
+
+<section id="startpagina" aria-labelledby="cm-start" class="cm-band">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">COMMUNITY</span><span class="cm-m cm-ph__s">startpagina</span></div>
+<div class="cm-pb">
+<div class="cm-pt">Welkom terug</div>
+<div class="cm-zoek"><div class="cm-zoek__veld">Bijvoorbeeld: foutmelding bij een formulier</div><div class="cm-knop">Zoeken</div></div>
+<div class="cm-thema"><span class="cm-m">maandthema</span><span class="cm-thema__t">Formulieren en foutmeldingen</span><div class="cm-thema__balk"><div></div></div></div>
+<div class="cm-twee">
+<div class="cm-kaart"><div class="cm-m cm-label">wat speelt er</div><div class="cm-kaart__r cm-link">Moet een decoratieve afbeelding een lege alt hebben?</div><div class="cm-kaart__r cm-link">Focus verdwijnt achter de vaste header</div></div>
+<div class="cm-kaart"><div class="cm-m cm-label">agenda</div><div class="cm-kaart__r cm-dag-r"><span class="cm-m cm-dag">DI</span>Vragenuur</div><div class="cm-kaart__r cm-dag-r"><span class="cm-m cm-dag">DO</span>Training</div></div>
+</div>
+</div>
+</div>
+<div class="cm-tekst">
+<p class="cm-k">/ 01 startpagina</p>
+<h2 id="cm-start" class="cm-h2">Startpagina</h2>
+<p class="cm-sub">Na het inloggen zie je meteen wat er speelt.</p>
+<p>De nieuwste vragen op het forum, de komende sessies in de agenda en wat er nieuw is in de kennisbank. Bovenaan staan het maandthema en een zoekveld voor de hele Community. Een balk vertelt wat er voor jouw organisatie openstaat.</p>
+</div>
+</div>
+</section>
+
+<section id="forum" aria-labelledby="cm-forum">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-tekst">
+<p class="cm-k">/ 02 forum</p>
+<h2 id="cm-forum" class="cm-h2">Forum</h2>
+<p class="cm-sub">Je stelt je vraag in één zin en schrijft erbij wat je al geprobeerd hebt en met welk systeem je werkt.</p>
+<p>Andere organisaties en de auditors van Proper Access reageren. Het beste antwoord krijgt een markering, zodat de volgende die dezelfde vraag heeft het direct ziet. Met een filter zie je alleen de onbeantwoorde vragen of je eigen discussies.</p>
+<ul class="cm-checks">
+<li class="cm-row"><span aria-hidden="true" class="cm-vink">✓</span>Antwoord binnen 1 werkdag</li>
+<li class="cm-row"><span aria-hidden="true" class="cm-vink">✓</span>Binnen 2 werkdagen als je organisatie gratis lid is</li>
+</ul>
+</div>
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">FORUM</span><span class="cm-m cm-ph__s">3 vragen</span></div>
+<div class="cm-tabs"><div class="cm-tab cm-tab--on">Alle vragen</div><div class="cm-tab">Onbeantwoord</div><div class="cm-tab">Mijn discussies</div></div>
+<div class="cm-lijst">
+<div class="cm-row cm-row--top"><span class="cm-rondje"></span><div class="cm-vraag"><div class="cm-b">Hoe maken jullie raadsstukken in PDF toegankelijk?</div><div class="cm-meta"><span class="cm-chip">documenten en PDF</span><span class="cm-m cm-label">3 reacties</span></div></div></div>
+<div class="cm-row cm-row--top"><span class="cm-m cm-pa">PA</span><div class="cm-vraag"><div class="cm-b">Moet een decoratieve afbeelding een lege alt hebben?</div><div class="cm-meta"><span class="cm-chip">afbeeldingen</span><span class="cm-m cm-label cm-goed">✓ goed antwoord</span></div></div></div>
+<div class="cm-row cm-row--top cm-row--last"><span class="cm-rondje"></span><div class="cm-vraag"><div class="cm-b">Focus verdwijnt achter de vaste header</div><div class="cm-meta"><span class="cm-chip">toetsenbord en focus</span><span class="cm-m cm-label">1 reactie</span></div></div></div>
+</div>
+<div class="cm-pvoet"><span class="cm-m cm-label">3 vragen · 1 beantwoord</span><span class="cm-m cm-label cm-vet">nieuwe vraag stellen</span></div>
+</div>
+</div>
+</section>
+
+<section id="maandthema" aria-labelledby="cm-thema" class="cm-band">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">MAANDTHEMA</span><span class="cm-m cm-ph__s">programma per week</span></div>
+<div class="cm-pb cm-pb--14">
+<div class="cm-pt">Formulieren en foutmeldingen</div>
+<div class="cm-weken">
+<div class="cm-week"><div class="cm-m cm-mini">[ afgerond ]</div><div class="cm-week__t">Labels en instructies</div></div>
+<div class="cm-week cm-week--nu"><div class="cm-m cm-mini">[ deze week ]</div><div class="cm-week__t">Verplichte velden</div></div>
+<div class="cm-week cm-week--later"><div class="cm-m cm-mini">[ binnenkort ]</div><div class="cm-week__t">Foutmeldingen</div></div>
+</div>
+<div class="cm-klein14"><div class="cm-row"><span class="cm-m cm-label cm-w130">materiaal</span><span class="cm-link">Checklist formulieren</span></div><div class="cm-row cm-row--last"><span class="cm-m cm-label cm-w130">discussie</span><span class="cm-link">Foutmelding bij een datumveld</span></div></div>
+</div>
+</div>
+<div class="cm-tekst">
+<p class="cm-k">/ 03 maandthema</p>
+<h2 id="cm-thema" class="cm-h2">Maandthema</h2>
+<p class="cm-sub">Elke maand staat één thema centraal, met een programma per week.</p>
+<p>Bij het thema vind je het materiaal uit de kennisbank en de discussies op het forum. Op de eerste werkdag van de maand krijg je er een mail over. In het jaarprogramma zie je welke thema's nog komen. Eerdere maanden kijk je terug.</p>
+</div>
+</div>
+</section>
+
+<section id="agenda" aria-labelledby="cm-agenda">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-tekst">
+<p class="cm-k">/ 04 agenda</p>
+<h2 id="cm-agenda" class="cm-h2">Agenda</h2>
+<p class="cm-sub">In de agenda staan de trainingen, vragenuren en workshops.</p>
+<p>Elke twee weken is er een online training en elke week een vragenuur. Je meldt je aan en krijgt een mail met de afspraak voor je agenda. Je kunt je vraag vooraf insturen, dan bereiden we de sessie erop voor. Onder "Terugkijken" staan de opnames van eerdere sessies.</p>
+</div>
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">AGENDA</span><span class="cm-m cm-ph__s">deze week</span></div>
+<div class="cm-tabs"><div class="cm-tab cm-tab--on">Alles</div><div class="cm-tab">Trainingen</div><div class="cm-tab">Vragenuren</div><div class="cm-tab">Workshops</div></div>
+<div class="cm-lijst">
+<div class="cm-row"><span class="cm-m cm-dag cm-dag--groot">DI</span><div class="cm-vraag"><div class="cm-b">Vragenuur</div><div class="cm-m cm-label">10:00 tot 11:00</div></div><span class="cm-knop cm-knop--klein">Aanmelden</span></div>
+<div class="cm-row"><span class="cm-m cm-dag cm-dag--groot">DO</span><div class="cm-vraag"><div class="cm-b">Training: toegankelijke PDF's</div><div class="cm-m cm-label">14:00 tot 15:30</div></div><span class="cm-knop cm-knop--klein">Aanmelden</span></div>
+</div>
+<div class="cm-terug"><div class="cm-m cm-label">terugkijken</div><div class="cm-link">▸ Opname van de training bekijken</div></div>
+</div>
+</div>
+</section>
+
+<section id="kennisbank" aria-labelledby="cm-kennis" class="cm-band">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">KENNISBANK</span><span class="cm-m cm-ph__s">12 thema's</span></div>
+<div class="cm-pb cm-pb--14">
+<div class="cm-filters"><span class="cm-chip">soort</span><span class="cm-chip">thema</span><span class="cm-chip">team</span><span class="cm-knop cm-knop--filter">Filters toepassen</span></div>
+<div class="cm-twee cm-twee--10">
+<div class="cm-item"><div class="cm-m cm-mini">[ checklist ]</div><div class="cm-item__t">Toegankelijke PDF</div><div class="cm-m cm-mini">4 minuten lezen</div></div>
+<div class="cm-item"><div class="cm-m cm-mini">[ artikel ]</div><div class="cm-item__t">Een alt-tekst schrijven</div><div class="cm-m cm-mini">6 minuten lezen</div></div>
+<div class="cm-item"><div class="cm-m cm-mini">[ opname ]</div><div class="cm-item__t">Formulieren testen met NVDA</div><div class="cm-m cm-mini">45 minuten</div></div>
+<div class="cm-item"><div class="cm-m cm-mini">[ voorbeeld ]</div><div class="cm-item__t">Een goede foutmelding</div><div class="cm-m cm-mini">3 minuten lezen</div></div>
+</div>
+</div>
+</div>
+<div class="cm-tekst">
+<p class="cm-k">/ 05 kennisbank</p>
+<h2 id="cm-kennis" class="cm-h2">Kennisbank</h2>
+<p class="cm-sub">Artikelen, checklists, opnames van sessies en voorbeelden.</p>
+<p>Ingedeeld op dezelfde twaalf thema's als het forum. Je filtert op soort, op thema en op team: webredactie of developer. Bij elk item staat hoe lang je erover doet. Vind je niets, dan stel je je vraag op het forum.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="cm-themas" class="cm-wrap cm-themas">
+<p class="cm-k">/ indeling</p>
+<h2 id="cm-themas" class="cm-h2 cm-mt16">Twaalf thema's</h2>
+<p class="cm-sub cm-mt16 cm-max">Het forum en de kennisbank zijn ingedeeld in twaalf thema's.</p>
+{{ $themas := slice
+  (slice "wetgeving" "Wetgeving en normen" "EAA, BDTO, EN 301 549 en WCAG, en wat daarvan geldt voor jouw organisatie.")
+  (slice "verklaring" "Toegankelijkheidsverklaring" "Je verklaring opstellen, bijwerken en registreren.")
+  (slice "testen" "Testen en audits" "Zelf testen, een audit voorbereiden en bevindingen oplossen.")
+  (slice "toetsenbord" "Toetsenbord en focus" "Alles bedienen zonder muis, met een zichtbare focus.")
+  (slice "hulpsoftware" "Schermlezers en hulpsoftware" "NVDA, VoiceOver, TalkBack en vergroting.")
+  (slice "vormgeving" "Kleur, contrast en vormgeving" "Contrast, kleurgebruik, tekstgrootte en zoomen.")
+  (slice "formulieren" "Formulieren en foutmeldingen" "Labels, instructies, verplichte velden en foutmeldingen.")
+  (slice "media" "Afbeeldingen, video en audio" "Alternatieve tekst, ondertiteling en audiodescriptie.")
+  (slice "taal" "Begrijpelijke taal" "Duidelijke teksten, linkteksten en koppen.")
+  (slice "documenten" "Documenten en PDF" "Toegankelijke PDF's, Word-documenten en presentaties.")
+  (slice "aria" "Componenten en ARIA" "Menu's, tabs, modals en wanneer je ARIA inzet.")
+  (slice "mobiel" "Mobiel en apps" "Websites op mobiel en native apps.")
+}}
+<ol class="cm-themalijst">
+{{ range $i, $t := $themas }}
+<li><div class="cm-m cm-themalijst__kop"><span>[ {{ index $t 0 }} ]</span><span>{{ printf "%02d" (add $i 1) }}</span></div><h3 class="cm-h3">{{ index $t 1 }}</h3><p>{{ index $t 2 }}</p></li>
+{{ end }}
+</ol>
+</section>
+
+<section aria-labelledby="cm-krijgt" class="cm-band">
+<div class="cm-wrap cm-pad">
+<p class="cm-k">/ lidmaatschap</p>
+<h2 id="cm-krijgt" class="cm-h2 cm-mt16">Wat je krijgt</h2>
+<ol class="cm-krijgt">
+<li><span class="cm-m cm-nr">[ 01 ]</span><h3 class="cm-h3">Na het aanmelden</h3><p>Lees je het forum, stel je vragen en gebruik je de kennisbank.</p></li>
+<li><span class="cm-m cm-nr">[ 02 ]</span><h3 class="cm-h3">Wordt je organisatie lid</h3><p>Dan staat de eerste 30 dagen alles open, ook de trainingen en de vragenuren.</p></li>
+<li><span class="cm-m cm-nr">[ 03 ]</span><h3 class="cm-h3">Na die 30 dagen</h3><p>Blijft je organisatie gratis lid en volgt ze per kwartaal 1 training of workshop en 1 vragenuur.</p></li>
+<li class="cm-krijgt--pakket"><span class="cm-m cm-nr">[ 04 ]</span><h3 class="cm-h3">Met een pakket</h3><p>Staat alles een jaar open. De Community zit in het <a href="/gemeentepakket-digitale-toegankelijkheid/" class="cm-lk">Gemeentepakket Digitale Toegankelijkheid</a>.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="aanmelden" aria-labelledby="cm-aanmelden" class="cm-wrap cm-aanmelden">
+<div class="cm-cta">
+<div class="cm-cta__tekst">
+<p class="cm-k">/ aanmelden</p>
+<h2 id="cm-aanmelden" class="cm-cta__kop">Aanmelden</h2>
+<p>Je meldt je aan met je naam en je e-mailadres. Je krijgt een link waarmee je inlogt, zonder wachtwoord.</p>
+</div>
+<a href="https://portaal.properaccess.nl/community/aanmelden" class="cm-cta__knop">Aanmelden voor de Community</a>
+</div>
+</section>
+
+</div>
+
+<style>
+.cm{font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1F2937;background:#fff}
+.cm *,.cm *::before,.cm *::after{box-sizing:border-box}
+.cm h1,.cm h2,.cm h3,.cm p,.cm ul,.cm ol{margin:0}
+.cm ul,.cm ol{padding:0;list-style:none}
+.cm a{color:#004050}.cm a:hover{color:#A30D4B}
+.cm a:focus-visible{outline:3px solid #A30D4B;outline-offset:2px}
+.cm-m{font-family:'JetBrains Mono',ui-monospace,monospace}
+.cm-sans{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700}
+.cm-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14px;color:#A30D4B}
+.cm-grijs{color:#4B5563}
+.cm-klein{font-size:13px;color:#4B5563}
+.cm-nr{font-size:13px;color:#4B5563}
+.cm-label{font-size:12px;color:#4B5563}
+.cm-mini{font-size:11px;color:#4B5563}
+.cm-vet{font-weight:700;color:#1F2937}
+.cm-b{font-weight:700}
+.cm-link{color:#004050;font-weight:700}
+.cm-mt16{margin-top:16px!important}
+.cm-max{max-width:760px}
+.cm-chip{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;background:#F5F5F5;border:1px solid #D1D5DB;border-radius:6px;padding:3px 10px;color:#1F2937;white-space:nowrap}
+.cm-lk{color:#004050;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.cm-h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(44px,6vw,64px);line-height:1.05;letter-spacing:-0.01em;color:#1F2937}
+.cm-h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(32px,4vw,44px);letter-spacing:-0.01em;line-height:1.12;color:#1F2937}
+.cm-h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:21px;letter-spacing:-0.01em;line-height:1.25;color:#1F2937}
+.cm-lead{font-size:21px;line-height:1.55}
+.cm-sub{font-size:19px}
+.cm-wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+.cm-split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.cm-split--start{align-items:start}
+.cm-pad{padding-top:96px;padding-bottom:96px}
+.cm-band{background:#F5F5F5;border-top:1px solid #E5E7EB;border-bottom:1px solid #E5E7EB}
+.cm-tekst{display:flex;flex-direction:column;gap:20px}
+.cm-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #E5E7EB}
+.cm-row--last{border-bottom:0}
+.cm-row--top{align-items:flex-start}
+
+/* hero */
+.cm-top{padding-top:88px;padding-bottom:96px}
+.cm-intro{display:flex;flex-direction:column;gap:24px;padding-top:48px}
+.cm-crumb{font-size:14px;color:#4B5563}
+.cm-voor{display:flex;flex-direction:column;gap:10px}
+.cm-rollen{display:flex;flex-wrap:wrap;gap:10px}
+.cm-rollen li{flex:1 1 auto;border:1.5px solid #1F2937;border-radius:10px;padding:10px 14px}
+.cm-rollen .cm-nr{font-size:12px}
+.cm-inhoud{border:1px solid #D1D5DB;border-radius:14px;background:#fff;box-shadow:0 1px 0 #E5E7EB,0 12px 32px rgba(31,41,55,.08);overflow:hidden}
+.cm-inhoud__balk{display:flex;justify-content:space-between;gap:12px;padding:14px 24px;background:#F5F5F5;border-bottom:1px solid #E5E7EB;font-size:13px}
+.cm-inhoud__body{padding:24px 24px 8px}
+.cm-inhoud__kop{margin:0 0 8px!important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.01em;line-height:1.3}
+.cm-num{font-size:13px;color:#4B5563;width:36px;flex:none}
+.cm-inhoud .cm-lk{flex:1}
+.cm-inhoud .cm-row .cm-grijs{font-size:13px}
+.cm-inhoud__voet{padding:16px 24px 24px}
+.cm a.cm-naar{display:inline-flex;align-items:center;gap:8px;color:#A30D4B;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;text-decoration:none}
+
+/* schetsen */
+.cm-panel{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 #E5E7EB,0 12px 32px rgba(31,41,55,.10)}
+.cm-ph{background:#004050;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+.cm-ph__t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:14px;letter-spacing:0.02em}
+.cm-ph__s{font-size:12px;color:#CFE3E8}
+.cm-pb{padding:22px;display:flex;flex-direction:column;gap:16px}
+.cm-pb--14{gap:14px}
+.cm-pt{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px}
+.cm-zoek{display:flex;gap:8px}
+.cm-zoek__veld{flex:1;border:1.5px solid #4B5563;border-radius:8px;padding:9px 12px;font-size:14px;color:#4B5563}
+.cm-knop{background:#A30D4B;color:#fff;border-radius:8px;padding:9px 16px;font-weight:700;font-size:14px}
+.cm-knop--klein{padding:7px 14px}
+.cm-knop--filter{margin-left:auto;padding:6px 12px;font-size:13px}
+.cm-thema{background:#1F2937;color:#fff;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.cm-thema .cm-m{font-size:12px;color:#D1D5DB}
+.cm-thema__t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:17px}
+.cm-thema__balk{height:6px;border-radius:3px;background:#4B5563}
+.cm-thema__balk div{width:55%;height:6px;border-radius:3px;background:#fff}
+.cm-twee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cm-twee--10{gap:10px}
+.cm-kaart{border:1px solid #E5E7EB;border-radius:10px;padding:12px 14px;font-size:14px}
+.cm-kaart .cm-label{margin-bottom:6px}
+.cm-kaart__r{padding:6px 0;border-bottom:1px solid #E5E7EB}
+.cm-kaart__r:last-child{border-bottom:0}
+.cm-dag-r{display:flex;align-items:center;gap:10px}
+.cm-dag{background:#004050;color:#fff;border-radius:6px;padding:2px 6px;font-size:12px}
+.cm-dag--groot{border-radius:8px;padding:8px 9px;font-size:13px;font-weight:700}
+.cm-tabs{display:flex;background:#F5F5F5;border-bottom:1px solid #E5E7EB}
+.cm-tab{flex:1;text-align:center;padding:14px 8px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;color:#4B5563}
+.cm-tab--on{background:#fff;color:#004050;font-weight:700;box-shadow:inset 0 -3px 0 #004050}
+.cm-lijst{padding:8px 22px 0}
+.cm-vraag{flex:1}
+.cm-meta{display:flex;gap:8px;align-items:center;margin-top:6px}
+.cm-goed{color:#004050;font-weight:700}
+.cm-rondje{width:22px;height:22px;border:2px solid #9CA3AF;border-radius:50%;flex:none;margin-top:2px}
+.cm-pa{width:26px;height:26px;background:#004050;color:#fff;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700}
+.cm-pvoet{display:flex;justify-content:space-between;padding:14px 22px;border-top:1px solid #E5E7EB;background:#FAFAFA}
+.cm-weken{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cm-week{border:1px solid #D1D5DB;border-radius:10px;padding:12px}
+.cm-week--nu{border:2px solid #004050;padding:11px;background:#EEF5F7}
+.cm-week--nu .cm-mini{color:#004050;font-weight:700}
+.cm-week--later{border:1px dashed #9CA3AF}
+.cm-week__t{font-weight:700;font-size:14px;margin-top:4px}
+.cm-klein14{font-size:14px}
+.cm-w130{width:130px;flex:none}
+.cm-terug{padding:14px 22px 20px;border-top:1px dashed #D1D5DB;margin-top:8px}
+.cm-terug .cm-label{margin-bottom:6px}
+.cm-terug .cm-link{font-size:15px}
+.cm-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cm-item{border:1px solid #D1D5DB;border-radius:10px;padding:12px 14px}
+.cm-item__t{font-weight:700;margin:4px 0;color:#004050}
+.cm-checks{margin-top:8px!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));column-gap:28px;border-top:2px solid #4B5563}
+.cm-checks .cm-row{align-items:baseline}
+.cm-vink{color:#A30D4B;font-size:14px}
+
+/* thema's, lidmaatschap, aanmelden */
+.cm-themas{padding-top:104px;padding-bottom:80px}
+.cm-themalijst{margin-top:40px!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));column-gap:32px;border-top:2px solid #4B5563}
+.cm-themalijst li{padding:24px 0 26px;border-bottom:1px solid #D1D5DB;display:flex;flex-direction:column;gap:10px}
+.cm-themalijst__kop{display:flex;justify-content:space-between;font-size:13px;color:#4B5563}
+.cm-krijgt{margin-top:40px!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.cm-krijgt li{background:#fff;border:1px solid #D1D5DB;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.cm-krijgt li.cm-krijgt--pakket{border:1.5px solid #004050}
+.cm-krijgt--pakket .cm-nr{color:#004050;font-weight:700}
+.cm-aanmelden{padding-top:88px;padding-bottom:104px}
+.cm-cta{border:1.5px solid #004050;border-radius:14px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.cm-cta__tekst{flex:1 1 520px;display:flex;flex-direction:column;gap:8px}
+.cm-cta__kop{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:28px;letter-spacing:-0.01em}
+.cm a.cm-cta__knop{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:#A30D4B;color:#fff;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;text-decoration:none}
+.cm a.cm-cta__knop:hover{background:#1F2937;color:#fff}
+@media (max-width:600px){.cm-weken{grid-template-columns:1fr}.cm-twee{grid-template-columns:1fr}}
+</style>
+{{ end }}

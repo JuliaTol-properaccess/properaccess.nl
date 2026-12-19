@@ -7,9 +7,9 @@ weight: 10
 date: 2026-11-16
 slug: "gemeentepakket-digitale-toegankelijkheid"
 url: "/gemeentepakket-digitale-toegankelijkheid/"
-description: "Een pakket voor gemeenten: 5 volledige audits, 10 contentaudits met hercontrole, een jaar de WCAG Radar en toegang tot onze Community voor webredacteuren."
+description: "Een pakket voor gemeenten: 5 volledige audits, 10 contentaudits met hercontrole, een jaar de WCAG Radar en toegang tot onze Community."
 tldr: |
-  Het Gemeentepakket Digitale Toegankelijkheid is samengesteld voor gemeenten. Je krijgt 5 volledige audits en 10 contentaudits, en de hercontrole zit in de prijs. Daarnaast krijg je een jaar een licentie op de WCAG Radar en toegang tot onze Community: een besloten website met elke twee weken een training voor webredactie, elke week een online vragenuur en een forum.
+  Het Gemeentepakket Digitale Toegankelijkheid is samengesteld voor gemeenten. Je krijgt 5 volledige audits en 10 contentaudits, en de hercontrole zit in de prijs. Daarnaast krijg je een jaar een licentie op de WCAG Radar en toegang tot onze Community: een besloten website over digitale toegankelijkheid, met elke twee weken een training, elke week een online vragenuur en een forum.
 keywords:
   - gemeentepakket digitale toegankelijkheid
   - digitale toegankelijkheid gemeente
@@ -39,7 +39,7 @@ service:
 <li><span class="gp-summary__num">10</span><span>contentaudits</span></li>
 <li><span class="gp-summary__num">1</span><span>jaar licentie op de WCAG Radar</span></li>
 <li><span class="gp-summary__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12l5 5L20 6"/></svg></span><span>Hercontrole inbegrepen</span></li>
-<li><span class="gp-summary__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12l5 5L20 6"/></svg></span><span>Toegang tot de Community voor webredactie</span></li>
+<li><span class="gp-summary__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12l5 5L20 6"/></svg></span><span>Toegang tot de Community</span></li>
 <li><span class="gp-summary__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12l5 5L20 6"/></svg></span><span>Toegang tot onze Academy</span></li>
 </ul>
 </div>
@@ -95,7 +95,7 @@ service:
 <article class="gp-card">
 <p class="gp-card__icon"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.3 0 4 1.4 4.5 4"/></svg></p>
 <h3 class="gp-h3">Toegang tot de Community</h3>
-<p class="gp-muted">Een besloten website voor je webredacteuren, met trainingen, een vragenuur en een forum.</p>
+<p class="gp-muted">Een besloten website over digitale toegankelijkheid, met trainingen, een vragenuur en een forum.</p>
 <a href="#community">Lees over de Community</a>
 </article>
 <article class="gp-card gp-card--cta">
@@ -111,13 +111,13 @@ service:
 <div class="gp-wrap gp-split">
 <div>
 <p class="gp-eyebrow">Na de audit</p>
-<h2 class="gp-h2">De Community voor webredactie</h2>
-<p class="gp-lead">Een audit laat zien wat er nu niet goed gaat. Daarna moet je webredactie het elke dag goed doen. Daarvoor is de Community: een besloten website voor je webredacteuren.</p>
+<h2 class="gp-h2">De Community</h2>
+<p class="gp-lead">Een audit laat zien wat er nu niet goed gaat. Daarna moeten je webredactie en je andere collega's het elke dag goed doen. Daarvoor is de <a href="/community/">Community</a>: een besloten website over digitale toegankelijkheid, met twaalf thema's van wetgeving tot code.</p>
 </div>
 <ul class="gp-features">
-<li><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><h3 class="gp-h3">Elke twee weken een training</h3><p>Voor webredactie, telkens over een ander onderwerp.</p></div></li>
+<li><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><h3 class="gp-h3">Elke twee weken een training</h3><p>Telkens over een ander onderwerp.</p></div></li>
 <li><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg><div><h3 class="gp-h3">Elke week een online vragenuur</h3><p>Je belt in met je vraag, of je stuurt de vraag vooraf in.</p></div></li>
-<li><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h12v9H8l-4 3z"/><path d="M16 9h4v9l-3-2h-7v-2"/></svg><div><h3 class="gp-h3">Een forum</h3><p>Je stelt vragen en leest antwoorden van andere webredacteuren.</p></div></li>
+<li><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h12v9H8l-4 3z"/><path d="M16 9h4v9l-3-2h-7v-2"/></svg><div><h3 class="gp-h3">Een forum</h3><p>Je stelt vragen en leest antwoorden van andere leden en van ons.</p></div></li>
 </ul>
 </div>
 </section>
