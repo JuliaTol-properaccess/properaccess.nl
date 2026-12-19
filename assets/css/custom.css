@@ -22658,6 +22658,13 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
   letter-spacing: -0.01em !important;
 }
+/* Kopjes die als label werken blijven sans, zoals de filterknoppen erboven. */
+.blog-featured__title,
+.blog-topics__title {
+  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.15em !important;
+}
 
 /* ─── BESLISBOOM EN 301 549 ──────────────────────────────────────────
    Shortcode beslisboom-en301549, script static/js/beslisboom-en301549.js.
