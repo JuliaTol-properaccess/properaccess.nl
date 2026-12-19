@@ -36,9 +36,9 @@ Ook een echte tabel gaat mis. In onze testverzameling vonden we 290 tabellen waa
 
 ## Voetnoten
 
-Word zet een voetnoot soms als één link midden in de alinea, met het nootcijfer en de hele noottekst erin. Een schermlezer leest de noot dan midden in de zin voor. In onze testverzameling stonden 334 van de 1.356 noten zo in een link, verdeeld over 29 documenten.
+Word zet een voetnoot soms als één link midden in de alinea, met het nootcijfer en de hele noottekst erin. Een schermlezer leest de noot dan midden in de zin voor. In de 423 getagde PDF's uit onze testverzameling hadden 1.356 noten een noottag. 334 daarvan stonden zo in een link, in 29 documenten.
 
-Een ander probleem: het cijfer in de tekst en de noot onderaan de pagina zijn twee losse getallen. Je kunt niet van het cijfer naar de noot springen en terug. Bij eindnoten staat de noot niet eens op dezelfde pagina.
+Een ander probleem: het cijfer in de tekst en de noot onderaan de pagina zijn twee losse getallen. Je kunt niet van het cijfer naar de noot springen en terug. Bij eindnoten staat de noot niet eens op dezelfde pagina. Meer hierover lees je in [Voetnoten in een toegankelijke PDF](/blog/voetnoten-in-een-pdf/).
 
 ## Schema's en stroomschema's
 
