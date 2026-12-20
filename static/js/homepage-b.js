@@ -47,7 +47,20 @@
 
   // ── 1. De assistent ──────────────────────────────────────
 
-  var VOORBEELDEN = [
+  // De Engelse homepagina (homepage-e.en.html) gebruikt dit script ook.
+  var EN = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+
+  var VOORBEELDEN = EN ? [
+    "Do we have to comply with the EAA?",
+    "What does a WCAG audit cost?",
+    "What does monitoring do exactly?",
+    "How do I check my PDF?",
+    "What does the WCAG Radar do?",
+    "What is the difference between an audit and a mini audit?",
+    "What goes into an accessibility statement?",
+    "How do accessibility credits work?",
+    "What is a re-check?"
+  ] : [
     "Moeten wij voldoen aan de EAA?",
     "Wat kost een WCAG-audit?",
     "Wat doet monitoring precies?",
@@ -58,7 +71,9 @@
     "Hoe werkt de strippenkaart?",
     "Wat is een hercontrole?"
   ];
-  var DIENSTVRAAG = "Welke dienst past bij ons? We hebben een website en een app.";
+  var DIENSTVRAAG = EN
+    ? "Which service suits us? We have a website and an app."
+    : "Welke dienst past bij ons? We hebben een website en een app.";
 
   var log, form, invoer, verstuur, chips, opnieuw, denkt;
   var berichten = [];
@@ -140,7 +155,7 @@
     fetch(WORKER_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages: berichten.slice(-MAX_HISTORY), lang: "nl" }),
+      body: JSON.stringify({ messages: berichten.slice(-MAX_HISTORY), lang: EN ? "en" : "nl" }),
       signal: controller.signal
     })
       .then(function (res) { return res.json(); })
@@ -184,6 +199,7 @@
   }
 
   function foutTekst() {
+    if (EN) return "I cannot reach that right now. Call us on +31 85 5055 890 or email info@properaccess.nl.";
     return "Daar kom ik nu niet bij. Bel ons op 085 5055 890 of mail naar info@properaccess.nl.";
   }
 
@@ -200,7 +216,7 @@
 
     var wie = document.createElement("span");
     wie.className = "sr-only";
-    wie.textContent = rol === "vraag" ? "Jij: " : "AI-assistent: ";
+    wie.textContent = rol === "vraag" ? (EN ? "You: " : "Jij: ") : (EN ? "AI assistant: " : "AI-assistent: ");
     p.appendChild(wie);
 
     if (rol === "antwoord") {
@@ -258,7 +274,7 @@
     if (/\/offerte/.test(href)) return "offerte";
     if (/\/contact\/|^tel:|^mailto:|#contact$/.test(href)) return "contact";
     if (/\/tools\//.test(href)) return "tool";
-    if (/toegankelijkheidsaudit|audit|monitoring|hercontrole|strippenkaart|abonnement|testen|webshop-quickscan|europese-toegankelijkheidswetgeving/.test(href)) return "dienst";
+    if (/toegankelijkheidsaudit|audit|monitoring|hercontrole|strippenkaart|credits|abonnement|testen|webshop-quickscan|europese-toegankelijkheidswetgeving/.test(href)) return "dienst";
     return null;
   }
 

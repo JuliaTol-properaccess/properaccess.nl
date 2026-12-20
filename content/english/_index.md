@@ -14,7 +14,12 @@ keywords:
   - digital accessibility
 slug: ""
 url: "/english"
-layout: "homepage-en"
+# Sinds 20-12-2026 dezelfde homepagina als NL (layouts/_default/homepage-e.en.html).
+# homepage-en.html wordt niet meer gebruikt en gaat weg in stap 22 van het plan.
+layout: "homepage-e"
+header_minimaal: true
+footer_groot: true
+zonder_chatknop: true
 
 faqs:
   - question: "What does an audit cost?"

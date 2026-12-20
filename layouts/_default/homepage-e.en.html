@@ -1,0 +1,366 @@
+{{ define "main" }}
+{{/* Engelse kopie van homepage-e.html. Wijzig design in beide. De stijl staat in partials/homepage-e-stijl.html en is gedeeld. */}}
+{{/*
+  Homepagina E, naar het prototype in ~/Downloads/properaccess-prototype/index.html
+  (plan: ~/.claude/plans/properaccess-website-redesign-home-offerte-contact.md).
+  homepage-b.html blijft staan als terugvaloptie: zet layout terug in content/dutch/_index.md.
+
+  Kleuren: alleen het palet van de site. De grijstinten uit het prototype zijn
+  vervangen door donkerblauw met opacity:
+  - --he-zacht rgba(31,41,55,.78): ±6,3:1 op wit, ±5,8:1 op #f5f5f5
+  - de veldrand is volledig donkerblauw (14,7:1)
+  - randen die niets aanduiden: rgba(31,41,55,.15)
+  Uitzondering: de groene knop #14AC14 en de rode markering #9B1C4A in de
+  voorbeeldbevinding laten een fout op een klantsite zien.
+
+  Lettermaten in px: onder 48rem is 1rem hier 12.8px (zie fonts/root).
+*/}}
+<div class="he" data-pa-variant="E">
+
+<!-- 1. Introductie met hero-formulier -->
+<section class="he-intro">
+  <div class="he-wrap he-intro__wrap">
+    <div class="he-intro__tekst">
+      <p class="he-label">Independent digital accessibility auditors in the Netherlands</p>
+      <h1 class="he-intro__titel">Does your <span class="he-magenta">website or app</span> meet the accessibility law in the Netherlands?</h1>
+      <p class="he-intro__lead">Within a few weeks you know for sure, and your team knows what to fix.</p>
+      <form class="he-form" action="/en/contact/" method="get">
+        <label class="he-form__label" for="url-hero">Your website address</label>
+        <div class="he-form__rij">
+          <input class="he-form__veld" id="url-hero" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourwebsite.com">
+          <button class="he-knop" type="submit">Request a quote</button>
+        </div>
+        <p class="he-label he-form__noot">Answer within {{ partial "feit.html" "reactietermijn" }}</p>
+      </form>
+    </div>
+
+    {{/* Voorbeeldbevinding in de opbouw van een echt rapport: #nummer, titel, Impact/Type/WCAG
+         (zoals in static/rapporten), met een geannoteerde schermafbeelding, wat de schermlezer
+         voorleest en de code-oplossing. De schermafbeelding is in HTML nagebouwd. */}}
+    <div class="he-paneel he-bev">
+      <div class="he-paneel__kop">
+        <span>Example from a report</span>
+        <span>Element: search button</span>
+      </div>
+
+      <figure class="he-bev__scherm" role="img" aria-label="Screenshot of the header of a website. The search button at the top right only shows a magnifying glass and is marked with number 1.">
+        <div class="he-bev__site" aria-hidden="true">
+          <span class="he-bev__logo"></span>
+          <span class="he-bev__nav"><span></span><span></span><span></span></span>
+          <span class="he-bev__zoek">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            <span class="he-bev__pin">1</span>
+          </span>
+        </div>
+        <div class="he-bev__sitebody" aria-hidden="true"><span></span><span></span><span></span></div>
+      </figure>
+
+      <div class="he-paneel__body he-bev__body">
+        <div>
+          <p class="he-bev__titel">#1 – The search button has no name</p>
+          <p class="he-bev__meta"><span><b>Impact:</b> High</span><span><b>Type:</b> Technical</span><span><b>WCAG:</b> 4.1.2 (A)</span></p>
+        </div>
+
+        <div class="he-bev__hoor">
+          <p class="he-label he-label--klein">What a screen reader announces</p>
+          <div class="he-bev__spraak">
+            <p class="he-bev__zin"><span class="he-bev__wanneer">Now</span><span class="he-bev__citaat">“Button”</span></p>
+            <p class="he-bev__zin he-bev__zin--goed"><span class="he-bev__wanneer">After the fix</span><span class="he-bev__citaat">“Search, button”</span></p>
+          </div>
+        </div>
+
+        <div>
+          <p class="he-label he-label--klein">Fix</p>
+          <pre class="he-bev__code"><code><span class="he-bev__regel he-bev__regel--weg"><span class="sr-only">Now: </span><span aria-hidden="true">− </span>&lt;button class="search"&gt;</span><span class="he-bev__regel he-bev__regel--erbij"><span class="sr-only">Becomes: </span><span aria-hidden="true">+ </span>&lt;button class="search" aria-label="Search"&gt;</span></code></pre>
+        </div>
+
+        <p class="he-label he-label--klein he-paneel__voet">Who is affected: people who use a screen reader. They do not hear what the button does.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Pakket vierde kwartaal -->
+<section class="he-pakket" aria-labelledby="he-pakket-titel">
+  <div class="he-wrap he-pakket__wrap">
+    <div class="he-kop he-kop--smal">
+      <p class="he-label he-magenta">fourth quarter package</p>
+      <h2 class="he-h2" id="he-pakket-titel">From audit to re-check, for one fixed price</h2>
+    </div>
+
+    <div class="he-pakket__rij">
+      <div class="he-pakket__inhoud">
+        <h3 class="he-pakket__h3">What the package includes</h3>
+        <ul class="he-vinkjes">
+          <li>We test against WCAG 2.2, level A and AA</li>
+          <li>A report you can use for your accessibility statement</li>
+          <li>You can ask us questions about the findings</li>
+          <li>Access to the Community, our private website on digital accessibility with training sessions, an online Q&amp;A hour and a forum</li>
+          <li>One year of the WCAG Radar, so you can check your website yourself afterwards<span class="sr-only">, </span> <span class="he-waarde">value €119 per person per year</span></li>
+        </ul>
+
+        <div class="he-prijs">
+          <div>
+            <p class="he-prijs__bedrag"><s class="he-prijs__oud"><span class="sr-only">Was </span>€3,764</s> <span class="sr-only">now </span>€2,795</p>
+            <p class="he-prijs__noot">excluding Dutch VAT, until 31 December 2026</p>
+          </div>
+          <a class="he-knop" href="/en/contact/">Request the package</a>
+        </div>
+      </div>
+
+      <div class="he-pakket__tekst">
+        <h3 class="he-pakket__h3">How it works, in five steps</h3>
+        <ol class="he-stappen">
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">01</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Intake</p><p>We discuss what exactly you need.</p></div>
+          </li>
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">02</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Audit</p><p>We test your website and write the report.</p><p class="he-waarde">value €2,795</p></div>
+          </li>
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">03</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Action plan</p><p>The fix for each problem, with code and a screenshot where that helps.</p></div>
+          </li>
+          <li class="he-stap">
+            <div class="he-stap__as"><span class="he-stap__nr">04</span><span class="he-stap__lijn" aria-hidden="true"></span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Review meeting</p><p>We go through the findings with your team.</p><p class="he-waarde">value €250</p></div>
+          </li>
+          <li class="he-stap he-stap--laatste">
+            <div class="he-stap__as"><span class="he-stap__nr he-stap__nr--accent">05</span></div>
+            <div class="he-stap__tekst"><p class="he-stap__titel">Re-check</p><p>We check whether everything has been fixed.</p><p class="he-waarde">value €600</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Diensten -->
+<section class="he-diensten">
+  <div class="he-wrap he-diensten__wrap">
+    <div class="he-kop he-kop--smal">
+      <p class="he-label he-magenta">Services</p>
+      <h2 class="he-h2">How to make your website or app accessible</h2>
+    </div>
+    <div class="he-diensten__rij">
+      <article class="he-dienst">
+        <p class="he-label he-label--klein he-dienst__label"><span>WCAG audit</span><span aria-hidden="true">01</span></p>
+        <h3 class="he-dienst__titel">Know exactly what your team has to fix</h3>
+        <p class="he-dienst__tekst">Your website or app tested against WCAG 2.2 AA. You get a report per element, with screenshots and code examples, and we help while your team fixes the findings.</p>
+        <a class="he-dienst__link" href="/en/accessibility-audit/">More about the WCAG audit</a>
+      </article>
+      <article class="he-dienst">
+        <p class="he-label he-label--klein he-dienst__label"><span>Monitoring</span><span aria-hidden="true">02</span></p>
+        <h3 class="he-dienst__titel">Stay accessible after every new release</h3>
+        <p class="he-dienst__tekst">Every month we check your whole website automatically. One dashboard shows whether your website gets better or worse, what is new and what has been fixed.</p>
+        <a class="he-dienst__link" href="/automatische-monitoring/" hreflang="nl">More about monitoring<span class="sr-only"> (in Dutch)</span></a>
+      </article>
+      <article class="he-dienst">
+        <p class="he-label he-label--klein he-dienst__label"><span>Tools</span><span aria-hidden="true">03</span></p>
+        <h3 class="he-dienst__titel">Check for yourself how accessible your website is, right now</h3>
+        <p class="he-dienst__tekst">With the WCAG Radar you check contrast, headings and alt texts in your own browser. The PDF checker shows which accessibility errors your PDF contains.</p>
+        <a class="he-dienst__link" href="/en/tools/">More about our tools</a>
+      </article>
+      <article class="he-dienst">
+        <p class="he-label he-label--klein he-dienst__label"><span>Support</span><span aria-hidden="true">04</span></p>
+        <h3 class="he-dienst__titel">Help from an auditor while your team fixes</h3>
+        <p class="he-dienst__tekst">Your developers fix the issues, we help think of alternatives. Questions go through accessibility credits: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question.</p>
+        <a class="he-dienst__link" href="/en/accessibility-credits/">More about accessibility credits</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3b. Rapporten voor wie gaat oplossen -->
+<section class="he-rapporten">
+  <div class="he-wrap he-rapporten__wrap">
+    <div class="he-kop he-kop--smal">
+      <p class="he-label he-magenta">Our reports</p>
+      <h2 class="he-h2">We write reports for the people who have to fix the problems.</h2>
+      <p class="he-lead">A report tells you what is wrong now. We make sure you spot it yourself next time.</p>
+    </div>
+
+    <div class="he-rapporten__rij">
+      <div class="he-punt">
+        <h3 class="he-punt__titel">Report per element</h3>
+        <p>For each button, form or menu you read what the problem is. Most agencies report per success criterion.</p>
+      </div>
+      <div class="he-punt">
+        <h3 class="he-punt__titel">Many visual examples</h3>
+        <p>Screenshots and code from your own website, in language that suits the person who reads the report.</p>
+      </div>
+      <div class="he-punt">
+        <h3 class="he-punt__titel">Help while you fix</h3>
+        <p>We help think of alternatives while your team fixes the findings.</p>
+      </div>
+    </div>
+
+    <div class="he-vergelijk">
+      <div class="he-vergelijk__vak">
+        <div class="he-paneel__kop"><span>Traditional report</span><span>Per success criterion</span></div>
+        <div class="he-vergelijk__body">
+          <h3 class="he-punt__titel">One component, spread across the whole report.</h3>
+          <p>Whoever fixes it first has to collect all the pieces.</p>
+          <ul class="he-sc-lijst">
+            <li><span>1.3.1 Info and Relationships</span><span class="he-zacht">… date field</span></li>
+            <li><span>2.1.1 Keyboard</span><span class="he-zacht">… date field</span></li>
+            <li><span>2.4.7 Focus Visible</span><span class="he-zacht">… date field</span></li>
+            <li><span>4.1.2 Name, Role, Value</span><span class="he-zacht">… date field</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="he-vergelijk__vak he-vergelijk__vak--pa">
+        <div class="he-paneel__kop he-paneel__kop--donker"><span>Proper Access report</span><span>Per element</span></div>
+        <div class="he-vergelijk__body">
+          <h3 class="he-punt__titel">Everything about the date field in one place.</h3>
+          <p>Your team takes one component and fixes it in one go.</p>
+          <div class="he-element">
+            <div class="he-element__kop"><span class="he-element__naam">Date field · /appointment</span><span class="he-label he-label--klein he-magenta">4 findings</span></div>
+            <ul class="he-element__lijst">
+              <li>Dates cannot be selected with the keyboard.</li>
+              <li>The focus is not visible.</li>
+              <li>A screen reader user does not hear which date is selected.</li>
+              <li>The calendar is not built as a table.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="he-label he-label--klein he-vergelijk__noot">Example</p>
+  </div>
+</section>
+
+<!-- 4. Bewijs: klantcitaat, cijfers en opdrachtgevers in één blok. -->
+<section class="he-bewijs">
+  <div class="he-wrap he-bewijs__wrap">
+    <div class="he-kop he-kop--smal">
+      <p class="he-label he-bewijs__label">Clients</p>
+      <h2 class="he-h2">Trusted by Dutch government and businesses</h2>
+      <p class="he-lead he-bewijs__lead">Independent auditors. We do not build websites, so we never audit our own work.</p>
+    </div>
+
+    {{/* Klantcitaten: letterlijke zinnen uit de testimonials die Phi verzamelde.
+         Kixx (Dionne, 19-06-2026), Gemeente Koggenland (Jennifer, 16-12-2026),
+         Gemeente Meppel (Fernanda, 17-12-2026). Afgesproken: alleen voornaam en organisatie. */}}
+    <ul class="he-citaten" aria-label="What clients say">
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p lang="nl">Deskundig, persoonlijk en korte lijntjes. Dankzij de overzichtelijke presentatie van het rapport in het online portaal kunnen we de bevindingen goed begrijpen en gericht verbeteringen doorvoeren.</p>
+          </blockquote>
+          <p class="he-citaat__vertaling"><span class="sr-only">Translation: </span>Expert, personal and easy to reach. Thanks to the clear presentation of the report in the online portal, we understand the findings well and can make targeted improvements.</p>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Fernanda</span>, Gemeente Meppel, a Dutch municipality</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p lang="nl">Proper Access werkt snel en erg zorgvuldig. Het rapport dat ze meesturen is heel prettig opgebouwd.</p>
+          </blockquote>
+          <p class="he-citaat__vertaling"><span class="sr-only">Translation: </span>Proper Access works fast and very carefully. The report they send is very well structured.</p>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Jennifer</span>, Gemeente Koggenland, a Dutch municipality</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="he-citaat">
+          <blockquote class="he-citaat__tekst">
+            <p lang="nl">De bevindingen werden helder uitgelegd, waardoor we direct inzicht kregen in de verbeterpunten en prioriteiten. Wij zijn zeer tevreden over de samenwerking.</p>
+          </blockquote>
+          <p class="he-citaat__vertaling"><span class="sr-only">Translation: </span>The findings were explained clearly, so we immediately understood what to improve and what came first. We are very happy with the collaboration.</p>
+          <figcaption class="he-citaat__bron"><span class="he-citaat__naam">Dionne</span>, Kixx</figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    {{/* Cijfers: ~/.claude/proper-access-merk.md, "Track record", stand 7 augustus 2026. */}}
+    <dl class="he-cijfers">
+      <div class="he-cijfer"><dt>Audits since {{ partial "feit.html" "track_record.sinds" }}</dt><dd>{{ partial "feit.html" "track_record.audits" }}+</dd></div>
+      <div class="he-cijfer"><dt>Clients</dt><dd>63</dd></div>
+      <div class="he-cijfer"><dt>Of our clients come back</dt><dd>40%</dd></div>
+    </dl>
+    <p class="he-label he-label--klein he-bewijs__peil">As of {{ partial "feit.html" "track_record.peildatum_maand" }}</p>
+
+    <ul class="he-klanten he-klanten--uitleg" aria-label="Clients">
+      <li><a href="https://www.rijksmuseum.nl/en" lang="nl">Rijksmuseum</a><span class="he-klanten__wat">national museum of the Netherlands</span></li>
+      <li><a href="https://www.debijenkorf.nl" lang="nl">De Bijenkorf</a><span class="he-klanten__wat">Dutch department store chain</span></li>
+      <li><a href="https://www.nrc.nl" lang="nl">NRC</a><span class="he-klanten__wat">Dutch national newspaper</span></li>
+      <li><a href="https://www.jumbo.com" lang="nl">Jumbo</a><span class="he-klanten__wat">Dutch supermarket chain</span></li>
+      <li><a href="https://www.noord-holland.nl" lang="nl">Provincie Noord-Holland</a><span class="he-klanten__wat">provincial government of North Holland</span></li>
+      <li><a href="https://www.zuid-holland.nl" lang="nl">Provincie Zuid-Holland</a><span class="he-klanten__wat">provincial government of South Holland</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. Kennismaken -->
+<section class="he-kennis">
+  <div class="he-wrap he-kennis__wrap">
+    <div class="he-kennis__tekst">
+      <p class="he-label he-magenta">Get to know us</p>
+      <h2 class="he-h2">Would you rather talk first?</h2>
+      <p class="he-lead">Schedule a video call or call <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a>.</p>
+      <div><a class="he-knop he-knop--donker" href="/en/contact/">Schedule a video call</a></div>
+    </div>
+    <figure class="he-persoon">
+      <img class="he-persoon__foto" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="120" height="120" loading="lazy">
+      <div class="he-persoon__tekst">
+        <blockquote class="he-persoon__citaat">“Feel free to call or email me. You get an answer within {{ partial "feit.html" "reactietermijn" }}.”</blockquote>
+        <figcaption class="he-label">Phi Pham, project manager</figcaption>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- 6. Assistent. Ids en hb-klassen zijn haakjes voor static/js/homepage-b.js. -->
+<section class="he-assistent" id="vraag" aria-labelledby="he-assistent-titel">
+  <div class="he-wrap he-assistent__wrap">
+    <p class="he-label">AI assistant</p>
+    <h2 class="he-h2 he-h2--klein" id="he-assistent-titel">What do you want to know about digital accessibility?</h2>
+    <p>I am the AI assistant of Proper Access. You are talking to a computer program, not to a person. Ask your question about digital accessibility, WCAG, the European Accessibility Act, an audit or monitoring. You get an answer right away.</p>
+
+    <div class="hb-vraag__log he-log" id="hb-vraag-log" role="log" aria-live="polite" aria-label="Conversation with the AI assistant"></div>
+    <div class="hb-denkt he-denkt" id="hb-denkt" hidden>
+      <span class="sr-only">The AI assistant is thinking</span>
+      <span class="he-denkt__blok" aria-hidden="true"></span><span class="he-denkt__blok" aria-hidden="true"></span><span class="he-denkt__blok" aria-hidden="true"></span>
+    </div>
+
+    <form class="he-vraagform" id="hb-vraag-form" novalidate>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+      <label class="he-form__label" for="hb-vraag-invoer">Your question</label>
+      <div class="he-form__rij">
+        <input class="he-form__veld he-vraagform__veld" id="hb-vraag-invoer" name="vraag" type="text" maxlength="500" autocomplete="off" placeholder="For example: does my webshop have to comply with the EAA?">
+        <button class="hb-vraag__verstuur he-knop he-knop--rand" type="submit">Ask your question</button>
+      </div>
+    </form>
+
+    <ul class="he-vraagchips" id="hb-vraag-chips" aria-label="Example questions">
+      <li><button type="button" class="hb-chip">Do I have to comply with the EAA?</button></li>
+      <li><button type="button" class="hb-chip">What does a WCAG audit cost?</button></li>
+      <li><button type="button" class="hb-chip">What does monitoring involve?</button></li>
+      <li><button type="button" class="hb-chip">How do I check my PDF?</button></li>
+    </ul>
+    <button type="button" class="he-opnieuw" id="hb-vraag-opnieuw" hidden>Start again</button>
+
+    <p class="he-klein he-zacht">The AI assistant can make mistakes. Do not enter personal data. <a href="/privacyverklaring/" hreflang="nl">What we do with your question<span class="sr-only"> (in Dutch)</span></a>.</p>
+  </div>
+</section>
+
+</div>
+
+{{/* Paginanamen voor de links in de antwoorden van de assistent (zoals in homepage-b). */}}
+{{ $paginas := dict "/en/contact/" "Contact" "/en/" "The homepage" }}
+{{ range (index hugo.Data "footer_groot_en").kolommen }}{{ range .links }}{{ $paginas = merge $paginas (dict .url .naam) }}{{ end }}{{ end }}
+<script type="application/json" id="hb-paginas">{{ $paginas | jsonify | safeJS }}</script>
+<script src="{{ "js/homepage-b.js" | relURL }}" defer></script>
+
+{{ partial "homepage-e-stijl.html" . }}
+{{/* Alleen Engels: vertaling onder het Nederlandse klantcitaat, en uitleg bij elke klantnaam (merkregels Engelse content). */}}
+<style>
+.he-citaat__vertaling { color: rgba(255,255,255,.88); font-size: 16px; }
+.he-klanten--uitleg li { flex-direction: column; gap: 4px; }
+.he .he-klanten li a { color: var(--he-navy); text-decoration: underline; text-underline-offset: .2em; }
+.he .he-klanten li a:hover { color: var(--he-magenta); }
+.he-klanten__wat { font-family: Nunito, system-ui, sans-serif; font-weight: 400; font-size: 14px; color: var(--he-zacht); }
+</style>
+{{ end }}
