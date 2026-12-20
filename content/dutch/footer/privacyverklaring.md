@@ -13,7 +13,7 @@ hero_meta:
   - label: "Auteur"
     value: "Julia Tol"
   - label: "Laatst bijgewerkt"
-    value: "oktober 2026"
+    value: "december 2026"
 ---
 
 {{< offerte-section title="1. Wie zijn wij" >}}
@@ -56,11 +56,9 @@ Om misbruik te voorkomen, telt onze server hoeveel berichten er in 10 minuten va
 
 **Welke organisaties onze website bezoeken**
 
-Sinds september 2026 kijken we bij elke paginaweergave van welke organisatie het netwerk is waar het bezoek vandaan komt. Zo zien we bijvoorbeeld dat een gemeente of een universiteit onze site heeft bezocht. We zien niet wie daar de site bezocht.
+Op elke pagina laden we een script van Snitcher. Snitcher zoekt met je IP-adres op van welke organisatie het netwerk is waar het bezoek vandaan komt. Zo zien we bijvoorbeeld dat een gemeente of een universiteit onze site heeft bezocht, en welke pagina's er bekeken zijn. We zien niet wie daar de site bezocht.
 
-Daarvoor gebruiken we je IP-adres, alleen zolang het opzoeken duurt. We slaan je IP-adres niet op. In onze database staan de datum, de bezochte pagina, de website waar je vandaan kwam, de naam van de eigenaar van het netwerk, het soort netwerk en het land. Kom je via een thuisaansluiting of een mobiel netwerk, dan staat daar de naam van je internetprovider en niet de jouwe.
-
-Om niet voor elk bezoek opnieuw te zoeken, bewaren we per blok van 256 IP-adressen welke organisatie erbij hoort. Staat in je browser "Do Not Track" aan, dan doen we dit helemaal niet.
+Snitcher geeft je browser daarvoor een willekeurig nummer. Zonder toestemming bewaart Snitcher dat nummer alleen zolang je bezoek duurt. Klik je in de cookiebanner op Accepteren, dan zet Snitcher de cookie `radar_device_id`. Daarmee herkent Snitcher je browser bij een volgend bezoek.
 
 We gebruiken geen social media plugins.
 
@@ -76,7 +74,7 @@ Onze website en/of dienst heeft niet de intentie gegevens te verzamelen over web
 
 Proper Access gebruikt geanonimiseerde bezoekstatistieken om de website te verbeteren. Daarvoor verwerken we geen persoonsgegevens.
 
-Voor de chat en voor het opzoeken van de organisatie achter een bezoek verwerken we je IP-adres kort. De grondslag daarvoor is ons gerechtvaardigd belang: je vragen beantwoorden, misbruik van de chat voorkomen, en weten welke organisaties onze website bezoeken.
+Voor de chat verwerken we je IP-adres kort. Snitcher verwerkt je IP-adres om de organisatie achter een bezoek op te zoeken. De grondslag daarvoor is ons gerechtvaardigd belang: je vragen beantwoorden, misbruik van de chat voorkomen, en weten welke organisaties onze website bezoeken.
 
 Je vraag en het antwoord van de assistent bewaren we op dezelfde grondslag: zien welke vragen bezoekers stellen en achteraf nakijken of de antwoorden kloppen, zodat we de assistent en de website kunnen verbeteren.
 
@@ -107,13 +105,14 @@ Proper Access verstrekt gegevens uitsluitend aan derden als dit nodig is voor de
 - **OpenAI**: voor de meting en toeschrijving van conversies uit ChatGPT Ads. Meer informatie: [openai.com/policies/privacy-policy](https://openai.com/policies/privacy-policy/).
 - **AhaSend**: voor het versturen van e-mail na een bericht via een formulier op onze website. AhaSend is gevestigd in de EU. Meer informatie: [ahasend.com/privacy](https://ahasend.com/privacy).
 - **Anthropic**: voor de antwoorden in de chat op onze website. Anthropic krijgt de berichten uit het gesprek, zie sectie 2. Meer informatie: [anthropic.com/legal/privacy](https://www.anthropic.com/legal/privacy).
-- **Cloudflare**: voor beveiliging en prestatie-optimalisatie van de website. Onze formulieren, de chat en het opzoeken van de organisatie achter een bezoek draaien op servers van Cloudflare. Cloudflare kan technische cookies plaatsen (zie sectie 7).
+- **Snitcher**: om te zien welke organisaties onze website bezoeken, zie sectie 2. Meer informatie: [snitcher.com/privacy-policy](https://www.snitcher.com/privacy-policy).
+- **Cloudflare**: voor beveiliging en prestatie-optimalisatie van de website. Onze formulieren en de chat draaien op servers van Cloudflare. Cloudflare kan technische cookies plaatsen (zie sectie 7).
 
 {{< /offerte-section >}}
 
 {{< offerte-section title="7. Cookies" >}}
 
-Een cookie is een klein tekstbestand dat bij het bezoek aan deze website wordt opgeslagen op jouw computer, tablet of smartphone. Proper Access gebruikt geen tracking cookies zonder jouw toestemming. Voor de optionele meting van ChatGPT Ads tonen we daarom een cookiebanner. Als je weigert, blijft de website gewoon werken en worden geen advertentieconversies gemeten.
+Een cookie is een klein tekstbestand dat bij het bezoek aan deze website wordt opgeslagen op jouw computer, tablet of smartphone. Proper Access gebruikt geen tracking cookies zonder jouw toestemming. Voor de cookie van Snitcher en voor de meting van ChatGPT Ads tonen we daarom een cookiebanner. Als je weigert, blijft de website gewoon werken. Snitcher zet dan geen cookie en we meten geen advertentieconversies.
 
 Wanneer ChatGPT Ads-meting actief is, kan de pixel na toestemming de cookies `__oppref` en `__obref` plaatsen voor advertentietoeschrijving. Zonder toestemming worden deze cookies niet geplaatst en worden geen advertentieconversies gemeten. Je kunt je keuze intrekken door de cookies van deze website in je browser te verwijderen; daarna verschijnt de keuze opnieuw.
 
@@ -124,6 +123,7 @@ De enige cookie die je van ons kunt tegenkomen is een technische cookie:
 | `__cf_bm` | Cloudflare botbescherming | 1 uur |
 | `__oppref` | OpenAI advertentietoeschrijving voor ChatGPT Ads, alleen na toestemming | maximaal 30 dagen |
 | `__obref` | OpenAI advertentietoeschrijving voor ChatGPT Ads, alleen na toestemming | maximaal 365 dagen |
+| `radar_device_id` | Snitcher herkent je browser bij een volgend bezoek, alleen na toestemming | 365 dagen |
 
 Deze cookie is noodzakelijk voor de beveiliging van de website en bevat geen gegevens waarmee wij jou kunnen identificeren.
 
