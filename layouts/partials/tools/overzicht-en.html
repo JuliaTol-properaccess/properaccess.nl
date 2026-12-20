@@ -21,15 +21,6 @@
 
     <ul class="tp-intro__cards" aria-label="The tools on this page">
       <li>
-        <a class="tp-toolcard" href="#wcag-radar">
-          <span class="tp-toolcard__meta"><span>[ web page ]</span><span>50 checks, 29 free</span></span>
-          <span class="tp-toolcard__title">WCAG Radar</span>
-          <span class="tp-muted">50 accessibility checks, in your own browser.</span>
-          <span class="tp-chips"><span class="tp-chip">web editors</span><span class="tp-chip">designers</span><span class="tp-chip">developers</span></span>
-          <span class="tp-toolcard__go">Go to WCAG Radar{{ $arrowDown }}</span>
-        </a>
-      </li>
-      <li>
         <a class="tp-toolcard" href="#pdf-tool">
           <span class="tp-toolcard__meta"><span>[ pdf ]</span><span>2 functions</span></span>
           <span class="tp-toolcard__title">PDF checker</span>
@@ -38,12 +29,57 @@
           <span class="tp-toolcard__go">Go to PDF checker{{ $arrowDown }}</span>
         </a>
       </li>
+      <li>
+        <a class="tp-toolcard" href="#wcag-radar">
+          <span class="tp-toolcard__meta"><span>[ web page ]</span><span>50 checks, 29 free</span></span>
+          <span class="tp-toolcard__title">WCAG Radar</span>
+          <span class="tp-muted">50 accessibility checks, in your own browser.</span>
+          <span class="tp-chips"><span class="tp-chip">web editors</span><span class="tp-chip">designers</span><span class="tp-chip">developers</span></span>
+          <span class="tp-toolcard__go">Go to WCAG Radar{{ $arrowDown }}</span>
+        </a>
+      </li>
     </ul>
   </div>
 </section>
 
-<!-- 2. WCAG Radar -->
-<section class="tp-section tp-section--grey" id="wcag-radar" aria-labelledby="wcag-radar-title">
+<!-- 2. PDF checker -->
+<section class="tp-section tp-section--grey" id="pdf-tool" aria-labelledby="pdf-tool-title">
+  <div class="tp-wrap tp-split tp-split--center">
+
+    <div class="tp-split__col tp-stack-lg">
+      <p class="tp-eyebrow">/ pdf tool</p>
+      <h2 class="tp-h2" id="pdf-tool-title">Check and repair your PDFs</h2>
+      <p class="tp-lede">The tool does two things. You use them separately or together.</p>
+      <p class="tp-muted">Want to know which errors a PDF contains? Use the check, free and without an account. Want to make a PDF accessible? Repair it and export the result as HTML, PDF or Word. Repairing is in closed testing.</p>
+      <div class="tp-actions">
+        <a class="tp-btn" href="https://pdf.properaccess.nl/controleren">Check your PDF</a>
+        {{ with $.GetPage "pdf-accessibility" }}<a class="tp-link" href="{{ .RelPermalink }}">All about the PDF tool</a>{{ end }}
+      </div>
+    </div>
+
+    <div class="tp-split__col tp-panel">
+      <div class="tp-panel__bar"><span>pdf.properaccess.nl</span><span>2 functions</span></div>
+      <ul class="tp-functions" aria-label="Functions of the PDF tool">
+        <li>
+          <p class="tp-mono">[ check ]</p>
+          <h3 class="tp-h3">Check a PDF</h3>
+          <p class="tp-muted">Upload your PDF and see which accessibility errors it contains. Free, without an account.</p>
+        </li>
+        <li>
+          <p class="tp-mono">[ repair ]</p>
+          <h3 class="tp-h3">Repair a PDF</h3>
+          <p class="tp-muted">Make your PDF accessible and export it as:</p>
+          <ul class="tp-chips" aria-label="Export formats"><li class="tp-chip">HTML</li><li class="tp-chip">PDF</li><li class="tp-chip">Word</li></ul>
+          <p class="tp-mono">in closed testing</p>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- 3. WCAG Radar -->
+<section class="tp-section" id="wcag-radar" aria-labelledby="wcag-radar-title">
   <div class="tp-wrap tp-split">
 
     <div class="tp-split__col tp-radar__visual">
@@ -101,42 +137,6 @@
         <li><span aria-hidden="true">✓</span>Sends nothing</li>
       </ul>
       {{ with $lens }}<a class="tp-link" href="{{ .RelPermalink }}">See all 50 checks of the WCAG Radar</a>{{ end }}
-    </div>
-
-  </div>
-</section>
-
-<!-- 3. PDF checker -->
-<section class="tp-section" id="pdf-tool" aria-labelledby="pdf-tool-title">
-  <div class="tp-wrap tp-split tp-split--center">
-
-    <div class="tp-split__col tp-stack-lg">
-      <p class="tp-eyebrow">/ pdf tool</p>
-      <h2 class="tp-h2" id="pdf-tool-title">Check and repair your PDFs</h2>
-      <p class="tp-lede">The tool does two things. You use them separately or together.</p>
-      <p class="tp-muted">Want to know which errors a PDF contains? Use the check, free and without an account. Want to make a PDF accessible? Repair it and export the result as HTML, PDF or Word. Repairing is in closed testing.</p>
-      <div class="tp-actions">
-        <a class="tp-btn" href="https://pdf.properaccess.nl/controleren">Check your PDF</a>
-        {{ with $.GetPage "pdf-accessibility" }}<a class="tp-link" href="{{ .RelPermalink }}">All about the PDF tool</a>{{ end }}
-      </div>
-    </div>
-
-    <div class="tp-split__col tp-panel">
-      <div class="tp-panel__bar"><span>pdf.properaccess.nl</span><span>2 functions</span></div>
-      <ul class="tp-functions" aria-label="Functions of the PDF tool">
-        <li>
-          <p class="tp-mono">[ check ]</p>
-          <h3 class="tp-h3">Check a PDF</h3>
-          <p class="tp-muted">Upload your PDF and see which accessibility errors it contains. Free, without an account.</p>
-        </li>
-        <li>
-          <p class="tp-mono">[ repair ]</p>
-          <h3 class="tp-h3">Repair a PDF</h3>
-          <p class="tp-muted">Make your PDF accessible and export it as:</p>
-          <ul class="tp-chips" aria-label="Export formats"><li class="tp-chip">HTML</li><li class="tp-chip">PDF</li><li class="tp-chip">Word</li></ul>
-          <p class="tp-mono">in closed testing</p>
-        </li>
-      </ul>
     </div>
 
   </div>
