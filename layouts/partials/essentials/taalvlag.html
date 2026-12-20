@@ -1,0 +1,50 @@
+{{/*
+  Taalwissel als vlaggetje, in de Nederlandse header (header-nieuw.html) en de
+  Engelse (header.html). Sinds 20-12-2026 op verzoek van Julia: het woord
+  "English" en de keuzelijst maakten plaats voor de vlag.
+
+  De vlag is decoratief (aria-hidden). De naam van de link is de verborgen tekst
+  in de doeltaal, met lang erop, zodat een schermlezer "English" in het Engels
+  uitspreekt (WCAG 3.1.2). De rand in navy houdt de witte delen van de vlag
+  zichtbaar tegen de witte balk.
+
+  Kleuren van de vlaggen zelf vallen buiten het kleurenpalet van de site: een
+  vlag in merkkleuren herkent niemand.
+
+  Parameters: href (doel), taal ("en" of "nl": de taal waar de link naartoe gaat),
+  class (optioneel).
+*/}}
+{{ $taal := .taal }}
+<a class="taalvlag {{ .class }}" href="{{ .href }}" hreflang="{{ $taal }}">
+  {{ if eq $taal "en" }}
+    <svg class="taalvlag__vlag" width="30" height="15" viewBox="0 0 60 30" aria-hidden="true" focusable="false">
+      <clipPath id="taalvlag-uk-s"><path d="M0,0 v30 h60 v-30 z"/></clipPath>
+      <clipPath id="taalvlag-uk-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+      <g clip-path="url(#taalvlag-uk-s)">
+        <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+        <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+        <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#taalvlag-uk-t)" stroke="#C8102E" stroke-width="4"/>
+        <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+        <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+      </g>
+    </svg>
+    <span class="taalvlag__tekst" lang="en">English</span>
+  {{ else }}
+    <svg class="taalvlag__vlag" width="24" height="16" viewBox="0 0 9 6" aria-hidden="true" focusable="false">
+      <rect width="9" height="6" fill="#21468B"/>
+      <rect width="9" height="4" fill="#fff"/>
+      <rect width="9" height="2" fill="#AE1C28"/>
+    </svg>
+    <span class="taalvlag__tekst" lang="nl">Nederlands</span>
+  {{ end }}
+</a>
+<style>
+  .taalvlag { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 6px; }
+  .taalvlag__vlag { display: block; outline: 1px solid #1F2937; outline-offset: 0; }
+  .taalvlag:hover .taalvlag__vlag { outline: 2px solid #A30D4B; }
+  .taalvlag:focus-visible { outline: 3px solid #A30D4B; outline-offset: 3px; }
+  .taalvlag__tekst {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
+</style>

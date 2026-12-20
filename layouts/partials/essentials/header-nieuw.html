@@ -11,16 +11,19 @@
 
   "Zoeken" stond niet in het prototype en is er op 22-11-2026 op verzoek van
   Julia bij gekomen. De knop opent het zoekvenster van partials/search-modal.html;
-  assets/js/search.js luistert naar data-target="search-modal". Onder 560
-  pixels toont hij alleen het vergrootglas, met "Zoeken" als verborgen tekst,
-  anders passen logo, Menu, Zoeken en Offerte audit niet binnen 320 pixels.
+  assets/js/search.js luistert naar data-target="search-modal". Sinds
+  20-12-2026 toont hij op elke breedte alleen het vergrootglas, met "Zoeken" als
+  verborgen tekst. "English" is sinds die dag een vlaggetje (partial taalvlag.html).
+
+  Tools is sinds 20-12-2026 een knop met een submenu: PDF-tool, WCAG Radar en
+  Alle tools. Academy en Community staan sindsdien als eigen link in het menu.
 
   Actieve link: aria-current="page" als de link precies naar deze pagina gaat,
   aria-current="true" als deze pagina eronder valt (een blogartikel onder
-  "Kennis"). Beide krijgen de stijl uit het prototype: magenta, onderstreept.
+  "Blog"; tot 20-12-2026 heette die link "Kennis"). Beide krijgen de stijl uit het prototype: magenta, onderstreept.
 
-  Onder 1040 pixels past de lijst niet in de balk (gemeten met "English": vanaf 1030 past
-  hij op één regel). Dan verschijnt een knop
+  Onder 1200 pixels past de lijst niet in de balk (gemeten op 20-12-2026, met Tools als submenu,
+  Academy, Community en het vlaggetje: vanaf 1178 past hij op één regel). Dan verschijnt een knop
   "Menu" die de lijst toont en verbergt (disclosure, geen modaal venster).
   Escape sluit de lijst en zet de focus terug op de knop. Zonder JavaScript
   blijft de knop verborgen en staat de lijst gewoon open onder het logo.
@@ -29,12 +32,18 @@
 {{ $links := slice
   (dict "label" "Onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
   (dict "label" "Training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
-  (dict "label" "Tools" "href" "/tools/" "onder" (slice "/tools/"))
-  (dict "label" "Kennis" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/academy/" "/eaa/"))
+  (dict "label" "Tools" "href" "/tools/" "onder" (slice "/tools/") "kinderen" (slice
+    (dict "label" "PDF-tool" "href" "https://pdf.properaccess.nl/")
+    (dict "label" "WCAG Radar" "href" "/tools/wcag-radar/")
+    (dict "label" "Alle tools" "href" "/tools/")))
+  (dict "label" "Blog" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/eaa/"))
+  (dict "label" "Academy" "href" "/academy/" "onder" (slice "/academy/"))
+  (dict "label" "Community" "href" "/community/" "onder" (slice "/community/"))
   (dict "label" "Over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
   (dict "label" "Contact" "href" "/contact/" "onder" (slice "/contact/"))
 }}
 <header class="hn" id="hn">
+  {{ partial "essentials/topbalk.html" . }}
   <div class="hn__bar">
     <a class="hn__logo" href="{{ site.Home.RelPermalink }}">
       {{ partial "logo" }}
@@ -58,11 +67,25 @@
           {{ else }}
             {{ range .onder }}{{ if hasPrefix $hier . }}{{ $huidig = "true" }}{{ end }}{{ end }}
           {{ end }}
-          <li><a class="hn__link" href="{{ .href }}"{{ with $huidig }} aria-current="{{ . }}"{{ end }}>{{ .label }}</a></li>
+          {{ with .kinderen }}
+            <li class="hn__sub" data-hn-sub>
+              <button type="button" class="hn__link hn__subknop{{ with $huidig }} is-huidig{{ end }}" aria-expanded="false" aria-controls="hn-sub-tools">
+                Tools
+                <svg class="hn__pijl" width="12" height="12" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <ul class="hn__sublijst" id="hn-sub-tools">
+                {{ range . }}
+                  <li><a class="hn__sublink" href="{{ .href }}"{{ if eq $hier .href }} aria-current="page"{{ end }}>{{ .label }}</a></li>
+                {{ end }}
+              </ul>
+            </li>
+          {{ else }}
+            <li><a class="hn__link" href="{{ .href }}"{{ with $huidig }} aria-current="{{ . }}"{{ end }}>{{ .label }}</a></li>
+          {{ end }}
         {{ end }}
         {{- $en := "/en/" -}}
         {{- range .Translations -}}{{- if eq .Language.Name "en" -}}{{- $en = .RelPermalink -}}{{- end -}}{{- end }}
-        <li><a class="hn__link" href="{{ $en }}" lang="en" hreflang="en">English</a></li>
+        <li>{{ partial "essentials/taalvlag.html" (dict "href" $en "taal" "en") }}</li>
       </ul>
     </nav>
     <div class="hn__acties">
@@ -100,6 +123,37 @@
   }
   .hn__zoek:hover { color: #A30D4B; text-decoration: underline; text-underline-offset: 6px; }
   .hn__zoek .icoon-zoek { flex: none; }
+  /* Sinds 20-12-2026 alleen het vergrootglas, op elke breedte (Julia). Het woord
+     "Zoeken" blijft als naam van de knop voor schermlezers en spraakbediening. */
+  .hn__zoek { min-width: 44px; justify-content: center; }
+  .hn__zoek:hover { text-decoration: none; }
+  .hn__zoek-tekst {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
+
+  /* Submenu onder Tools: disclosure-knop met een lijst links. Opent met klik,
+     Enter of spatie, en boven 1200 pixels ook bij hover. Escape sluit en zet de
+     focus terug op de knop; focus of klik buiten het submenu sluit het ook. */
+  .hn__sub { position: relative; }
+  .hn__subknop {
+    background: none; border: 0; margin: 0; cursor: pointer; font: inherit;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .hn__subknop.is-huidig { color: #A30D4B; text-decoration: underline; text-underline-offset: 6px; }
+  .hn__pijl { flex: none; width: 16px; height: 16px; transition: transform 150ms; }
+  .hn__subknop[aria-expanded="true"] .hn__pijl { transform: rotate(180deg); }
+  .hn__sublijst {
+    display: none; list-style: none; margin: 0; padding: 8px 0;
+    position: absolute; top: 100%; left: -16px; min-width: 200px; z-index: 60;
+    background: #fff; border: 1px solid #1F2937; border-radius: 10px;
+  }
+  .hn__sub.is-open .hn__sublijst { display: block; }
+  .hn:not(.hn--js) .hn__sub:hover .hn__sublijst,
+  .hn:not(.hn--js) .hn__sub:focus-within .hn__sublijst { display: block; }
+  .hn__sublijst li { margin: 0; padding: 0; }
+  .hn__sublink { display: block; padding: 10px 16px; color: #1F2937; text-decoration: none; white-space: nowrap; }
+  .hn__sublink:hover, .hn__sublink[aria-current] { color: #A30D4B; text-decoration: underline; text-underline-offset: 6px; }
   .hn__cta {
     font-weight: 700; text-decoration: none; color: #1F2937; background: #fff;
     border: 1.5px solid #1F2937; padding: 10px 20px; border-radius: 10px; min-height: 44px;
@@ -120,9 +174,9 @@
   .hn__toggle[aria-expanded="true"] .hn__streepjes span:last-child { transform: translateY(-3px) rotate(-45deg); }
   .hn a:focus-visible, .hn button:focus-visible { outline: 3px solid #A30D4B; outline-offset: 3px; }
 
-  /* Onder 1040 pixels: logo, Menu en Offerte audit op één regel. De lijst
+  /* Onder 1200 pixels: logo, Menu en Offerte audit op één regel. De lijst
      klapt open onder de balk, over de volle breedte. */
-  @media (max-width: 1040px) {
+  @media (max-width: 1200px) {
     .hn__nav { margin-left: auto; }
     .hn--js .hn__lijst {
       display: none; position: absolute; left: 0; right: 0; top: 100%;
@@ -131,6 +185,9 @@
     }
     .hn--js .hn__lijst.is-open { display: flex; }
     .hn--js .hn__link { display: block; min-height: 44px; padding: 12px 0; }
+    .hn--js .hn__subknop { display: flex; width: 100%; text-align: left; }
+    .hn--js .hn__sublijst { position: static; border: 0; border-radius: 0; padding: 0 0 4px 16px; min-width: 0; }
+    .hn--js .hn__sublink { padding: 12px 0; min-height: 44px; box-sizing: border-box; }
     /* Zonder JavaScript staat de lijst onder het logo, over de volle breedte. */
     .hn:not(.hn--js) .hn__nav { order: 3; flex-basis: 100%; margin-left: 0; padding-bottom: 8px; }
   }
@@ -142,11 +199,7 @@
     .hn__toggle { font-size: 13px; padding: 8px 10px; gap: 7px; }
     .hn__cta { font-size: 13px; padding: 8px 10px; }
     .hn__acties { gap: 4px; }
-    .hn__zoek { min-width: 44px; justify-content: center; padding: 8px; }
-    .hn__zoek-tekst {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-    }
+    .hn__zoek { padding: 8px; }
     .hn--js .hn__lijst { padding: 4px 14px 12px; }
   }
   @media (max-width: 360px) {
@@ -154,7 +207,7 @@
     .hn__streepjes { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .hn__streepjes span { transition: none; }
+    .hn__streepjes span, .hn__pijl { transition: none; }
   }
 </style>
 
@@ -168,8 +221,8 @@
   header.classList.add("hn--js");
   knop.hidden = false;
 
-  // Boven 1040 pixels staat de lijst altijd in de balk en is de knop weg.
-  var smal = window.matchMedia("(max-width: 1040px)");
+  // Boven 1200 pixels staat de lijst altijd in de balk en is de knop weg.
+  var smal = window.matchMedia("(max-width: 1200px)");
   function zetKnop() {
     knop.style.display = smal.matches ? "" : "none";
     if (!smal.matches) zet(false);
@@ -189,6 +242,54 @@
       zet(false);
       knop.focus();
     }
+  });
+
+  // Submenu's (Tools).
+  var subs = [];
+  Array.prototype.forEach.call(header.querySelectorAll("[data-hn-sub]"), function (sub) {
+    var subknop = sub.querySelector(".hn__subknop");
+    if (!subknop) return;
+    var viaHover = false;
+    var timer = null;
+
+    function zetSub(open) {
+      subknop.setAttribute("aria-expanded", String(open));
+      sub.classList.toggle("is-open", open);
+      if (!open) viaHover = false;
+    }
+    subs.push(zetSub);
+
+    subknop.addEventListener("click", function () {
+      // Opende hover het submenu al, dan laat een klik het open staan.
+      if (viaHover) { viaHover = false; return; }
+      zetSub(subknop.getAttribute("aria-expanded") !== "true");
+    });
+
+    sub.addEventListener("mouseenter", function () {
+      if (smal.matches) return;
+      clearTimeout(timer);
+      if (subknop.getAttribute("aria-expanded") !== "true") { zetSub(true); viaHover = true; }
+    });
+    sub.addEventListener("mouseleave", function () {
+      if (smal.matches || !viaHover) return;
+      timer = setTimeout(function () { zetSub(false); }, 250);
+    });
+
+    sub.addEventListener("focusout", function (e) {
+      if (e.relatedTarget && !sub.contains(e.relatedTarget)) zetSub(false);
+    });
+
+    sub.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && subknop.getAttribute("aria-expanded") === "true") {
+        e.stopPropagation();
+        zetSub(false);
+        subknop.focus();
+      }
+    });
+
+    document.addEventListener("click", function (e) {
+      if (!sub.contains(e.target)) zetSub(false);
+    });
   });
 
   if (smal.addEventListener) smal.addEventListener("change", zetKnop);

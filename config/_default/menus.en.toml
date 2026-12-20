@@ -73,10 +73,31 @@ name = "Blog"
 url = "/en/blog/"
 weight = 4
 
+# Submenu since 20-12-2026 (Julia): the PDF tool and the WCAG Radar directly
+# from the menu. "All tools" keeps the overview page reachable, because a
+# parent with children renders as a button, not as a link.
 [[main]]
 name = "Tools"
-url = "/en/tools/"
 weight = 5
+hasChildren = true
+
+[[main]]
+parent = "Tools"
+name = "PDF tool"
+url = "https://pdf.properaccess.nl/taal/en?terug=/controleren"
+weight = 1
+
+[[main]]
+parent = "Tools"
+name = "WCAG Radar"
+url = "/en/tools/wcag-radar/"
+weight = 2
+
+[[main]]
+parent = "Tools"
+name = "All tools"
+url = "/en/tools/"
+weight = 3
 
 [[main]]
 name = "About us"
