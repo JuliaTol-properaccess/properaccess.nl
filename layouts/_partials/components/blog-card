@@ -1,6 +1,6 @@
 {{/* Aan te roepen met een pagina, of met (dict "Page" <pagina> "ZonderBeeld" true) voor een
-     kaart zonder afbeelding. Dat laatste sinds 18 december 2026, bij de gerelateerde posts
-     onder een PDF-artikel (Julia). */}}
+     kaart zonder afbeelding. Dat laatste bij de gerelateerde artikelen onder elke blogpost,
+     sinds 20 december 2026 (Julia); daarvoor alleen onder een PDF-artikel. */}}
 {{ $zonderBeeld := false }}
 {{ $p := . }}
 {{ if reflect.IsMap . }}{{ $p = .Page }}{{ $zonderBeeld = .ZonderBeeld }}{{ end }}

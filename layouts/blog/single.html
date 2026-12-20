@@ -181,7 +181,6 @@
     <!-- Related posts -->
     {{ $related := .Site.RegularPages.Related . | first 10 }}
     {{ $related = $related | shuffle | first 3 }}
-    {{ $zonderBeeld := in (.Params.categories | default slice) "pdf" }}
     {{ with $related }}
       <section class="section pb-0">
         <div class="container">
@@ -191,7 +190,7 @@
           <div class="row">
             {{ range . }}
               <div class="lg:col-4 md:col-6 mb-14">
-                {{ partial "components/blog-card" (dict "Page" . "ZonderBeeld" $zonderBeeld) }}
+                {{ partial "components/blog-card" (dict "Page" . "ZonderBeeld" true) }}
               </div>
             {{ end }}
           </div>
