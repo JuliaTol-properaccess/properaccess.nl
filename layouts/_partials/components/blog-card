@@ -1,5 +1,5 @@
 {{/* Aan te roepen met een pagina, of met (dict "Page" <pagina> "ZonderBeeld" true) voor een
-     kaart zonder afbeelding. Dat laatste bij de gerelateerde artikelen onder elke blogpost,
+     kaart zonder afbeelding en zonder byline (foto, naam, leestijd). Dat laatste bij de gerelateerde artikelen onder elke blogpost,
      sinds 20 december 2026 (Julia); daarvoor alleen onder een PDF-artikel. */}}
 {{ $zonderBeeld := false }}
 {{ $p := . }}
@@ -36,6 +36,7 @@
     </a>
   </h2>
   <p class="mb-6">{{ .Summary | plainify }}</p>
+  {{ if not $zonderBeeld }}
   <div class="blog-byline blog-byline--card">
     {{ partial "image" (dict "Src" "images/julia.webp" "Alt" "" "Class" "blog-byline__photo") }}
     <div class="blog-byline__text">
@@ -43,5 +44,6 @@
       <span class="blog-byline__meta">{{ .ReadingTime }} {{ i18n "reading_time" }}</span>
     </div>
   </div>
+  {{ end }}
 </div>
 {{ end }}
