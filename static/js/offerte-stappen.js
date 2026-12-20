@@ -8,6 +8,10 @@
  *
  * Een URL uit het hero-formulier op de homepagina (?url=...) staat klaar in stap 2,
  * en gaat ook al als verborgen veld mee in stap 1.
+ *
+ * De Engelse pagina (diensten/offerte.en.html) gebruikt hetzelfde script; de
+ * meldingen volgen <html lang>. De bron blijft "offerte-audit"; het verborgen veld
+ * taal_formulier zet "Engels" in de mail (Worker pipedrive-forms, OFFERTE_VELDEN).
  */
 (function () {
   "use strict";
@@ -15,6 +19,23 @@
   var form1 = document.getElementById("ho-form-1");
   var form2 = document.getElementById("ho-form-2");
   if (!form1 || !form2) return;
+
+  var en = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+  var tekst = en
+    ? {
+        mislukt: "Something went wrong. Email us at info@properaccess.nl.",
+        stap1Ok: "We have your request. You will hear from us within 1 business day. Tell us more about your project below and the quote will be more precise.",
+        stap1Fout: "Your request was not sent. Please try again, or email Phi at phi@properaccess.nl.",
+        stap2Ok: "Thank you. We will prepare your quote and send it within 1 business day.",
+        stap2Fout: "Your details were not sent. Please try again, or email Phi at phi@properaccess.nl.",
+      }
+    : {
+        mislukt: "Er ging iets mis. Mail ons op info@properaccess.nl.",
+        stap1Ok: "Je aanvraag is binnen. Je hoort binnen 1 werkdag van ons. Vertel je hieronder meer over je project, dan wordt de offerte preciezer.",
+        stap1Fout: "Je aanvraag is niet verstuurd. Probeer het opnieuw, of mail Phi op phi@properaccess.nl.",
+        stap2Ok: "Dank je. We maken je offerte en sturen hem binnen 1 werkdag.",
+        stap2Fout: "Je aanvulling is niet verstuurd. Probeer het opnieuw, of mail Phi op phi@properaccess.nl.",
+      };
 
   var urlVeld = document.getElementById("url");
   var urlParam = new URLSearchParams(window.location.search).get("url");
@@ -37,7 +58,7 @@
   function verstuur(form, opts) {
     if (typeof window.paFormSubmit !== "function") {
       var status = form.querySelector('[role="status"]');
-      status.textContent = "Er ging iets mis. Mail ons op info@properaccess.nl.";
+      status.textContent = tekst.mislukt;
       status.className = "ho-status pa-form__status--error";
       return;
     }
@@ -51,8 +72,8 @@
 
     verstuur(form1, {
       bron: "offerte-audit",
-      successMessage: "Je aanvraag is binnen. Je hoort binnen 1 werkdag van ons. Vertel je hieronder meer over je project, dan wordt de offerte preciezer.",
-      errorMessage: "Je aanvraag is niet verstuurd. Probeer het opnieuw, of mail Phi op phi@properaccess.nl.",
+      successMessage: tekst.stap1Ok,
+      errorMessage: tekst.stap1Fout,
       onSuccess: function () {
         // paFormSubmit leegt het formulier na verzending; zet de gegevens terug.
         document.getElementById("ho-naam").value = naam;
@@ -74,8 +95,8 @@
     e.preventDefault();
     verstuur(form2, {
       bron: "offerte-audit",
-      successMessage: "Dank je. We maken je offerte en sturen hem binnen 1 werkdag.",
-      errorMessage: "Je aanvulling is niet verstuurd. Probeer het opnieuw, of mail Phi op phi@properaccess.nl.",
+      successMessage: tekst.stap2Ok,
+      errorMessage: tekst.stap2Fout,
       onSuccess: function () {
         document.getElementById("ho-knop-2").hidden = true;
         zetStap(3, true);

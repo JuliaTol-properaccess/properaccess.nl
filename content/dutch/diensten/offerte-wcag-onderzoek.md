@@ -5,6 +5,7 @@ date: 2023-10-05
 layout: "offerte"
 slug: "offerte-wcag-onderzoek"
 url: "/offerte-wcag-onderzoek/"
+translationKey: "offerte"
 # Geen zwevende WhatsApp-knop: die lag op een telefoon over de antwoorden van
 # het formulier (UX-review 9 november 2026). Mail en telefoon staan onder het formulier.
 zonder_chatknop: true

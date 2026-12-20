@@ -75,6 +75,8 @@ const OFFERTE_VELDEN = [
   ["website", "Website"],
   // Offerteformulier in drie stappen (sinds november 2026).
   ["fase", "Fase"],
+  // Alleen gevuld door de Engelse pagina (/en/request-a-quote/), waarde "Engels".
+  ["taal_formulier", "Taal formulier"],
   ["url", "URL"],
   ["soort", "Soort onderzoek"],
   ["paginasoorten", "Paginasoorten"],
