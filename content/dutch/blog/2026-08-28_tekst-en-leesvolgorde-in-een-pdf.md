@@ -46,6 +46,8 @@ Kopieer ook een stuk tekst uit de PDF en plak het in een teksteditor. Staan er s
 
 ## Zo doe je het in onze tool
 
+Onze PDF-tool is nu in besloten test. [Een PDF controleren met de tool](https://pdf.properaccess.nl/controleren) kan iedereen al, gratis en zonder account.
+
 1. Controleer de PDF. De controle meldt tekst met tekens zonder Unicode-waarde.
 2. Zet de PDF om naar HTML. De tool haalt de spaties tussen de letters dan zelf weg. Waar het ene woord ophoudt en het volgende begint, ziet hij niet altijd: "B e s l u i t v a n" wordt "Besluitvan". Zet die spatie in de editor zelf terug.
 3. Zie je in een document dat je eerder hebt omgezet nog woorden met spaties tussen de letters, kies dan de regel en onder **Meer opties** **Spaties tussen letters weghalen**. Vink je meerdere regels aan, dan werkt het op al die regels tegelijk. Een kort woord met spaties haal je zelf weg.

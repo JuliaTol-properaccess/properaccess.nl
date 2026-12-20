@@ -34,3 +34,5 @@ Of een afbeelding informatie draagt, hangt af van wat eromheen staat. Julia, 28 
 ## Waar je het oplost
 
 Zet de alternatieve tekst bij de afbeelding in het bronbestand (in Word: rechtsklikken, Alt-tekst bewerken) en markeer een afbeelding die alleen opmaak is als decoratief.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

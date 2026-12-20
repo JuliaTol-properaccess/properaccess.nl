@@ -33,4 +33,6 @@ Stel de taal in het bronbestand in, en apart voor een stuk tekst in een andere t
 
 ## Zo doe je het in onze tool
 
+Onze PDF-tool is nu in besloten test. [Een PDF controleren met de tool](https://pdf.properaccess.nl/controleren) kan iedereen al, gratis en zonder account.
+
 Bij de omzetting naar HTML kijkt de tool of tekst met een andere taal eigenlijk in de taal van het document is. Zo ja, dan haalt hij die andere taal weg. Een stuk dat echt in een andere taal is, houdt zijn taal. Dit werkt voor Nederlands en Engels. Een document dat je al eerder hebt omgezet, houdt de talen die het had.

@@ -35,3 +35,5 @@ Staat de titel op het titelblad toch als kop op niveau 1, dan hangt het af van d
 ## Waar je het oplost
 
 De titel is een eigenschap van het bestand en niet de kop op het omslag. In Word zet je hem bij Bestand, Info; in InDesign bij Bestand, Bestandsinfo.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

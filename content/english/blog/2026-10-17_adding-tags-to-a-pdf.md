@@ -56,3 +56,5 @@ A few things no program can judge. You check those yourself:
 - Does the alt text of each image describe what is on it?
 
 The tool never fills in alt text by itself. If an image contains short text that it can read reliably, it suggests that text, and you decide whether to use it. The person who made the document knows what else is on the image.
+
+[Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free and needs no account.

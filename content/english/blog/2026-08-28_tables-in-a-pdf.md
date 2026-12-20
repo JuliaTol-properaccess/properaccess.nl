@@ -36,3 +36,5 @@ Only use a table for data. A table used to arrange text on the page is announced
 ## Where you fix it
 
 Make the table with the table function and mark the header row: in Word under Table Design, Header Row. A table made with tabs or an image of a table never becomes a table. If you only want text side by side, use columns in the layout and not a table.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

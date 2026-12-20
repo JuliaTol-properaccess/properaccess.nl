@@ -30,3 +30,5 @@ For someone with a screen reader, a field can only be used if two things are rig
 ## Where you fix it
 
 Give every field a name and a tooltip in the program in which you make the form. That tooltip is what a screen reader reads out; in Acrobat it is in the properties of the field.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

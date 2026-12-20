@@ -30,3 +30,5 @@ Voor iemand met een schermlezer is een veld pas bruikbaar als twee dingen kloppe
 ## Waar je het oplost
 
 Geef elk veld een naam en een knopinfo in het programma waarin je het formulier maakt. Die knopinfo is wat een schermlezer voorleest; in Acrobat staat hij bij de eigenschappen van het veld.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

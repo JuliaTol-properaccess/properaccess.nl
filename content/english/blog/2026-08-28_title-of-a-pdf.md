@@ -35,3 +35,5 @@ If the title on the title page is tagged as a level 1 heading anyway, it depends
 ## Where you fix it
 
 The title is a property of the file, not the heading on the cover. In Word you set it under File, Info; in InDesign under File, File Info.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

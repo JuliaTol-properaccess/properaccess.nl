@@ -30,3 +30,5 @@ A wrong language is worse than a missing one, because then it goes wrong and the
 ## Where you fix it
 
 Set the language in the source file, and set it separately for a piece of text in another language. In Word you do this under Review, Language; in InDesign the language is in the Character panel.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

@@ -31,3 +31,5 @@ A link should be in a /Link tag and have a name that is useful to a reader. Some
 ## Where you fix it
 
 The export creates bookmarks from your headings, so turn that option on. Give every link a name that is clear without the sentence around it, so not "read more".
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.
