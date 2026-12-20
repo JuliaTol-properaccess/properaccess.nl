@@ -32,3 +32,5 @@ Text that is only set larger and bolder looks like a heading but is not one. Som
 ## Where you fix it
 
 Use the heading styles of the program: Heading 1 and Heading 2 in Word, a paragraph style with an export tag in InDesign. Text that you only make larger and bold ends up in the PDF as an ordinary paragraph.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

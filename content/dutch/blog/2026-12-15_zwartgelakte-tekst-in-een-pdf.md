@@ -72,6 +72,8 @@ Zet je de lakgrond in het vlak, zoals 5.1.2e? Dan moet een schermlezer die ook v
 
 ## Zo doe je het in onze tool
 
+[Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
+
 1.  Controleer de PDF. De controle meldt de zwarte vlakken die hij herkent op de eerste tien pagina's. Niet elk vlak wordt herkend.
 2.  Staat er nog tekst onder een vlak? Lak het document dan opnieuw in Acrobat. De tool haalt geen tekst uit je PDF.
 3.  Zet het document om naar HTML. Bij elk zwart vlak dat de tool vindt, staat dan "\[zwartgelakte tekst\]". Zo hoort iemand met een schermlezer dat er iets is weggehaald.

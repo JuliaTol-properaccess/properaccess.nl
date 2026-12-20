@@ -38,6 +38,8 @@ Zet de tabel direct onder het schema. Geef het schema een kort tekstalternatief 
 
 ## Zo doe je het in onze tool
 
+[Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
+
 1. Zet de PDF om naar HTML en ga in de editor naar een regel op de pagina met het schema.
 2. Kies **Meer opties** en dan **Tabel maken van het schema op deze pagina**. De tool zoekt de lijnen die recht naar beneden lopen. Elke lijn die vakken in minstens twee banden verbindt, wordt een rij. Elke band wordt een kolom. Vindt de tool minder dan drie van zulke lijnen, dan geeft hij een melding en verandert er niets.
 3. Staan er namen bij de banden, dan worden die de kopregel. Zonder namen komt er geen kopregel. Een kop verzint de tool niet.

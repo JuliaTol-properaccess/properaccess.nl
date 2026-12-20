@@ -34,3 +34,5 @@ Whether an image carries information depends on what is around it. An image with
 ## Where you fix it
 
 Add the alternative text to the image in the source file (in Word: right-click, Edit Alt Text) and mark an image that is only layout as decorative.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

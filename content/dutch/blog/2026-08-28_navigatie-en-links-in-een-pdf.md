@@ -32,3 +32,5 @@ Een link hoort in een /Link-tag te staan en een naam te hebben waar een lezer ie
 ## Waar je het oplost
 
 Bladwijzers maakt de export uit je koppen, dus zet die optie aan. Geef elke link een naam die ook los van de zin te begrijpen is, dus niet lees meer.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

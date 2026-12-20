@@ -42,3 +42,5 @@ Gebruik een tabel alleen voor gegevens. Een tabel om tekst op de pagina te schik
 Maak de tabel met de tabelfunctie en wijs de kopregel aan: in Word bij Tabelontwerp, Veldnamenrij. Een tabel van tabs of een afbeelding van een tabel wordt nooit een tabel. Wil je alleen tekst naast elkaar, gebruik dan kolommen in de opmaak en geen tabel.
 
 Zet een titel boven de tabel en niet als rij van één cel in de tabel. Maak van twee tabellen ook twee tabellen, met een alinea ertussen, bijvoorbeeld de titel van de tweede tabel. Elke tabel krijgt een eigen kopregel.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

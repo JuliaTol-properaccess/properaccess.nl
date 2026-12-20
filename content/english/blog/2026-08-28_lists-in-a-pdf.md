@@ -29,3 +29,5 @@ If that structure is right, a screen reader announces "list with 7 items" and yo
 ## Where you fix it
 
 Make a list with the list button of the program. Dashes or bullets that you type yourself become separate paragraphs that start with a dash.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

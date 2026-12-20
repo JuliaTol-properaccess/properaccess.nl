@@ -56,3 +56,5 @@ Een paar dingen kan geen programma beoordelen. Die kijk jij na:
 - Beschrijft de tekst bij een afbeelding wat erop staat?
 
 De tool vult een alt-tekst nooit zelf in. Staat er korte, goed leesbare tekst op een afbeelding, dan stelt hij die voor; jij beslist of je hem overneemt. Wat er verder op staat, weet degene die het document maakte.
+
+De tool staat op pdf.properaccess.nl. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account.

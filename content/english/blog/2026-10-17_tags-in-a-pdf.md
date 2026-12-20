@@ -32,3 +32,5 @@ Without a tag structure, someone with a screen reader hears loose pieces of text
 ## Where you fix it
 
 The tags come from the source file. Export from Word for Windows with Save As PDF and not with Print to PDF, and under Options tick the box for document structure tags for accessibility. Even then, Word usually does not produce a PDF that is entirely right, so always check the result. In InDesign you turn on the option for a tagged PDF. A file that was exported without tags means manual work in Acrobat afterwards.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.

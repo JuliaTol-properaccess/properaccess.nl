@@ -29,3 +29,5 @@ De kleur van tekst is in een PDF een toestand van de tekenopdracht en de achterg
 ## Waar je het oplost
 
 Dit los je op in het ontwerp en niet in de PDF: geef tekst genoeg contrast met de achtergrond, en zet naast kleur ook een label, een vorm of een arcering.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

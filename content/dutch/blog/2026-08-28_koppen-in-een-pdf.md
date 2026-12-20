@@ -32,3 +32,5 @@ Tekst die alleen groter en vetter is gezet, ziet eruit als een kop en is er geen
 ## Waar je het oplost
 
 Gebruik de kopstijlen van het programma: Kop 1 en Kop 2 in Word, een alineastijl met een exporttag in InDesign. Tekst die je alleen groter en vet maakt, komt als gewone alinea in de PDF terecht.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

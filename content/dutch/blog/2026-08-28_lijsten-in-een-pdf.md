@@ -40,3 +40,5 @@ In HTML telt een genummerde lijst zelf. Dat geeft fouten die in de PDF niet voor
 ## Waar je het oplost
 
 Maak een lijst met de lijstknop van het programma. Streepjes of bolletjes die je zelf typt, worden losse alinea's die met een streepje beginnen.
+
+Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.

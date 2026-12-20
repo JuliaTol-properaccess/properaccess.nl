@@ -37,6 +37,8 @@ Tags komen uit het bronbestand mee. Exporteer uit Word voor Windows met Opslaan 
 
 ## Zo doe je het in onze tool
 
+[Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
+
 1. Zet de PDF om naar HTML. Is het hele document een scan, dan krijgt elke pagina tekstherkenning. In een document met getypte en gescande pagina's beslist de tool per pagina. Een pagina met weinig tekst, zoals een foto, een ondertekening of een omslag met alleen een titel, blijft dan een afbeelding.
 2. Kijk na of elke gescande pagina tekst heeft gekregen, en lees de herkende tekst na tegen de pagina.
 3. Staat er een logo of QR-code in de scan, kies dan **Afbeelding uit de PDF halen** en **Een kader op de pagina aangeven**. Geef het kader op in millimeters, of sleep met de muis over de pagina. Het kader wordt een afbeelding met een eigen tekstalternatief. Bij een QR-code zet je in het tekstalternatief waar de code naartoe gaat, bijvoorbeeld de URL.

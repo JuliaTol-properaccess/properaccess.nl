@@ -37,6 +37,8 @@ Kijk na het opslaan als PDF in het deelvenster **Tags** van Acrobat waar de Note
 
 ## Zo doe je het in onze tool
 
+[Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
+
 1. Zet de PDF om naar HTML. De tool koppelt een cijfer in de tekst aan de noot onderaan dezelfde pagina als die met hetzelfde cijfer begint. Dat doet hij alleen als de noot in de PDF al een noottag heeft. In een PDF zonder tags koppelt hij niets. Op de testverzameling maakte de tool zo 896 verwijzingen in 94 documenten. In twee steekproeven van 20 koppelingen vonden we geen fout.
 2. Een noot die Word in een link midden in de alinea zette, maakt de tool een eigen noot. Die komt achter de alinea, de lijst of de tabel waarin het cijfer staat. Het cijfer in de tekst wordt een link naar die noot.
 3. Kijk de koppelingen na in de editor.

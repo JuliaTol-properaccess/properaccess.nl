@@ -29,3 +29,5 @@ In a PDF, the colour of text is a state of the drawing instruction, and the back
 ## Where you fix it
 
 You fix this in the design and not in the PDF: give text enough contrast with the background, and add a label, a shape or a pattern next to colour.
+
+We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.
