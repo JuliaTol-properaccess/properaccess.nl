@@ -5,6 +5,7 @@ type: quickscan
 layout: bedankt
 robots: "noindex, nofollow"
 sitemap_exclude: true
+translationKey: "mini-audit-bedankt"
 build:
   list: never
   render: true
