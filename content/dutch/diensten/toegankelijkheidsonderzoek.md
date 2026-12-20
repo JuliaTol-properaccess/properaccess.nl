@@ -57,7 +57,7 @@ faqs:
 <section style="background: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
 <div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">WCAG 2.2 · niveau AA · {{< feit track_record.audits >}}+ audits sinds {{< feit track_record.sinds >}}</span>
+<span class="pa-label" style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">WCAG 2.2 · niveau AA · {{< feit track_record.audits >}}+ audits sinds {{< feit track_record.sinds >}}</span>
 <h1 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.035em; font-weight: 800">Toegankelijkheids&shy;onderzoek voor je website of app</h1>
 <p style="margin: 0; font-size: 20px; line-height: 1.55; color: #4A5463; max-width: 580px">Een praktisch inzetbaar rapport voor je toegankelijkheidsverklaring.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
@@ -103,7 +103,7 @@ faqs:
 <!-- LOGO STRIP -->
 <section aria-label="Opdrachtgevers" style="background: #1F2937; color: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 40px">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #AEB6C2">Onderzoek gedaan voor onder meer</span>
+<span class="pa-label" style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #AEB6C2">Onderzoek gedaan voor onder meer</span>
 <span style="font-weight: 800; font-size: 17px">Rijksmuseum</span><span style="font-weight: 800; font-size: 17px">De Bijenkorf</span><span style="font-weight: 800; font-size: 17px">NRC</span><span style="font-weight: 800; font-size: 17px">Plus</span><span style="font-weight: 800; font-size: 17px">Jumbo</span><span style="font-weight: 800; font-size: 17px">Provincie Noord-Holland</span><span style="font-weight: 800; font-size: 17px">Provincie Zuid-Holland</span><span style="font-weight: 800; font-size: 17px">Pleio</span><span style="font-weight: 800; font-size: 17px">BIJ12</span><span style="font-weight: 800; font-size: 17px">Gemeente Amersfoort</span><span style="font-weight: 800; font-size: 17px">en vele gemeenten</span>
 </div>
 </section>
@@ -112,24 +112,24 @@ faqs:
 <section id="waarom" style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Waarom onderzoek</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Waarom onderzoek</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Een toegankelijke website is verplicht. Kun jij bewijzen dat je voldoet?</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
 <div style="background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #1F2937; background: #E9ECF1; border-radius: 999px; padding: 4px 12px">Overheid</span>
+<span class="pa-label" style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #1F2937; background: #E9ECF1; border-radius: 999px; padding: 4px 12px">Overheid</span>
 <h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25">Je verklaring in het Register</h3>
 <p style="margin: 0; color: #4A5463; font-size: 16px">Val je onder het Besluit digitale toegankelijkheid overheid (BDTO)? Dan hoort bij elke website en app een toegankelijkheidsverklaring met onderzoek eronder. Ons rapport is die onderbouwing.</p>
 <a href="/digitale-toegankelijkheid-overheid/" style="margin-top: auto; font-weight: 700; font-size: 16px; display: flex; align-items: center; gap: 8px">Toegankelijkheid voor de overheid<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 <div style="background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #1F2937; background: #E9ECF1; border-radius: 999px; padding: 4px 12px">Bedrijven</span>
+<span class="pa-label" style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #1F2937; background: #E9ECF1; border-radius: 999px; padding: 4px 12px">Bedrijven</span>
 <h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25">Voldoen aan de EAA</h3>
 <p style="margin: 0; color: #4A5463; font-size: 16px">Sinds 28 juni 2025 moeten webshops, apps en andere digitale diensten toegankelijk zijn. Met een audit weet je waar je staat en kun je laten zien dat je het hebt opgelost.</p>
 <a href="/eaa/" style="margin-top: auto; font-weight: 700; font-size: 16px; display: flex; align-items: center; gap: 8px">Wat de EAA van je vraagt<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 <div style="background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #1F2937; background: #E9ECF1; border-radius: 999px; padding: 4px 12px">Softwareleveranciers</span>
+<span class="pa-label" style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #1F2937; background: #E9ECF1; border-radius: 999px; padding: 4px 12px">Softwareleveranciers</span>
 <h3 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25">Bewijs van kwaliteit</h3>
 <p style="margin: 0; color: #4A5463; font-size: 16px">Steeds meer organisaties vragen bij inkoop om een WCAG-audit van je product. Met ons rapport laat je zien dat je platform toegankelijk is.</p>
 <a href="/techniekaudit/" style="margin-top: auto; font-weight: 700; font-size: 16px; display: flex; align-items: center; gap: 8px">Toegankelijkheid voor softwareleveranciers<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
@@ -142,7 +142,7 @@ faqs:
 <section id="voorbeeld" style="background: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Het rapport</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Het rapport</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Ons oplossingsgerichte rapport</h2>
 <p style="margin: 0; color: #4A5463">Geen lijst met WCAG-nummers, maar per element: wat een bezoeker ervaart, hoe je het nakijkt en hoe je het oplost.</p>
 </div>
@@ -204,7 +204,7 @@ faqs:
 <section id="werkwijze" style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Onze werkwijze</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Onze werkwijze</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Wij zorgen dat jij vooruit kunt</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 16px">
@@ -222,7 +222,7 @@ faqs:
 <section id="stappen" style="background: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Stappen</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Stappen</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Van eerste gesprek tot volledig toegankelijk binnen een paar maanden</h2>
 </div>
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
@@ -241,7 +241,7 @@ faqs:
 <section id="prijs" style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; gap: 56px">
 <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Prijs</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Prijs</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Wat kost een onderzoek?</h2>
 <p style="margin: 0; color: #4A5463">De prijs hangt af van het aantal unieke paginatypes en de hoeveelheid interactie. Niet van het aantal pagina's.</p>
 <div style="background: #ffffff; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
@@ -270,7 +270,7 @@ faqs:
 <section id="andere-onderzoeken" style="background: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Andere onderzoeken</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Andere onderzoeken</span>
 <h2 style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Past een volledig onderzoek niet bij je situatie?</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">

@@ -11,6 +11,9 @@
 .pa-onderzoek summary::-webkit-details-marker{display:none}
 .pa-onderzoek details[open] .pa-faq-icon{transform:rotate(180deg);stroke:#A30D4B}
 .pa-onderzoek details:not([open]) .pa-toggle-icon{transform:rotate(180deg)}
+/* Labels in JetBrains Mono met een schuine streep, zoals op de homepagina. De streep is decoratief en wordt niet voorgelezen. */
+.pa-label{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-weight:500!important;text-transform:none!important;letter-spacing:0!important}
+.pa-label::before{content:"/ ";content:"/ " / ""}
 </style>
 <div class="pa-onderzoek">
 {{ .Content }}

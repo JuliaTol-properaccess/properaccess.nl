@@ -11,6 +11,9 @@
 .pa-training section[style*="#1F2937"] a:focus-visible,.pa-training div[style*="#1F2937 55%"] a:focus-visible{outline-color:#fff}
 .pa-training section[id]{scroll-margin-top:6rem}
 @media (max-width:47.99rem){.pa-training section>div{padding-top:64px!important;padding-bottom:64px!important}.pa-training div[style*="padding: 56px"],.pa-training div[style*="padding: 40px"]{padding:32px 20px!important}.pa-training div[style*="minmax(340px"]{grid-template-columns:1fr!important}}
+/* Labels in JetBrains Mono met een schuine streep, zoals op de homepagina. De streep is decoratief en wordt niet voorgelezen. */
+.pa-label{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-weight:500!important;text-transform:none!important;letter-spacing:0!important}
+.pa-label::before{content:"/ ";content:"/ " / ""}
 </style>
 <div class="pa-training">
 {{ .Content }}
