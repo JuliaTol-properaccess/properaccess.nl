@@ -7,6 +7,7 @@ date: 2024-12-05
 slug: "training-devteams"
 url: "/training-devteams/"
 layout: "agency"
+translationKey: "training-devteams"
 description: "Praktische WCAG-training voor developmentteams. Leer toegankelijk bouwen, testen en implementeren volgens WCAG 2.2 en EAA."
 keywords:
   - wcag training developers

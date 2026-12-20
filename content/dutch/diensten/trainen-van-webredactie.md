@@ -7,6 +7,7 @@ date: 2025-08-04
 slug: "trainen-van-webredactie"
 url: "/trainen-van-webredactie/"
 layout: "training"
+translationKey: "training-webredactie"
 lastmod: 2026-11-05
 description: "Praktische training digitale toegankelijkheid voor webredacties. Leer toegankelijke webcontent en PDF's maken met direct toepasbare kennis."
 keywords:
