@@ -22733,8 +22733,20 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600 !important;
   letter-spacing: -0.01em !important;
 }
+/* "Uitgelicht" in JetBrains Mono met een schuine streep, zoals de categorielabels
+   op de blogkaarten. De streep is decoratief en wordt niet voorgelezen. */
+.blog-featured__title {
+  font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+  font-weight: 500 !important;
+  font-size: 0.8125rem;
+  letter-spacing: 0 !important;
+  text-transform: none;
+}
+.blog-featured__title::before {
+  content: "/ ";
+  content: "/ " / "";
+}
 /* Kopjes die als label werken blijven sans, zoals de filterknoppen erboven. */
-.blog-featured__title,
 .blog-topics__title {
   font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif !important;
   font-weight: 800 !important;
