@@ -83,7 +83,7 @@
 <section class="he-pakket" aria-labelledby="he-pakket-titel">
   <div class="he-wrap he-pakket__wrap">
     <div class="he-kop he-kop--smal">
-      <p class="he-label he-magenta">/ pakket vierde kwartaal</p>
+      <p class="he-label he-magenta">pakket vierde kwartaal</p>
       <h2 class="he-h2" id="he-pakket-titel">Van audit tot hercontrole, voor één vaste prijs</h2>
     </div>
 
@@ -369,6 +369,21 @@
 .he-label.he-magenta { color: var(--he-magenta); }
 .he-label--klein { font-size: 14px; }
 .he-label--mini { font-size: 12px; margin-bottom: 4px !important; }
+/* Eyebrows (het label direct boven een kop) en de categorielabels van de
+   diensten in JetBrains Mono, sinds 20-12-2026 (Julia). De overige labels,
+   zoals voetnoten en bijschriften, blijven in --he-mono (Nunito). Het
+   lettertype heeft alleen de gewichten 400 tot 500; 600 zou de browser
+   nabootsen. */
+.he-label:has(+ h1, + h2), .he-dienst__label {
+  font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 500;
+}
+/* Schuine streep voor elke eyebrow en elk categorielabel (Julia, 20-12-2026).
+   Decoratief: de tweede content-regel geeft hem een lege alternatieve tekst,
+   zodat een schermlezer geen "slash" voorleest. Browsers die die syntax niet
+   kennen, gebruiken de eerste regel. */
+.he-label:has(+ h1, + h2)::before, .he-dienst__label > span:first-child::before {
+  content: "/ "; content: "/ " / "";
+}
 .he-kop { display: flex; flex-direction: column; gap: 14px; }
 .he-kop--smal { max-width: 760px; }
 .he-h2 { margin: 0; font-family: var(--he-kopfont); font-weight: 800; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.12; letter-spacing: -0.02em; }
