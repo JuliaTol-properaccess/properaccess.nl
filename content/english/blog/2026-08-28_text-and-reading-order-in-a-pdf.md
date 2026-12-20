@@ -36,4 +36,4 @@ The reading order follows the order of the source file. Put floating text boxes 
 
 ## How to check it
 
-Do not use Reflow in Acrobat or the Read Out Loud function to check the reading order. According to documenten-en-toegankelijkheid.nl, reflow does not follow the PDF specification, and Read Out Loud gives no indication of whether the order in the tags is right. So a good result says nothing about the reading order. That site recommends the screen reader preview of PAC, a checker for PDF accessibility. We recommend also reading the document with a screen reader.
+Do not use Reflow in Acrobat or the Read Out Loud function to check the reading order. According to [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/leesvolgorde-pdf/), reflow does not follow the PDF specification, and Read Out Loud gives no indication of whether the order in the tags is right. So a good result says nothing about the reading order. That site recommends the screen reader preview of PAC, a checker for PDF accessibility. We recommend also reading the document with a screen reader.
