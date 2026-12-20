@@ -23,3 +23,13 @@ logo_text = "Proper Access, web accessibility"
 enable = true
 label = "Get in touch"
 link = "/en/contact/"
+
+# Cookiebanner in het Engels. Er is geen Engelse privacyverklaring, dus de link
+# gaat naar de Nederlandse en de tekst zegt dat erbij.
+[en.params.cookies]
+enable = true
+expire_days = 365
+content = "May we track which organisations visit our site and which ads work? It shows us which articles are useful. Without your consent, the website works as usual."
+content_detail = "We use Snitcher and ChatGPT Ads for this. More in our [privacy statement (in Dutch)](/privacyverklaring/)."
+button_accept = "Accept"
+button_reject = "Only necessary"
