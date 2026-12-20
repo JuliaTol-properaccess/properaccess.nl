@@ -290,16 +290,20 @@ faqs:
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">50+</span><span style="font-size: 15px; color: #D3D9E1">Apps onderzocht</span></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">63</span><span style="font-size: 15px; color: #D3D9E1">Opdrachtgevers</span></div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px">
-<figure style="margin: 0; background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
-<blockquote style="margin: 0; font-size: 20px; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em">"De hercontrole trok ons over de streep. Een audit zonder hercontrole is een audit zonder afsluiting."</blockquote>
-<figcaption style="font-size: 15px; color: #5E6877">Compliancemanager, overheid</figcaption>
-</figure>
-<figure style="margin: 0; background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
-<blockquote style="margin: 0; font-size: 20px; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em">"Binnen 6 weken van nulmeting tot gesloten dossier. Minder gedoe dan we vreesden."</blockquote>
-<figcaption style="font-size: 15px; color: #5E6877">Product owner, webshop</figcaption>
-</figure>
-</div>
-<p style="margin: 0; font-size: 13px; color: #5E6877">Uit respect voor hun privacy noemen we geen namen bij citaten.</p>
+<!-- Klantcitaten: dezelfde letterlijke zinnen als op de homepage (layouts/_default/homepage-e.html). Alleen voornaam en organisatie. -->
+<ul aria-label="Wat klanten zeggen" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
+<li style="margin: 0"><figure style="margin: 0; height: 100%; box-sizing: border-box; background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px">
+<blockquote style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em"><p style="margin: 0">"Deskundig, persoonlijk en korte lijntjes. Dankzij de overzichtelijke presentatie van het rapport in het online portaal kunnen we de bevindingen goed begrijpen en gericht verbeteringen doorvoeren."</p></blockquote>
+<figcaption style="font-size: 15px; color: #5E6877"><strong style="color: #1F2937">Fernanda</strong>, Gemeente Meppel</figcaption>
+</figure></li>
+<li style="margin: 0"><figure style="margin: 0; height: 100%; box-sizing: border-box; background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px">
+<blockquote style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em"><p style="margin: 0">"Proper Access werkt snel en erg zorgvuldig. Het rapport dat ze meesturen is heel prettig opgebouwd."</p></blockquote>
+<figcaption style="font-size: 15px; color: #5E6877"><strong style="color: #1F2937">Jennifer</strong>, Gemeente Koggenland</figcaption>
+</figure></li>
+<li style="margin: 0"><figure style="margin: 0; height: 100%; box-sizing: border-box; background: #ffffff; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px">
+<blockquote style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em"><p style="margin: 0">"De bevindingen werden helder uitgelegd, waardoor we direct inzicht kregen in de verbeterpunten en prioriteiten. Wij zijn zeer tevreden over de samenwerking."</p></blockquote>
+<figcaption style="font-size: 15px; color: #5E6877"><strong style="color: #1F2937">Dionne</strong>, Kixx</figcaption>
+</figure></li>
+</ul>
 </div>
 </section>
