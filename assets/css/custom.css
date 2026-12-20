@@ -23048,3 +23048,17 @@ body [class*="eyebrow"]:not(.tp-eyebrow):not(.hp-pain-card__eyebrow):not(.ecx-ey
 
 /* CTA onderaan /tools/blokkadecheck/ */
 .bc-cta__text h2 { margin-bottom: 0.75rem; }
+
+/* Engelse site: eyebrows en categorielabels in JetBrains Mono met een schuine streep,
+   zoals op de Nederlandse homepagina. De streep is decoratief en wordt niet voorgelezen.
+   Beperkt tot lang="en", omdat dezelfde klassen ook op Nederlandse pagina's staan. */
+html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-insight-card__category) {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+}
+html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-insight-card__category)::before {
+  content: "/ ";
+  content: "/ " / "";
+}
