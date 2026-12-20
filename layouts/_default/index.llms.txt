@@ -66,6 +66,30 @@
 - [ARIA referentie](https://www.properaccess.nl/tools/aria-referentie/): naslagwerk voor ARIA-attributen
 - [Succescriteria per beperking](https://www.properaccess.nl/tools/sc-per-beperking/)
 
+## PDF toegankelijk maken
+
+Artikelen per onderdeel van een PDF: wat het is, waarom een schermlezer het nodig heeft en hoe je het controleert.
+
+- [Afbeeldingen in een toegankelijke PDF](https://www.properaccess.nl/blog/afbeeldingen-in-een-pdf/): Een afbeelding die informatie geeft, krijgt een tekstalternatief voor wie hem niet ziet. Is hij alleen versiering, dan slaat een schermlezer hem over.
+- [Formulieren in een toegankelijke PDF](https://www.properaccess.nl/blog/formulieren-in-een-pdf/): Een invulveld is pas bruikbaar met een schermlezer als het in de structuur staat en een naam heeft.
+- [Kleur en contrast in een toegankelijke PDF](https://www.properaccess.nl/blog/kleur-en-contrast-in-een-pdf/): Tekst heeft genoeg contrast met de achtergrond nodig, en informatie mag nooit alleen in kleur zitten.
+- [Koppen in een toegankelijke PDF](https://www.properaccess.nl/blog/koppen-in-een-pdf/): Koppen zijn nodig voor de structuur, de bladwijzers en de hiërarchie van de inhoud.
+- [Lijsten in een toegankelijke PDF](https://www.properaccess.nl/blog/lijsten-in-een-pdf/): Een lijst vertelt een schermlezer hoeveel punten er komen, zodat je erdoorheen kunt springen.
+- [Navigatie en links in een toegankelijke PDF](https://www.properaccess.nl/blog/navigatie-en-links-in-een-pdf/): Met bladwijzers, een inhoudsopgave en links spring je door een document, zonder alles door te lopen.
+- [De taal van een toegankelijke PDF](https://www.properaccess.nl/blog/taal-van-een-pdf/): De taal van het document bepaalt met welke uitspraak een schermlezer de tekst voorleest.
+- [Tabellen in een toegankelijke PDF](https://www.properaccess.nl/blog/tabellen-in-een-pdf/): Met kopcellen weet een schermlezer bij elke cel bij welke kolom en rij hij hoort.
+- [Tags in een toegankelijke PDF](https://www.properaccess.nl/blog/tags-in-een-pdf/): Tags zijn containers voor de informatie die een schermlezer voorleest. Ze zeggen wat een kop, een lijst of een tabel is.
+- [Tekst en leesvolgorde in een toegankelijke PDF](https://www.properaccess.nl/blog/tekst-en-leesvolgorde-in-een-pdf/): De leesvolgorde bepaalt in welke volgorde een schermlezer de tekst voorleest. Die kan anders zijn dan hoe het op de pagina staat.
+- [De titel van een toegankelijke PDF](https://www.properaccess.nl/blog/titel-van-een-pdf/): De documenttitel is de naam die een schermlezer voorleest zodra je de PDF opent. Hij staat ook in de titelbalk.
+- [Tags toevoegen aan een PDF](https://www.properaccess.nl/blog/tags-toevoegen-aan-een-pdf/): Tags zeggen wat een kop is, wat een lijst en wat een tabel. Zonder tags weet een schermlezer dat niet. Aan de pagina zie je het verschil niet.
+- [Zwartgelakte tekst in een toegankelijke PDF](https://www.properaccess.nl/blog/zwartgelakte-tekst-in-een-pdf/): Zwartgelakte tekst is tekst die uit een document is gehaald, zoals een naam of een adres. Op die plek staat een zwart vlak.
+- [Schema's en stroomschema's in een toegankelijke PDF](https://www.properaccess.nl/blog/schemas-en-stroomschemas-in-een-pdf/): In een stroomschema zie je welke beslissing bij welke stap hoort. Een schermlezer vindt alleen losse stukken tekst, in een volgorde die niets betekent.
+- [Voetnoten in een toegankelijke PDF](https://www.properaccess.nl/blog/voetnoten-in-een-pdf/): Met een schermlezer wil je van het nootcijfer naar de noot springen en weer terug. In veel PDF's kan dat niet.
+- [Waarom een PDF toegankelijk maken zo lastig is](https://www.properaccess.nl/blog/waarom-een-pdf-toegankelijk-maken-lastig-is/): Wat je op de pagina ziet, staat niet altijd zo in het bestand. Een overzicht van de lastige situaties die we tegenkomen in PDF's van klanten.
+- [Hoe maak je een citaat in een PDF-document (en waarom dat belangrijk is voor toegankelijkheid)](https://www.properaccess.nl/blog/citaat-in-toegankelijke-pdf/): Leer hoe je een citaat correct tagt in een toegankelijke PDF. Praktische uitleg voor webredacties volgens WCAG-richtlijnen.
+- [Hoe herken je niet-getagde tekst in een PDF](https://www.properaccess.nl/blog/hoe-herken-je-niet-getagde-tekst-in-een-pdf/): Leer hoe je niet-getagde tekst in een PDF herkent met PAC. Praktische uitleg voor webredacties volgens WCAG 1.3.1.
+- [PDF-tool van Proper Access](https://pdf.properaccess.nl/): zet een tagstructuur in een PDF die er geen had; nu in besloten test
+
 ## Over ons
 
 - [Over Proper Access](https://www.properaccess.nl/auditbureau-digitale-toegankelijkheid/): {{ partial "feit.html" "track_record.audits" }}+ audits sinds {{ partial "feit.html" "track_record.sinds" }}, {{ partial "feit.html" "track_record.opdrachten" }} opdrachten voor {{ partial "feit.html" "track_record.opdrachtgevers" }} opdrachtgevers, 40% komt terug voor een tweede opdracht
@@ -136,6 +160,24 @@ index at [properaccess.nl/llms.txt](https://www.properaccess.nl/llms.txt).
 - [Accessibility quiz for developers](https://www.properaccess.nl/en/tools/quiz-developers/): 20 real-world scenarios with interactive demos and source code
 - [Accessibility quiz for web editors](https://www.properaccess.nl/en/tools/quiz-web-editors/): 20 questions for editors who publish content
 - [Accessibility quiz for museums](https://www.properaccess.nl/en/tools/quiz-museum/): 20 questions for editors in the cultural sector
+
+## Accessible PDFs
+
+Articles per part of a PDF: what it is, why a screen reader needs it and how to check it.
+
+- [Colour and contrast in an accessible PDF](https://www.properaccess.nl/en/blog/colour-and-contrast-in-a-pdf/): Text needs enough contrast with the background, and information should never be in colour alone.
+- [Forms in an accessible PDF](https://www.properaccess.nl/en/blog/forms-in-a-pdf/): A form field can only be used with a screen reader if it is in the structure and has a name.
+- [Headings in an accessible PDF](https://www.properaccess.nl/en/blog/headings-in-a-pdf/): Headings are needed for the structure, the bookmarks and the hierarchy of the content.
+- [Images in an accessible PDF](https://www.properaccess.nl/en/blog/images-in-a-pdf/): An image that gives information gets a text alternative for people who cannot see it. If it is only decoration, a screen reader skips it.
+- [The language of an accessible PDF](https://www.properaccess.nl/en/blog/language-of-a-pdf/): The language of the document decides which pronunciation a screen reader uses to read the text.
+- [Lists in an accessible PDF](https://www.properaccess.nl/en/blog/lists-in-a-pdf/): A list tells a screen reader how many items are coming, so you can skip through them.
+- [Navigation and links in an accessible PDF](https://www.properaccess.nl/en/blog/navigation-and-links-in-a-pdf/): With bookmarks, a table of contents and links you can jump through a document without going through all of it.
+- [Tables in an accessible PDF](https://www.properaccess.nl/en/blog/tables-in-a-pdf/): With header cells, a screen reader knows for every cell which column and row it belongs to.
+- [Text and reading order in an accessible PDF](https://www.properaccess.nl/en/blog/text-and-reading-order-in-a-pdf/): The reading order decides in which order a screen reader reads the text. It can differ from how it looks on the page.
+- [The title of an accessible PDF](https://www.properaccess.nl/en/blog/title-of-a-pdf/): The document title is the name a screen reader reads out as soon as you open the PDF. It is also shown in the title bar.
+- [Adding tags to a PDF](https://www.properaccess.nl/en/blog/adding-tags-to-a-pdf/): Tags say what a heading is, what a list is and what a table is. Without tags, a screen reader does not know this. You cannot see the difference on the page.
+- [Tags in an accessible PDF](https://www.properaccess.nl/en/blog/tags-in-a-pdf/): Tags are containers for the information a screen reader reads out. They say what a heading, a list or a table is.
+- [Redacted text in an accessible PDF](https://www.properaccess.nl/en/blog/redacted-text-in-a-pdf/): Redacted text is text that has been removed from a document, such as a name or an address. In its place there is a black box.
 
 ## About us
 
