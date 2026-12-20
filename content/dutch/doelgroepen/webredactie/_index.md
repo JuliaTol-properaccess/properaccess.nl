@@ -1,13 +1,13 @@
 ---
 title: "Webredactie"
 meta_title: "Toegankelijkheid voor webredactie: artikelen en tips | Proper Access"
-description: "Artikelen voor iedereen die content publiceert, op een website of in documenten zoals pdf en Word."
+description: "Artikelen voor iedereen die content publiceert, op een website of in documenten zoals PDF en Word."
 aliases:
   - /categories/webredactie/
 ---
 
-Digitale toegankelijkheid begint bij de keuzes die je maakt als je content publiceert: een duidelijke kop, een goede alt-tekst, een begrijpelijke linktekst en een pdf die een schermlezer in de goede volgorde voorleest.
+Digitale toegankelijkheid begint bij de keuzes die je maakt als je content publiceert: een duidelijke kop, een goede alt-tekst, een begrijpelijke linktekst en een PDF die een schermlezer in de goede volgorde voorleest.
 
 Deze artikelen zijn voor iedereen die content publiceert, op een webpagina of in een document. Je leest hoe je toegankelijke content maakt en hoe je die controleert.
 
-Wil je verder? In de [training webredactie](/trainen-van-webredactie/) oefen je met toegankelijke webcontent en pdf's. In de [Community](/community/) stel je je vragen op het forum, volg je online trainingen en zoek je antwoorden in de kennisbank.
+Wil je verder? In de [training webredactie](/trainen-van-webredactie/) oefen je met toegankelijke webcontent en PDF's. In de [Community](/community/) stel je je vragen op het forum, volg je online trainingen en zoek je antwoorden in de kennisbank.
