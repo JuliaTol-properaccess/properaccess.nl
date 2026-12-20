@@ -3,6 +3,7 @@ title: "Toegankelijkheids-abonnement"
 hide_cta: true
 meta_title: "Toegankelijkheidsabonnement: doorlopend WCAG-partnerschap | Proper Access"
 layout: "agency"
+translationKey: "abonnement"
 weight: 9
 date: 2026-02-28
 slug: "toegankelijkheids-abonnement"

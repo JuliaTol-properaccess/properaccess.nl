@@ -1,3 +1,4 @@
+{{ $en := eq site.Language.Lang "en" }}
 {{ $title := .Get "title" }}
 {{ $bg := .Get "bg" }}
 {{ $photos := .Get "photos" }}
@@ -33,28 +34,28 @@
       </div>
       <div class="section-split__aside">
         <div class="hp-contact__form-card">
-          <h3 class="hp-heading-md" style="margin-bottom: 0.5rem;">Wil je even sparren?</h3>
-          <p class="hp-contact__form-sub">Stuur ons de URL van je organisatie. We mailen je onze visie op wat er moet gebeuren.</p>
-          <form class="hp-form" novalidate onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'contactformulier', successMessage: 'Verstuurd! We mailen je binnen {{ partial "feit.html" "reactietermijn" }} onze visie.' });">
+          <h3 class="hp-heading-md" style="margin-bottom: 0.5rem;">{{ cond $en "Want to talk it through?" "Wil je even sparren?" }}</h3>
+          <p class="hp-contact__form-sub">{{ cond $en "Send us the URL of your organisation. We will email you our view on what needs to be done." "Stuur ons de URL van je organisatie. We mailen je onze visie op wat er moet gebeuren." }}</p>
+          <form class="hp-form" novalidate onsubmit="event.preventDefault(); paFormSubmit(this, { bron: '{{ cond $en "contactformulier-en" "contactformulier" }}', successMessage: '{{ if $en }}Sent! We will email you our view within {{ partial "feit.html" "reactietermijn" }}.{{ else }}Verstuurd! We mailen je binnen {{ partial "feit.html" "reactietermijn" }} onze visie.{{ end }}' });">
             <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
             <div class="hp-form__field">
-              <label class="hp-form__label" for="split-name">Naam</label>
+              <label class="hp-form__label" for="split-name">{{ cond $en "Name" "Naam" }}</label>
               <input class="hp-form__input" type="text" id="split-name" name="naam" required autocomplete="name" />
             </div>
             <div class="hp-form__field">
-              <label class="hp-form__label" for="split-email">E-mailadres</label>
+              <label class="hp-form__label" for="split-email">{{ cond $en "Email address" "E-mailadres" }}</label>
               <input class="hp-form__input" type="email" id="split-email" name="email" required autocomplete="email" />
             </div>
             <div class="hp-form__field">
-              <label class="hp-form__label" for="split-url">URL van je website</label>
+              <label class="hp-form__label" for="split-url">{{ cond $en "Your website URL" "URL van je website" }}</label>
               <input class="hp-form__input" type="url" id="split-url" name="website" required placeholder="https://" />
             </div>
             <div class="hp-form__field">
-              <label class="hp-form__label" for="split-message">Je bericht</label>
+              <label class="hp-form__label" for="split-message">{{ cond $en "Your message" "Je bericht" }}</label>
               <textarea class="hp-form__input hp-form__textarea" id="split-message" name="bericht" rows="3"></textarea>
             </div>
             <button type="submit" class="hp-btn hp-btn--primary hp-btn--full">
-              Verstuur
+              {{ cond $en "Send" "Verstuur" }}
             </button>
             <div role="status" aria-live="polite"></div>
           </form>
