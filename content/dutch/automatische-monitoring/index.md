@@ -5,6 +5,7 @@ layout: "monitoring"
 date: 2026-09-14
 lastmod: 2026-09-20
 slug: "automatische-monitoring"
+translationKey: "monitoring"
 url: "/automatische-monitoring/"
 description: "Elke maand meten we hoe je website ervoor staat. Toegankelijkheid in de basis, en zeven thema's om erbij te kiezen: vindbaarheid, snelheid, duurzaamheid en meer."
 paginanav:
