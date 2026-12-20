@@ -89,8 +89,8 @@ mastodon = "" # Your verification code
 [cookies]
 enable = true
 expire_days = 365
-content = "Met jouw toestemming zetten we cookies van Snitcher en ChatGPT Ads. Snitcher herkent je browser bij een volgend bezoek, ChatGPT Ads meet advertentieconversies. Zonder toestemming werkt de website gewoon."
-content_detail = "Kies Accepteren of Alleen noodzakelijke. Meer informatie vind je in onze [privacyverklaring](/privacyverklaring/)."
+content = "Mogen we bijhouden welke organisaties onze site bezoeken en welke advertenties werken? Zo zien we welke artikelen nuttig zijn. Zonder toestemming werkt de website gewoon."
+content_detail = "Hiervoor gebruiken we Snitcher en ChatGPT Ads. Meer in onze [privacyverklaring](/privacyverklaring/)."
 button_accept = "Accepteren"
 button_reject = "Alleen noodzakelijke"
 
