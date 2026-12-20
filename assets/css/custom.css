@@ -15044,8 +15044,12 @@ body.pa-chat--open {
 }
 
 /* ── Zijkolom met onderwerpen ── */
+/* Zelfde lijn en witruimte bovenaan als .blog-item, zodat de zijkolom en de
+   artikelen op dezelfde hoogte beginnen (20 december 2026). */
 .blog-topics {
   margin-bottom: 3rem;
+  border-top: 1px solid #1F2937;
+  padding-top: 1.5rem;
 }
 .blog-topics__title {
   font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
@@ -15055,8 +15059,6 @@ body.pa-chat--open {
   text-transform: uppercase;
   color: #1F2937;
   margin: 0 0 1rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid #1F2937;
 }
 .blog-topics__list {
   list-style: none;
