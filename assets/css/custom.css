@@ -14877,6 +14877,17 @@ body.pa-chat--open {
   max-width: 42rem;
   margin: 0.75rem auto 0;
 }
+.blog-list__intro--rich p + p {
+  margin-top: 0.75rem;
+}
+.blog-list__intro--rich a {
+  color: #A30D4B;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.blog-list__intro--rich a:hover {
+  text-decoration-thickness: 2px;
+}
 
 /* Rolfilters en zoekveld op één rij boven de lijst (feedback Lotte, dec 2026). */
 .blog-list__toolbar {

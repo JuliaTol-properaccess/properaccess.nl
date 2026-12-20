@@ -5,7 +5,12 @@
     <div class="container">
       <header class="blog-list__header">
         <h1 class="blog-list__title">{{ .Title }}</h1>
-        {{ with .Params.description }}<p class="blog-list__intro">{{ . }}</p>{{ end }}
+        {{/* `intro` in de front matter is Markdown en mag links bevatten; zonder intro staat de description er. */}}
+        {{ with .Params.intro }}
+          <div class="blog-list__intro blog-list__intro--rich">{{ . | markdownify }}</div>
+        {{ else }}
+          {{ with .Params.description }}<p class="blog-list__intro">{{ . }}</p>{{ end }}
+        {{ end }}
       </header>
 
       {{ if $isBlogTaxonomy }}
