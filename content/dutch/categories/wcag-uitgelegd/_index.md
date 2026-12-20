@@ -6,6 +6,8 @@ description: "Wat WCAG is, wat er in versie 2.1 en 2.2 veranderde en voor wie de
 indexable: true
 aliases:
   - /categories/achtergrond_wcag/
+intro: |
+  Deze artikelen zijn voor wie wil begrijpen wat WCAG is en waarom de eisen er zijn, ook zonder technische achtergrond. In het overzicht [succescriteria per beperking](/tools/sc-per-beperking/) zie je welke eisen bij welke beperking horen.
 ---
 
 Hier lees je wat WCAG is en hoe de richtlijnen zijn opgebouwd. Er staan artikelen bij over WCAG 2.1 en 2.2, over de eisen per beperking, en over het verschil tussen voldoen aan WCAG en toegankelijk zijn.

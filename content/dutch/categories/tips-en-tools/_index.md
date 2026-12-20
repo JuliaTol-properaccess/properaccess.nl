@@ -12,6 +12,8 @@ indexable: true
 aliases:
   - /categories/ai-en-wcag/
   - /bijzondere-initiatieven/
+intro: |
+  Deze artikelen zijn voor iedereen die zelf wil testen: developers, designers, redacteuren en testers. Wil je zien wat iemand met een schermlezer op jouw pagina niet kan gebruiken, probeer dan de [blokkadecheck](/tools/blokkadecheck/). Die is gratis en werkt zonder account.
 ---
 
 Hier lees je hoe je zelf test. Er zijn handleidingen voor de schermlezers VoiceOver, NVDA en TalkBack, voor de Accessibility Tree in Chrome en voor het testen van focus en kleurcontrast.

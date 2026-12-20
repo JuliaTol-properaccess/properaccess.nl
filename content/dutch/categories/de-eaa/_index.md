@@ -3,6 +3,8 @@ title: "EAA en wetgeving"
 meta_title: "EAA en wetgeving: de EAA, het BDTO en toezicht | Proper Access"
 description: "Voor wie de EAA en het BDTO gelden, wat toezichthouders als de ACM en de AFM verwachten, welke boetes er zijn en wat er in de toegankelijkheidsverklaring moet."
 indexable: true
+intro: |
+  Deze artikelen zijn voor bedrijven en overheidsorganisaties die willen weten welke toegankelijkheidswet voor hen geldt en wat ze moeten regelen. De kern staat op onze pagina over de [European Accessibility Act](/eaa/). Wil je hulp bij de stappen, lees dan hoe we [helpen bij de Europese toegankelijkheidswetgeving](/hulp-europese-toegankelijkheidswetgeving/).
 ---
 
 De European Accessibility Act (EAA) geldt voor veel producten en diensten voor consumenten, waaronder webshops en bankdiensten. Voor de overheid geldt het Besluit digitale toegankelijkheid overheid (BDTO).
