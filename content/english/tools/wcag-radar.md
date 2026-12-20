@@ -10,9 +10,9 @@ uitgelicht: true
 weight: -3
 doelgroep: ["Web editors", "Web designers", "Web developers"]
 aliases:
-  - /en/tools/accessibility-lens/
-  - /en/tools/alt-text-checker/
-  - /en/tools/heading-checker/
+  - /tools/accessibility-lens/
+  - /tools/alt-text-checker/
+  - /tools/heading-checker/
 keywords:
   - accessibility checker
   - check alt text

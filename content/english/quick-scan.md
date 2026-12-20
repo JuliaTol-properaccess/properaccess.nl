@@ -5,7 +5,7 @@ date: 2026-05-31
 slug: "mini-audit"
 url: "/en/mini-audit/"
 aliases:
-  - /en/quick-scan/
+  - /quick-scan/
 layout: "service-en"
 description: "A senior auditor checks your website or app by hand for up to five hours and tells you where you stand. €495 excl. VAT, report in five working days."
 tldr: |
