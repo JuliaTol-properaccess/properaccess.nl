@@ -520,8 +520,12 @@
     </div>
     <div class="hp-insights__grid">
       {{ range $recentPosts }}
-        {{ $categories := .Params.categories | default slice }}
-        {{ $firstCat := index ($categories | default (slice "Article")) 0 }}
+        {{/* Leesbare naam: de titel van de categoriepagina, zoals op de blogkaarten. */}}
+        {{ $firstCat := "Article" }}
+        {{ with .Params.categories }}
+          {{ $firstCat = index . 0 | humanize }}
+          {{ with site.GetPage (printf "/categories/%s" (index . 0 | urlize | lower)) }}{{ $firstCat = .Title }}{{ end }}
+        {{ end }}
         <a href="{{ .RelPermalink }}" class="hp-insight-card">
           <span class="hp-insight-card__category">{{ $firstCat }}</span>
           <h3 class="hp-insight-card__title">{{ .Title }}</h3>
