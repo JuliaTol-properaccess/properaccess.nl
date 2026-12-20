@@ -61,6 +61,9 @@
 <!-- ChatGPT Ads measurement. Inactive until params.openai_ads.pixel_id is set. -->
 {{ partial "openai-ads.html" . }}
 
+<!-- Snitcher: welke organisaties de site bezoeken. Uit als params.snitcher.profile_id leeg is. -->
+{{ partial "snitcher.html" . }}
+
 <!-- Kleurstalen naast HEX-codes in zichtbare content. De swatch is decoratief; de code blijft de tekstuele informatie. -->
 <style>
   .pa-color-swatch {
@@ -76,9 +79,6 @@
 </style>
 <script defer src="/js/color-swatches.js"></script>
 
-
-<!-- bezoekmeting (tijdelijk, zie tools/bezoekmeting/) -->
-{{ partial "bezoekmeting.html" . }}
 
 
 <!-- search index -->

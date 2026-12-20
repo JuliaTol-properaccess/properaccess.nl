@@ -89,18 +89,20 @@ mastodon = "" # Your verification code
 [cookies]
 enable = true
 expire_days = 365
-content = "We gebruiken een advertentiemeting-cookie van ChatGPT Ads alleen als je daarvoor kiest. Zonder toestemming werkt de website gewoon en meten we geen advertentieconversies."
+content = "Met jouw toestemming zetten we cookies van Snitcher en ChatGPT Ads. Snitcher herkent je browser bij een volgend bezoek, ChatGPT Ads meet advertentieconversies. Zonder toestemming werkt de website gewoon."
 content_detail = "Kies Accepteren of Alleen noodzakelijke. Meer informatie vind je in onze [privacyverklaring](/privacyverklaring/)."
 button_accept = "Accepteren"
 button_reject = "Alleen noodzakelijke"
 
 # bezoekmeting (tijdelijk, september 2026)
-# Meet welk deel van het bezoek te herleiden is naar een organisatie, via de
-# pa-bezoekmeting Worker in tools/bezoekmeting/. Zet geen cookie en slaat geen
-# IP-adressen op, dus de cookiebanner blijft uit. De Worker draait sinds
-# 17 september 2026. De privacyverklaring moet hier nog op aangepast worden.
+# Uit sinds 20 december 2026: vervangen door Snitcher. De partial staat niet
+# meer in head.html; de Worker pa-bezoekmeting krijgt geen meldingen meer.
 [bezoekmeting]
-enable = true
+enable = false
+
+# Snitcher: koppelt een bezoek aan een organisatie, zie layouts/partials/snitcher.html.
+[snitcher]
+profile_id = "sxzV2iSNgn"
 eindpunt = "https://pa-bezoekmeting.juliatol.workers.dev"
 
 # diagrams
