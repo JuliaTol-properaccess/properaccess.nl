@@ -1,0 +1,18 @@
+{{- /* Eén kaart in de lijst met secties of hoofdstukken van de Academy.
+     Verwacht een dict met titel, num, url, meta en eerste. Zonder url is het
+     onderdeel nog niet open: dan geen link, een stippelrand en "Binnenkort
+     beschikbaar" als tekst, zodat een schermlezer het ook hoort. */ -}}
+<li class="academy__hk{{ if not .url }} academy__hk--dicht{{ end }}{{ if .eerste }} academy__hk--eerste{{ end }}">
+  {{ if .url }}<a class="academy__hk-inner" href="{{ .url }}">{{ else }}<span class="academy__hk-inner">{{ end }}
+    <span class="academy__hk-num" aria-hidden="true">{{ .num }}</span>
+    <span class="academy__hk-tekst">
+      <span class="academy__hk-titel">{{ .titel }}</span>
+      {{ if .url }}
+        {{ with .meta }}<span class="academy__hk-meta">{{ . }}</span>{{ end }}
+      {{ else }}
+        <span class="academy__hk-meta">{{ partial "academy-icoon.html" "slot" }} Binnenkort beschikbaar</span>
+      {{ end }}
+    </span>
+  {{ if .url }}</a>{{ else }}</span>{{ end }}
+</li>
+{{- /**/ -}}

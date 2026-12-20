@@ -9749,74 +9749,605 @@ html.dark .tool-fout__level {
 }
 
 /* =============================================================
-   ACADEMY — HEADER
+   ACADEMY — KRUIMELPAD EN KEUZEPAGINA
+   Ontwerp van 20-12-2026. Sinds die dag staat het hoofdmenu van de
+   site boven de Academy (header-nieuw) en is de eigen donkere balk weg.
    ============================================================= */
 
 .academy-body {
+  background: #ffffff;
+}
+
+.academy-kruimel {
   background: #f5f5f5;
+  border-bottom: 1px solid #e5e7eb;
 }
 
-.academy-header {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  background: #1F2937;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  height: 56px;
-}
-
-.academy-header__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  max-width: 1400px;
+.academy-kruimel__inner {
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 0 1.5rem;
-  height: 100%;
+  padding: 0.75rem 2rem;
 }
 
-.academy-header__brand {
-  display: flex;
+.academy-kruimel .breadcrumb {
+  margin: 0;
+}
+
+/* Gedeelde knoppen en labels */
+.ak-knop {
+  display: inline-flex;
   align-items: center;
-  gap: 0.625rem;
+  min-height: 44px;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  background: #A30D4B;
+  color: #ffffff;
+  font-weight: 700;
   text-decoration: none;
-  color: #ffffff;
+  border: 2px solid #A30D4B;
 }
 
-.academy-header__brand:hover {
-  color: #ffffff;
-  opacity: 0.9;
-}
-
-.academy-header__logo {
-  flex-shrink: 0;
+.ak-knop:hover {
+  background: #ffffff;
   color: #A30D4B;
 }
 
-.academy-header__title {
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+.ak-knop--donker {
+  background: #1F2937;
+  border-color: #1F2937;
 }
 
-.academy-header__nav {
+.ak-knop--donker:hover {
+  background: #ffffff;
+  color: #1F2937;
+}
+
+.ak-knop:focus-visible {
+  outline: 3px solid #1F2937;
+  outline-offset: 3px;
+}
+
+.ak-label {
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #004050;
+  border-radius: 999px;
+  color: #004050;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.ak-label--magenta {
+  border-color: #A30D4B;
+  color: #A30D4B;
+}
+
+/* Hero */
+.ak-hero {
+  background: #1F2937;
+  color: #ffffff;
+}
+
+.ak-hero__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4.5rem 2rem 7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.ak-hero__tekst {
+  flex: 3 1 32rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ak-hero__eyebrow {
   display: flex;
   align-items: center;
+  gap: 0.625rem;
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.ak-hero__titel {
+  margin: 0;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.08;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.ak-hero__intro {
+  margin: 0;
+  max-width: 39rem;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.ak-stappen {
+  flex: 2 1 21rem;
+  min-width: 0;
+  background: #ffffff;
+  color: #1F2937;
+  border-radius: 18px;
+  padding: 2rem;
+}
+
+.ak-stappen__titel {
+  margin: 0 0 1.25rem;
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.ak-stappen__lijst {
+  list-style: none;
+  counter-reset: stap;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+
+.ak-stappen__item {
+  counter-increment: stap;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.ak-stappen__item::before {
+  content: counter(stap);
+  flex: 0 0 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: #A30D4B;
+  color: #ffffff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Inhoud onder de hero */
+.ak-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem 4.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4.5rem;
+}
+
+.ak-kies {
+  margin-top: -3.5rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 12px 32px rgba(31, 41, 55, 0.1);
+}
+
+.ak-kies__titel {
+  margin: 0 0 1.125rem;
+  font-size: 1.375rem;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.ak-kies__lijst {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.875rem;
+}
+
+.ak-kies__link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 1rem 1.125rem;
+  border: 2px solid #d1d5db;
+  border-radius: 12px;
+  color: #1F2937;
+  text-decoration: none;
+}
+
+.ak-kies__link:hover,
+.ak-kies__link:focus-visible {
+  border-color: #A30D4B;
+}
+
+.ak-kies__link:focus-visible {
+  outline: 3px solid #1F2937;
+  outline-offset: 2px;
+}
+
+.ak-kies__wie {
+  font-weight: 700;
+  font-size: 1.0625rem;
+}
+
+.ak-kies__wat {
+  color: #004050;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* "Verder waar je was" op de keuzepagina: zelfde blok als op de opleiding */
+.academy-keuze .academy__verder {
+  margin: -2.5rem 0 0;
+}
+
+.ak-blok {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ak-blok__kop {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ak-blok__titel {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.ak-blok__intro {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #474747;
+}
+
+.ak-kaarten {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ak-kaart {
+  border: 1px solid #d1d5db;
+  border-radius: 18px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.ak-kaart:hover {
+  border-color: #A30D4B;
+}
+
+.ak-kaart__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
   gap: 1rem;
 }
 
-.academy-header__link {
+.ak-kaart__icoon {
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 1px solid #004050;
+  border-radius: 14px;
+  color: #004050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ak-kaart__icoon svg {
+  width: 1.875rem;
+  height: 1.875rem;
+}
+
+.ak-kaart__icoon--magenta {
+  border-color: #A30D4B;
+  color: #A30D4B;
+}
+
+.ak-kaart__titel {
+  margin: 0;
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.ak-kaart__tekst {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: #474747;
+}
+
+.ak-kaart__doelgroep {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #474747;
+}
+
+.ak-kaart__voet {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ak-kaart__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #1F2937;
+}
+
+.ak-kaart__meta svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.ak-maat {
+  border: 1px solid #d1d5db;
+  border-radius: 18px;
+  padding: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ak-maat__tekst {
+  flex: 1 1 26rem;
+}
+
+.ak-maat__titel {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.ak-maat__tekst p {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #474747;
+}
+
+.ak-maat__acties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.ak-maat__bel {
+  font-weight: 700;
+  color: #004050;
+  padding: 0.75rem 0.5rem;
+}
+
+.ak-maat__bel:hover {
+  color: #A30D4B;
+}
+
+@media (max-width: 768px) {
+  .academy-kruimel__inner,
+  .ak-hero__inner,
+  .ak-wrap {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .ak-hero__inner {
+    padding-top: 2.5rem;
+    padding-bottom: 6rem;
+    gap: 2rem;
+  }
+
+  .ak-stappen,
+  .ak-kies,
+  .ak-kaart,
+  .ak-maat {
+    padding: 1.5rem;
+  }
+
+  .ak-wrap {
+    gap: 3rem;
+  }
+
+  .ak-kaarten {
+    grid-template-columns: 1fr;
+  }
+
+  .ak-blok__titel {
+    font-size: 1.625rem;
+  }
+}
+
+/* =============================================================
+   ACADEMY — OPLEIDING, SECTIE EN LES
+   ============================================================= */
+
+.academy__terug {
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: 0.8125rem;
-  color: #ffffff;
-  text-decoration: none;
-  transition: opacity 0.15s;
+  align-self: flex-start;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: #004050;
 }
 
-.academy-header__link:hover {
-  opacity: 0.85;
+.academy__terug:hover {
+  color: #A30D4B;
+}
+
+.academy__kop {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  margin-bottom: 2rem;
+}
+
+.academy__kop-titel {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.academy__kop-intro {
+  margin: 0;
+  max-width: 47.5rem;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+  color: #474747;
+}
+
+.academy__kop-knop {
+  align-self: flex-start;
+  margin-top: 0.375rem;
+}
+
+.academy__blok {
+  margin-bottom: 2rem;
+}
+
+.academy__blok-titel {
+  margin: 0 0 0.875rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #1F2937;
+}
+
+.academy__hoofdstukken {
+  list-style: none;
+  margin: 0 0 3rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.875rem;
+}
+
+.academy__hk-inner {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  color: #1F2937;
+  text-decoration: none;
+}
+
+a.academy__hk-inner:hover {
+  border-color: #A30D4B;
+}
+
+a.academy__hk-inner:focus-visible {
+  outline: 3px solid #1F2937;
+  outline-offset: 2px;
+}
+
+.academy__hk--eerste .academy__hk-inner {
+  border: 2px solid #A30D4B;
+}
+
+.academy__hk-num {
+  flex: 0 0 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: #1F2937;
+  color: #ffffff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.academy__hk--eerste .academy__hk-num {
+  background: #A30D4B;
+}
+
+.academy__hk-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.academy__hk-titel {
+  font-weight: 800;
+  font-size: 1.125rem;
+}
+
+.academy__hk-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: #474747;
+}
+
+.academy__hk-meta svg {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.academy__hk--dicht .academy__hk-inner {
+  border: 1px dashed #474747;
+  color: #474747;
+}
+
+.academy__hk--dicht .academy__hk-num {
+  background: #ffffff;
+  color: #474747;
+  border: 2px dashed #474747;
+}
+
+.academy__binnenkort {
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .academy__hoofdstukken {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =============================================================
@@ -9826,11 +10357,12 @@ html.dark .tool-fout__level {
 /* Layout */
 .academy {
   display: grid;
-  grid-template-columns: 280px 1fr;
-  grid-template-rows: auto 1fr;
-  min-height: calc(100vh - 56px);
-  max-width: 1400px;
+  grid-template-columns: 300px minmax(0, 1fr);
+  column-gap: 2.5rem;
+  align-items: start;
+  max-width: 1280px;
   margin: 0 auto;
+  padding: 2.5rem 2rem 4.5rem;
 }
 
 .academy__sidebar-toggle {
@@ -9842,10 +10374,10 @@ html.dark .tool-fout__level {
   grid-column: 1;
   grid-row: 1 / -1;
   background: #1F2937;
-  border-right: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
   position: sticky;
-  top: 56px;
-  height: calc(100vh - 56px);
+  top: 1.5rem;
+  max-height: calc(100vh - 3rem);
   overflow-y: auto;
   overscroll-behavior: contain;
 }
@@ -9995,8 +10527,8 @@ html.dark .tool-fout__level {
 /* Main content */
 .academy__main {
   grid-column: 2;
-  padding: 2.5rem 3rem;
-  background: var(--color-body, #fff);
+  padding: 0;
+  background: #ffffff;
   color: #474747;
   min-width: 0;
 }
@@ -10116,11 +10648,16 @@ html.dark .tool-fout__level {
   margin-bottom: 2rem;
 }
 
+.academy__stats {
+  list-style: none;
+  padding: 0;
+}
+
 .academy__stat {
   display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 1rem 1.25rem;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding: 1.125rem;
   background: #fff;
   border: 1px solid #e5e7eb;
   border-radius: 0.75rem;
@@ -10137,14 +10674,14 @@ html.dark .tool-fout__level {
 }
 
 .academy__stat-value {
-  font-size: 1.125rem;
+  font-size: 1.625rem;
   font-weight: 800;
   color: #1F2937;
   line-height: 1.2;
 }
 
 .academy__stat-label {
-  font-size: 0.75rem;
+  font-size: 1rem;
   color: #474747;
 }
 
@@ -10470,7 +11007,7 @@ html.dark .tool-fout__level {
 
 /* Lesson content */
 .academy__content {
-  padding: 2.5rem 3rem 4rem;
+  padding: 0 0 2rem;
   max-width: 820px;
 }
 
@@ -10947,6 +11484,8 @@ html.dark .tool-fout__level {
   .academy {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto 1fr;
+    padding: 1rem 1rem 3rem;
+    row-gap: 0.5rem;
   }
 
   .academy__sidebar-toggle {
@@ -10961,6 +11500,7 @@ html.dark .tool-fout__level {
     font-weight: 600;
     cursor: pointer;
     width: 100%;
+    border-radius: 10px;
   }
 
   .academy__sidebar-toggle:focus-visible {
@@ -10985,7 +11525,7 @@ html.dark .tool-fout__level {
   .academy__main {
     grid-column: 1;
     grid-row: 3;
-    padding: 1.5rem 1rem;
+    padding: 1.5rem 0 0;
   }
 
   .academy__stats {
@@ -23073,4 +23613,15 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-insight-card__category)::before {
   content: "/ ";
   content: "/ " / "";
+}
+
+/* Academy: een sectie zonder lessen (nog niet open) heeft niets om uit te
+   klappen, dus geen knop maar gewone tekst. */
+.academy__section-title--leeg {
+  margin: 0;
+  cursor: default;
+}
+
+.academy__section-title--leeg:hover {
+  background: none;
 }
