@@ -20,7 +20,7 @@ Een PDF heeft een documenttitel in de metadata, los van de bestandsnaam. Die tit
 
 Staat hij er niet, dan hoor je de bestandsnaam, en dat is vaak iets als P416600\_-Grotenhuysweg-asfalteringswerkzaamheden.pdf. De eerste kop op het omslag is niet de documenttitel: dat is tekst op een pagina.
 
-Die twee worden verward, en het verschil bepaalt welke tag de tekst op het titelblad krijgt. In PDF 1.7 bestaat er geen titeltag, en zet je de titel op de pagina om naar een gewone alinea. In PDF 2.0 is er wel een titeltag en gebruik je die.
+Die twee worden verward, en het verschil bepaalt welke tag de tekst op het titelblad krijgt. In PDF 1.7 bestaat er geen titeltag, en zet je de titel op de pagina om naar een gewone alinea. In PDF 2.0 is er wel een titeltag en gebruik je die. Zo staat het in de [Tagged PDF Best Practice Guide](https://pdfa.org/resource/tagged-pdf-best-practice-guide-syntax/) van de PDF Association.
 
 Staat de titel op het titelblad toch als kop op niveau 1, dan hangt het af van de versie. In PDF 1.7 is dat geen fout zolang de koppen eronder kloppen, al is het niet de beste keuze. Het is wel een fout in PDF 2.0, en ook als direct na de titel nog een kop van niveau 1 staat. Staan er verderop meer koppen van niveau 1, bijvoorbeeld één per hoofdstuk, dan mag dat. Een bestaande PDF 1.7 hoef je hiervoor niet aan te passen.
 

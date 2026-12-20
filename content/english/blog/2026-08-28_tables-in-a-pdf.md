@@ -28,9 +28,9 @@ Only use a table for data. A table used to arrange text on the page is announced
 - There is a header cell in a table that should not have a header, for example a table of one cell. A header cell announces that there is content below or next to it, and there is none.
 - The table is complex: merged cells, or headers at the top and on the left. Whether a header cell says which column or row it belongs to is something the check can see. Whether every cell is linked to the right header is a judgement.
 - A table has header cells at the top and on the left, and a header cell does not say whether it belongs to its column or its row. In such a table this does not follow from the layout, so a screen reader does not know which header belongs to a cell.
-- The top left corner cell is empty and tagged as a header cell. According to documenten-en-toegankelijkheid.nl you should not offer an empty header cell: that cell should be an ordinary cell.
-- A table that continues on the next page is two tables in the structure. According to documenten-en-toegankelijkheid.nl that is not helpful: a table that continues should be tagged as one table. In our test set of 33 documents: 2 of the 55 tables.
-- The table is inside a paragraph tag. According to documenten-en-toegankelijkheid.nl that is not correct, and it happens regularly with tables from InDesign. In our test set, all 6 cases are in one document, made with InDesign.
+- The top left corner cell is empty and tagged as a header cell. According to [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/toegankelijke-pdf-tabellen/) you should not offer an empty header cell: that cell should be an ordinary cell.
+- A table that continues on the next page is two tables in the structure. According to [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/toegankelijke-pdf-tabellen/) that is not helpful: a table that continues should be tagged as one table. In our test set of 33 documents: 2 of the 55 tables.
+- The table is inside a paragraph tag. According to [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/toegankelijke-pdf-tabellen/) that is not correct, and it happens regularly with tables from InDesign. In our test set, all 6 cases are in one document, made with InDesign.
 - A table only serves to put text side by side. A screen reader announces a table while there is no data.
 
 ## Where you fix it

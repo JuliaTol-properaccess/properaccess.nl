@@ -40,7 +40,7 @@ Krijg je een PDF met tekens zonder Unicode-waarde, vraag dan het bronbestand op 
 
 ## Hoe je het nakijkt
 
-Gebruik voor de leesvolgorde niet "Opnieuw plaatsen" (reflow) in Acrobat en niet de voorleesfunctie. Volgens documenten-en-toegankelijkheid.nl volgt reflow de PDF-specificatie niet, en geeft de voorleesfunctie geen indicatie of de volgorde in de tags klopt. Een goede uitkomst zegt dus niets over de leesvolgorde. Die site raadt de schermlezervoorvertoning van PAC aan, een controleprogramma voor PDF-toegankelijkheid. Wij raden aan het document ook met een schermlezer te lezen.
+Gebruik voor de leesvolgorde niet "Opnieuw plaatsen" (reflow) in Acrobat en niet de voorleesfunctie. Volgens [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/leesvolgorde-pdf/) volgt reflow de PDF-specificatie niet, en geeft de voorleesfunctie geen indicatie of de volgorde in de tags klopt. Een goede uitkomst zegt dus niets over de leesvolgorde. Die site raadt de schermlezervoorvertoning van PAC aan, een controleprogramma voor PDF-toegankelijkheid. Wij raden aan het document ook met een schermlezer te lezen.
 
 Kopieer ook een stuk tekst uit de PDF en plak het in een teksteditor. Staan er spaties tussen de letters, dan krijgt hulpsoftware die tekst ook zo. Voor tekens zonder Unicode-waarde werkt dat niet altijd: kopiëren geeft soms toch de goede letters, ook als het bestand ze niet heeft. Controleer de PDF daarvoor in onze controle.
 

@@ -20,7 +20,7 @@ A PDF has a document title in its metadata, separate from the file name. A scree
 
 If there is no title, you hear the file name, and that is often something like P416600\_-Grotenhuysweg-asfalteringswerkzaamheden.pdf. The first heading on the cover is not the document title: that is text on a page.
 
-The two are often confused, and the difference decides which tag the text on the title page gets. PDF 1.7 has no title tag, so you turn the title on the page into an ordinary paragraph. PDF 2.0 does have a title tag, and you use it.
+The two are often confused, and the difference decides which tag the text on the title page gets. PDF 1.7 has no title tag, so you turn the title on the page into an ordinary paragraph. PDF 2.0 does have a title tag, and you use it. This is how the [Tagged PDF Best Practice Guide](https://pdfa.org/resource/tagged-pdf-best-practice-guide-syntax/) of the PDF Association describes it.
 
 If the title on the title page is tagged as a level 1 heading anyway, it depends on the version. In PDF 1.7 that is not an error as long as the headings below it are right, although it is not the best choice. It is an error in PDF 2.0, and also when another level 1 heading follows directly after the title. More level 1 headings further on, for example one per chapter, are fine. You do not need to change an existing PDF 1.7 for this.
 
