@@ -75,6 +75,8 @@ const OFFERTE_VELDEN = [
   ["website", "Website"],
   // Offerteformulier in drie stappen (sinds november 2026).
   ["fase", "Fase"],
+  // Alleen gevuld door de Engelse pagina (/en/request-a-quote/), waarde "Engels".
+  ["taal_formulier", "Taal formulier"],
   ["url", "URL"],
   ["soort", "Soort onderzoek"],
   ["paginasoorten", "Paginasoorten"],
@@ -436,6 +438,11 @@ async function sendNotificationEmail(env, data) {
   if (data.bedrijf || data.bedrijfsnaam) lines.push("Bedrijf: " + (data.bedrijf || data.bedrijfsnaam));
   if (data.telefoon) lines.push("Telefoon: " + data.telefoon);
   if (data.website_url) lines.push("Website: " + data.website_url);
+  else if (data.website) lines.push("Website: " + data.website);
+  // Monitoringformulier: demo, offerte of iets anders.
+  if (data.verzoek) lines.push("Verzoek: " + data.verzoek);
+  // Engelse pagina's sturen taal_formulier=Engels mee.
+  if (data.taal_formulier) lines.push("Taal formulier: " + data.taal_formulier);
 
   // Quizinzending: score in onderwerp en tekst.
   if (data.quiz_score) {
