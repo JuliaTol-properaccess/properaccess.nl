@@ -1,4 +1,9 @@
 {{ define "main" }}
+{{/* Labels in JetBrains Mono met een schuine streep, zoals op de homepagina. De streep is decoratief en wordt niet voorgelezen. */}}
+<style>
+.hp-hero__badge,.hp-trust__label{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;text-transform:none;letter-spacing:0}
+.hp-hero__badge::before,.hp-trust__label::before{content:"/ ";content:"/ " / ""}
+</style>
 
 <!-- ─── HERO ─── -->
 {{ with .Params.banner }}

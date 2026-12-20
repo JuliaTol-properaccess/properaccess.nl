@@ -14915,12 +14915,16 @@ body.pa-chat--open {
 }
 /* Zelfde letter als het eyebrow-label op de homepagina (.hb-label). */
 .blog-filter__btn,
+/* Categorielabel in JetBrains Mono met een schuine streep, zoals op de homepagina.
+   De streep is decoratief en wordt niet voorgelezen. */
 .blog-card__cat {
-  font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
-  font-weight: 800;
-  font-size: 0.6875rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-weight: 500;
+  font-size: 0.8125rem;
+}
+.blog-card__cat::before {
+  content: "/ ";
+  content: "/ " / "";
 }
 .blog-filter__btn {
   display: inline-flex;

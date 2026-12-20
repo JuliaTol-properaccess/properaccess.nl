@@ -53,7 +53,7 @@ paginanav:
 <section style="background: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
 <div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">Training voor webredacties</span>
+<span class="pa-label" style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">Training voor webredacties</span>
 <h1 style="margin: 0; font-size: clamp(40px, 5vw, 62px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 800">Leer je redactie toegankelijke content maken</h1>
 <p style="margin: 0; font-size: 20px; line-height: 1.55; color: #4A5463; max-width: 580px">De meeste redacteuren hebben nooit geleerd hoe ze content toegankelijk maken. In onze training oefenen ze met hun eigen werk, en zien ze direct resultaat.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 28px; font-weight: 600; font-size: 16px">
@@ -89,7 +89,7 @@ paginanav:
 <!-- ONDERWERPEN -->
 <section aria-label="Onderwerpen" style="background: #1F2937; color: #ffffff">
 <div style="max-width: 1240px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 14px">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #AEB6C2; margin-right: 12px">Onderwerpen</span>
+<span class="pa-label" style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #AEB6C2; margin-right: 12px">Onderwerpen</span>
 <span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Koppen en structuur</span>
 <span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Alt-teksten</span>
 <span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Linkteksten</span>
@@ -104,7 +104,7 @@ paginanav:
 <section id="trainingen" style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Aanbod</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Aanbod</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Twee trainingen, twee doelgroepen</h2>
 <p style="margin: 0; color: #4A5463">Allebei een dagdeel van 3,5 uur met maximaal 8 deelnemers. Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor.</p>
 </div>
@@ -112,7 +112,7 @@ paginanav:
 
 <div style="background: #ffffff; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
 <div style="display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B">Voor websiteredacteuren</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B">Voor websiteredacteuren</span>
 <h3 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2">Toegankelijke webcontent</h3>
 <p style="margin: 0; color: #4A5463; font-size: 16px">Voor redacteuren die content in een CMS plaatsen. Je ervaart hoe bezoekers met verschillende beperkingen je content lezen, en leert hoe je het goed doet.</p>
 </div>
@@ -131,7 +131,7 @@ paginanav:
 
 <div style="background: #ffffff; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
 <div style="display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B">Voor makers van documenten</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B">Voor makers van documenten</span>
 <h3 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2">Van Word naar toegankelijke pdf</h3>
 <p style="margin: 0; color: #4A5463; font-size: 16px">Voor redacteuren die rapporten, verslagen of folders als pdf maken vanuit Word. We maken vooraf een toegankelijk Word-sjabloon in jullie huisstijl.</p>
 </div>
@@ -172,7 +172,7 @@ paginanav:
 <section id="aanpak" style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Aanpak</span>
+<span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Aanpak</span>
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Geen praatje, maar wel een workshop</h2>
 <p style="margin: 0; color: #4A5463">Het is een hands-on training. Je luistert niet alleen, je gaat zelf aan de slag met echte voorbeelden en je eigen content. Zo begrijp je waarom toegankelijkheid telt en weet je hoe je het vanaf morgen goed doet.</p>
 <div style="align-self: flex-start; display: flex; align-items: center; gap: 14px; background: #1F2937; color: #ffffff; border-radius: 16px; padding: 14px 20px 14px 14px; margin-top: 4px"><span style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #A30D4B; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="11" rx="1.5"></rect><path d="M2 19h20"></path></svg></span><span style="font-weight: 700">Breng je eigen laptop mee</span></div>
