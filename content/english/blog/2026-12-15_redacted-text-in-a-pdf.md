@@ -72,7 +72,7 @@ Do you put the ground for the redaction in the box, such as 5.1.2e? Then a scree
 
 ## How to do it in our tool
 
-Our PDF tool is in closed testing. Anyone can already [check a PDF with the tool](https://pdf.properaccess.nl/taal/en?terug=/controleren), for free and without an account.
+[Checking a PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren) is free and needs no account.
 
 1.  Check the PDF. The check reports the black boxes it recognises on the first ten pages. Not every box is recognised.
 2.  Is there still text below a box? Then redact the document again in Acrobat. The tool does not remove text from your PDF.
