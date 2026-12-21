@@ -28,7 +28,7 @@ faqs:
   - question: "Voldoet mijn website aan de wet zodra het rapport klaar is?"
     answer: "Nee. Het rapport vertelt je waar je staat en wat er moet gebeuren. Wat de wet van je vraagt is een toegankelijke website of app. Het onderzoek is de manier om te weten wat daarvoor nodig is, en het oplossen komt daarna."
   - question: "Val ik onder het BDTO of onder de EAA?"
-    answer: "Dat hangt af van je organisatie, doelgroep, dienst en sector. Overheidsinstanties en publiekrechtelijke instellingen vallen doorgaans onder het Besluit digitale toegankelijkheid overheid; commerciële diensten kunnen onder de European Accessibility Act vallen. De regelingen sluiten elkaar niet automatisch uit voor iedere organisatie of dienst. Let op bij het begrip publiekrechtelijke instelling: dat is een juridische term uit het aanbestedingsrecht met drie voorwaarden die allemaal moeten gelden. Een museum met een subsidie valt er dus niet automatisch onder. In de culturele sector loopt die grens vaak anders dan je verwacht, dus leg een twijfelgeval voor aan een jurist. Lees de uitleg van de [Rijksoverheid](https://www.rijksoverheid.nl/service/toegankelijkheid) en de [Europese richtlijn 2019/882](https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32019L0882)."
+    answer: "Dat hangt af van wat je organisatie juridisch is. Overheidsinstanties en publiekrechtelijke instellingen vallen onder het Besluit digitale toegankelijkheid overheid; commerciële bedrijven die de producten en diensten uit de richtlijn aan consumenten leveren, zoals webshops, bankieren, reizen boeken, e-books en telecom, vallen onder de European Accessibility Act. Voor je eigen website of app geldt het ene of het andere, nooit allebei. Let op bij het begrip publiekrechtelijke instelling: dat is een juridische term uit het aanbestedingsrecht met drie voorwaarden die allemaal moeten gelden. Een museum met een subsidie valt er dus niet automatisch onder. In de culturele sector loopt die grens vaak anders dan je verwacht, dus leg een twijfelgeval voor aan een jurist. Lees de uitleg van de [Rijksoverheid](https://www.rijksoverheid.nl/service/toegankelijkheid) en de [Europese richtlijn 2019/882](https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32019L0882)."
   - question: "Hoelang duurt een onderzoek?"
     answer: "Een mini-audit levert binnen een week resultaat op. Een volledig onderzoek duurt gewoonlijk drie tot vijf weken, inclusief de interne review door de tweede auditor."
   - question: "Kan ik na het rapport vragen blijven stellen?"
@@ -78,8 +78,8 @@ om te weten waar je staat.
 
 {{< section-card title="1. Hoeveel wordt er met de hand getoetst?" >}}
 
-Een geautomatiseerde scan vindt in de praktijk vaak ongeveer 30% van alle fouten. Dat is een grove
-schatting, geen universele meting; de rest vraagt menselijke beoordeling. Vraag door welk deel van
+Een geautomatiseerde scan herkent ongeveer 30% van de succescriteria. Dat is een grove
+schatting uit het vakgebied, geen universele meting; de rest vraagt menselijke beoordeling. Vraag door welk deel van
 het onderzoek uit handmatig testen bestaat en waarmee er wordt getest. Denk aan een
 schermlezer, alleen het toetsenbord, zoom tot 400% en controle op contrast en kleurgebruik. Een
 volledig onderzoek omvat meer dan deze vier.
@@ -92,9 +92,8 @@ emulator laat je niet zien wat een gebruiker werkelijk hoort.
 {{< section-card title="2. Volgt het onderzoek WCAG-EM?" >}}
 
 Het [Register van Toegankelijkheidsverklaringen](https://www.toegankelijkheidsverklaring.nl/register)
-vraagt dat uit je rapport blijkt dat je een goed gedocumenteerde evaluatiemethode hebt gebruikt:
-[WCAG-EM](https://www.w3.org/TR/WCAG-EM/) of gelijkwaardig. Dat geldt voor status A en ook voor status B. Er is nog geen breed
-gedragen alternatief voor WCAG-EM, dus vraag een bureau wel hoe het de methode toepast.
+vraagt dat het onderzoek onder je verklaring is uitgevoerd volgens
+[WCAG-EM](https://www.w3.org/TR/WCAG-EM/). Dat geldt voor status A en ook voor status B, dus vraag een bureau hoe het de methode toepast.
 
 Val je onder de EAA en niet onder het BDTO, dan heb je geen verklaring in het Register nodig. De
 methode is dan nog steeds de reden dat een steekproef representatief is voor je hele site.
@@ -184,11 +183,10 @@ je.
 {{< section-full title="WCAG-EM: de vijf stappen van de methode" bg="light" >}}
 
 WCAG-EM staat voor Website Accessibility Conformance Evaluation Methodology 1.0, een Working
-Group Note van het W3C uit 2014. Een Note is geen norm en geen standaard. Het [model van de
-toegankelijkheidsverklaring](https://www.toegankelijkheidsverklaring.nl/model) noemt de methode
-wel bij naam, met "of gelijkwaardig" erachter, en van de ACM weten we uit de eerste hand dat ze er zelf mee werkt.
+Group Note van het W3C uit 2014. Een Note is geen norm en geen standaard. Het Register van Toegankelijkheidsverklaringen
+vraagt er wel om, en van de ACM weten we uit de eerste hand dat ze er zelf mee werkt.
 
-<img src="/images/pages/auditbureau-wcag-em-stappen.svg" alt="De vijf stappen van WCAG-EM op een rij: reikwijdte bepalen, de site verkennen, een representatieve steekproef samenstellen, handmatig toetsen per succescriterium, en rapporteren met bewijs erbij. Onderaan staat dat het Register vraagt dat uit je rapport blijkt dat je een goed gedocumenteerde evaluatiemethode hebt gebruikt, WCAG-EM of gelijkwaardig." loading="lazy" style="width:100%;height:auto;margin:1.5rem 0;" />
+<img src="/images/pages/auditbureau-wcag-em-stappen.svg" alt="De vijf stappen van WCAG-EM op een rij: reikwijdte bepalen, de site verkennen, een representatieve steekproef samenstellen, handmatig toetsen per succescriterium, en rapporteren met bewijs erbij. Onderaan staat dat het Register vraagt dat het onderzoek volgens WCAG-EM is uitgevoerd." loading="lazy" style="width:100%;height:auto;margin:1.5rem 0;" />
 
 De stap die in de praktijk het meeste uitmaakt is de derde. Een steekproef die niet representatief
 is, levert een rapport op dat netjes oogt en je site niet dekt. Vraag daarom hoe de steekproef tot
@@ -268,7 +266,7 @@ en browser meestal uit eigen waarneming kunnen beantwoorden.
 
 {{< section-highlight title="Waarom wij per element rapporteren" image="/images/pages/auditbureau-rapport-per-element.svg" link="/zo-werken-wij/rapport-en-bevindingen/" link_text="Zo ziet ons rapport eruit" >}}
 
-De rest van de markt rapporteert per succescriterium. Dat is logisch voor mensen die WCAG hebben geschreven en het werkt
+Een klassiek WCAG-rapport is ingedeeld per succescriterium. Dat is logisch voor mensen die WCAG hebben geschreven en het werkt
 slecht voor de mensen die het moeten oplossen. Eén datepicker duikt op onder meerdere succescriteria. Je developer zoekt
 dan eerst verschillende stukken bij elkaar voordat er iets kan worden aangepast.
 
