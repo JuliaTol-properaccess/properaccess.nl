@@ -7,6 +7,7 @@ layout: "agency"
 date: 2026-05-30
 slug: "rapport-en-bevindingen"
 url: "/zo-werken-wij/rapport-en-bevindingen/"
+translationKey: "zwj-rapport-en-bevindingen"
 weight: 3
 description: "Hoe wij bevindingen schrijven, waarom ons rapport per element is geordend, hoe je in de HTML-versie filtert op impact, en wie meeleest in de vierogencontrole."
 keywords:

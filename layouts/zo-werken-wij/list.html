@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ $en := eq site.Language.Lang "en" }}
 
 <!-- ─── Hero ─── -->
 <section class="zwj-hero">
@@ -8,8 +9,9 @@
            De hercontrole is de laatste stap maar heeft een eigen dienstpagina, dus die telt apart mee. */}}
       {{ $stappen := add (len .RegularPages) 1 }}
       {{ $woord := index (slice "nul" "één" "twee" "drie" "vier" "vijf" "zes" "zeven" "acht") $stappen }}
-      <p class="zwj-hero__eyebrow">Het traject in {{ $woord }} stappen</p>
-      <h1 class="zwj-hero__title">{{ .Title }}</h1>
+      {{ if $en }}{{ $woord = index (slice "zero" "one" "two" "three" "four" "five" "six" "seven" "eight") $stappen }}{{ end }}
+      <p class="zwj-hero__eyebrow">{{ if $en }}The process in {{ $woord }} steps{{ else }}Het traject in {{ $woord }} stappen{{ end }}</p>
+      <h1 class="zwj-hero__title">{{ .Params.hero_title | default .Title }}</h1>
       <p class="zwj-hero__subtitle">{{ .Description }}</p>
     </div>
   </div>
@@ -30,8 +32,21 @@
 <section class="zwj-process">
   <div class="container">
     {{ $hercontrole := site.GetPage "/diensten/hercontrole" }}
+    {{/* De Engelse hercontrolepagina staat niet in diensten/. Zoek daarom de
+         Nederlandse pagina op en neem de Engelse vertaling (translationKey). Is
+         die er niet, dan linken we naar de Nederlandse pagina met hreflang. */}}
+    {{ $hercontroleNL := false }}
+    {{ if $en }}
+      {{ $hercontrole = false }}
+      {{ with index (where .AllTranslations "Lang" "nl") 0 }}
+        {{ with .Site.GetPage "/diensten/hercontrole" }}
+          {{ $hercontroleNL = . }}
+          {{ with index (where .Translations "Lang" "en") 0 }}{{ $hercontrole = . }}{{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
     {{ $totaal := add (len .Pages) 1 }}
-    <ol class="zwj-process__list" aria-label="De {{ $totaal }} stappen van een audit bij Proper Access">
+    <ol class="zwj-process__list" aria-label="{{ if $en }}The {{ $totaal }} steps of an audit at Proper Access{{ else }}De {{ $totaal }} stappen van een audit bij Proper Access{{ end }}">
       {{ $pages := sort .Pages "Weight" }}
       {{ range $i, $page := $pages }}
       {{ $cleanTitle := replaceRE `^\d+\.\s+` "" $page.Title }}
@@ -41,7 +56,7 @@
           <h2 class="zwj-process__title">{{ $cleanTitle }}</h2>
           <p class="zwj-process__desc">{{ $page.Description }}</p>
           <span class="zwj-process__cta">
-            Lees deze stap
+            {{ cond $en "Read this step" "Lees deze stap" }}
             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </span>
         </a>
@@ -56,11 +71,26 @@
           <h2 class="zwj-process__title">{{ .Title }}</h2>
           <p class="zwj-process__desc">{{ .Description }}</p>
           <span class="zwj-process__cta">
-            Lees deze stap
+            {{ cond $en "Read this step" "Lees deze stap" }}
             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </span>
         </a>
       </li>
+      {{ end }}
+      {{ if and $en (not $hercontrole) }}
+      {{ with $hercontroleNL }}
+      <li class="zwj-process__item">
+        <a href="{{ .RelPermalink }}" hreflang="nl" class="zwj-process__card">
+          <span class="zwj-process__num" aria-hidden="true">{{ $totaal }}</span>
+          <h2 class="zwj-process__title">Re-check</h2>
+          <p class="zwj-process__desc">Once you have fixed the findings, we check them again: fixed, partly fixed or not fixed. You need a re-check for status A in a Dutch accessibility statement.</p>
+          <span class="zwj-process__cta">
+            Read this step<span class="sr-only"> (in Dutch)</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </a>
+      </li>
+      {{ end }}
       {{ end }}
     </ol>
   </div>

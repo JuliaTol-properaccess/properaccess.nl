@@ -7,6 +7,7 @@ layout: "agency"
 date: 2026-05-30
 slug: "begeleiding"
 url: "/zo-werken-wij/begeleiding/"
+translationKey: "zwj-begeleiding"
 weight: 4
 description: "Het rapport is geen eindpunt. Tijdens het oplossen sta je in contact met ons via Slack, WhatsApp, Signal of mail, met directe links naar elke bevinding."
 keywords:

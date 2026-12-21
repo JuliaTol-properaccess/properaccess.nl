@@ -7,6 +7,7 @@ layout: "agency"
 date: 2026-05-30
 slug: "handmatig-testen"
 url: "/zo-werken-wij/handmatig-testen/"
+translationKey: "zwj-handmatig-testen"
 weight: 2
 description: "Automatische scans vinden maar een deel van de problemen. De rest komt naar boven via handmatig testen met schermlezer, toetsenbord en zoom."
 keywords:

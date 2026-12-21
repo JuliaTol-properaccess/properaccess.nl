@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ $en := eq site.Language.Lang "en" }}
 
 <!-- ─── HERO ─── -->
 {{ with .Params.banner }}
@@ -18,7 +19,7 @@
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
               <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
-                Bel {{ partial "feit.html" "contact.telefoon" }}
+                {{ cond $en "Call" "Bel" }} {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}
@@ -57,16 +58,16 @@
       {{ end }}
     {{ end }}
   {{ end }}
-  <nav class="academy__content-nav" aria-label="Stap-navigatie">
+  <nav class="academy__content-nav" aria-label="{{ cond $en "Step navigation" "Stap-navigatie" }}">
     {{ with $prev }}
       <a href="{{ .RelPermalink }}" class="academy__nav-link academy__nav-link--prev">
-        <span class="academy__nav-direction">← Vorige stap</span>
+        <span class="academy__nav-direction">← {{ cond $en "Previous step" "Vorige stap" }}</span>
         <span class="academy__nav-title">{{ .Title }}</span>
       </a>
     {{ end }}
     {{ with $next }}
       <a href="{{ .RelPermalink }}" class="academy__nav-link academy__nav-link--next">
-        <span class="academy__nav-direction">Volgende stap →</span>
+        <span class="academy__nav-direction">{{ cond $en "Next step" "Volgende stap" }} →</span>
         <span class="academy__nav-title">{{ .Title }}</span>
       </a>
     {{ end }}
