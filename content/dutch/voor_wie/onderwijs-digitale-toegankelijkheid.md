@@ -7,6 +7,7 @@ date: 2026-03-07
 slug: "onderwijs-digitale-toegankelijkheid"
 url: "/onderwijs-digitale-toegankelijkheid/"
 layout: "landing"
+translationKey: "onderwijs"
 description: "We testen leeromgeving, toetsomgeving en e-learning met de hand, zoals een student met een beperking ze gebruikt. Per onderdeel lees je hoe je het oplost."
 keywords:
   - digitale toegankelijkheid onderwijs

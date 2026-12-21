@@ -1,0 +1,420 @@
+{{ define "main" }}
+{{/* Engelse kopie van sectie.html. Wijzig design in beide. */}}
+
+<!-- ─── HERO ─── -->
+{{ with .Params.banner }}
+<section class="hp-hero">
+  <div class="hp-container">
+    <div class="hp-hero__grid">
+      <div class="hp-hero__text">
+        <span class="hp-hero__badge">{{ .badge | default $.Params.title }}</span>
+        <h1 class="hp-hero__title">{{ .title | markdownify }}</h1>
+        <p class="hp-hero__subtitle">{{ .content | markdownify }}</p>
+        {{ with .bullets }}
+        <div class="hp-contrast__checks" style="margin-top: 0.25rem;">
+          {{ range . }}
+          <div class="hp-contrast__check">
+            <span class="material-symbols-outlined hp-contrast__check-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span>{{ . | markdownify }}</span>
+          </div>
+          {{ end }}
+        </div>
+        {{ end }}
+        {{ with .button }}
+          {{ if .enable }}
+            <div class="hp-hero__actions">
+              <a class="hp-btn hp-btn--primary" href="{{ .link | absURL }}"
+                {{ if strings.HasPrefix .link "http" }}target="_blank" rel="noopener"{{ end }}>
+                {{ .label }}
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Call {{ partial "feit.html" "contact.telefoon" }}
+              </a>
+            </div>
+          {{ end }}
+        {{ end }}
+      </div>
+      <div class="hp-hero__visual" aria-hidden="true">
+        {{ partial "voor-wie/svg-cultuur-en.html" . }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- ─── TRUST BAR ─── -->
+<section class="hp-trust">
+  <div class="hp-container">
+    <p class="hp-trust__label">Trusted by cultural institutions</p>
+    <div class="hp-trust__names">
+      {{ range (slice
+        (dict "naam" "Rijksmuseum" "url" "https://www.rijksmuseum.nl/en" "uitleg" "national museum of the Netherlands")
+        (dict "naam" "Van Gogh Museum" "url" "https://www.vangoghmuseum.nl/en" "uitleg" "museum about Vincent van Gogh in Amsterdam")
+        (dict "naam" "Museumvereniging" "url" "https://museumvereniging.nl/" "uitleg" "association of Dutch museums")
+        (dict "naam" "Museum.nl" "url" "https://www.museum.nl/en" "uitleg" "online guide to more than 500 Dutch museums")) }}
+      <span style="white-space: normal; text-align: center;"><a href="{{ .url }}" lang="nl" rel="noopener">{{ .naam }}</a><span style="font-weight: 600; color: #D1D5DB; white-space: normal;">, {{ .uitleg }}</span></span>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- ─── ON THIS PAGE ─── -->
+{{ partial "pagina-nav.html" . }}
+
+
+<!-- ─── PAIN POINT / EAA CULTUURSECTOR ─── -->
+<section class="hp-pain">
+  <div class="hp-container">
+    <div class="hp-pain__grid">
+      <div class="hp-pain__text">
+        <h2 class="hp-pain__title">
+          Digital accessibility is
+          <span class="hp-pain__title-accent">no longer a <span class="hp-pain__title-highlight">nice-to-have</span></span>
+        </h2>
+        <p class="hp-pain__body">
+          Museums, theatres, festivals and sports organisations in the Netherlands fall under
+          one of two Dutch laws. A public-law institution falls under the <abbr title="Besluit digitale toegankelijkheid overheid" lang="nl">BDTO</abbr>,
+          the Dutch decree on digital accessibility for government bodies. A commercial company
+          that sells to consumers online, tickets for example, falls under the European
+          Accessibility Act (EAA), which has applied since 28 June 2025. Both use the standard
+          EN 301 549, which in version V3.2.1 is at WCAG 2.1 level AA. We test against
+          WCAG 2.2 as an extra service.
+        </p>
+        <p class="hp-pain__body">
+          The law is only part of it. Funders ask more and more often about your
+          accessibility policy. And damage to your reputation counts for more than a fine:
+          <em>&ldquo;we say we are open to everyone, but online some people are not welcome&rdquo;</em>
+          does not fit what a cultural institution stands for.
+        </p>
+      </div>
+
+      <div class="hp-pain__visuals">
+        <div class="hp-pain-card hp-pain-card--summary">
+          <span class="hp-pain-card__eyebrow">
+            <span class="material-symbols-outlined" aria-hidden="true">museum</span>
+            Cultural sector in figures
+          </span>
+          <h3 class="hp-pain-card__title">Why it matters now</h3>
+          <ul class="hp-pain-card__list">
+            <li><strong>4.4 million</strong> people in the Netherlands with a disability: permanent, temporary or situational.</li>
+            <li><strong>Two laws:</strong> the BDTO for public-law institutions, and since June 2025 the EAA for companies that sell to consumers online.</li>
+            <li><strong>Funds and governments</strong> ask about your accessibility policy in grant applications.</li>
+            <li><strong>Reputation</strong> counts for more than a fine in the cultural sector.</li>
+          </ul>
+          <a href="/tools/toegankelijkheidsverklaring-wdo/" hreflang="nl"
+             class="hp-pain-card__link">
+            Draw up an accessibility statement for the Dutch Register<span class="sr-only"> (in Dutch)</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── VALUE PROPS ─── -->
+<section class="hp-vp">
+  <div class="hp-container">
+
+    <div class="hp-vp__header">
+      <h2 class="hp-vp__section-title">What an accessible website gives you</h2>
+    </div>
+
+    <!-- VP 1: Reach -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="ec-bigstat" aria-hidden="true">
+          <span class="ec-bigstat__number">4.4 M</span>
+          <span class="ec-bigstat__label">Potential visitors with a disability</span>
+          <ul class="ec-bigstat__list">
+            <li>Permanent, temporary or situational</li>
+            <li>Also want to buy a ticket, see the programme, search a collection</li>
+            <li>Leave without you noticing</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">Reach</span>
+        <h3 class="hp-vp__title">4.4 million potential visitors you are missing now</h3>
+        <p class="hp-vp__body">
+          In the Netherlands, about 4.4 million people have a disability. If your ticketing does
+          not work with a keyboard, your programme is only online as an image or your videos have
+          no captions, these visitors leave. You do not see it happen.
+        </p>
+      </div>
+    </div>
+
+    <!-- VP 2: Grants & reputation -->
+    <div class="hp-vp__row hp-vp__row--reverse">
+      <div class="hp-vp__visual">
+        <div class="hp-pain-card hp-pain-card--summary">
+          <span class="hp-pain-card__eyebrow">
+            <span class="material-symbols-outlined" aria-hidden="true">checklist</span>
+            What funds ask for
+          </span>
+          <h3 class="hp-pain-card__title">Grant application checklist</h3>
+          <ul class="hp-pain-card__list">
+            <li><strong>Accessibility policy</strong>, in writing.</li>
+            <li><strong>A current statement</strong> on your website.</li>
+            <li><strong>An audit report</strong> as evidence.</li>
+            <li><strong>An action plan</strong> for improvements.</li>
+            <li><strong>A progress report</strong> with follow-up applications.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">Accountability</span>
+        <h3 class="hp-vp__title">Funders and visitors both pay attention</h3>
+        <p class="hp-vp__body">
+          Funds and governments ask more and more often about your accessibility policy, for
+          your building and for your website. An inaccessible website can weaken your grant
+          application, and the bigger risk is your reputation. That does not fit what a
+          cultural institution stands for.
+        </p>
+        <a href="https://www.properaccess.nl/rapporten/202512_museumvereniging_retest/"
+           hreflang="nl"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="hp-btn hp-btn--primary">
+          View a sample report for the museum sector<span class="sr-only"> (in Dutch, opens in a new window)</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- VP 3: Complete bezoekerspad -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-methods" aria-hidden="true">
+          <span class="hp-vp-methods__label">We test the whole visitor journey:</span>
+          <ul class="hp-vp-methods__list">
+            <li><span class="material-symbols-outlined" aria-hidden="true">event</span> Viewing the programme</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">confirmation_number</span> Buying tickets</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">headphones</span> Using the audio tour</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">collections_bookmark</span> Searching the collection</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">play_circle</span> Watching videos</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">email</span> Signing up for the newsletter</li>
+          </ul>
+          <p class="hp-vp-methods__footer">With real assistive technology: screen readers, voice control and keyboard.</p>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">Approach</span>
+        <h3 class="hp-vp__title">The whole visitor journey, from programme to collection</h3>
+        <p class="hp-vp__body">
+          From viewing the programme to buying tickets, from the audio tour to the digital
+          collection: we test everything a visitor does. With real assistive technology: screen
+          readers, voice control, screen magnification and keyboard. A museum has different
+          problems from a theatre, and a festival different ones from a sports organisation.
+          We know those differences.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── SECTOR ISSUES (4 cards) ─── -->
+<section class="hp-diff ec-issues">
+  <div class="hp-container">
+
+    <div class="hp-diff__header">
+      <h2 class="hp-diff__title">What we find in every audit in your sector</h2>
+    </div>
+
+    <div class="hp-diff__grid ec-issues__grid">
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">confirmation_number</span>
+        <h3 class="hp-diff__card-title">Ticketing that does not work without a mouse</h3>
+        <p class="hp-diff__card-body">
+          Your ticketing system often comes from an external supplier. But you are responsible
+          for its accessibility. Dropdowns that do not respond to Tab, form fields without
+          labels, checkouts a screen reader cannot use.
+        </p>
+      </div>
+
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">calendar_month</span>
+        <h3 class="hp-diff__card-title">Event calendars that cannot be used</h3>
+        <p class="hp-diff__card-body">
+          Interactive calendars are hard to build well. They do not work with a keyboard,
+          date pickers have no text alternative, pop-ups do not close with Escape.
+          Your visitor cannot view your programme.
+        </p>
+      </div>
+
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">image</span>
+        <h3 class="hp-diff__card-title">Images without a text alternative</h3>
+        <p class="hp-diff__card-body">
+          You work with beautiful photos, videos and visuals. Without alt text, a screen reader
+          finds only an empty space. Line-ups as an image, videos without captions, PDF
+          programme booklets that are not accessible.
+        </p>
+      </div>
+
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">collections_bookmark</span>
+        <h3 class="hp-diff__card-title">Digital collections that cannot be searched</h3>
+        <p class="hp-diff__card-body">
+          Search functions that do not work with a keyboard, filters without labels, artworks
+          without descriptive alt text. Your digital museum visit is not open to everyone.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── HOW IT WORKS ─── -->
+<section class="hp-how" id="werkwijze">
+  <div class="hp-container">
+
+    <div class="hp-how__header">
+      <h2 class="hp-how__title">
+        From first conversation to accessible website in 3 steps
+      </h2>
+    </div>
+
+    <ol class="hp-how__grid">
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">1</span>
+        <h3 class="hp-how__step-title">Introductory call + quote</h3>
+        <p class="hp-how__step-body">
+          We discuss which parts of your site matter most, which external tools you use
+          (ticketing, calendar, CMS) and your deadlines. You get a quote within 2 working days,
+          with fixed hourly rates.
+        </p>
+      </li>
+
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">2</span>
+        <h3 class="hp-how__step-title">Thorough audit</h3>
+        <p class="hp-how__step-body">
+          A senior auditor tests by hand, with the six-eyes principle: three people review every
+          report. We go through the whole visitor journey, from programme to checkout, with a
+          screen reader, keyboard and several browsers and devices.
+        </p>
+      </li>
+
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">3</span>
+        <h3 class="hp-how__step-title">Report + re-check</h3>
+        <p class="hp-how__step-body">
+          A report per component, with user stories, an action plan per team (editors,
+          development, product management) and export buttons. After your fixes we do the
+          re-check, so the file is complete.
+        </p>
+      </li>
+    </ol>
+
+    <div class="hp-how__cta">
+      <a href="/en/contact/" class="hp-btn hp-btn--primary">
+        Book an introductory call
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── SOCIAL PROOF ─── -->
+<section class="hp-proof">
+  <div class="hp-container">
+    <div class="hp-proof__header">
+      <h2 class="hp-proof__title">Museums and cultural institutions that trust us</h2>
+      <p class="hp-proof__intro">
+        From the Rijksmuseum to a regional theatre: we know the specific problems of your
+        sector, such as external ticketing, interactive collections and multilingual content.
+      </p>
+    </div>
+
+    <div class="hp-proof__grid">
+      <div class="hp-proof__card hp-proof__card--stats">
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
+          <span class="hp-proof__stat-label">website audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">50+</span>
+          <span class="hp-proof__stat-label">app audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">63</span>
+          <span class="hp-proof__stat-label">organisations</span>
+          <span class="hp-proof__stat-sub">Rijksmuseum &middot; Van Gogh &middot; Museumvereniging</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">4 in 10</span>
+          <span class="hp-proof__stat-label">clients come back for a second audit</span>
+        </div>
+        <p class="stats-peildatum">Reference date: {{ partial "feit.html" "track_record.peildatum" }}.</p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--case">
+        <h3 class="hp-proof__case-title">Rijksmuseum app: tested in the galleries</h3>
+        <p class="hp-proof__case-body">
+          In December 2025 we tested the iOS and Android app of the Rijksmuseum, the national
+          museum of the Netherlands. With phone and headphones we walked through the galleries,
+          followed audio tours, did the interactive trail and tested every screen with
+          VoiceOver and TalkBack.
+        </p>
+        <p class="hp-proof__case-plus">
+          The apps turned out to be <strong>solidly built</strong>. What we found was mostly
+          technical, such as missing labels and too little contrast, and could be fixed without
+          rebuilding the app.
+        </p>
+        <p class="hp-proof__case-result">
+          <span class="material-symbols-outlined hp-proof__case-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+          <span><a href="/blog/rijksmuseum-apps-toegankelijkheid-getest/" hreflang="nl">Read the full case, in Dutch &rarr;</a></span>
+        </p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--quote">
+        <span class="material-symbols-outlined hp-proof__quote-icon" aria-hidden="true">format_quote</span>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            Onze ticketing kwam van een externe partij. Proper Access hielp ons het gesprek
+            met de leverancier voeren &mdash; met concrete bevindingen in de hand.
+          </p>
+          <p class="hp-proof__quote-note">Translation: our ticketing came from an external supplier. Proper Access helped us have the conversation with the supplier, with concrete findings to show.</p>
+          <footer class="hp-proof__quote-attribution">
+            Digital Producer, theatre
+          </footer>
+        </blockquote>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            Vier doelgroepen in &eacute;&eacute;n rapport. Management, redactie, dev en
+            subsidiebeheer lezen elk wat ze nodig hebben.
+          </p>
+          <p class="hp-proof__quote-note">Translation: four audiences in one report. Management, editors, developers and grant management each read what they need.</p>
+          <footer class="hp-proof__quote-attribution">
+            Digital Manager, museum
+          </footer>
+        </blockquote>
+        <p class="hp-proof__quote-note">Out of respect for their privacy, we leave out the names of our clients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── CONTENT ─── -->
+<article class="offerte-content">
+  {{ .Content }}
+</article>
+
+
+<!-- ─── FAQ ─── -->
+{{ partial "faq-blok.html" (dict "page" . "kop" "Questions we often get") }}
+
+
+<!-- ─── CTA ─── -->
+{{ partial "call-to-action.html" . }}
+
+{{ end }}
