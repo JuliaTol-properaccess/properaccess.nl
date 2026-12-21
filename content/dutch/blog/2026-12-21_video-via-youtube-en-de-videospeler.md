@@ -39,9 +39,11 @@ Een video kan volledig toegankelijk zijn: goede ondertitels, alles wat in beeld 
 
 Sluit je een video van YouTube in, dan staat de YouTube-speler op je pagina. Die speler bouw je niet zelf, en je kunt hem niet aanpassen. In een audit van je website toetsen we hem wel, want hij staat op jouw pagina.
 
-## Wat wij vonden in de YouTube-speler
+## Wat wij vonden in de YouTube-speler en de Vimeo-speler
 
-Toen we de YouTube-speler onderzochten, vonden we deze problemen:
+Een audiospeler met fouten keurden we al af. De YouTube-speler en de Vimeo-speler keurden we niet af. Zolang niemand hun problemen meldt, blijven die bestaan. In juni 2026 stelde ik daarom aan andere auditbureaus voor om deze spelers ook af te keuren. Dat deed ik in [een discussie over het afkeuren van de YouTube- en Vimeo-speler](https://github.com/WCAG-Audit-Discussions/NL-BE/issues/90) op GitHub, waar Nederlandse en Belgische auditors bespreken hoe ze WCAG uitleggen. Een auditor van een ander bureau was het ermee eens: wie kiest voor een speler van een ander, draagt zelf de gevolgen van die keuze.
+
+We besteedden ongeveer twee uur aan de YouTube-speler. De lijst hieronder is dus niet volledig. In de YouTube-speler vonden we deze problemen:
 
 | Probleem | Succescriterium |
 | --- | --- |
@@ -55,6 +57,15 @@ Toen we de YouTube-speler onderzochten, vonden we deze problemen:
 | Het menu dat bij 400% zoom als dialoogvenster opent, heeft geen naam. | 4.1.2 Naam, rol, waarde |
 | Bij 400% zoom zijn de volumeknop, de volumeslider, de ondertitelingsknop en de instellingenknop niet meer zichtbaar. | 1.4.10 Reflow |
 | Het menu onder de rechtermuisknop is niet met het toetsenbord te openen of te bedienen. | 2.1.1 Toetsenbord |
+
+In de Vimeo-speler vonden we deze problemen:
+
+| Probleem | Succescriterium |
+| --- | --- |
+| Het menu onder de rechtermuisknop is niet met het toetsenbord te bedienen. | 2.1.1 Toetsenbord |
+| De definitielijst (`dl`) bevat andere elementen dan `dt` en `dd`. | 1.3.1 Info en relaties |
+| Verschijnt bij 400% zoom een paneel, dan gaat de focus naar de pagina in plaats van naar het paneel. | 2.4.3 Focusvolgorde |
+| De melding "Debug-info gekopieerd" wordt niet voorgelezen. | 4.1.3 Statusberichten |
 
 Een onderzoek is een momentopname. De speler kan sindsdien veranderd zijn: een probleem uit deze lijst kan opgelost zijn, en er kan een nieuw probleem bij zijn gekomen.
 
