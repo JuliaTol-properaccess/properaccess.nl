@@ -22544,6 +22544,9 @@ pre.chroma {
 .ca a { color: var(--ca-magenta); }
 .ca a:hover { color: var(--ca-magenta-dark); }
 .ca a:focus-visible, .ca summary:focus-visible { outline: 3px solid var(--ca-magenta); outline-offset: 3px; }
+/* Klantnamen in de donkere trust-bar blijven wit (Engelse pagina linkt ze). */
+.ca .hp-trust__names a, .ca .hp-trust__names a:hover { color: #FFFFFF; }
+.ca .hp-trust__names a:focus-visible { outline-color: #FFFFFF; }
 .ca svg { flex: 0 0 auto; }
 /* Trust bar staat binnen .ca; .ca p zet de marge onder het label anders op 0. */
 .ca .hp-trust__label { margin-bottom: 0.5rem; }
