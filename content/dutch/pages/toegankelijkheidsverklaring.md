@@ -7,6 +7,7 @@ hide_cta: true
 date: 2026-08-22
 slug: "toegankelijkheidsverklaring"
 url: "/toegankelijkheidsverklaring/"
+translationKey: "toegankelijkheidsverklaring"
 description: "Een toegankelijkheidsverklaring voor de overheid of de markt: kies de route die bij je organisatie past."
 keywords:
   - toegankelijkheidsverklaring
