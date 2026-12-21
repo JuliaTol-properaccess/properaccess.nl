@@ -1,0 +1,213 @@
+{{ define "main" }}
+{{/* Engelse kopie van community.html. Wijzig design in beide; de stijl staat in partials/community-stijl.html. */}}
+{{/* Community: eigen layout, naar het ontwerp "Community pagina in Tools-stijl"
+     (december 2026). Header en footer zijn die van de site. De schetsen van de
+     portaalpagina's zijn decoratief (aria-hidden); de tekst ernaast beschrijft
+     wat je op die pagina doet. */}}
+{{ $pijlOmlaag := `<svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M6 13l6 6 6-6"/></svg>` | safeHTML }}
+
+<div class="cm">
+
+<section aria-labelledby="cm-top" class="cm-wrap cm-top">
+<div class="cm-split cm-split--start">
+<div class="cm-intro">
+<p class="cm-m cm-crumb">/ community</p>
+<h1 id="cm-top" class="cm-h1">Your team has accessibility questions. An expert answers them in the Community</h1>
+<p class="cm-lead">A members-only website of Proper Access for everyone who works on digital accessibility.</p>
+<p class="cm-uitgelicht">On the forum, an expert from Proper Access answers your question.</p>
+<p>You look up answers in the knowledge base and follow online training sessions. The Community is in Dutch.</p>
+<div class="cm-voor">
+<p class="cm-m cm-klein">made for</p>
+<ul class="cm-rollen">
+<li><span class="cm-m cm-nr">[ 01 ]</span><br><span class="cm-sans">Web editors</span></li>
+<li><span class="cm-m cm-nr">[ 02 ]</span><br><span class="cm-sans">Developers</span></li>
+<li><span class="cm-m cm-nr">[ 03 ]</span><br><span class="cm-sans">Designers</span></li>
+<li><span class="cm-m cm-nr">[ 04 ]</span><br><span class="cm-sans">Testers</span></li>
+</ul>
+</div>
+<p class="cm-grijs">Whoever writes the accessibility statement also finds answers here.</p>
+</div>
+<nav aria-labelledby="cm-vind" class="cm-inhoud">
+<div class="cm-inhoud__balk"><span class="cm-m">portaal.properaccess.nl</span><span class="cm-m cm-grijs">5 sections</span></div>
+<div class="cm-inhoud__body">
+<h2 id="cm-vind" class="cm-inhoud__kop">What you find in the Community</h2>
+<ul>
+<li class="cm-row"><span class="cm-m cm-num">01</span><a href="#startpagina" class="cm-lk">Home page</a><span class="cm-m cm-grijs">what is going on</span></li>
+<li class="cm-row"><span class="cm-m cm-num">02</span><a href="#forum" class="cm-lk">Forum</a><span class="cm-m cm-grijs">questions and answers</span></li>
+<li class="cm-row"><span class="cm-m cm-num">03</span><a href="#maandthema" class="cm-lk">Monthly theme</a><span class="cm-m cm-grijs">a programme per week</span></li>
+<li class="cm-row"><span class="cm-m cm-num">04</span><a href="#agenda" class="cm-lk">Calendar</a><span class="cm-m cm-grijs">training and Q&amp;A sessions</span></li>
+<li class="cm-row cm-row--last"><span class="cm-m cm-num">05</span><a href="#kennisbank" class="cm-lk">Knowledge base</a><span class="cm-m cm-grijs">articles and recordings</span></li>
+</ul>
+</div>
+<div class="cm-inhoud__voet"><a href="#aanmelden" class="cm-naar">Go to sign-up {{ $pijlOmlaag }}</a></div>
+</nav>
+</div>
+</section>
+
+<section id="startpagina" aria-labelledby="cm-start" class="cm-band">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">COMMUNITY</span><span class="cm-m cm-ph__s">home page</span></div>
+<div class="cm-pb">
+<div class="cm-pt">Welcome back</div>
+<div class="cm-zoek"><div class="cm-zoek__veld">For example: error message in a form</div><div class="cm-knop">Search</div></div>
+<div class="cm-thema"><span class="cm-m">monthly theme</span><span class="cm-thema__t">Forms and error messages</span><div class="cm-thema__balk"><div></div></div></div>
+<div class="cm-twee">
+<div class="cm-kaart"><div class="cm-m cm-label">what is going on</div><div class="cm-kaart__r cm-link">Does a decorative image need an empty alt?</div><div class="cm-kaart__r cm-link">Focus disappears behind the sticky header</div></div>
+<div class="cm-kaart"><div class="cm-m cm-label">calendar</div><div class="cm-kaart__r cm-dag-r"><span class="cm-m cm-dag">TUE</span>Q&amp;A session</div><div class="cm-kaart__r cm-dag-r"><span class="cm-m cm-dag">THU</span>Training</div></div>
+</div>
+</div>
+</div>
+<div class="cm-tekst">
+<p class="cm-k">/ 01 home page</p>
+<h2 id="cm-start" class="cm-h2">Home page</h2>
+<p class="cm-sub">After you log in, you see straight away what is going on.</p>
+<p>The newest questions on the forum, the upcoming sessions in the calendar and what is new in the knowledge base. At the top are the monthly theme and a search field for the whole Community. A bar tells you what is open to your organisation.</p>
+</div>
+</div>
+</section>
+
+<section id="forum" aria-labelledby="cm-forum">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-tekst">
+<p class="cm-k">/ 02 forum</p>
+<h2 id="cm-forum" class="cm-h2">Forum</h2>
+<p class="cm-sub">An expert from Proper Access answers every question. These experts are our auditors.</p>
+<p>You ask your question in one sentence and add what you have already tried and which system you work with. Other organisations reply too. The best answer gets a mark, so the next person with the same question sees it straight away. With a filter you see only the unanswered questions or your own discussions.</p>
+<ul class="cm-checks">
+<li class="cm-row"><span aria-hidden="true" class="cm-vink">✓</span>An answer from an expert within 1 working day</li>
+<li class="cm-row"><span aria-hidden="true" class="cm-vink">✓</span>Within 2 working days if your organisation is a free member</li>
+</ul>
+</div>
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">FORUM</span><span class="cm-m cm-ph__s">3 questions</span></div>
+<div class="cm-tabs"><div class="cm-tab cm-tab--on">All questions</div><div class="cm-tab">Unanswered</div><div class="cm-tab">My discussions</div></div>
+<div class="cm-lijst">
+<div class="cm-row cm-row--top"><span class="cm-rondje"></span><div class="cm-vraag"><div class="cm-b">How do you make council documents in PDF accessible?</div><div class="cm-meta"><span class="cm-chip">documents and PDF</span><span class="cm-m cm-label">3 replies</span></div></div></div>
+<div class="cm-row cm-row--top"><span class="cm-m cm-pa">PA</span><div class="cm-vraag"><div class="cm-b">Does a decorative image need an empty alt?</div><div class="cm-meta"><span class="cm-chip">images</span><span class="cm-m cm-label cm-goed">✓ good answer</span></div></div></div>
+<div class="cm-row cm-row--top cm-row--last"><span class="cm-rondje"></span><div class="cm-vraag"><div class="cm-b">Focus disappears behind the sticky header</div><div class="cm-meta"><span class="cm-chip">keyboard and focus</span><span class="cm-m cm-label">1 reply</span></div></div></div>
+</div>
+<div class="cm-pvoet"><span class="cm-m cm-label">3 questions · 1 answered</span><span class="cm-m cm-label cm-vet">ask a new question</span></div>
+</div>
+</div>
+</section>
+
+<section id="maandthema" aria-labelledby="cm-thema" class="cm-band">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">MONTHLY THEME</span><span class="cm-m cm-ph__s">programme per week</span></div>
+<div class="cm-pb cm-pb--14">
+<div class="cm-pt">Forms and error messages</div>
+<div class="cm-weken">
+<div class="cm-week"><div class="cm-m cm-mini">[ completed ]</div><div class="cm-week__t">Labels and instructions</div></div>
+<div class="cm-week cm-week--nu"><div class="cm-m cm-mini">[ this week ]</div><div class="cm-week__t">Required fields</div></div>
+<div class="cm-week cm-week--later"><div class="cm-m cm-mini">[ coming soon ]</div><div class="cm-week__t">Error messages</div></div>
+</div>
+<div class="cm-klein14"><div class="cm-row"><span class="cm-m cm-label cm-w130">material</span><span class="cm-link">Checklist for forms</span></div><div class="cm-row cm-row--last"><span class="cm-m cm-label cm-w130">discussion</span><span class="cm-link">Error message in a date field</span></div></div>
+</div>
+</div>
+<div class="cm-tekst">
+<p class="cm-k">/ 03 monthly theme</p>
+<h2 id="cm-thema" class="cm-h2">Monthly theme</h2>
+<p class="cm-sub">Each month has one theme, with a programme per week.</p>
+<p>With the theme you find the material from the knowledge base and the discussions on the forum. On the first working day of the month you get an e-mail about it. The annual programme shows which themes are coming. You can look back at earlier months.</p>
+</div>
+</div>
+</section>
+
+<section id="agenda" aria-labelledby="cm-agenda">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-tekst">
+<p class="cm-k">/ 04 calendar</p>
+<h2 id="cm-agenda" class="cm-h2">Calendar</h2>
+<p class="cm-sub">The calendar lists the training sessions, Q&amp;A sessions and workshops.</p>
+<p>There is an online training every two weeks and a Q&amp;A session every week. You sign up and get an e-mail with the appointment for your calendar. You can send in your question beforehand, and we prepare the session for it. Under "Watch again" you find the recordings of earlier sessions.</p>
+</div>
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">CALENDAR</span><span class="cm-m cm-ph__s">this week</span></div>
+<div class="cm-tabs"><div class="cm-tab cm-tab--on">All</div><div class="cm-tab">Training</div><div class="cm-tab">Q&amp;A sessions</div><div class="cm-tab">Workshops</div></div>
+<div class="cm-lijst">
+<div class="cm-row"><span class="cm-m cm-dag cm-dag--groot">TUE</span><div class="cm-vraag"><div class="cm-b">Q&amp;A session</div><div class="cm-m cm-label">10:00 to 11:00</div></div><span class="cm-knop cm-knop--klein">Sign up</span></div>
+<div class="cm-row"><span class="cm-m cm-dag cm-dag--groot">THU</span><div class="cm-vraag"><div class="cm-b">Training: accessible PDFs</div><div class="cm-m cm-label">14:00 to 15:30</div></div><span class="cm-knop cm-knop--klein">Sign up</span></div>
+</div>
+<div class="cm-terug"><div class="cm-m cm-label">watch again</div><div class="cm-link">▸ Watch the recording of the training</div></div>
+</div>
+</div>
+</section>
+
+<section id="kennisbank" aria-labelledby="cm-kennis" class="cm-band">
+<div class="cm-wrap cm-split cm-pad">
+<div class="cm-panel" aria-hidden="true">
+<div class="cm-ph"><span class="cm-ph__t">KNOWLEDGE BASE</span><span class="cm-m cm-ph__s">12 themes</span></div>
+<div class="cm-pb cm-pb--14">
+<div class="cm-filters"><span class="cm-chip">type</span><span class="cm-chip">theme</span><span class="cm-chip">team</span><span class="cm-knop cm-knop--filter">Apply filters</span></div>
+<div class="cm-twee cm-twee--10">
+<div class="cm-item"><div class="cm-m cm-mini">[ checklist ]</div><div class="cm-item__t">Accessible PDF</div><div class="cm-m cm-mini">4 minutes to read</div></div>
+<div class="cm-item"><div class="cm-m cm-mini">[ article ]</div><div class="cm-item__t">Writing an alt text</div><div class="cm-m cm-mini">6 minutes to read</div></div>
+<div class="cm-item"><div class="cm-m cm-mini">[ recording ]</div><div class="cm-item__t">Testing forms with NVDA</div><div class="cm-m cm-mini">45 minutes</div></div>
+<div class="cm-item"><div class="cm-m cm-mini">[ example ]</div><div class="cm-item__t">A good error message</div><div class="cm-m cm-mini">3 minutes to read</div></div>
+</div>
+</div>
+</div>
+<div class="cm-tekst">
+<p class="cm-k">/ 05 knowledge base</p>
+<h2 id="cm-kennis" class="cm-h2">Knowledge base</h2>
+<p class="cm-sub">Articles, checklists, recordings of sessions and examples.</p>
+<p>Organised by the same twelve themes as the forum. You filter by type, by theme and by team: web editors or developers. Each item shows how long it takes. If you find nothing, you ask your question on the forum.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="cm-themas" class="cm-wrap cm-themas">
+<p class="cm-k">/ structure</p>
+<h2 id="cm-themas" class="cm-h2 cm-mt16">Twelve themes</h2>
+<p class="cm-sub cm-mt16 cm-max">The forum and the knowledge base are organised in twelve themes.</p>
+{{ $themas := slice
+  (slice "legislation" "Legislation and standards" "EAA, BDTO, EN 301 549 and WCAG, and which of them apply to your organisation.")
+  (slice "statement" "Accessibility statement" "Writing, updating and registering your statement.")
+  (slice "testing" "Testing and audits" "Testing yourself, preparing for an audit and fixing findings.")
+  (slice "keyboard" "Keyboard and focus" "Operating everything without a mouse, with a visible focus.")
+  (slice "assistive-tech" "Screen readers and assistive technology" "NVDA, VoiceOver, TalkBack and magnification.")
+  (slice "design" "Colour, contrast and design" "Contrast, use of colour, text size and zoom.")
+  (slice "forms" "Forms and error messages" "Labels, instructions, required fields and error messages.")
+  (slice "media" "Images, video and audio" "Alternative text, captions and audio description.")
+  (slice "language" "Plain language" "Clear texts, link texts and headings.")
+  (slice "documents" "Documents and PDF" "Accessible PDFs, Word documents and presentations.")
+  (slice "aria" "Components and ARIA" "Menus, tabs, modals and when to use ARIA.")
+  (slice "mobile" "Mobile and apps" "Websites on mobile and native apps.")
+}}
+<ol class="cm-themalijst">
+{{ range $i, $t := $themas }}
+<li><div class="cm-m cm-themalijst__kop"><span>[ {{ index $t 0 }} ]</span><span>{{ printf "%02d" (add $i 1) }}</span></div><h3 class="cm-h3">{{ index $t 1 }}</h3><p>{{ index $t 2 }}</p></li>
+{{ end }}
+</ol>
+</section>
+
+<section aria-labelledby="cm-krijgt" class="cm-band">
+<div class="cm-wrap cm-pad">
+<p class="cm-k">/ membership</p>
+<h2 id="cm-krijgt" class="cm-h2 cm-mt16">What you get</h2>
+<ol class="cm-krijgt">
+<li><span class="cm-m cm-nr">[ 01 ]</span><h3 class="cm-h3">After you sign up</h3><p>You read the forum, ask questions and use the knowledge base.</p></li>
+<li><span class="cm-m cm-nr">[ 02 ]</span><h3 class="cm-h3">When your organisation becomes a member</h3><p>Everything is open for the first 30 days, including the training and Q&amp;A sessions.</p></li>
+<li><span class="cm-m cm-nr">[ 03 ]</span><h3 class="cm-h3">After those 30 days</h3><p>Your organisation stays a free member and takes 1 training or workshop and 1 Q&amp;A session per quarter.</p></li>
+<li class="cm-krijgt--pakket"><span class="cm-m cm-nr">[ 04 ]</span><h3 class="cm-h3">With a package</h3><p>Everything is open for a year. The Community is part of the <a href="/gemeentepakket-digitale-toegankelijkheid/" class="cm-lk" hreflang="nl"><span lang="nl">Gemeentepakket Digitale Toegankelijkheid</span><span class="sr-only"> (in Dutch)</span></a>, our accessibility package for Dutch municipalities.</p></li>
+</ol>
+</div>
+</section>
+
+<section id="aanmelden" aria-labelledby="cm-aanmelden" class="cm-wrap cm-aanmelden">
+<div class="cm-cta">
+<div class="cm-cta__tekst">
+<p class="cm-k">/ sign up</p>
+<h2 id="cm-aanmelden" class="cm-cta__kop">Sign up</h2>
+<p>You sign up with your name and e-mail address. You get a link to log in, without a password.</p>
+</div>
+<a href="https://portaal.properaccess.nl/community/aanmelden" class="cm-cta__knop" hreflang="nl">Sign up for the Community<span class="sr-only"> (in Dutch)</span></a>
+</div>
+</section>
+
+</div>
+
+{{ partial "community-stijl.html" . }}
+{{ end }}
