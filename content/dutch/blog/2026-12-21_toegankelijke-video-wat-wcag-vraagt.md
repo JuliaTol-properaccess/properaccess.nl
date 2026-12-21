@@ -50,7 +50,7 @@ Daar komt de videospeler bij. Elke knop moet met het toetsenbord werken (2.1.1) 
 
 ## Wat er niet in WCAG staat
 
-WCAG zegt niet hoe lang een tekst in een video in beeld moet blijven. Er is geen succescriterium met een minimale tijd.
+WCAG noemt geen minimale tijd voor tekst in een video. Geen enkel succescriterium gaat daarover.
 
 Tekst die alleen in beeld staat, valt onder 1.2.5: die moet ook in de audio. Let wel op hoe lang een tekst in beeld blijft. Iemand die langzaam leest, mist een tekst die na anderhalve seconde weg is. Een auditor keurt de video daar alleen niet op af.
 
