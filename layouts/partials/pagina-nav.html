@@ -20,10 +20,11 @@
      schermen over twee regels kan lopen. */}}
 {{ $items := "" }}{{ $grijs := false }}
 {{ if reflect.IsMap . }}{{ $items = .items }}{{ $grijs = .grijs }}{{ else }}{{ $items = .Params.paginanav }}{{ end }}
+{{ $label := cond (eq site.Language.Lang "en") "On this page" "Op deze pagina" }}
 {{ with $items }}
-<nav class="pn{{ if $grijs }} pn--grijs{{ end }}" aria-label="Op deze pagina">
+<nav class="pn{{ if $grijs }} pn--grijs{{ end }}" aria-label="{{ $label }}">
   <div class="pn__binnen">
-    <p class="pn__label" aria-hidden="true">Op deze pagina</p>
+    <p class="pn__label" aria-hidden="true">{{ $label }}</p>
     <ul class="pn__lijst">
       {{ range . }}
       <li><a class="pn__link" href="#{{ .id }}">{{ .label }}</a></li>

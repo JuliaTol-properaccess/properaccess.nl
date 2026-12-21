@@ -1,0 +1,389 @@
+{{ define "main" }}
+{{/* Engelse kopie van audit.html. Wijzig design in beide.
+     Alleen de app-audit gebruikt deze layout, daarom staan hier alleen de app-varianten
+     van de teksten die in audit.html per bestandsnaam wisselen. */}}
+
+<!-- ─── HERO ─── -->
+{{ with .Params.banner }}
+<section class="hp-hero">
+  <div class="hp-container">
+    <div class="hp-hero__grid">
+      <div class="hp-hero__text">
+        <span class="hp-hero__badge">WCAG 2.2, level AA</span>
+        <h1 class="hp-hero__title">{{ .title | markdownify }}</h1>
+        <p class="hp-hero__subtitle">{{ .content | markdownify }}</p>
+        {{ with .bullets }}
+        <div class="hp-contrast__checks" style="margin-top: 0.5rem;">
+          {{ range . }}
+          <div class="hp-contrast__check">
+            <span class="material-symbols-outlined hp-contrast__check-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span>{{ . | markdownify }}</span>
+          </div>
+          {{ end }}
+        </div>
+        {{ end }}
+        {{ with .button }}
+          {{ if .enable }}
+            <div class="hp-hero__actions" style="margin-top: 1.5rem;">
+              <a class="hp-btn hp-btn--primary" href="{{ if strings.HasPrefix .link "#" }}{{ .link }}{{ else }}{{ .link | absURL }}{{ end }}"
+                {{ if strings.HasPrefix .link "http" }}target="_blank" rel="noopener"{{ end }}>
+                {{ .label }}
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Call {{ partial "feit.html" "contact.telefoon" }}
+              </a>
+            </div>
+          {{ end }}
+        {{ end }}
+      </div>
+      <div class="hp-hero__visual" aria-hidden="true">
+        {{ partial "voor-wie/svg-audit-en.html" . }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+
+<!-- ─── TRUST BAR ─── -->
+{{ partial "trust-bar.html" . }}
+
+<!-- ─── OP DEZE PAGINA ─── -->
+{{ partial "pagina-nav.html" . }}
+
+<!-- ─── TL;DR CAPSULE ─── -->
+{{ partial "tldr-capsule.html" . }}
+
+
+<!-- ─── PAIN POINT / OLD WAY ─── -->
+<section class="hp-pain">
+  <div class="hp-container">
+    <div class="hp-pain__grid">
+      <div class="hp-pain__text">
+        <h2 class="hp-pain__title">
+          Only an external audit gives you
+          <span class="hp-pain__title-highlight">compliance you can prove</span>
+        </h2>
+        <p class="hp-pain__body">
+          The European Accessibility Act (EAA) and, for Dutch government, the
+          <span lang="nl">Besluit digitale toegankelijkheid overheid</span> (BDTO) ask for evidence.
+          An internal checklist, an automated scan or a training course does not give you that.
+          An external, independent audit does: in writing, verifiable, and linked to an action
+          plan per team.
+        </p>
+        <p class="hp-pain__body">
+          Without that file the legal risk remains:
+          <a href="https://www.acm.nl/nl/toegankelijkheid"
+             hreflang="nl"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="hp-pain__link">complaints to the ACM<span class="sr-only"> (in Dutch, opens in a new window)</span></a>,
+          the Dutch Authority for Consumers and Markets, claims from advocacy organisations,
+          damage to your reputation, and a product that visitors cannot use.
+        </p>
+      </div>
+
+      <div class="hp-pain__visuals">
+        <div class="hp-pain-card hp-pain-card--summary">
+          <span class="hp-pain-card__eyebrow">
+            <span class="material-symbols-outlined" aria-hidden="true">gavel</span>
+            ACM reporting duty
+          </span>
+          <h3 class="hp-pain-card__title">What the law asks of you</h3>
+          <ul class="hp-pain-card__list">
+            <li><strong>You must report</strong> to the ACM if you do not meet the accessibility requirements.</li>
+            <li><strong>Only exception:</strong> showing that it is "a disproportionate burden or a fundamental alteration".</li>
+            <li><strong>Supervision:</strong> the ACM checks compliance and confirms every report.</li>
+          </ul>
+          <a href="https://www.acm.nl/nl/toegankelijkheid/toegankelijkheid-van-e-handelsdiensten-en-elektronische-communicatiediensten/meldplicht-bij-niet-voldoen-aan-toegankelijkheid"
+             hreflang="nl"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="hp-pain-card__link">
+            Read the rules on acm.nl<span class="sr-only"> (in Dutch, opens in a new window)</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── VALUE PROPS ─── -->
+<section class="hp-vp" id="voorbeeldrapporten">
+  <div class="hp-container">
+
+    <div class="hp-vp__header">
+      <h2 class="hp-vp__section-title">What you get with an audit</h2>
+    </div>
+
+    <!-- VP 1: Het rapport -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-finding" aria-hidden="true">
+          <div class="hp-vp-finding__header">
+            <span class="hp-vp-finding__priority">Priority: high</span>
+            <span class="hp-vp-finding__element">Element <code>&lt;button&gt;</code></span>
+          </div>
+          <div class="hp-vp-finding__story">
+            <span class="hp-vp-finding__label">User story</span>
+            <p>
+              &ldquo;As a screen reader user I only hear <em>&lsquo;button&rsquo;</em>.
+              I don't know what happens when I activate it.&rdquo;
+            </p>
+          </div>
+          <div class="hp-vp-finding__code">
+            <span class="hp-vp-finding__label">Fix</span>
+            <pre><code>&lt;button aria-label="Read more"&gt;
+  &rarr;
+&lt;/button&gt;</code></pre>
+          </div>
+          <div class="hp-vp-finding__export">
+            <span class="hp-vp-finding__export-label">Export</span>
+            <span class="hp-vp-finding__export-btn">Jira</span>
+            <span class="hp-vp-finding__export-btn">GitHub</span>
+            <span class="hp-vp-finding__export-btn">PDF</span>
+          </div>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">The report</span>
+        <h3 class="hp-vp__title">A report your team can start on tomorrow</h3>
+        <p class="hp-vp__body">
+          Per component, not per WCAG criterion. Every finding gets a user story and a priority,
+          with a screenshot or code example where it helps. An action plan per team, a PDF
+          analysis of the findings for the manager, and findings you can export to Jira or GitHub.
+        </p>
+        <div class="hp-vp__examples">
+          <span class="hp-vp__examples-label">Example reports (in Dutch):</span>
+          <a href="https://www.properaccess.nl/rapporten/202512_veenweidenkrimpenerwaard.nl/" hreflang="nl" class="hp-vp__examples-link">Government</a>
+          <a href="https://www.properaccess.nl/rapporten/202512_museumvereniging_retest/" hreflang="nl" class="hp-vp__examples-link">Cultural sector</a>
+          <a href="https://www.properaccess.nl/rapporten/202602_financiereninnetwerken.nl/" hreflang="nl" class="hp-vp__examples-link">Business</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- VP 2: Handmatig getest -->
+    <div class="hp-vp__row hp-vp__row--reverse">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-methods" aria-hidden="true">
+          <span class="hp-vp-methods__label">Tested by hand with:</span>
+          <ul class="hp-vp-methods__list">
+            <li><span class="material-symbols-outlined" aria-hidden="true">record_voice_over</span> Screen reader (TalkBack and VoiceOver)</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">keyboard</span> External keyboard</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">zoom_in</span> Larger text</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">tab</span> Several devices</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">check_indeterminate_small</span> Forms with autofill</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">filter_center_focus</span> Focus order</li>
+          </ul>
+          <p class="hp-vp-methods__footer">Automated scans test none of this.</p>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">Our approach</span>
+        <h3 class="hp-vp__title">With every finding: the gestures to reproduce the problem yourself</h3>
+        <p class="hp-vp__body">
+          Nobody else does this. With every finding we explain which gestures and screen reader
+          commands reproduce the problem. Every report also includes instructions for the screen
+          reader of that platform: VoiceOver for iOS, TalkBack for Android. Your team fixes the
+          findings and learns to test for themselves.
+        </p>
+        <a href="/en/contact/" class="hp-btn hp-btn--primary">
+          Request a quote
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- VP 3: Vragen stellen met een strippenkaart -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-chat" aria-hidden="true">
+          <div class="hp-vp-chat__message hp-vp-chat__message--dev">
+            <span class="hp-vp-chat__avatar">JD</span>
+            <div class="hp-vp-chat__bubble">
+              <span class="hp-vp-chat__name">Jan &middot; Developer</span>
+              <p>Finding #14: contrast too low. Can you give me the exact ratio?</p>
+              <span class="hp-vp-chat__time">10:14</span>
+            </div>
+          </div>
+          <div class="hp-vp-chat__message hp-vp-chat__message--auditor">
+            <span class="hp-vp-chat__avatar hp-vp-chat__avatar--auditor">PA</span>
+            <div class="hp-vp-chat__bubble hp-vp-chat__bubble--auditor">
+              <span class="hp-vp-chat__name">Proper Access</span>
+              <p>Measured: <code>3.8:1</code>. WCAG AA requires <code>4.5:1</code> for body text. Fix: darker text or a lighter background.</p>
+              <span class="hp-vp-chat__time">10:16</span>
+            </div>
+          </div>
+          <div class="hp-vp-chat__typing">
+            <span class="hp-vp-chat__dot"></span>
+            <span class="hp-vp-chat__dot"></span>
+            <span class="hp-vp-chat__dot"></span>
+          </div>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">After the report</span>
+        <h3 class="hp-vp__title">Questions about your report? One credit per question</h3>
+        <p class="hp-vp__body">
+          Something unclear, or a finding you want to check? You ask with
+          <a href="/en/accessibility-credits/">accessibility credits</a>: one credit is one
+          question about one topic, {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question.
+          Follow-up questions in the same conversation cost nothing.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── HOW IT WORKS ─── -->
+<section class="hp-how"{{ if .Params.paginanav }} id="werkwijze"{{ end }}>
+  <div class="hp-container">
+
+    <div class="hp-how__header">
+      <h2 class="hp-how__title">
+        From first conversation to closed file in 3 steps
+      </h2>
+    </div>
+
+    <ol class="hp-how__grid">
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">1</span>
+        <h3 class="hp-how__step-title">Introduction + quote</h3>
+        <p class="hp-how__step-body">
+          In 30 minutes we discuss your site or app, your team, your deadlines and what you
+          already have. You get a clear quote within 2 working days. We have no standard price
+          list, but we do have fixed hourly rates.
+        </p>
+      </li>
+
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">2</span>
+        <h3 class="hp-how__step-title">Thorough audit</h3>
+        <p class="hp-how__step-body">
+          A senior auditor tests by hand. Six-eyes check. We simulate different disabilities
+          and listen to your website or app with a screen reader.
+        </p>
+      </li>
+
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">3</span>
+        <h3 class="hp-how__step-title">Report + re-check</h3>
+        <p class="hp-how__step-body">
+          You receive the report per component, with user stories, an action plan per team
+          and export buttons. After your fixes we do the re-check, to confirm that everything
+          works and to close the file.
+        </p>
+      </li>
+    </ol>
+
+    <div class="hp-how__cta">
+      <a href="/en/contact/" class="hp-btn hp-btn--primary">
+        Book an introductory call
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── SOCIAL PROOF ─── -->
+<section class="hp-proof"{{ if .Params.paginanav }} id="ervaring"{{ end }}>
+  <div class="hp-container">
+    <div class="hp-proof__header">
+      <h2 class="hp-proof__title">This is why {{ partial "feit.html" "track_record.opdrachtgevers" }} organisations choose us</h2>
+      <p class="hp-proof__intro">
+        From an app for the <a href="https://www.rijksmuseum.nl/en" lang="nl">Rijksmuseum</a>,
+        the national museum of the Netherlands, to the checkout of
+        <a href="https://www.jumbo.com" lang="nl">Jumbo</a>, a Dutch supermarket chain: we
+        deliver reports that teams can work with.
+      </p>
+    </div>
+
+    <div class="hp-proof__grid">
+      <div class="hp-proof__card hp-proof__card--stats">
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
+          <span class="hp-proof__stat-label">website audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">50+</span>
+          <span class="hp-proof__stat-label">app audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">63</span>
+          <span class="hp-proof__stat-label">organisations and companies</span>
+          <span class="hp-proof__stat-sub"><span lang="nl">Rijksmuseum</span> &middot; <span lang="nl">Jumbo</span> &middot; NRC &middot; Dutch provinces</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">4 in 10</span>
+          <span class="hp-proof__stat-label">clients come back for a second audit</span>
+        </div>
+        <p class="stats-peildatum">As of {{ partial "feit.html" "track_record.peildatum" }}.</p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--case">
+        <h3 class="hp-proof__case-title">Audit + re-check in one project</h3>
+        <p class="hp-proof__case-body">
+          Every audit ends with a re-check. We confirm that the fixes work, record compliance
+          so you can prove it, and close the file, ready for enforcement under the EAA or
+          the BDTO.
+        </p>
+        <p class="hp-proof__case-plus">
+          Including an <strong>online review meeting</strong> in which we go through the most
+          important findings together.
+        </p>
+        <p class="hp-proof__case-result">
+          <span class="material-symbols-outlined hp-proof__case-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">verified</span>
+          <span><strong>Result:</strong> compliance you can prove, in one project.</span>
+        </p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--quote">
+        <span class="material-symbols-outlined hp-proof__quote-icon" aria-hidden="true">format_quote</span>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            De retest was wat ons over de streep trok. Een audit zonder retest
+            is een audit zonder afsluiting.
+          </p>
+          <p class="hp-proof__quote-note"><span class="sr-only">Translation: </span>The re-check is what convinced us. An audit without a re-check is an audit without an end.</p>
+          <footer class="hp-proof__quote-attribution">
+            Compliance manager, Dutch government body
+          </footer>
+        </blockquote>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            Binnen 6 weken van nulmeting tot gesloten dossier. Minder gedoe
+            dan we vreesden.
+          </p>
+          <p class="hp-proof__quote-note"><span class="sr-only">Translation: </span>From baseline audit to closed file within 6 weeks. Less hassle than we feared.</p>
+          <footer class="hp-proof__quote-attribution">
+            Product owner, online shop
+          </footer>
+        </blockquote>
+        <p class="hp-proof__quote-note">Out of respect for their privacy, we leave out the names of our clients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── CONTENT (minimal) ─── -->
+<article class="offerte-content">
+  {{ .Content }}
+</article>
+
+
+<!-- ─── FAQ ─── -->
+{{ partial "faq-blok.html" (dict "page" . "kop" "Frequently asked questions") }}
+
+
+<!-- ─── CTA ─── -->
+{{ partial "call-to-action.html" . }}
+
+{{ end }}
