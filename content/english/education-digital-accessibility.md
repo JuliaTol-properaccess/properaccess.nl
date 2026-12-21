@@ -42,7 +42,7 @@ faqs:
   - question: "Does our institution fall under the BDTO or the EAA?"
     answer: "That depends on what your institution is in legal terms. Read [which law applies to your institution](#wet). If in doubt, ask a lawyer."
   - question: "Can you also train our teachers and editors?"
-    answer: "Yes. We give hands-on training on location, on accessible web content and on accessible PDFs from Word. We teach in English or Dutch. <a href=\"/trainen-van-webredactie/\" hreflang=\"nl\">See the training<span class=\"sr-only\"> (in Dutch)</span></a>."
+    answer: "Yes. We give hands-on training on location, on accessible web content and on accessible PDFs from Word. We teach in English or Dutch. <a href=\"/en/accessibility-training-web-editors/\">See the training</a>."
   - question: "How long does an audit take?"
     answer: "Usually 3 to 5 weeks from start to report. We plan around your deadline."
 
@@ -109,7 +109,7 @@ sections:
       title: "Do you fall under the BDTO?"
       text: "Then each digital channel needs its own accessibility statement in the <span lang=\"nl\">Register van Toegankelijkheidsverklaringen</span>, the public Dutch register: your website, learning environment, student portal and apps. The audit must follow WCAG-EM, and a report counts for 36 months."
       button: { label: "Draw up your statement for free (Dutch tool)", link: "/tools/toegankelijkheidsverklaring-wdo/" }
-    slot: "Under both laws lies the European standard EN 301 549. It refers to WCAG 2.1, levels A and AA. We test against WCAG 2.2, so with the 6 new criteria at those levels added. Want to know more? Read <a href=\"/digitale-toegankelijkheid/\" hreflang=\"nl\">what digital accessibility involves<span class=\"sr-only\"> (in Dutch)</span></a>."
+    slot: "Under both laws lies the European standard EN 301 549. It refers to WCAG 2.1, levels A and AA. We test against WCAG 2.2, so with the 6 new criteria at those levels added. Want to know more? Read <a href=\"/en/digital-accessibility/\">what digital accessibility involves</a>."
 
   - type: cards
     id: "werkwijze"

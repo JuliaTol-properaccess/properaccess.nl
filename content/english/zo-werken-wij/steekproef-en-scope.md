@@ -60,19 +60,19 @@ The standard. We test all 55 success criteria of WCAG 2.2 at level A and AA, on 
 
 Only the content, not the technology. Suitable when an external supplier is responsible for the technology and you cannot change it yourself. The technology then needs its own audit, which the supplier arranges. We test 33 success criteria. If we find a technical problem that falls within your supplier's audit, we report it to you separately, outside the report.
 
-<a href="/contentaudit/" hreflang="nl">Read about the content audit<span class="sr-only"> (in Dutch)</span> →</a>
+<a href="/en/content-audit/">Read about the content audit →</a>
 
 {{< /section-card >}}
 {{< section-card title="Technical audit" >}}
 
 For software suppliers and product teams who want a component, plug-in or complete platform tested. We test 48 success criteria: all of them except the criteria about multimedia and pure content.
 
-<a href="/techniekaudit/" hreflang="nl">Read about the technical audit<span class="sr-only"> (in Dutch)</span> →</a>
+<a href="/en/technical-audit/">Read about the technical audit →</a>
 
 {{< /section-card >}}
 {{< section-card title="Re-check" >}}
 
-A check of earlier findings, after you have fixed them. Dutch public bodies publish an accessibility statement with a status from A to E, and status A requires a re-check. What a re-check involves is on the page about the <a href="/hercontrole/" hreflang="nl">re-check<span class="sr-only"> (in Dutch)</span></a>.
+A check of earlier findings, after you have fixed them. Dutch public bodies publish an accessibility statement with a status from A to E, and status A requires a re-check. What a re-check involves is on the page about the <a href="/en/re-check/">re-check</a>.
 
 {{< /section-card >}}
 {{< /section-cards >}}

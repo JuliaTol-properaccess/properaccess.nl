@@ -1,7 +1,7 @@
 # Link columns of the large footer on /en/ (partial essentials/footer-groot.html).
-# Same columns as data/footer_groot.yaml (NL). Only pages that exist in English
-# are listed; each step of the plan "EN gelijk aan NL" adds its own pages here,
-# in the same place as in the Dutch file.
+# Same columns and order as data/footer_groot.yaml (NL). Only pages that exist in
+# English are listed. Left out because there is no English page: Government,
+# Municipalities, the BDTO statement generator, Academy and Clients.
 # The ACM, AFM, ILT and software-supplier pages exist only in English.
 # A link to a Dutch page gets taal: nl (hreflang plus a hidden "(in Dutch)").
 
@@ -9,25 +9,39 @@ kolommen:
   - titel: "Services"
     links:
       - { naam: "Accessibility audit", url: "/en/accessibility-audit/" }
+      - { naam: "Website monitoring", url: "/en/automated-monitoring/" }
       - { naam: "App audit", url: "/en/app-accessibility-audit/" }
-      - { naam: "Get in touch", url: "/en/contact/" }
+      - { naam: "Training for web editors", url: "/en/accessibility-training-web-editors/" }
+      - { naam: "Content audit", url: "/en/content-audit/" }
+      - { naam: "Technical audit", url: "/en/technical-audit/" }
+      - { naam: "Re-check", url: "/en/re-check/" }
+      - { naam: "Help with the EAA", url: "/en/help-with-european-accessibility-legislation/" }
+      - { naam: "Request a quote", url: "/en/request-a-quote/" }
 
   - titel: "Who we help"
     links:
+      - { naam: "Culture, sport and attractions", url: "/en/culture-sport-attractions-digital-accessibility/" }
       - { naam: "E-commerce", url: "/en/e-commerce-digital-accessibility/" }
+      - { naam: "Financial institutions", url: "/en/financial-institutions-digital-accessibility/" }
+      - { naam: "Digital agencies", url: "/en/digital-agency/" }
+      - { naam: "Education", url: "/en/education-digital-accessibility/" }
       - { naam: "Webshops and online services (ACM)", url: "/en/eaa-acm-e-commerce/" }
       - { naam: "Banks and financial services (AFM)", url: "/en/eaa-afm-financial-services/" }
       - { naam: "Passenger transport (ILT)", url: "/en/eaa-ilt-passenger-transport/" }
       - { naam: "Software suppliers to government", url: "/en/software-suppliers-dutch-government/" }
+      - { naam: "All sectors", url: "/en/sectors/" }
 
   - titel: "Tools"
     links:
       - { naam: "WCAG Radar", url: "/en/tools/wcag-radar/" }
       - { naam: "PDF tool", url: "https://pdf.properaccess.nl/taal/en?terug=/controleren" }
+      - { naam: "Accessibility statement (EAA)", url: "/en/tools/accessibility-statement-generator/" }
       - { naam: "All tools and quizzes", url: "/en/tools/" }
 
   - titel: "Knowledge"
     links:
+      - { naam: "Ask the assistant", url: "/en/#vraag" }
+      - { naam: "Digital accessibility", url: "/en/digital-accessibility/" }
       - { naam: "The European Accessibility Act", url: "/en/european-accessibility-act/" }
       - { naam: "Blog: WCAG explained", url: "/en/categories/wcag-explained/" }
       - { naam: "Blog: Dutch rules", url: "/en/categories/dutch-rules/" }
@@ -36,11 +50,13 @@ kolommen:
   - titel: "About us"
     links:
       - { naam: "About Proper Access", url: "/en/about-us/" }
+      - { naam: "How we work", url: "/en/how-we-work/" }
+      - { naam: "In the media", url: "/en/in-the-media/" }
+      - { naam: "Resellers", url: "/en/reseller-programme/" }
       - { naam: "Contact", url: "/en/contact/" }
       - { naam: "Portal", url: "https://portaal.properaccess.nl/" }
 
-# Not translated yet: these go to the Dutch pages (step 21 of the plan).
 juridisch:
-  - { naam: "Privacy", url: "/privacyverklaring/", taal: "nl" }
-  - { naam: "Terms and conditions", url: "/algemene-voorwaarden/", taal: "nl" }
-  - { naam: "Complaints procedure", url: "/klachtenregeling/", taal: "nl" }
+  - { naam: "Privacy", url: "/en/privacy-statement/" }
+  - { naam: "Terms and conditions", url: "/en/terms-and-conditions/" }
+  - { naam: "Complaints procedure", url: "/en/complaints-procedure/" }

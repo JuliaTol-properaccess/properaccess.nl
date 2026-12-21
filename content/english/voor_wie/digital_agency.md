@@ -150,7 +150,7 @@ An audit starts at around {{< feit prijzen.audit.eenvoudig >}} for a simple site
 around {{< feit prijzen.audit.complex >}} for a custom application with a lot of interaction,
 excluding 21% Dutch VAT. If you would rather train your own team than have every project
 audited, you can book a
-<a href="/training-devteams/" hreflang="nl">training for development teams<span class="sr-only"> (in Dutch)</span></a>.
+<a href="/en/accessibility-training-developers/">training for development teams</a>.
 If you work with us more often, look at the
 [reseller programme](/en/reseller-programme/).
 

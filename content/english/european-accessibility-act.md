@@ -96,7 +96,7 @@ Before that date, digital accessibility in the Netherlands was mainly an obligat
 [Besluit digitale toegankelijkheid overheid](https://wetten.overheid.nl/BWBR0040936) (in Dutch), the decree on digital accessibility for government from 2018. The EAA extends that obligation to companies.
 
 Want to know what to do in practice, from audit to fixing and accounting for it? See our
-[route for help with European accessibility legislation](/hulp-bij-europese-toegankelijkheidswetgeving/) (in Dutch).
+[route for help with European accessibility legislation](/en/help-with-european-accessibility-legislation/).
 
 There are two transition periods. Services that were already running on 28 June 2025 may continue until 28 June 2030 with products that already existed then. Self-service terminals that were already in use on that date may stay until the end of their economic life, with a maximum of twenty years. For a website or app you maintain today this means little: it is simply covered.
 
@@ -135,9 +135,9 @@ EN 301 549 sets out the accessibility requirements for ICT. The standard covers 
 {{< section-card title="Webshops and marketplaces" >}}
 Anything where a consumer can order and pay. When testing, the ACM goes through the whole checkout, from product in the basket to payment. [Accessibility for e-commerce](/en/e-commerce-digital-accessibility/) {{< /section-card >}}
 
-{{< section-card title="Ticketing, culture and attractions" >}} Ticket sales for events, museums, theatres and theme parks. Note: whether you fall under the EAA or the BDTO depends on what your organisation is in legal terms. [Accessibility for culture and attractions](/inclusie-cultuur-sport-en-attracties/) (in Dutch) {{< /section-card >}}
+{{< section-card title="Ticketing, culture and attractions" >}} Ticket sales for events, museums, theatres and theme parks. Note: whether you fall under the EAA or the BDTO depends on what your organisation is in legal terms. [Accessibility for culture and attractions](/en/culture-sport-attractions-digital-accessibility/) {{< /section-card >}}
 
-{{< section-card title="Banking, insurance and telecom" >}} Online banking, taking out insurance, phone and internet subscriptions. For banking services to consumers the regulator is the AFM, the Dutch Authority for the Financial Markets, and not the ACM. [Accessibility for financial institutions](/financiele-instellingen-digitale-toegankelijkheid/) (in Dutch)
+{{< section-card title="Banking, insurance and telecom" >}} Online banking, taking out insurance, phone and internet subscriptions. For banking services to consumers the regulator is the AFM, the Dutch Authority for the Financial Markets, and not the ACM. [Accessibility for financial institutions](/en/financial-institutions-digital-accessibility/)
 {{< /section-card >}}
 
 {{< section-card title="Booking travel and transport" >}}
@@ -146,7 +146,7 @@ Booking sites, travel apps and the sale of tickets. Supervision of passenger tra
 
 {{< section-card title="E-books, e-readers and streaming" >}}
 E-books and e-readers, services that give access to audiovisual media, and operating systems for consumer computers. EN 301 549 also sets requirements for the documentation you supply with it.
-[Technical audit](/techniekaudit/) (in Dutch)
+[Technical audit](/en/technical-audit/)
 {{< /section-card >}}
 
 {{< section-card title="Government body? Then the BDTO applies" >}} A government body or a body governed by public law falls under the Besluit digitale toegankelijkheid overheid. For your own website one or the other applies, never both. [Accessibility for government](/digitale-toegankelijkheid-overheid/) (in Dutch) {{< /section-card >}}
@@ -248,7 +248,7 @@ Up to 5 hours of manual checking by a senior auditor. For when you first want to
 If you cannot get further with a finding, you put the question to a senior auditor. One credit is one question about one topic; follow-up questions in the same thread cost nothing extra.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Re-check" prijs="First re-check included in the audit price" link="/hercontrole/" cta="See the re-check (in Dutch)" >}}
+{{< dienst-kaart title="Re-check" prijs="First re-check included in the audit price" link="/en/re-check/" cta="See the re-check" >}}
 We test the fixed findings again and record per finding whether the problem is gone. That is the evidence a regulator wants to see.
 {{< /dienst-kaart >}}
 
@@ -274,7 +274,7 @@ This guide was checked on **20 October 2026**. Legislation, standards and enforc
 
 {{< /section-full >}}
 
-{{< section-cards title="Further reading about the EAA" id="verder-lezen" bg="light" columns="3" noot="Looking for support along the whole route, from audit to accounting for it? See [help with digital accessibility](/hulp-bij-europese-toegankelijkheidswetgeving/) (in Dutch). The articles below are in Dutch." >}}
+{{< section-cards title="Further reading about the EAA" id="verder-lezen" bg="light" columns="3" noot="Looking for support along the whole route, from audit to accounting for it? See [help with digital accessibility](/en/help-with-european-accessibility-legislation/). The articles below are in Dutch." >}}
 
 {{< section-card title="Who it applies to and what it costs" >}}
 - [Does the EAA apply to my webshop?](/blog/geldt-de-eaa-voor-mijn-webshop/)

@@ -146,7 +146,7 @@ The Besluit digitale toegankelijkheid overheid has applied since 2018, to govern
 
 The statement has to be backed by an audit carried out following WCAG-EM, the evaluation method of the W3C. A report counts for 36 months; after that your status drops.
 
-[Read about the accessibility statement (in Dutch) →](/toegankelijkheidsverklaring/)
+[Read about the accessibility statement →](/en/accessibility-statement/)
 
 {{< /section-card >}}
 
@@ -180,7 +180,7 @@ Set your browser zoom to 400%, with Ctrl and + or with Cmd and + on a Mac. Does 
 
 {{< route-stap n="03" title="Let a free tool check along" >}}
 
-With the [WCAG Radar by Proper Access](/tools/wcag-radar/) (in Dutch) you run 50 checks, 29 of which are free and work without an account. For PDFs there is the [PDF tool](https://pdf.properaccess.nl/). A tool recognises about 30% of the success criteria, so this shows you the most obvious issues.
+With the [WCAG Radar by Proper Access](/en/tools/wcag-radar/) you run 50 checks, 29 of which are free and work without an account. For PDFs there is the [PDF tool](https://pdf.properaccess.nl/). A tool recognises about 30% of the success criteria, so this shows you the most obvious issues.
 
 {{< /route-stap >}}
 

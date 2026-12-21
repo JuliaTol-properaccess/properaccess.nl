@@ -128,10 +128,23 @@ index at [properaccess.nl/llms.txt](https://www.properaccess.nl/llms.txt).
 ## Audits
 
 - [Accessibility audit](https://www.properaccess.nl/en/accessibility-audit/): full audit of a website against WCAG 2.2 level AA and EN 301 549, reported per element, with screenshots and code examples. Three to five weeks from start to delivery
-- [App accessibility audit](https://www.properaccess.nl/en/app-accessibility-audit/): manual audit of an iOS or Android app on real devices with VoiceOver and TalkBack, against WCAG 2.2 and EN 301 549. {{ partial "feit.html" "prijzen.app_per_platform" }} per platform excluding VAT, a separate report per platform, no source code needed
+- [App accessibility audit](https://www.properaccess.nl/en/app-accessibility-audit/): manual audit of an iOS or Android app on real devices with VoiceOver and TalkBack, against WCAG 2.1 and EN 301 549. {{ partial "feit.html" "prijzen.app_per_platform" }} per platform excluding VAT, a separate report per platform, no source code needed
 - [Mini audit](https://www.properaccess.nl/en/mini-audit/): up to five hours of manual review by a senior auditor of technical, design and content issues, with advice and a project estimate. {{ partial "feit.html" "prijzen.mini_audit" }} excluding VAT, report within five working days
+- [Content audit](https://www.properaccess.nl/en/content-audit/): an audit of the content your editors manage: headings, alt texts, link texts, PDFs and forms, with explanations in plain language
+- [Technical audit](https://www.properaccess.nl/en/technical-audit/): a manual test of the technology of your platform against WCAG 2.2, with a report per element your development team can act on
+- [Re-check](https://www.properaccess.nl/en/re-check/): tests whether the findings from an earlier audit have been fixed correctly. The guideline is within 12 weeks of the audit
+- [Accessibility testing during development](https://www.properaccess.nl/en/accessibility-testing-during-development/): manual WCAG tests within your sprint while you build or redesign, with direct feedback for developers
+- [Automated monitoring](https://www.properaccess.nl/en/automated-monitoring/): a monthly measurement of your website. Accessibility in the base package, plus seven themes you can add
+- [All services](https://www.properaccess.nl/en/services/): audits, mini audits, training and ongoing support
+- [Request a quote](https://www.properaccess.nl/en/request-a-quote/): quote form for a WCAG audit of a website or app
+- [How we work](https://www.properaccess.nl/en/how-we-work/): from scope to re-check, how we carry out a WCAG audit step by step: [scope and sample](https://www.properaccess.nl/en/how-we-work/scope-and-sample/), [manual testing](https://www.properaccess.nl/en/how-we-work/manual-testing/), [the report](https://www.properaccess.nl/en/how-we-work/the-report/) and [support](https://www.properaccess.nl/en/how-we-work/support/)
 
 ## Legislation and regulators
+
+- [Digital accessibility](https://www.properaccess.nl/en/digital-accessibility/): what digital accessibility means, which Dutch law applies to you and how you work step by step towards an accessible website
+- [Accessibility statement](https://www.properaccess.nl/en/accessibility-statement/): government bodies and companies in the Netherlands both publish an accessibility statement, under different rules. Which route applies to you
+- [Accessibility statement under the EAA](https://www.properaccess.nl/en/accessibility-statement-eaa/): what the European Accessibility Act asks of companies selling in the Netherlands, and how to publish a statement on your own website
+- [Choosing an accessibility auditor](https://www.properaccess.nl/en/choosing-an-accessibility-auditor/): seven questions to ask before you choose an audit firm, about manual testing, WCAG-EM, the report, independence and support afterwards
 
 - [The European Accessibility Act in the Netherlands](https://www.properaccess.nl/en/european-accessibility-act/): what the EAA requires from companies serving consumers in the Netherlands, which standard applies, which of the six Dutch regulators supervises you, and what to do first
 - [Webshops and online services: the EAA and the ACM](https://www.properaccess.nl/en/eaa-acm-e-commerce/): what the Netherlands Authority for Consumers and Markets checks in webshops, apps and electronic communication services, what you must report and by when
@@ -141,24 +154,36 @@ index at [properaccess.nl/llms.txt](https://www.properaccess.nl/llms.txt).
 
 ## Sectors
 
+- [All sectors](https://www.properaccess.nl/en/sectors/): which law applies and what differs per sector
 - [The EAA for e-commerce and e-services](https://www.properaccess.nl/en/e-commerce-digital-accessibility/): the EAA has applied since 28 June 2025. Getting a webshop audited, avoiding complaints and penalties
+- [Financial institutions](https://www.properaccess.nl/en/financial-institutions-digital-accessibility/): the Dutch AFM supervises the EAA for banking services and financial e-commerce services. Manual testing of your website, customer portal and app against WCAG 2.2
+- [Culture, sport and attractions](https://www.properaccess.nl/en/culture-sport-attractions-digital-accessibility/): accessibility audits for museums, theatres, festivals and sports organisations in the Netherlands
+- [Education](https://www.properaccess.nl/en/education-digital-accessibility/): manual testing of learning environments, exam environments and e-learning, the way a student with a disability uses them
+- [Digital agencies](https://www.properaccess.nl/en/digital-agency/): audits, code reviews and training for agencies whose clients must meet EN 301 549
 
 ## Support
 
 - [Accessibility credits](https://www.properaccess.nl/en/accessibility-credits/): buy a bundle of credits and ask a senior auditor a question whenever you need one. One credit is one question on one topic. No audit required
+- [Help with European accessibility legislation](https://www.properaccess.nl/en/help-with-european-accessibility-legislation/): which law applies to you, what complying takes in practice, and who does which step, from audit to accountability
+- [Accessibility subscription](https://www.properaccess.nl/en/accessibility-subscription/): for organisations with 5 or more websites or apps: audits, re-checks, training and unlimited access to our tools
+- [Accessibility training for web editors](https://www.properaccess.nl/en/accessibility-training-web-editors/): hands-on training on accessible web content and PDFs, in English or Dutch, up to 8 participants
+- [Accessibility training for developers](https://www.properaccess.nl/en/accessibility-training-developers/): practical WCAG training for development teams, in English or Dutch
 
 ## Free tools
 
 - [WCAG Radar](https://www.properaccess.nl/en/tools/wcag-radar/): bookmarklet and browser extension for Chrome and Firefox, with three tabs (Editors, Designer, Developer) that show live, on the page you are looking at, whether alt text, headings, link text, labels, contrast, use of colour, focus, target size, text spacing, ARIA and tab order hold up. Runs locally in your browser, works behind a login and on localhost. The free version does 29 of the 50 checks, without an account. The tool itself runs on our English tool site [wcagtoolkit.com](https://wcagtoolkit.com)
 - [All tools](https://www.properaccess.nl/en/tools/): the full list
 - [Colour contrast checker](https://www.properaccess.nl/en/tools/colour-contrast-checker/): enter two colours and see whether the combination meets WCAG 2.2 level AA and AAA
-- [PDF accessibility checker](https://www.properaccess.nl/en/tools/pdf-checker/): which accessibility problems are in your PDF. No account, and the file is deleted as soon as the check is done
+- [PDF accessibility checker](https://www.properaccess.nl/en/tools/pdf-accessibility/): which accessibility problems are in your PDF. No account, and the file is deleted as soon as the check is done
 - [Alt text decision tree](https://www.properaccess.nl/en/tools/alt-text-decision-tree/): which alt text belongs to which type of image
 - [Error messages reference](https://www.properaccess.nl/en/tools/error-messages/): examples of accessible error messages per form field type
 - [ARIA roles and attributes reference](https://www.properaccess.nl/en/tools/aria-reference/): descriptions, supported attributes, HTML equivalents and code examples
 - [Text spacing check](https://www.properaccess.nl/en/tools/text-spacing-check/): whether your text stays readable when visitors add more space between letters, words and lines
 - [Accessibility quiz for developers](https://www.properaccess.nl/en/tools/quiz-developers/): 20 real-world scenarios with interactive demos and source code
 - [Accessibility quiz for web editors](https://www.properaccess.nl/en/tools/quiz-web-editors/): 20 questions for editors who publish content
+- [Barrier check](https://www.properaccess.nl/en/tools/barrier-check/): enter the address of a page and see on a screenshot which parts someone using a screen reader, or someone with low vision, cannot use. Free, no account
+- [Success criteria by disability](https://www.properaccess.nl/en/tools/success-criteria-by-disability/): the WCAG 2.2 success criteria grouped by type of disability
+- [Accessibility statement generator](https://www.properaccess.nl/en/tools/accessibility-statement-generator/): generate an accessibility statement for your company under the European Accessibility Act, in English or Dutch. Free, no account
 - [Accessibility quiz for museums](https://www.properaccess.nl/en/tools/quiz-museum/): 20 questions for editors in the cultural sector
 
 ## Accessible PDFs
@@ -182,6 +207,8 @@ Articles per part of a PDF: what it is, why a screen reader needs it and how to 
 ## About us
 
 - [About Proper Access](https://www.properaccess.nl/en/about-us/): an independent audit firm in {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}. A team of 10, IAAP WAS-certified, more than {{ partial "feit.html" "track_record.audits" }} audits of websites and apps since {{ partial "feit.html" "track_record.sinds" }}
+- [Community](https://www.properaccess.nl/en/community/): a members-only website with a forum, knowledge base, online training and a weekly Q&A session. The Community is in Dutch
+- [In the media](https://www.properaccess.nl/en/in-the-media/): publications, interviews and mentions of Proper Access and its founder Julia Tol
 - [Contact](https://www.properaccess.nl/en/contact/): {{ partial "feit.html" "contact.telefoon" }}
 
 ## Blog

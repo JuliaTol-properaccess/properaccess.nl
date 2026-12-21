@@ -64,14 +64,14 @@ With the subscription you get one fixed partner who knows all your websites and 
 
 Semantic HTML, ARIA, keyboard navigation, focus management and testing with screen readers. Based on your own code, not generic slides.
 
-<a href="/training-devteams/" hreflang="nl">More about the development team training<span class="sr-only"> (in Dutch)</span> →</a>
+<a href="/en/accessibility-training-developers/">More about the development team training →</a>
 
 {{< /section-card >}}
 {{< section-card title="Training for web editors" >}}
 
 Headings, alt text, link text, tables, colour contrast and accessible PDFs. Based on your own content, hands-on and interactive.
 
-<a href="/trainen-van-webredactie/" hreflang="nl">More about the web editor training<span class="sr-only"> (in Dutch)</span> →</a>
+<a href="/en/accessibility-training-web-editors/">More about the web editor training →</a>
 
 {{< /section-card >}}
 {{< section-card title="Unlimited access to our tools" >}}

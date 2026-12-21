@@ -145,7 +145,7 @@ Since {{< feit track_record.sinds >}} we have worked with product owners, digita
 
 Small changes make a big difference. Visitors who buy tickets on their own for the first time. People with a disability who can use an online collection in full. Teams that work towards compliance with the European Accessibility Act (EAA) step by step, without pressure at the last minute. That is why we do this work.
 
-Still choosing a firm? On <a href="/auditbureau-kiezen/" hreflang="nl">how to choose an audit firm<span class="sr-only"> (in Dutch)</span></a> we list seven questions you can ask us and every other firm you talk to. If you choose another firm because it answers the questions better, that is a good outcome.
+Still choosing a firm? On <a href="/en/choosing-an-accessibility-auditor/">how to choose an audit firm</a> we list seven questions you can ask us and every other firm you talk to. If you choose another firm because it answers the questions better, that is a good outcome.
 
 {{< /section-full >}}
 

@@ -147,7 +147,7 @@ same from the outside can fall under different laws. In the introductory call we
 at which of the two applies.
 
 Whichever law it is, the requirements for your website stay the same. What they involve is on
-our page about <a href="/digitale-toegankelijkheid/" hreflang="nl">digital accessibility<span class="sr-only"> (in Dutch)</span></a>.
+our page about <a href="/en/digital-accessibility/">digital accessibility</a>.
 
 Apart from both laws, more and more funders ask for an accessibility section in a grant
 application. An audit report with a date and a method is useful for that; a result from a free
@@ -162,7 +162,7 @@ ticketing, a collection and a login. We price an app audit per platform. All amo
 If you first want to know where you stand, a [mini audit](/en/mini-audit/) of
 {{< feit prijzen.mini_audit >}} is the place to start. If your website builder handles the
 technology and you only manage the texts, images and PDFs yourself, a
-<a href="/contentaudit/" hreflang="nl">content audit<span class="sr-only"> (in Dutch)</span></a>
+<a href="/en/content-audit/">content audit</a>
 may be the answer. We only do a content audit when the technology has also been audited, by us
 or by your builder, because a statement needs evidence about the whole website and not only
 about the editorial layer.

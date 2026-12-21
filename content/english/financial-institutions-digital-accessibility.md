@@ -104,6 +104,6 @@ Following WCAG-EM, a senior auditor puts together a sample and goes through the 
 You receive the report per component, with a CSV file and screenshots. In a debrief we go through the findings with your team and your suppliers.
 {{< /route-stap >}}
 {{< route-stap n="4" title="Fixes and re-check" >}}
-While you fix, you put questions to the auditor using [accessibility credits](/en/accessibility-credits/). Afterwards a <a href="/hercontrole/" hreflang="nl">re-check<span class="sr-only"> (in Dutch)</span></a> records per finding that the problem is gone; the first re-check is included in the price of the audit.
+While you fix, you put questions to the auditor using [accessibility credits](/en/accessibility-credits/). Afterwards a <a href="/en/re-check/">re-check</a> records per finding that the problem is gone; the first re-check is included in the price of the audit.
 {{< /route-stap >}}
 {{< /section-route >}}
