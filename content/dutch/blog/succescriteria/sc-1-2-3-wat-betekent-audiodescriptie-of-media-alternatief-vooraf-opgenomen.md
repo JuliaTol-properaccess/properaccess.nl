@@ -2,7 +2,7 @@
 title: "1.2.3 - Wat betekent “Audiodescriptie of media-alternatief (vooraf opgenomen)”?"
 date: 2025-05-18
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
 tags:

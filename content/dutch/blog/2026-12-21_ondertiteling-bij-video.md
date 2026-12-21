@@ -4,7 +4,7 @@ meta_title: "Ondertiteling bij video volgens WCAG | Proper Access"
 date: 2026-12-21
 slug: "ondertiteling-bij-video"
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
 tags:

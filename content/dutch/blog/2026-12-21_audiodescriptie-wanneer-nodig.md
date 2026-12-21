@@ -4,7 +4,7 @@ meta_title: "Audiodescriptie bij video en animatie | Proper Access"
 date: 2026-12-21
 slug: "audiodescriptie-wanneer-nodig"
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
   - "manager"

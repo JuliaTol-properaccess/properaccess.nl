@@ -4,7 +4,7 @@ meta_title: "YouTube-video op je website en WCAG | Proper Access"
 date: 2026-12-21
 slug: "video-via-youtube-en-de-videospeler"
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
   - "manager"

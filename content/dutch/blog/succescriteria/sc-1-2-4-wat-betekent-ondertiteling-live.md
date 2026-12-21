@@ -2,7 +2,7 @@
 title: 'SC 1.2.4 - Wat betekent "Ondertiteling (live)"'
 date: 2025-05-18
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
 tags:

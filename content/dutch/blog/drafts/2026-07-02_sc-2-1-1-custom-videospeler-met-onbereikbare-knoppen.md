@@ -4,7 +4,7 @@ date: 2026-08-25
 slug: "sc-2-1-1-custom-videospeler-met-onbereikbare-knoppen"
 categories:
   - "toetsenbord-en-focus"
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "developer"
 tags:

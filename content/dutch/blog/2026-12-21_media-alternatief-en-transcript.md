@@ -4,7 +4,7 @@ meta_title: "Media-alternatief en transcript bij video | Proper Access"
 date: 2026-12-21
 slug: "media-alternatief-en-transcript"
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
 tags:

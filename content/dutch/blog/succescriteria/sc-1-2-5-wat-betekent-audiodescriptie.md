@@ -2,7 +2,7 @@
 title: '1.2.5 - Wat betekent "Audiodescriptie"?'
 date: 2025-05-18
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
 tags:
