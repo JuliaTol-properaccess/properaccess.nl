@@ -7,6 +7,7 @@ hide_cta: true
 date: 2026-08-30
 slug: "digitale-toegankelijkheid"
 url: "/digitale-toegankelijkheid/"
+translationKey: "digitale-toegankelijkheid"
 description: "Wat digitale toegankelijkheid betekent, welke wet voor jou geldt en hoe je stap voor stap naar een toegankelijke website werkt."
 keywords:
   - digitale toegankelijkheid

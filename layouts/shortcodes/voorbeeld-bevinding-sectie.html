@@ -8,7 +8,12 @@
       <h2 class="hp-heading-lg" style="margin-bottom: 1.5rem;">{{ $title }}</h2>
       <div class="section-full__content">
         <p>{{ $intro }}</p>
+        {{/* Op een Engelse pagina de Engelse voorbeeldbevinding, zodra die partial bestaat. */}}
+        {{ if and (eq site.Language.Lang "en") (templates.Exists "partials/voorbeeld-bevinding-en.html") }}
+        {{ partial "voorbeeld-bevinding-en.html" . }}
+        {{ else }}
         {{ partial "voorbeeld-bevinding.html" . }}
+        {{ end }}
       </div>
     </div>
   </div>
