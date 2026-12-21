@@ -65,7 +65,7 @@ faqs:
   - question: "Wat is digitale toegankelijkheid in één zin?"
     answer: "Je website, app of document is digitaal toegankelijk als iemand hem ook kan gebruiken zonder muis, zonder scherm of met sterk vergrote tekst. De internationale standaard die dat uitwerkt heet WCAG. Versie 2.2 telt 55 succescriteria op de niveaus A en AA samen."
   - question: "Is mijn website verplicht toegankelijk?"
-    answer: "Dat hangt af van wat je organisatie is. Overheidsinstanties en publiekrechtelijke instellingen vallen onder het Besluit digitale toegankelijkheid overheid, dat sinds 2018 geldt. Commerciële bedrijven die digitale diensten aan consumenten leveren vallen onder de European Accessibility Act, die sinds 28 juni 2025 wordt toegepast. Voor je eigen website of app geldt het ene of het andere, nooit allebei."
+    answer: "Dat hangt af van wat je organisatie is. Overheidsinstanties en publiekrechtelijke instellingen vallen onder het Besluit digitale toegankelijkheid overheid, dat sinds 2018 geldt. Commerciële bedrijven die de producten en diensten uit de richtlijn aan consumenten leveren, zoals webshops, bankieren, reizen boeken, e-books en telecom, vallen onder de European Accessibility Act, die sinds 28 juni 2025 wordt toegepast. Voor je eigen website of app geldt het ene of het andere, nooit allebei."
   - question: "Wat is het verschil tussen WCAG en de wet?"
     answer: "WCAG is de standaard, de wet verwijst ernaar. Onder beide Nederlandse regimes ligt EN 301 549, de Europese norm voor toegankelijkheid van ICT. Die norm verwijst in versie V3.2.1 naar WCAG 2.1 niveau A en AA. Wij toetsen aan WCAG 2.2, als extra service boven de geldende norm."
   - question: "Kan ik zelf testen of mijn website toegankelijk is?"
@@ -146,7 +146,7 @@ Werkt het samen met hulpsoftware, ook met de versie van volgend jaar? Dat vraagt
 
 Het Besluit digitale toegankelijkheid overheid geldt sinds 2018, voor overheidsinstanties en publiekrechtelijke instellingen. Elk digitaal kanaal heeft een eigen toegankelijkheidsverklaring nodig in het Register: de hoofdwebsite, subsites, formulieren, portalen achter een inlog en apps staan er los van elkaar in.
 
-Onder die verklaring hoort onderzoek met een goed gedocumenteerde evaluatiemethode: WCAG-EM of gelijkwaardig. Een rapport telt 36 maanden mee; daarna zakt je status.
+Onder die verklaring hoort onderzoek volgens WCAG-EM, de evaluatiemethode van het W3C. Een rapport telt 36 maanden mee; daarna zakt je status.
 
 [Lees over de toegankelijkheidsverklaring →](/toegankelijkheidsverklaring/)
 
@@ -188,7 +188,7 @@ Met de [WCAG Radar van Proper Access](/tools/wcag-radar/) loop je 50 checks lang
 
 {{< route-stap n="04" title="Laat de rest met de hand testen" >}}
 
-Of een foutmelding echt wordt voorgelezen, of je met alleen het toetsenbord door een bestelproces komt en er ook weer uit, en of een alt-tekst klopt met de foto: daar is een mens voor nodig, met een schermlezer erbij. Moet je het ook kunnen aantonen richting het Register of een toezichthouder, dan hoort daar een [toegankelijkheidsonderzoek](/toegankelijkheidsonderzoek/) bij.
+Of een foutmelding echt wordt voorgelezen, of je met alleen het toetsenbord door een bestelproces komt en er ook weer uit, en of een alt-tekst klopt met de foto: daar is een mens voor nodig, met een schermlezer erbij. Moet je het ook kunnen aantonen richting het Register of een toezichthouder, dan heb je een volledig onderzoek volgens WCAG-EM nodig. Dat mag je in eigen beheer doen of [door ons laten doen](/toegankelijkheidsonderzoek/).
 
 {{< /route-stap >}}
 
