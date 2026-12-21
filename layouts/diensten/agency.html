@@ -32,7 +32,7 @@
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
               <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
-                Bel {{ partial "feit.html" "contact.telefoon" }}
+                {{ cond (eq site.Language.Lang "en") "Call" "Bel" }} {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}

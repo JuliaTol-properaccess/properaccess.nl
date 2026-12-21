@@ -1,0 +1,251 @@
+{{ define "main" }}
+{{/* Engelse kopie van voor_wie/reseller.html. Wijzig design in beide. */}}
+{{- $auditGem := site.Data.feiten.prijzen.audit.gemiddeld -}}
+{{- $commissie := printf "€\u00a0%s" (lang.FormatNumberCustom 0 (math.Round (mul $auditGem 0.07)) "- . ,") -}}
+{{ $julia := resources.Get "images/julia.webp" }}
+{{ partial "reseller-stijl.html" . }}
+
+{{ $check := `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>` | safeHTML }}
+
+<div class="rs">
+
+<section class="rs-hero">
+  <div class="rs-w">
+    <div>
+      <nav class="rs-crumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/en/sectors/">Who we help</a></li>
+          <li aria-current="page">Resellers</li>
+        </ol>
+      </nav>
+      <div class="rs-lbl rs-eyebrow"><span aria-hidden="true"></span>Reseller programme</div>
+      <h1 class="rs-h1">Your clients need an accessibility audit. <span>We do the work.</span></h1>
+      <p class="rs-hero__p">Your clients must comply with the European Accessibility Act. A WCAG audit is specialist work, and that work does not have to sit in your team.</p>
+      <p class="rs-hero__p rs-hero__p--last">You offer the audit as part of your own services. <b>You earn 7% on it.</b></p>
+      <div class="rs-actions">
+        <a class="rs-btn" href="/en/contact/">Book a 20-minute call</a>
+        <a class="rs-btn rs-btn--ghost" href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">Call {{ partial "feit.html" "contact.telefoon" }}</a>
+      </div>
+      <div class="rs-person">
+        {{ with $julia }}<img src="{{ .RelPermalink }}" alt="" width="52" height="52" loading="lazy">{{ end }}
+        <div>You talk directly to <b>Julia Tol</b>, senior auditor.<br>No account manager in between.</div>
+      </div>
+    </div>
+
+    <div class="rs-who" role="group" aria-label="Who does what in the reseller programme">
+      <div class="rs-who__top">
+        <p class="rs-who__lbl">Your agency</p>
+        <ol>
+          <li><span aria-hidden="true">1</span>Spot a client</li>
+          <li><span aria-hidden="true">2</span>Send an email</li>
+          <li><span aria-hidden="true">3</span>Send the invoice</li>
+        </ol>
+      </div>
+      <div class="rs-who__bottom">
+        <p class="rs-who__lbl">Proper Access</p>
+        <ul>
+          <li>Intake &amp; planning</li>
+          <li>Carry out the audit</li>
+          <li>Deliver the report</li>
+          <li>Review meeting</li>
+          <li>Answer questions</li>
+        </ul>
+      </div>
+      <div class="rs-who__pay">
+        <span class="k">You receive</span>
+        <span class="v">7%</span>
+        <span class="s">commission per assignment · approx. {{ $commissie }} per audit</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rs-stats">
+  <ul>
+    <li><span>900+</span>audits carried out</li>
+    <li><span>63</span>clients</li>
+    <li><span>40%</span>repeat clients</li>
+    <li><span>{{ partial "feit.html" "track_record.sinds" }}</span>active since</li>
+  </ul>
+</div>
+
+{{ partial "pagina-nav.html" . }}
+
+<section class="rs-sec" id="hoe-werkt-het">
+  <div class="rs-w">
+    <div class="rs-intro2">
+      <div>
+        <div class="rs-lbl">How does it work?</div>
+        <h2 class="rs-h2">You refer. We take over.</h2>
+      </div>
+      <p class="rs-p">Intake, planning, audit, report and review meeting: all communication with your client goes through us. <b>The only thing you do is send the invoice.</b></p>
+    </div>
+    <div class="rs-cards">
+      <article class="rs-card">
+        <h3>Ready-made materials</h3>
+        <ul>
+          <li>{{ $check }}A landing page in your house style</li>
+          <li>{{ $check }}A sample report to show to clients</li>
+          <li>{{ $check }}An FAQ document for your account managers</li>
+          <li>{{ $check }}Text for your newsletter</li>
+        </ul>
+      </article>
+      <article class="rs-card">
+        <h3>Ongoing content</h3>
+        <ul>
+          <li>{{ $check }}A blog article for your blog every month, written by us</li>
+          <li>{{ $check }}An EAA and WCAG update every quarter to forward to clients</li>
+        </ul>
+      </article>
+      <article class="rs-card">
+        <h3>Commission</h3>
+        <ul>
+          <li>{{ $check }}7% of the assignment value, in the first year</li>
+          <li>{{ $check }}On average around {{ $commissie }} per audit</li>
+          <li>{{ $check }}No minimum, no commitment</li>
+        </ul>
+      </article>
+      <article class="rs-card">
+        <h3>No work for you</h3>
+        <ul>
+          <li>{{ $check }}All communication with the end client goes through us</li>
+          <li>{{ $check }}We do the intake, planning, audit and delivery</li>
+          <li>{{ $check }}We answer all questions about the report</li>
+          <li>{{ $check }}The report is issued under the name Proper Access</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rs-dark rs-calc" id="rekenvoorbeeld">
+  <div class="rs-w">
+    <div>
+      <div class="rs-lbl">Example calculation</div>
+      <h2 class="rs-h2">What does it earn you?</h2>
+      <p class="rs-p">An average audit costs around {{ partial "feit.html" "prijzen.audit.gemiddeld" }}. You receive 7% of the assignment value, during the first year.</p>
+    </div>
+    <div class="rs-calc__box">
+      <label for="pa-audits">Referred audits per year<span class="rs-calc__n" id="pa-audits-n">6</span></label>
+      <input id="pa-audits" type="range" min="1" max="24" step="1" value="6">
+      <div class="rs-calc__res">
+        <span class="k" id="pa-commissie-lbl">Your commission</span>
+        <output for="pa-audits" id="pa-commissie" aria-labelledby="pa-commissie-lbl" aria-live="polite">€&nbsp;{{ lang.FormatNumberCustom 0 (math.Round (mul $auditGem 6 0.07)) "- . ," }}</output>
+      </div>
+      <p class="rs-calc__note">Estimate based on {{ partial "feit.html" "prijzen.audit.gemiddeld" }} per audit. The actual assignment value differs per website.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rs-sec rs-steps-sec" id="in-de-praktijk">
+  <div class="rs-w">
+    <div class="rs-head">
+      <div class="rs-lbl">In practice</div>
+      <h2 class="rs-h2">Six steps. Three of them are yours.</h2>
+    </div>
+    <ol class="rs-steps">
+      {{ $steps := slice
+        (dict "jij" true "t" "Spot" "p" "You notice that accessibility is an issue for a client. Or your client raises it.")
+        (dict "jij" true "t" "Refer" "p" "You send us a short email with the client name and the URL. That is all.")
+        (dict "jij" false "t" "We take over" "p" "Intake, planning, the audit and delivery of the report.")
+        (dict "jij" false "t" "Delivery" "p" "The report is issued under the name Proper Access. We answer all questions from the end client.")
+        (dict "jij" true "t" "Invoicing" "p" "You send the invoice to your client and receive 7% commission on the assignment value.")
+        (dict "jij" false "t" "Ongoing" "p" "Every month you receive a blog article, and every quarter an EAA and WCAG update for your clients.")
+      }}
+      {{ range $i, $s := $steps }}
+      <li class="rs-step{{ if $s.jij }} rs-step--jij{{ end }}">
+        <div class="rs-step__top"><span class="rs-step__num" aria-hidden="true">{{ add $i 1 }}</span><span class="rs-step__tag">{{ if $s.jij }}You{{ else }}Proper Access{{ end }}</span></div>
+        <h3>{{ $s.t }}</h3>
+        <p>{{ $s.p }}</p>
+      </li>
+      {{ end }}
+    </ol>
+
+    <div class="rs-free">
+      <div>
+        <div class="rs-lbl">First client</div>
+        <h3>The first mini audit is free.</h3>
+        <p>So you can show the service to one of your clients, without risk.</p>
+      </div>
+      <a class="rs-btn" href="/en/contact/">Book a 20-minute call <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="rs-sec rs-about" id="over-proper-access">
+  <div class="rs-w">
+    <div>
+      <div class="rs-lbl">About Proper Access</div>
+      <h2 class="rs-h2">A report per element. Not per success criterion.</h2>
+      <p class="rs-p">We specialise in digital accessibility audits and have carried out 900+, for clients including the <a href="https://www.rijksmuseum.nl/en" rel="noopener">Rijksmuseum</a>, the national museum of the Netherlands, <a href="https://www.noord-holland.nl/" lang="nl" rel="noopener">Provincie Noord-Holland</a>, the provincial government of North Holland, and <a href="https://www.nrc.nl/" lang="nl" rel="noopener">NRC</a>, a Dutch national newspaper.</p>
+      <p class="rs-p">A senior auditor carries out the audit, a second auditor does the internal review. So your client's developers know straight away what they need to change.</p>
+    </div>
+    <div>
+      <h2 class="rs-lbl" id="vragen" style="margin:0">Questions</h2>
+      <div class="rs-faq">
+        {{ $faqs := slice
+          (slice "What does it cost me to take part?" "Nothing. There are no costs, no minimum number of assignments and no commitment. You refer a client when it suits you.")
+          (slice "How much do I earn per audit?" (printf "7%% of the assignment value, during the first year. With an average audit of around %s, that is about %s per assignment." (partial "feit.html" "prijzen.audit.gemiddeld") $commissie))
+          (slice "Do I have to do anything after referring?" "No. We take over completely: intake, planning, the audit, delivery and the review meeting. The only thing you do is send the invoice to your client.")
+          (slice "Is the report issued under my name?" "No, the report is issued under the name Proper Access. That way it is clear to everyone who carried out the audit and who is responsible for the content.")
+          (slice "Can I try the service first?" "Yes. The first mini audit for one of your clients is free. So you can demonstrate the service without risk.")
+          (slice "Who does the work?" "A senior auditor carries out the audit and a second auditor does the internal review. Once the report is ready, your client can go straight to the auditor with questions about the content.")
+        }}
+        {{ range $i, $f := $faqs }}
+        <div class="rs-faq__item">
+          <h3>
+            <button type="button" aria-expanded="true" aria-controls="rs-faq-{{ $i }}">
+              <span>{{ index $f 0 }}</span><span class="rs-faq__icon" aria-hidden="true">–</span>
+            </button>
+          </h3>
+          <p class="rs-faq__a" id="rs-faq-{{ $i }}">{{ index $f 1 }}</p>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rs-dark rs-end" id="kennismaken">
+  <div class="rs-w">
+    <div>
+      <div class="rs-lbl">20 minutes · no obligation</div>
+      <h2 class="rs-h2">Want to know if it fits your agency?</h2>
+      <p class="rs-p">We go through the programme together and look at which clients qualify.</p>
+    </div>
+    <div class="rs-end__cta">
+      <a class="rs-btn" href="/en/contact/">Book a 20-minute call</a>
+      <span>Or call directly: <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a></span>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script>
+(function () {
+  var r = document.getElementById('pa-audits');
+  if (r) {
+    var n = document.getElementById('pa-audits-n'), o = document.getElementById('pa-commissie');
+    r.addEventListener('input', function () {
+      n.textContent = r.value;
+      o.textContent = '€ ' + Math.round(r.value * {{ $auditGem }} * 0.07).toLocaleString('en-GB');
+    });
+  }
+  var btns = document.querySelectorAll('.rs-faq button');
+  function set(b, open) {
+    b.setAttribute('aria-expanded', open);
+    b.querySelector('.rs-faq__icon').textContent = open ? '–' : '+';
+    document.getElementById(b.getAttribute('aria-controls')).hidden = !open;
+  }
+  btns.forEach(function (b, i) {
+    set(b, i === 0);
+    b.addEventListener('click', function () {
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      btns.forEach(function (x) { set(x, false); });
+      set(b, open);
+    });
+  });
+})();
+</script>
+{{ end }}

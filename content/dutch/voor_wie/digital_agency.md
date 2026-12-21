@@ -5,6 +5,7 @@ meta_title: "Toegankelijkheidsaudits voor digital agencies | Proper Access"
 date: 2022-01-26
 slug: "digital-agency"
 url: "/digital-agency/"
+translationKey: "digital-agency"
 aliases:
   - /digital_agency/
   - /samenwerken-proper-access/

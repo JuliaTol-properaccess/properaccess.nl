@@ -1,0 +1,590 @@
+{{ define "main" }}
+{{/* Engelse kopie van financieel.html. Wijzig design in beide. */}}
+
+<!-- ─── HERO ─── -->
+{{ with .Params.banner }}
+<section class="hp-hero">
+  <div class="hp-container">
+    <div class="hp-hero__grid">
+      <div class="hp-hero__text">
+        <span class="hp-hero__badge">{{ .badge | default "EAA and AFM supervision" }}</span>
+        <h1 class="hp-hero__title">{{ .title | markdownify }}</h1>
+        <p class="hp-hero__subtitle">{{ .content | markdownify }}</p>
+        {{ with .bullets }}
+        <div class="hp-contrast__checks" style="margin-top: 0.25rem;">
+          {{ range . }}
+          <div class="hp-contrast__check">
+            <span class="material-symbols-outlined hp-contrast__check-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span>{{ . | markdownify }}</span>
+          </div>
+          {{ end }}
+        </div>
+        {{ end }}
+        {{ with .button }}
+          {{ if .enable }}
+            <div class="hp-hero__actions">
+              <a class="hp-btn hp-btn--primary" href="{{ .link | absURL }}">
+                {{ .label }}
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Call {{ partial "feit.html" "contact.telefoon" }}
+              </a>
+            </div>
+          {{ end }}
+        {{ end }}
+        <p class="hp-hero__fud">Reply within {{ partial "feit.html" "reactietermijn" }} &middot; quote within 2 business days &middot; every quote is tailored to your situation</p>
+      </div>
+      <div class="hp-hero__visual" aria-hidden="true">
+        {{ partial "voor-wie/svg-financieel.html" . }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ partial "tldr-capsule.html" . }}
+
+<!-- ─── TRUST BAR ─── -->
+{{/* Eigen weergave: elke naam linkt naar de site van de klant (lang="nl") met een korte uitleg erachter. */}}
+{{ with .Params.trust }}
+<section class="hp-trust">
+  <div class="hp-container">
+    <p class="hp-trust__label">{{ .label }}</p>
+    <div class="hp-trust__names">
+      {{ range .names }}
+        {{ if reflect.IsMap . }}
+          <span style="white-space: normal; text-align: center;"><a href="{{ .url }}" lang="nl" rel="noopener">{{ .naam }}</a>{{ with .uitleg }}<span style="font-weight: 600; color: #D1D5DB; white-space: normal;">, {{ . }}</span>{{ end }}</span>
+        {{ else }}
+          <span>{{ . }}</span>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- ─── OP DEZE PAGINA ─── -->
+{{ partial "pagina-nav.html" . }}
+
+
+<!-- ─── PAIN / AFM ─── -->
+<section class="hp-pain">
+  <div class="hp-container">
+    <div class="hp-pain__grid">
+      <div class="hp-pain__text">
+        <h2 class="hp-pain__title">
+          The AFM now checks for itself,
+          <span class="hp-pain__title-accent">and it wants a <span class="hp-pain__title-highlight">concrete report</span></span>
+        </h2>
+        <p class="hp-pain__body">
+          The European Accessibility Act (EAA) has applied since 28 June 2025. For banking
+          services and financial e-commerce services to consumers in the Netherlands, the
+          regulator is the AFM, the Dutch Authority for the Financial Markets. In April 2026 the
+          AFM announced a compliance investigation into the websites of financial firms,
+          focused on the services consumers use most.
+        </p>
+        <p class="hp-pain__body">
+          <em>"We ran a scan and filed the report."</em> That is what we hear most often. In the
+          same update the AFM writes that reports are often not filled in concretely enough: it
+          then cannot judge what the problems are and where they are. A scan detects about 30%
+          of all problems.
+        </p>
+        <div class="hp-pain__cta">
+          <a href="/en/contact/" class="hp-btn hp-btn--primary">
+            Request a quote
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hp-pain__visuals">
+        <div class="hp-pain-card hp-pain-card--summary">
+          <span class="hp-pain-card__eyebrow">
+            <span class="material-symbols-outlined" aria-hidden="true">gavel</span>
+            From the AFM's EAA updates
+          </span>
+          <h3 class="hp-pain-card__title">What the AFM expects from you</h3>
+          <ul class="hp-pain-card__list">
+            <li><strong>Compliance investigation</strong> into the websites of financial firms, announced in April 2026 for the following quarter.</li>
+            <li><strong>Four criteria are always critical:</strong> audio control, no keyboard trap, movement on the page, and three flashes. A failure on one of them makes the whole website unusable.</li>
+            <li><strong>Duty to report.</strong> You report critical and serious problems within a week of finding them in the AFM Portal, the AFM's online reporting environment, and moderate and minor ones within a month.</li>
+            <li><strong>An audit as the basis.</strong> The AFM names an accessibility audit as the starting point for targeted improvements, and asks for structural safeguards afterwards.</li>
+          </ul>
+          <a href="/en/eaa-afm-financial-services/" class="hp-pain-card__link">
+            Read what the AFM writes in its three EAA updates
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── REIKWIJDTE: tekst + kaart ─── -->
+<section class="fin-scope" id="valt-mijn-organisatie-eronder">
+  <div class="hp-container">
+    <div class="fin-scope__grid">
+      <div class="fin-scope__text">
+        <span class="hp-vp__eyebrow">Scope</span>
+        <h2 class="hp-heading-lg">Is your organisation supervised by the AFM?</h2>
+        <p>
+          The AFM is the competent authority for banking services and financial e-commerce
+          services to consumers: credit agreements, investment services, payment services,
+          electronic money and payment accounts, and also financial services you offer over the
+          internet. The AFM itself names banks, insurers, buy-now-pay-later providers,
+          neobrokers, crowdfunding platforms, mortgage chains and online advice and brokerage
+          services, and expects you to work out yourself whether you are in scope.
+        </p>
+        <p>
+          Services to business customers are outside the EAA; a sole trader who buys a financial
+          service privately counts as a consumer. Micro-enterprises are exempt for their
+          services: fewer than 10 employees, <em>and</em> an annual turnover <em>or</em> a balance
+          sheet total of no more than 2 million euros. In the financial sector that exemption
+          rarely applies. What the EAA is and which standard sits underneath it is on
+          <a href="/en/european-accessibility-act/">our page about the European Accessibility Act</a>.
+        </p>
+      </div>
+      <div class="fin-scope__visual">
+        <div class="hp-pain-card">
+          <span class="hp-pain-card__eyebrow">
+            <span class="material-symbols-outlined" aria-hidden="true">account_balance</span>
+            Supervised by the AFM
+          </span>
+          <ul class="fin-scope__list">
+            <li><span class="material-symbols-outlined" aria-hidden="true">account_balance</span> Banks and payment accounts</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">shield</span> Insurers, also online</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">credit_card</span> Credit and buy now, pay later</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">payments</span> Payment services and electronic money</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">trending_up</span> Investing, neobrokers and fund managers</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">home</span> Mortgage sales and brokerage</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">groups</span> Crowdfunding platforms</li>
+          </ul>
+          <p class="fin-scope__note">
+            <span class="material-symbols-outlined" aria-hidden="true">info</span>
+            Exempt for services: micro-enterprises with fewer than 10 employees <em>and</em> no more than 2 million euros in turnover or balance sheet total.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ─── VALUE PROPS ─── -->
+<section class="hp-vp fin-vp">
+  <div class="hp-container">
+
+    <div class="hp-vp__header">
+      <h2 class="hp-vp__section-title">What you get, before, during and after the fixes</h2>
+    </div>
+
+    <!-- VP 1: Het rapport -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="fin-mapping" aria-hidden="true">
+          <span class="fin-mapping__label">Question in the AFM report form</span>
+          <span class="fin-mapping__label fin-mapping__label--right">In our report</span>
+          <span class="fin-mapping__q">Which part of the service?</span>
+          <span class="fin-mapping__a">Per page and per component</span>
+          <span class="fin-mapping__q">Which WCAG criteria, iOS or Android?</span>
+          <span class="fin-mapping__a">Criterion and platform per finding</span>
+          <span class="fin-mapping__q">Impact: critical to minor?</span>
+          <span class="fin-mapping__a">Level A or AA per finding</span>
+          <span class="fin-mapping__q">Which measures?</span>
+          <span class="fin-mapping__a">Solution with a code example</span>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">The report</span>
+        <h3 class="hp-vp__title">A report you can use to fill in the AFM report concretely</h3>
+        <p class="hp-vp__body">
+          In its report form the AFM asks which part of the service is affected, which WCAG
+          criteria, what the impact is, how you fix it and which measures you take if fixing it
+          is not possible. Our report gives you that per component, with a screenshot and the
+          solution. You also get the report as a CSV file.
+        </p>
+        <a href="/rapporten/202508_igc/" hreflang="nl" class="hp-btn hp-btn--primary">
+          View a sample report<span class="sr-only"> (in Dutch)</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- VP 2: Tijdens het herstel -->
+    <div class="hp-vp__row hp-vp__row--reverse">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-methods" aria-hidden="true">
+          <span class="hp-vp-methods__label">Who asks the questions while you fix:</span>
+          <ul class="hp-vp-methods__list">
+            <li><span class="material-symbols-outlined" aria-hidden="true">code</span> Your own developers</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">handshake</span> The supplier of your app</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">key</span> The party behind the login</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">edit_document</span> The web editors and document makers</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">balance</span> The lawyer who writes the report</li>
+          </ul>
+          <p class="hp-vp-methods__footer">One credit per question, follow-up questions in the same thread are free.</p>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">While you fix</span>
+        <h3 class="hp-vp__title">Questions to the auditor, also on behalf of your supplier</h3>
+        <p class="hp-vp__body">
+          The login, the signing, the payment step and the chat are often run by another party.
+          After delivery, your team and your suppliers put their questions to the auditor who did
+          the audit, using accessibility credits. If something cannot be fixed within a platform,
+          we help you find an alternative.
+        </p>
+        <a href="/en/accessibility-credits/" class="hp-btn hp-btn--outline">
+          How accessibility credits work
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- VP 3: Na oplevering -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-finding" aria-hidden="true">
+          <div class="hp-vp-finding__header">
+            <span class="hp-vp-finding__priority">Re-check</span>
+            <span class="hp-vp-finding__element">Component <code>Upload document</code></span>
+          </div>
+          <div class="hp-vp-finding__story">
+            <span class="hp-vp-finding__label">Finding from the report</span>
+            <p>The <em>Upload document</em> button cannot be reached with the keyboard (2.1.1, level A).</p>
+          </div>
+          <div class="hp-vp-finding__export">
+            <span class="hp-vp-finding__export-label">Status after re-check</span>
+            <span class="hp-vp-finding__export-btn">Fixed</span>
+            <span class="hp-vp-finding__export-btn">Date recorded</span>
+          </div>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">After delivery</span>
+        <h3 class="hp-vp__title">Proof that it is fixed, and a team that spots it themselves</h3>
+        <p class="hp-vp__body">
+          After the fixes, a re-check records per finding that the problem is gone. The AFM then
+          expects structural safeguards. For that we train your developers and your web editors,
+          so a new release or a new annual statement in PDF does not lead to a new report.
+        </p>
+        <a href="/hercontrole/" hreflang="nl" class="hp-btn hp-btn--outline">
+          How the re-check works<span class="sr-only"> (in Dutch)</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── BEGELEIDINGSTRAJECT A TOT Z ─── -->
+<section class="fin-traject" id="traject">
+  <div class="hp-container">
+    <div class="fin-traject__header">
+      <span class="fin-traject__eyebrow">Everything in one programme</span>
+      <h2 class="fin-traject__title">Guided from start to finish, in 3 to 6 months</h2>
+      <p class="fin-traject__intro">
+        If you would rather not coordinate the audits, the training and the fixes yourself, we
+        do it for you. In one programme we map what needs to happen, test all your digital
+        channels, train the teams who do the work and guide the fixes until they are done. The
+        goal: comply in the shortest possible time, without duplicate work.
+      </p>
+    </div>
+
+    <ol class="fin-traject__grid">
+      <li class="fin-traject__card">
+        <span class="fin-traject__num">1</span>
+        <span class="material-symbols-outlined fin-traject__icon" aria-hidden="true">checklist</span>
+        <h3 class="fin-traject__card-title">Inventory</h3>
+        <p>Which websites, apps, web apps, documents and suppliers fall under the EAA, and what has to happen per channel. This is the gap analysis the AFM names as the first step.</p>
+      </li>
+      <li class="fin-traject__card">
+        <span class="fin-traject__num">2</span>
+        <span class="material-symbols-outlined fin-traject__icon" aria-hidden="true">fact_check</span>
+        <h3 class="fin-traject__card-title">Audits of all channels</h3>
+        <p>Websites, apps and web apps, tested by hand against WCAG 2.2 level AA. Every report is organised per component, so each team knows what it has to fix.</p>
+      </li>
+      <li class="fin-traject__card">
+        <span class="fin-traject__num">3</span>
+        <span class="material-symbols-outlined fin-traject__icon" aria-hidden="true">monitoring</span>
+        <h3 class="fin-traject__card-title">Dashboard showing progress</h3>
+        <p>One overview of all findings and what has already been fixed, for the board, the lawyer and the teams. Also the basis for your report to the AFM.</p>
+      </li>
+      <li class="fin-traject__card">
+        <span class="fin-traject__num">4</span>
+        <span class="material-symbols-outlined fin-traject__icon" aria-hidden="true">school</span>
+        <h3 class="fin-traject__card-title">Training for dev teams and web editors</h3>
+        <p>Developers learn to build accessibly, editors learn to publish accessible content and PDFs. That way no new findings appear after the fixes.</p>
+      </li>
+      <li class="fin-traject__card">
+        <span class="fin-traject__num">5</span>
+        <span class="material-symbols-outlined fin-traject__icon" aria-hidden="true">support_agent</span>
+        <h3 class="fin-traject__card-title">Training for customer service</h3>
+        <p>Staff know what the EAA asks of you and what they can offer a customer with a disability when something does not work. The AFM expects an accessible helpdesk.</p>
+      </li>
+      <li class="fin-traject__card">
+        <span class="fin-traject__num">6</span>
+        <span class="material-symbols-outlined fin-traject__icon" aria-hidden="true">build</span>
+        <h3 class="fin-traject__card-title">Guidance during the fixes</h3>
+        <p>An auditor works with your dev teams on the technical solution, also when a component comes from a supplier. Afterwards a re-check records that it is done.</p>
+      </li>
+    </ol>
+
+    <div class="fin-traject__cta">
+      <a href="/en/contact/" class="hp-btn hp-btn--white">
+        Schedule an introductory call about the programme
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WAT WE TOETSEN (tabs) ─── -->
+<section class="hp-diff fin-tabs-section" id="wat-we-toetsen">
+  <div class="hp-container">
+    <div class="hp-diff__header">
+      <h2 class="hp-diff__title">What we test at a financial service provider</h2>
+      <p class="fin-tabs__intro">We go through the customer journey the way a consumer does. The login and the application process are where we record the most findings at financial services.</p>
+    </div>
+
+    <div class="fin-tabs fin-tabs--vertical" data-fin-tabs>
+      <div class="fin-tabs__list" role="tablist" aria-orientation="vertical" aria-label="Parts of the customer journey">
+        <button type="button" class="fin-tabs__tab" role="tab" id="fin-tab-inlog" aria-controls="fin-panel-inlog" aria-selected="true">
+          <span class="material-symbols-outlined" aria-hidden="true">key</span> Logging in and identification
+        </button>
+        <button type="button" class="fin-tabs__tab" role="tab" id="fin-tab-aanvraag" aria-controls="fin-panel-aanvraag" aria-selected="false" tabindex="-1">
+          <span class="material-symbols-outlined" aria-hidden="true">edit_document</span> Applying and signing
+        </button>
+        <button type="button" class="fin-tabs__tab" role="tab" id="fin-tab-portaal" aria-controls="fin-panel-portaal" aria-selected="false" tabindex="-1">
+          <span class="material-symbols-outlined" aria-hidden="true">phone_iphone</span> Customer portal and app
+        </button>
+        <button type="button" class="fin-tabs__tab" role="tab" id="fin-tab-documenten" aria-controls="fin-panel-documenten" aria-selected="false" tabindex="-1">
+          <span class="material-symbols-outlined" aria-hidden="true">picture_as_pdf</span> Documents and communication
+        </button>
+        <button type="button" class="fin-tabs__tab" role="tab" id="fin-tab-corporate" aria-controls="fin-panel-corporate" aria-selected="false" tabindex="-1">
+          <span class="material-symbols-outlined" aria-hidden="true">language</span> Corporate website
+        </button>
+        <button type="button" class="fin-tabs__tab" role="tab" id="fin-tab-webapps" aria-controls="fin-panel-webapps" aria-selected="false" tabindex="-1">
+          <span class="material-symbols-outlined" aria-hidden="true">calculate</span> Web apps and calculators
+        </button>
+      </div>
+      <div class="fin-tabs__panels">
+
+      <div class="fin-tabs__panel" role="tabpanel" id="fin-panel-inlog" aria-labelledby="fin-tab-inlog" tabindex="0">
+        <h3 class="fin-tabs__title">Logging in and identification</h3>
+        <p>Two-step verification, codes from a card reader, a QR scan with the app, a session that expires after a minute. For people who work more slowly or use a screen reader, this is often the first place where they cannot go on.</p>
+        <ul>
+          <li>Can you complete the login with only a keyboard and with a screen reader?</li>
+          <li>Do you get enough time, and can you extend it?</li>
+          <li>Does the step at an external identification service work too? We include those screens.</li>
+        </ul>
+      </div>
+
+      <div class="fin-tabs__panel" role="tabpanel" id="fin-panel-aanvraag" aria-labelledby="fin-tab-aanvraag" tabindex="0" hidden>
+        <h3 class="fin-tabs__title">Applying, taking out and signing</h3>
+        <p>The application form for a mortgage, a loan or an insurance policy, and the signature at the end. The example the AFM itself uses in its instructions for the report is an upload button you cannot reach without a mouse.</p>
+        <ul>
+          <li>Does every field have a label, and is an error message read out and not only shown in red?</li>
+          <li>Can you upload a document and sign digitally without a mouse?</li>
+          <li>We actually submit the application if a test environment allows it.</li>
+        </ul>
+      </div>
+
+      <div class="fin-tabs__panel" role="tabpanel" id="fin-panel-portaal" aria-labelledby="fin-tab-portaal" tabindex="0" hidden>
+        <h3 class="fin-tabs__title">Customer portal and app</h3>
+        <p>Checking a balance, making a transfer, placing an order, changing a policy. Most of the custom components are behind the login.</p>
+        <ul>
+          <li>Charts without a text alternative, date pickers that only work with a mouse, messages that disappear before you can read them.</li>
+          <li>We test apps on real devices with VoiceOver on iOS and TalkBack on Android, and record per finding which platform it applies to.</li>
+          <li>For the portal we work with a test account that you create.</li>
+        </ul>
+      </div>
+
+      <div class="fin-tabs__panel" role="tabpanel" id="fin-panel-documenten" aria-labelledby="fin-tab-documenten" tabindex="0" hidden>
+        <h3 class="fin-tabs__title">Documents and communication</h3>
+        <p>The annual statement, the policy and the customer agreement as PDFs, the emails and the customer service chat. The AFM counts everything a customer needs to use the service as part of the service.</p>
+        <ul>
+          <li>A PDF you are required to provide on a durable medium must itself be accessible.</li>
+          <li>This part is forgotten most often, because the documents come from a different system than the website.</li>
+          <li>The B2 language level the AFM asks for is not a WCAG criterion and falls outside the audit.</li>
+        </ul>
+      </div>
+
+      <div class="fin-tabs__panel" role="tabpanel" id="fin-panel-corporate" aria-labelledby="fin-tab-corporate" tabindex="0" hidden>
+        <h3 class="fin-tabs__title">Corporate website</h3>
+        <p>The public website: product information, rates, terms, news and contact. This is where the customer journey starts, and where the AFM looks first in a compliance investigation into websites.</p>
+        <ul>
+          <li>Headings, links, rate tables and the search function, as a screen reader reads them out.</li>
+          <li>Cookie banner, chat widget and videos: usable without a mouse and without blocking the page.</li>
+          <li>Contact route and complaint form, because the AFM asks for an accessible helpdesk.</li>
+        </ul>
+      </div>
+
+      <div class="fin-tabs__panel" role="tabpanel" id="fin-panel-webapps" aria-labelledby="fin-tab-webapps" tabindex="0" hidden>
+        <h3 class="fin-tabs__title">Web apps and calculators</h3>
+        <p>A mortgage calculator, a premium calculator, an investment dashboard or an application process built as a web app. Things often go wrong here with what changes without the page reloading.</p>
+        <ul>
+          <li>Is a new result or a new step announced to a screen reader, and does the focus move to the right place?</li>
+          <li>Sliders, charts and dialogs: usable with the keyboard and with a text alternative.</li>
+          <li>We test the web app in the browser the way a customer uses it, also behind a login.</li>
+        </ul>
+      </div>
+      </div>
+    </div>
+
+    <div class="hp-diff__cta">
+      <a href="/en/contact/" class="hp-btn hp-btn--primary">
+        Request a quote
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  "use strict";
+  document.querySelectorAll("[data-fin-tabs]").forEach(function (group) {
+    var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () { select(tab, false); });
+      tab.addEventListener("keydown", function (e) {
+        var next = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") next = tabs[(i + 1) % tabs.length];
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = tabs[(i - 1 + tabs.length) % tabs.length];
+        else if (e.key === "Home") next = tabs[0];
+        else if (e.key === "End") next = tabs[tabs.length - 1];
+        if (next) { e.preventDefault(); select(next, true); }
+      });
+    });
+  });
+})();
+</script>
+
+
+
+<!-- ─── SOCIAL PROOF ─── -->
+<section class="hp-proof">
+  <div class="hp-container">
+    <div class="hp-proof__header">
+      <h2 class="hp-proof__title">What this is built on</h2>
+      <p class="hp-proof__intro">
+        More than {{ partial "feit.html" "track_record.audits" }} audits since {{ partial "feit.html" "track_record.sinds" }}, from subscription flows and checkouts to apps on real
+        devices. The figures below are as of {{ partial "feit.html" "track_record.peildatum" }}.
+      </p>
+    </div>
+
+    <div class="hp-proof__grid">
+      <div class="hp-proof__card hp-proof__card--stats">
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
+          <span class="hp-proof__stat-label">website audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">50+</span>
+          <span class="hp-proof__stat-label">app audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.opdrachtgevers" }}</span>
+          <span class="hp-proof__stat-label">clients</span>
+          <span class="hp-proof__stat-sub"><a href="https://www.nrc.nl" lang="nl" rel="noopener">NRC</a> &middot; <a href="https://www.debijenkorf.nl" lang="nl" rel="noopener">De Bijenkorf</a> &middot; <a href="https://www.plus.nl" lang="nl" rel="noopener">Plus</a> &middot; <a href="https://www.rijksmuseum.nl/en" lang="nl" rel="noopener">Rijksmuseum</a></span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">4 in 10</span>
+          <span class="hp-proof__stat-label">clients come back for a second assignment</span>
+        </div>
+        <p class="stats-peildatum">As of {{ partial "feit.html" "track_record.peildatum" }}.</p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--case">
+        <h3 class="hp-proof__case-title">Your suppliers' screens too</h3>
+        <p class="hp-proof__case-body">If a step runs through an external party, it is still your service. We include those screens:</p>
+        <ul class="hp-proof__case-list">
+          <li>External identification service</li>
+          <li>Digital signing</li>
+          <li>Payment provider and 3D Secure</li>
+          <li>Customer service chat</li>
+        </ul>
+        <p class="hp-proof__case-result">
+          <span class="material-symbols-outlined hp-proof__case-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">verified</span>
+          <span><strong>Result:</strong> you know per step who is responsible and what you report about it.</span>
+        </p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--quote">
+        <span class="material-symbols-outlined hp-proof__quote-icon" aria-hidden="true">format_quote</span>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            Een toegankelijkheidsaudit helpt om knelpunten, risico's en overtredingen van de
+            toegankelijkheidsvereisten in kaart te brengen. Een audit vormt de basis voor
+            gerichte verbeterstappen.
+          </p>
+          <p class="hp-proof__quote-note">Translation: an accessibility audit helps to map bottlenecks, risks and breaches of the accessibility requirements. An audit forms the basis for targeted improvements.</p>
+          <footer class="hp-proof__quote-attribution">
+            AFM, EAA update 3, April 2026
+          </footer>
+        </blockquote>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            Toch valt ons op dat de meldingen niet altijd concreet worden ingevuld. Wij kunnen
+            dan niet goed beoordelen wat de toegankelijkheidsproblemen precies zijn en waar deze
+            zich bevinden.
+          </p>
+          <p class="hp-proof__quote-note">Translation: still, we notice that reports are not always filled in concretely. We then cannot properly judge what exactly the accessibility problems are and where they are.</p>
+          <footer class="hp-proof__quote-attribution">
+            AFM, EAA update 3, April 2026
+          </footer>
+        </blockquote>
+        <p class="hp-proof__quote-note">Quotes from <a href="https://www.afm.nl/~/profmedia/files/publicaties/2026/eaa-update-3_nl.pdf" hreflang="nl" rel="noopener noreferrer" target="_blank">the AFM's EAA update 3 (PDF, in Dutch)<span class="sr-only"> (opens in a new window)</span></a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── CONTENT: welk bureau + prijzen ─── -->
+<article class="offerte-content">
+  {{ .Content }}
+</article>
+
+
+<!-- ─── FAQ ─── -->
+{{ with .Params.faqs }}
+<section class="hp-faq" id="vragen">
+  <div class="hp-container">
+    <h2 class="hp-heading-lg hp-faq__title">Questions financial service providers ask us</h2>
+    <div class="hp-faq__container faq-container">
+      {{ range . }}
+        <details class="faq-item">
+          <summary class="faq-question">{{ .question }}</summary>
+          <div class="faq-answer">
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
+          </div>
+        </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+
+<!-- ─── CTA ─── -->
+{{ partial "call-to-action.html" . }}
+
+{{ end }}

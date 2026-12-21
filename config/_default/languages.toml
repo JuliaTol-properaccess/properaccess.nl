@@ -30,6 +30,6 @@ link = "/en/contact/"
 enable = true
 expire_days = 365
 content = "May we track which organisations visit our site and which ads work? It shows us which articles are useful. Without your consent, the website works as usual."
-content_detail = "We use Snitcher and ChatGPT Ads for this. More in our [privacy statement (in Dutch)](/privacyverklaring/)."
+content_detail = "We use Snitcher and ChatGPT Ads for this. More in our [privacy statement](/en/privacy-statement/)."
 button_accept = "Accept"
 button_reject = "Only necessary"

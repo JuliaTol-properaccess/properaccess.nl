@@ -1,0 +1,44 @@
+{{ define "main" }}
+{{/* Engelse kopie van onderzoek.html. Wijzig design in beide; de stijl staat in partials/onderzoek-stijl.html. */}}
+{{/* Toegankelijkheidsonderzoek: 1-op-1 naar het ontwerp van Julia (november 2026).
+     De secties staan als HTML in het md-bestand; de FAQ komt uit de front matter,
+     zodat de zichtbare vragen gelijk zijn aan het FAQPage-schema. */}}
+{{ partial "onderzoek-stijl.html" . }}
+<div class="pa-onderzoek">
+{{ .Content }}
+
+<!-- FAQ -->
+{{ with .Params.faqs }}
+<section id="vragen" style="background: #ffffff">
+<div style="max-width: 880px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Frequently asked questions</h2>
+<div style="display: flex; flex-direction: column; gap: 10px">
+{{ range $i, $f := . }}
+<details{{ if eq $i 0 }} open{{ end }} style="border: 1.5px solid #E3E6EB; border-radius: 16px; background: #ffffff"><summary style="list-style: none; cursor: pointer; padding: 20px 24px; min-height: 44px; font-weight: 700; display: flex; justify-content: space-between; gap: 16px; align-items: center">{{ $f.question }}<svg class="pa-faq-icon" style="flex: 0 0 auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18202B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0; padding: 0 24px 22px; color: #4A5463; font-size: 16px">{{ partial "feiten-invullen.html" $f.answer | markdownify }}</p></details>
+{{ end }}
+</div>
+</div>
+</section>
+{{ end }}
+
+<!-- CTA -->
+<section id="contact" style="background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px 104px">
+<div style="background: linear-gradient(100deg, #1F2937 55%, #3B2440); border-radius: 28px; padding: 56px; color: #ffffff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.12; letter-spacing: -0.03em; font-weight: 800">Want to know where you stand? Book an introductory call.</h2>
+<p style="margin: 0; color: #D3D9E1; max-width: 560px">30 minutes, no obligation. We look at your site or app together, and within 2 working days you get a fixed price.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="/en/contact/" style="background: #ffffff; color: #1F2937; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 28px; min-height: 52px; display: flex; align-items: center; gap: 10px">Book an introductory call<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div style="flex: 0 1 300px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; background: rgba(255,255,255,0.07); border-radius: 20px; padding: 32px 24px">
+<img src="{{ "images/phi.jpeg" | relURL }}" alt="" width="144" height="144" loading="lazy" style="width: 144px; height: 144px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,0.25)">
+<span style="display: flex; flex-direction: column; line-height: 1.35"><strong style="font-size: 20px">Phi Pham</strong><span style="font-size: 15px; color: #D3D9E1">Project manager</span></span>
+<span style="font-size: 14px; color: #D3D9E1">Reply within {{ partial "feit.html" "reactietermijn" }}.</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+{{ end }}

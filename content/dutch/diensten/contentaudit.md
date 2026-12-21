@@ -3,6 +3,7 @@ title: "Contentaudit"
 hide_cta: true
 meta_title: "Contentaudit voor je webredactie | Proper Access"
 layout: "contentaudit"
+translationKey: "contentaudit"
 weight: 4
 date: 2026-05-30
 lastmod: 2026-11-05

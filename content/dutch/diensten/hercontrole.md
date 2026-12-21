@@ -1,5 +1,6 @@
 ---
 title: "Hercontrole"
+translationKey: "hercontrole"
 hide_cta: true
 meta_title: "Hercontrole WCAG: bewijs dat de bevindingen zijn opgelost | Proper Access"
 layout: "landing"

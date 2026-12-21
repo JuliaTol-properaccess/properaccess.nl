@@ -1,0 +1,89 @@
+{{/* Engelse kopie van wetkiezer.html. Wijzig design in beide. */}}
+{{- $id := .Get "id" | default "welke-wet" -}}
+{{- $title := .Get "title" | default "Which law applies to you?" -}}
+
+<section class="wetkiezer" id="{{ $id }}">
+  <div class="hp-container">
+    <h2 class="hp-heading-lg wetkiezer__titel">{{ $title }}</h2>
+    <div class="wetkiezer__intro">{{ .Inner | markdownify }}</div>
+
+    <fieldset class="wetkiezer__keuze">
+      <legend class="wetkiezer__legend">Choose your situation</legend>
+      <div class="wetkiezer__opties">
+        <input class="wetkiezer__radio" type="radio" name="wetsituatie" id="wetsituatie-bedrijf" value="bedrijf">
+        <label class="wetkiezer__label" for="wetsituatie-bedrijf">Company that supplies consumers</label>
+
+        <input class="wetkiezer__radio" type="radio" name="wetsituatie" id="wetsituatie-overheid" value="overheid">
+        <label class="wetkiezer__label" for="wetsituatie-overheid">Government body</label>
+
+        <input class="wetkiezer__radio" type="radio" name="wetsituatie" id="wetsituatie-twijfel" value="twijfel">
+        <label class="wetkiezer__label" for="wetsituatie-twijfel">Museum, theatre, school or care institution</label>
+      </div>
+    </fieldset>
+
+    <div class="wetkiezer__kaarten">
+
+      <article class="wetkaart" data-geldt="bedrijf twijfel">
+        <p class="wetkaart__markering">This matches the situation you chose</p>
+        <h3 class="wetkaart__titel">European Accessibility Act (EAA)</h3>
+        <p class="wetkaart__voorwie"><strong>Applies to</strong> commercial companies that supply digital products or services to consumers: webshops, banking, booking travel, ticketing, e-books, streaming and telecom.</p>
+        <dl class="wetkaart__meta">
+          <div class="wetkaart__rij">
+            <dt>Since</dt>
+            <dd>28 June 2025</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>Standard</dt>
+            <dd>EN 301 549 V3.2.1. For websites it points to WCAG 2.1 level A and AA</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>Supervision</dt>
+            <dd>Six regulators, each for its own type of product or service. For webshops and apps that is the ACM</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>What you have to do</dt>
+            <dd>Make sure your website or app is accessible, and publish information about its accessibility on a separate page on your website. An audit is not a legal requirement</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>Exception</dt>
+            <dd>Microenterprises that provide services: fewer than 10 employees, and an annual turnover or a balance sheet total of at most 2 million euros</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="wetkaart" data-geldt="overheid twijfel">
+        <p class="wetkaart__markering">This matches the situation you chose</p>
+        <h3 class="wetkaart__titel"><span lang="nl">Besluit digitale toegankelijkheid overheid</span> (BDTO), the Dutch decree on digital accessibility for government</h3>
+        <p class="wetkaart__voorwie"><strong>Applies to</strong> government bodies and bodies governed by public law. Note that a body governed by public law is a legal concept and not a question of subsidy.</p>
+        <dl class="wetkaart__meta">
+          <div class="wetkaart__rij">
+            <dt>Since</dt>
+            <dd>1 July 2018</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>Standard</dt>
+            <dd>EN 301 549 V3.2.1. For websites it points to WCAG 2.1 level A and AA</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>Supervision</dt>
+            <dd>No regulator. Accountability runs through the regular administrative lines; statements are published in the <a href="/toegankelijkheidsverklaring-overheid/" hreflang="nl">Register of Accessibility Statements</a> (in Dutch)</dd>
+          </div>
+          <div class="wetkaart__rij">
+            <dt>What you have to do</dt>
+            <dd>An accessibility statement per digital channel, backed by an audit carried out following WCAG-EM, the evaluation method of the W3C. A report expires after 36 months</dd>
+          </div>
+          
+        </dl>
+      </article>
+
+    </div>
+
+    <p class="wetkiezer__noot" id="wetkiezer-noot-twijfel">
+      This is where the line is not where you expect it. Two museums that look the same from the
+      outside can fall under different laws. A body governed by public law is a concept from
+      procurement law with three conditions that all have to apply, and public money on its own
+      does not bring the BDTO into force. For your own website one or the other applies, never
+      both. Put a borderline case to a lawyer and not to an auditor.
+    </p>
+  </div>
+</section>

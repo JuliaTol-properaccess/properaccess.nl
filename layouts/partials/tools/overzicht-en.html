@@ -180,10 +180,16 @@
       <p class="tp-lede">For developers, designers and web editors. No account needed.</p>
     </div>
 
+    {{/* Same order as the Dutch page (overzicht-nl.html), without the BDTO statement
+         generator: that one is for Dutch public bodies only. The colour contrast checker and
+         the text spacing check exist only in English; in Dutch they are part of the WCAG Radar. */}}
     {{ $free := slice
+      (dict "page" "barrier-check" "tag" "scan" "title" "Barrier check" "text" "Enter the address of a page. A screenshot shows which parts someone using a screen reader, or someone with low vision, cannot use." "link" "Go to the barrier check")
       (dict "page" "aria-reference" "tag" "developers" "title" "ARIA roles and attributes" "text" "Look up WAI-ARIA roles and attributes. For each role you see the supported attributes, the HTML element that does the same and a code example." "link" "Go to the ARIA reference")
       (dict "page" "error-messages" "tag" "forms" "title" "Error messages" "text" "Good error messages for every type of form field. With examples of what to write and what to avoid, according to WCAG." "link" "Go to the error messages reference")
       (dict "page" "alt-text-decision-tree" "tag" "web editors" "title" "Alt text decision tree" "text" "Answer a few questions and you know which alt text fits: decorative, informative, functional or complex. Runs in your own browser." "link" "Go to the alt text decision tree")
+      (dict "page" "success-criteria-by-disability" "tag" "wcag" "title" "Success criteria by disability" "text" "The success criteria of WCAG 2.2, grouped by disability. Filter on visual, hearing, motor, cognitive or neurological." "link" "Go to the success criteria by disability")
+      (dict "page" "accessibility-statement-generator" "tag" "eaa" "title" "Accessibility statement for businesses" "text" "Write an accessibility statement for your business step by step, following the European Accessibility Act (EAA)." "link" "Write a statement under the EAA")
       (dict "page" "colour-contrast-checker" "tag" "designers" "title" "Colour contrast checker" "text" "Enter two colours and see at once whether the combination meets WCAG 2.2 level AA and AAA." "link" "Go to the colour contrast checker")
       (dict "page" "text-spacing-check" "tag" "developers" "title" "Text spacing check" "text" "See whether your text stays readable when visitors add more space between letters, words and lines. Drag it to your bookmarks bar." "link" "Go to the text spacing check")
     }}

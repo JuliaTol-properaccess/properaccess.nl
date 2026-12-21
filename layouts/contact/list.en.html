@@ -1,0 +1,150 @@
+{{/* Engelse kopie van contact/list.html. Wijzig design in beide. */}}
+{{ define "main" }}
+{{/*
+  Contactpagina naar het prototype in ~/Downloads/properaccess-prototype/contact.html
+  (plan: ~/.claude/plans/properaccess-website-redesign-home-offerte-contact.md, stap 6).
+  Het oude contactformulier (bron "contactformulier") en de section-cards zijn weg;
+  ze staan in de git-historie (vóór 22-11-2026).
+
+  De vragen komen uit .Params.faqs, zodat de FAQPage-JSON-LD (partials/json-ld.html)
+  gelijk blijft aan de pagina. Geen source_context: Julia liet dat blok op 22-11-2026 weghalen.
+
+  Kleuren: alleen het palet. Grijs uit het prototype is donkerblauw met opacity
+  (--hc-zacht ±6,3:1 op wit). Lettermaten in px: onder 48rem is 1rem hier 12.8px.
+*/}}
+<div class="hc">
+
+<section>
+  <div class="hc-wrap hc-intro">
+    <div class="hc-intro__tekst">
+      <p class="hc-label hc-magenta">/ contact</p>
+      <h1 class="hc-h1">Not sure if your website meets the accessibility law?</h1>
+      <p class="hc-lead">Has a regulator contacted you, does your accessibility statement need an update, or is a new release coming up? After one video call you know what to arrange.</p>
+      <div class="hc-acties">
+        <a class="hc-knop hc-knop--groot" href="mailto:phi@properaccess.nl"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"></rect><path d="M16 10l5-3v10l-5-3"></path></svg>Email Phi to schedule a video call</a>
+        <p class="hc-zacht">Rather call or email? Call or message <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a> on WhatsApp, or email <a href="mailto:info@properaccess.nl"><strong>info@properaccess.nl</strong></a>. You get an answer within {{ partial "feit.html" "reactietermijn" }}.</p>
+      </div>
+    </div>
+
+    <figure class="hc-persoon">
+      <img class="hc-persoon__foto" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="480" height="360">
+      <blockquote class="hc-citaat">“Tell me what problem you are facing. After our call you know exactly what your next step is.”</blockquote>
+      <figcaption class="hc-label">Phi Pham, project manager</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="hc-feiten-sectie">
+  <div class="hc-feiten">
+    <dl class="hc-cijfers">
+      <div><dt class="hc-label hc-label--klein">audits since {{ partial "feit.html" "track_record.sinds" }}</dt><dd>{{ partial "feit.html" "track_record.audits" }}+</dd></div>
+      <div><dt class="hc-label hc-label--klein">clients</dt><dd>63</dd></div>
+      <div><dt class="hc-label hc-label--klein">of our clients come back</dt><dd>40%</dd></div>
+    </dl>
+    <div>
+      <h2 class="hc-label hc-label--klein hc-adreskop">postal address</h2>
+      <address class="hc-adres">Proper Access B.V.<br>{{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>{{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}<br>The Netherlands</address>
+    </div>
+  </div>
+  <p class="hc-wrap hc-peil hc-label hc-label--klein">As of {{ partial "feit.html" "track_record.peildatum_maand" }}</p>
+</section>
+
+{{ with .Params.faqs }}
+<section>
+  <div class="hc-wrap hc-faq">
+    <div class="hc-kop">
+      <p class="hc-label hc-magenta">/ frequently asked questions</p>
+      <h2 class="hc-h2">What you want to know before you call</h2>
+    </div>
+    <div class="hc-vragen">
+      {{ range $i, $faq := . }}
+      <details class="hc-vraag"{{ if eq $i 0 }} open{{ end }}>
+        <summary>{{ $faq.question }}</summary>
+        <p>{{ partial "feiten-invullen.html" $faq.answer }}</p>
+      </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<section class="hc-band">
+  <div class="hc-wrap hc-band__wrap">
+    <h2 class="hc-h2">Already know what you need?</h2>
+    <p class="hc-lead">Request a quote right away. Within {{ partial "feit.html" "reactietermijn" }} you know what your audit costs.</p>
+    <a class="hc-knop hc-knop--wit" href="/en/request-a-quote/">Request a quote</a>
+  </div>
+</section>
+
+</div>
+
+<style>
+.hc {
+  --hc-navy: #1F2937; --hc-magenta: #A30D4B; --hc-teal: #004050;
+  --hc-zacht: rgba(31,41,55,.78); --hc-rand: rgba(31,41,55,.3);
+  --hc-mono: "JetBrains Mono", ui-monospace, monospace;
+  --hc-kopfont: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-family: Nunito, system-ui, sans-serif; color: var(--hc-navy);
+  font-size: 17px; line-height: 1.6; background: #fff;
+}
+.hc p { margin: 0; }
+.hc a:not(.hc-knop) { color: var(--hc-teal); }
+.hc a:not(.hc-knop):hover { color: var(--hc-magenta); }
+.hc a:focus-visible, .hc summary:focus-visible { outline: 3px solid var(--hc-teal); outline-offset: 2px; }
+.hc-band a:focus-visible { outline-color: #fff; }
+.hc-wrap { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
+.hc-magenta { color: var(--hc-magenta); }
+.hc-zacht { color: var(--hc-zacht); }
+.hc-label { font-family: var(--hc-mono); font-size: 14px; color: var(--hc-zacht); }
+.hc-label.hc-magenta { color: var(--hc-magenta); }
+.hc-label--klein { font-size: 13px; }
+.hc-lead { font-size: 20px; max-width: 32em; }
+.hc-h1, .hc-h2 { color: inherit; }
+.hc-h1 { margin: 0; font-family: var(--hc-kopfont); font-weight: 800; font-size: clamp(36px, 4.4vw, 56px); line-height: 1.08; letter-spacing: -0.025em; }
+.hc-h2 { margin: 0; font-family: var(--hc-kopfont); font-weight: 800; font-size: clamp(28px, 3vw, 40px); line-height: 1.12; letter-spacing: -0.02em; }
+.hc-knop {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; border-radius: 10px;
+  background: var(--hc-magenta); color: #fff; font-weight: 700; text-decoration: none;
+}
+.hc-knop:hover { background: var(--hc-navy); color: #fff; }
+.hc-knop--groot { min-height: 60px; padding: 0 32px; font-size: 18px; }
+.hc-knop--wit { background: #fff; color: var(--hc-navy); margin-top: 8px; }
+.hc-knop--wit:hover { background: #f5f5f5; color: var(--hc-magenta); }
+
+/* Intro */
+.hc-intro { padding-top: 104px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+.hc-intro__tekst { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.hc-acties { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; margin-top: 4px; }
+.hc-persoon { flex: 1 1 360px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 20px; }
+.hc-persoon__foto { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+.hc-citaat { margin: 0; padding: 0; border: 0; font-family: var(--hc-kopfont); font-weight: 700; font-size: 20px; line-height: 1.4; font-style: normal; }
+
+/* Cijfers en postadres */
+.hc-feiten-sectie { padding: 0 24px; }
+.hc-feiten { max-width: 1152px; margin: 0 auto; border-top: 1px solid var(--hc-rand); border-bottom: 1px solid var(--hc-rand); padding: 40px 0; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; }
+.hc-cijfers { margin: 0; display: flex; flex-wrap: wrap; gap: 24px 48px; }
+.hc-cijfers dd { margin: 4px 0 0; font-family: var(--hc-kopfont); font-weight: 800; font-size: 32px; line-height: 1; }
+.hc-adreskop { margin: 0; font-weight: 500; }
+.hc-adres { margin: 4px 0 0; font-style: normal; }
+.hc-peil { max-width: 1200px; padding: 12px 0 0; }
+
+/* Veelgestelde vragen: witte lijst zoals het prototype */
+.hc-faq { max-width: 860px; padding-top: 104px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 28px; }
+.hc-kop { display: flex; flex-direction: column; gap: 12px; }
+.hc-vragen { display: flex; flex-direction: column; border-top: 1px solid var(--hc-navy); }
+.hc-vraag { border: 0; border-bottom: 1px solid var(--hc-rand); }
+.hc-vraag summary { min-height: 64px; display: flex; align-items: center; cursor: pointer; font-family: var(--hc-kopfont); font-weight: 700; font-size: 19px; }
+.hc-vraag p { margin: 0 0 24px; color: var(--hc-zacht); }
+
+/* Afsluitende band */
+.hc-band { background: var(--hc-navy); color: #fff; }
+.hc-band__wrap { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; }
+.hc-band .hc-lead { font-size: 18px; color: rgba(255,255,255,.9); }
+
+@media (max-width: 600px) {
+  .hc-intro { padding-top: 56px; padding-bottom: 64px; gap: 40px; }
+  .hc-faq, .hc-band__wrap { padding-top: 64px; padding-bottom: 64px; }
+  .hc-knop--groot { padding: 12px 24px; }
+}
+</style>
+{{ end }}

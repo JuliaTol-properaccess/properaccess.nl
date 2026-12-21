@@ -6,6 +6,7 @@ date: 2026-12-19
 slug: "community"
 url: "/community/"
 layout: community
+translationKey: "community"
 ---
 
 <!-- De inhoud van deze pagina staat in layouts/_default/community.html (ontwerp december 2026). -->

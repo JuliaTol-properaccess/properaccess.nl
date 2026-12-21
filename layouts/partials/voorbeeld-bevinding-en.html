@@ -1,0 +1,44 @@
+{{/* Engelse kopie van voorbeeld-bevinding.html. Wijzig design in beide. */}}
+<details class="faq-item voorbeeld-bevinding">
+  <summary class="faq-question">Sample finding: the heading structure is not correct</summary>
+  <div class="faq-answer">
+    <article class="pa-example-finding">
+      <header class="pa-example-finding__header">
+        <div class="pa-example-finding__title-row">
+          <h3>#3 – The heading structure is not correct</h3>
+          <span class="pa-example-finding__impact">Moderate</span>
+        </div>
+        <div class="pa-example-finding__meta" aria-label="Properties of this finding">
+          <span><strong>Impact:</strong> Moderate</span>
+          <span><strong>Type:</strong> Content</span>
+          <span><strong>WCAG:</strong> 1.3.1</span>
+          <span><strong>EN:</strong> 9.1.3.1</span>
+          <span><strong>Principle:</strong> Perceivable</span>
+          <span><strong>Level:</strong> A</span>
+          <span><strong>Disability:</strong> Visual</span>
+        </div>
+      </header>
+
+      <figure class="pa-example-finding__screenshot">
+        <img src="/images/pages/voorbeeld-bevinding-koppen.png" alt="Example of a heading structure with a warning from the WCAG Radar, on a Dutch website" width="1677" height="656" loading="lazy">
+      </figure>
+
+      <div class="pa-example-finding__body">
+        <p>On this page, a level 2 heading is directly followed by another level 2 heading: <span lang="nl">“Bouw mee aan jouw talent”</span> and <span lang="nl">“Zijn dit jouw nieuwe collega’s?”</span>. Headings should follow a logical order. A heading is not directly followed by a heading of the same or a higher level without content in between.</p>
+
+        <h4>User story</h4>
+        <blockquote>I use the website with a screen reader. When I navigate by headings, two headings of the same level follow each other directly. I then think content is missing. I expect each heading to introduce its own piece of content.</blockquote>
+
+        <h4>How to test</h4>
+        <ol>
+          <li>Open the <a href="/tools/wcag-radar/" hreflang="nl">WCAG Radar <span class="sr-only">(in Dutch)</span></a> and check the level of each heading.</li>
+          <li>Check whether headings of the same level follow each other without content in between.</li>
+          <li>Check with a screen reader whether the headings are announced in a logical way.</li>
+        </ol>
+
+        <h4>Solution</h4>
+        <p>Remove the heading element from the text <span lang="nl">“Bouw mee aan jouw talent”</span> if that text does not introduce its own content. If it needs to look like a heading, style it with CSS.</p>
+      </div>
+    </article>
+  </div>
+</details>

@@ -1,0 +1,267 @@
+{{ define "main" }}
+{{/* Engelse kopie van techniekaudit.html. Wijzig design in beide. De stijl staat in partials/techniekaudit-stijl.html. */}}
+
+{{ $check := `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A3134D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg>` | safeHTML }}
+{{ $check22 := `<svg class="ta-check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A3134D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"/></svg>` | safeHTML }}
+{{ $arrow := `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>` | safeHTML }}
+
+<div class="ta">
+
+<!-- HERO -->
+<section class="ta-section">
+<div class="ta-container ta-hero">
+<nav aria-label="Breadcrumb" class="ta-crumbs">
+<a href="/en/">Home</a><span aria-hidden="true">/</span><span aria-current="page" class="ta-crumbs__current">Technical audit</span>
+</nav>
+<div class="ta-hero__grid">
+<div class="ta-hero__text">
+<span class="ta-badge">System audit</span>
+<h1 class="ta-h1">Your clients run their websites on your platform</h1>
+<p class="ta-lead">We test the technology of your platform by hand against WCAG 2.2. For software suppliers, product teams and SaaS companies.</p>
+<div class="ta-actions">
+<a href="#contact" class="ta-btn ta-btn--primary">Request a technical audit {{ $arrow }}</a>
+<a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="ta-btn ta-btn--outline">Call {{ partial "feit.html" "contact.telefoon" }}</a>
+</div>
+<ul class="ta-hero__checks">
+<li>{{ $check }}48 of 55 success criteria</li>
+<li>{{ $check }}Tested by hand</li>
+<li>{{ $check }}IAAP certified</li>
+</ul>
+</div>
+
+<div class="ta-mock" role="img" aria-label="Illustration: code of a form with three highlighted accessibility findings">
+<div class="ta-code" aria-hidden="true">
+<div class="ta-code__bar">
+<span class="ta-dot" style="background:#E0566F"></span><span class="ta-dot" style="background:#E8B04A"></span><span class="ta-dot" style="background:#4CB782"></span>
+<span class="ta-code__file">signup-form.html</span>
+</div>
+<div class="ta-code__body">
+<div><span class="c-n">1  </span><span class="c-t">&lt;form</span> <span class="c-a">class</span>=<span class="c-s">"signup"</span><span class="c-t">&gt;</span></div>
+<div class="ta-code__err"><span class="c-n">2  </span>  <span class="c-t">&lt;div</span> <span class="c-a">class</span>=<span class="c-s">"label"</span><span class="c-t">&gt;</span>Email<span class="c-t">&lt;/div&gt;</span></div>
+<div><span class="c-n">3  </span>  <span class="c-t">&lt;input</span> <span class="c-a">type</span>=<span class="c-s">"email"</span><span class="c-t">&gt;</span></div>
+<div class="ta-code__err"><span class="c-n">4  </span>  <span class="c-t">&lt;span</span> <span class="c-a">class</span>=<span class="c-s">"error"</span><span class="c-t">&gt;</span>Invalid<span class="c-t">&lt;/span&gt;</span></div>
+<div class="ta-code__err"><span class="c-n">5  </span>  <span class="c-t">&lt;div</span> <span class="c-a">onclick</span>=<span class="c-s">"send()"</span><span class="c-t">&gt;</span></div>
+<div><span class="c-n">6  </span>    Send</div>
+<div><span class="c-n">7  </span>  <span class="c-t">&lt;/div&gt;</span></div>
+<div><span class="c-n">8  </span><span class="c-t">&lt;/form&gt;</span></div>
+</div>
+</div>
+<div class="ta-findings" aria-hidden="true">
+<div class="ta-findings__head"><span class="ta-findings__title">Findings</span><span class="ta-pill">3</span></div>
+<div class="ta-finding"><span class="ta-finding__dot"></span><span><strong>Label not associated</strong><span>1.3.1 · Info and relationships</span></span></div>
+<div class="ta-finding"><span class="ta-finding__dot"></span><span><strong>Error message not announced</strong><span>4.1.3 · Status messages</span></span></div>
+<div class="ta-finding"><span class="ta-finding__dot"></span><span><strong>Button does not work with a keyboard</strong><span>2.1.1 · Keyboard</span></span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- KLANTNAMEN: naam als link naar de site, met een korte uitleg eronder -->
+{{ with .Params.trust }}
+<section class="ta-trust" aria-label="Clients">
+<div class="ta-container ta-trust__inner">
+<p class="ta-trust__label">{{ .label }}</p>
+<ul class="ta-trust__names">{{ range .names }}<li style="display:flex;flex-direction:column"><a href="{{ .link }}" rel="noopener" style="color:#fff">{{ .name }}</a><span style="font-size:13px;font-weight:400;letter-spacing:0;color:#f5f5f5">{{ .uitleg }}</span></li>{{ end }}</ul>
+</div>
+</section>
+{{ end }}
+
+<!-- OP DEZE PAGINA -->
+{{ partial "pagina-nav.html" . }}
+
+<!-- INTRO -->
+<section class="ta-section">
+<div class="ta-container ta-pad ta-split">
+<div class="ta-col ta-col--520 ta-stack-20">
+<span class="ta-eyebrow">Why a technical audit</span>
+<h2 class="ta-h2 ta-h2--intro">One bug in your platform comes back on every website of your clients</h2>
+<p class="ta-muted">Your platform decides in part whether the websites of your clients are accessible. A problem in a form, a dialog or an interactive element can come back in every implementation.</p>
+<p class="ta-muted">In a technical audit we test the technology of your platform by hand. You get a report your development team can use to make targeted fixes. Your clients can use the report as evidence for the technical part of their own accessibility audit.</p>
+</div>
+<div class="ta-col ta-col--380">
+<div class="ta-facts">
+<div class="ta-fact"><span class="ta-fact__num">WCAG 2.2</span><span class="ta-fact__label">Level A and AA</span></div>
+<div class="ta-fact"><span class="ta-fact__num">48 / 55</span><span class="ta-fact__label">Success criteria tested</span></div>
+<div class="ta-fact"><span class="ta-fact__num">Per element</span><span class="ta-fact__label">Findings per component</span></div>
+<div class="ta-fact"><span class="ta-fact__num">{{ partial "feit.html" "prijzen.techniekaudit_vanaf" }}</span><span class="ta-fact__label">From, excluding VAT</span></div>
+<p class="ta-facts__foot">For software suppliers, product teams and SaaS companies.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WAT WE ONDERZOEKEN -->
+<section id="onderzoek" class="ta-section ta-section--light">
+<div class="ta-container ta-pad ta-stack-48">
+<div class="ta-stack-16 ta-max-620">
+<span class="ta-eyebrow">Scope</span>
+<h2 class="ta-h2">What we test</h2>
+<p class="ta-muted">We test the technology and interaction of your platform against WCAG 2.2, level A and AA. We cover 48 of the 55 success criteria, for example:</p>
+</div>
+<ul class="ta-scope">
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg></span><h3 class="ta-h3">Keyboard operation</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="0.8"/></svg></span><h3 class="ta-h3">Focus and focus order</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="6" rx="1.5"/><path d="M3 15h10M3 19h7"/><circle cx="18" cy="17" r="3.5"/><path d="M18 15.5v1.8M18 18.8h.01"/></svg></span><h3 class="ta-h3">Forms and error messages</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3 class="ta-h3">HTML, ARIA and semantics</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="16.5" cy="12" r="3"/></svg></span><h3 class="ta-h3">Interactive components</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8M8 10.5h5M10.5 8v5"/></svg></span><h3 class="ta-h3">Zoom, reflow and contrast</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12V4.5A1.5 1.5 0 0 1 4.5 3H12l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.5"/></svg></span><h3 class="ta-h3">Name, role and value</h3></li>
+<li class="ta-scope__card"><span class="ta-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><h3 class="ta-h3">Status messages and dynamic content</h3></li>
+</ul>
+<div class="ta-row">
+<div class="ta-panel">
+<h3 class="ta-h3">How we test</h3>
+<p class="ta-muted ta-16">By hand, with the tools your users use as well.</p>
+<ul class="ta-chips">
+<li>Keyboard</li><li>NVDA</li><li>VoiceOver</li><li>Browsers</li><li>Zoom</li>
+</ul>
+</div>
+<div class="ta-panel ta-panel--dark">
+<h3 class="ta-h3">Not part of this audit</h3>
+<p class="ta-16 ta-on-dark">Content and multimedia, for example texts, alt texts, captions and audio description. For those you need a content audit.</p>
+<a href="/en/content-audit/" class="ta-link-white">See the content audit<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VERGELIJK -->
+<section id="vergelijk" class="ta-section">
+<div class="ta-container ta-pad ta-stack-48">
+<div class="ta-stack-16 ta-max-720">
+<span class="ta-eyebrow">Two audits</span>
+<h2 class="ta-h2">System audit and supplementary audit</h2>
+<p class="ta-muted">Dutch government bodies publish an accessibility statement in a national register, and back it up with an audit report. Logius, the government agency that runs that register, calls a technical audit of a platform a <span lang="nl">systeemonderzoek</span> (system audit). Whatever that audit does not cover goes into an <span lang="nl">aanvullend onderzoek</span> (supplementary audit). Together the two must cover all success criteria.</p>
+</div>
+<div class="ta-compare">
+<div class="ta-variant">
+<div class="ta-stack-8"><h3 class="ta-variant__title">Technical audit</h3><p class="ta-muted">For the platform you supply to several organisations.</p></div>
+<dl class="ta-dl">
+<div><dt>At Logius</dt><dd>System audit</dd></div>
+<div><dt>Commissioned by</dt><dd>Usually the supplier</dd></div>
+<div><dt>Tests</dt><dd>What is generic in the platform</dd></div>
+<div><dt>Size</dt><dd>15 to 24 hours</dd></div>
+</dl>
+<a href="#contact" class="ta-btn ta-btn--primary ta-btn--sm">Choose a technical audit</a>
+</div>
+<div class="ta-variant ta-variant--dark">
+<div class="ta-stack-8"><h3 class="ta-variant__title">Content audit</h3><p class="ta-on-dark">For the website or app of an organisation that uses your platform.</p></div>
+<dl class="ta-dl">
+<div><dt>At Logius</dt><dd>Supplementary audit</dd></div>
+<div><dt>Commissioned by</dt><dd>The organisation itself</dd></div>
+<div><dt>Tests</dt><dd>Everything the system audit does not cover, such as content and custom work</dd></div>
+<div><dt>Required</dt><dd>Yes, also when the scope is small</dd></div>
+</dl>
+<a href="/en/content-audit/" class="ta-btn ta-btn--white ta-btn--sm">See the content audit</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WAT JE KRIJGT -->
+<section id="resultaat" class="ta-section ta-section--light">
+<div class="ta-container ta-pad ta-split ta-split--center">
+<div class="ta-col ta-col--480 ta-stack-20">
+<span class="ta-eyebrow">The report</span>
+<h2 class="ta-h2">What you get</h2>
+<p class="ta-muted">You do not get a long list of separate success criteria. You see per component what goes wrong and what to improve.</p>
+<ul class="ta-list">
+<li>{{ $check22 }}A report per element or component</li>
+<li>{{ $check22 }}A user story with every finding</li>
+<li>{{ $check22 }}Concrete examples of the problem</li>
+<li>{{ $check22 }}Information your development team can act on straight away</li>
+<li>{{ $check22 }}A description of what is generic in your platform and what your clients can change themselves</li>
+<li>{{ $check22 }}Version number, screenshots and a list of custom work, so the next auditor can see what we tested</li>
+<li>{{ $check22 }}A report you can share with clients who use your platform</li>
+</ul>
+</div>
+<div class="ta-col ta-col--440">
+<figure class="ta-report" aria-label="Example of a finding in the report">
+<div class="ta-report__head"><span class="ta-report__comp">Component: Date picker</span><span class="ta-report__tag">Example</span></div>
+<div class="ta-report__body">
+<div class="ta-kv"><span class="ta-kv__k">Success criterion</span><span class="ta-kv__v ta-strong">2.1.1 Keyboard · level A</span></div>
+<div class="ta-story"><span class="ta-kv__k ta-magenta">User story</span><span class="ta-kv__v">As a keyboard user I want to pick a date without a mouse, so I can fill in the form on my own.</span></div>
+<div class="ta-kv"><span class="ta-kv__k">Problem</span><span class="ta-kv__v ta-muted">The days in the calendar cannot be reached with Tab or the arrow keys.</span></div>
+<div class="ta-kv"><span class="ta-kv__k">Solution</span><span class="ta-kv__v ta-muted">Make every day a button and support the arrow keys within the grid.</span></div>
+</div>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- ZO WERKT HET -->
+<section id="werkwijze" class="ta-section">
+<div class="ta-container ta-pad ta-stack-48">
+<div class="ta-stack-16">
+<span class="ta-eyebrow">Approach</span>
+<h2 class="ta-h2">How it works</h2>
+</div>
+<ol class="ta-steps">
+<li><span class="ta-steps__num" aria-hidden="true">01</span><span class="ta-steps__text">We discuss your product and the scope of the audit.</span></li>
+<li><span class="ta-steps__num" aria-hidden="true">02</span><span class="ta-steps__text">We record what is generic in your platform and what custom work exists.</span></li>
+<li><span class="ta-steps__num" aria-hidden="true">03</span><span class="ta-steps__text">We test by hand and record the findings per element.</span></li>
+<li><span class="ta-steps__num" aria-hidden="true">04</span><span class="ta-steps__text">We go through the report with you and answer your team's questions.</span></li>
+</ol>
+<div class="ta-price">
+<div class="ta-price__text">
+<span class="ta-eyebrow">Price</span>
+<span class="ta-price__amount">From about {{ partial "feit.html" "prijzen.techniekaudit_vanaf" }} <span class="ta-price__vat">excluding VAT</span></span>
+<span class="ta-muted">The final price depends on the size of your product.</span>
+<span class="ta-muted">After an upgrade with new functionality you need a new audit. After an update, such as a bug fix or a security patch, you do not.</span>
+</div>
+<a href="#contact" class="ta-btn ta-btn--primary">Request a quote{{ $arrow }}</a>
+</div>
+</div>
+</section>
+
+<!-- PAST DIT + CTA -->
+<section id="contact" class="ta-section ta-section--light">
+<div class="ta-container ta-pad ta-stack-56">
+<div class="ta-split">
+<div class="ta-col ta-col--480 ta-stack-20">
+<span class="ta-eyebrow">Who it is for</span>
+<h2 class="ta-h2">Does this fit your product?</h2>
+<p class="ta-muted">This audit fits if other organisations use your software, CMS, e-commerce platform, widget or SaaS product.</p>
+<ul class="ta-chips ta-chips--white">
+<li>Software</li><li>CMS</li><li>E-commerce platform</li><li>Widget</li><li>SaaS product</li>
+</ul>
+</div>
+<div class="ta-col ta-col--420 ta-need">
+<h3 class="ta-need__title">What we need from you</h3>
+<ol class="ta-need__list">
+<li><span class="ta-need__num" aria-hidden="true">1</span>The URL of your product</li>
+<li><span class="ta-need__num" aria-hidden="true">2</span>A short description of the parts you want tested</li>
+<li><span class="ta-need__num" aria-hidden="true">3</span>Documentation on how your platform works and, if possible, access to a production environment</li>
+</ol>
+<p class="ta-need__foot">Within two business days we tell you which audit fits and send a quote.</p>
+</div>
+</div>
+
+<div class="ta-cta">
+<div class="ta-cta__text">
+<h2 class="ta-cta__title">Request a technical audit</h2>
+<p class="ta-on-dark">Call <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a> or email <a href="mailto:info@properaccess.nl">info@properaccess.nl</a>. We reply within two business days.</p>
+</div>
+<div class="ta-actions">
+<a href="/en/contact/" class="ta-btn ta-btn--white">Get in touch</a>
+<a href="/en/accessibility-audit/" class="ta-btn ta-btn--ghost">Read about the full audit</a>
+</div>
+</div>
+
+<div>
+<ul class="ta-stats">
+<li><span class="ta-stats__num">{{ partial "feit.html" "track_record.audits" }}+</span><span class="ta-stats__label">Websites audited</span></li>
+<li><span class="ta-stats__num">50+</span><span class="ta-stats__label">Apps audited</span></li>
+<li><span class="ta-stats__num">63</span><span class="ta-stats__label">Clients</span></li>
+<li><span class="ta-stats__num">40%</span><span class="ta-stats__label">Repeat clients</span></li>
+</ul>
+<p class="ta-peildatum">As of {{ partial "feit.html" "track_record.peildatum" }}</p>
+</div>
+</div>
+</section>
+
+</div>
+
+{{ partial "techniekaudit-stijl.html" . }}
+{{ end }}

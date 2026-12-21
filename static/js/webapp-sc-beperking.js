@@ -47,11 +47,14 @@
       });
 
       // Screen reader aankondiging
+      var en = document.documentElement.lang.indexOf("en") === 0;
       var filterLabel =
         filterValue === "alle"
-          ? "alle beperkingen"
+          ? (en ? "all disabilities" : "alle beperkingen")
           : container.querySelector('[data-filter="' + filterValue + '"]').textContent.trim();
-      liveRegion.textContent = visibleCount + " succescriteria gevonden voor " + filterLabel;
+      liveRegion.textContent = en
+        ? visibleCount + " success criteria found for " + filterLabel
+        : visibleCount + " succescriteria gevonden voor " + filterLabel;
     }
 
     // Klik-handlers op filterknoppen

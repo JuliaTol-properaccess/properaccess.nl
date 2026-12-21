@@ -1,0 +1,383 @@
+{{ define "main" }}
+{{/* Engelse kopie van ecommerce.html. Wijzig design in beide (de stijl staat gedeeld in partials/ecommerce-stijl.html). */}}
+{{/*
+  E-commerce-pagina, uitwerking van het ontwerp "E-commerce pagina Proper Access" uit Claude Design (6 november 2026).
+  Palet: magenta #A30D4B, donkerblauw #1F2937, petrol #004050, lichtgrijs #F5F5F5, wit.
+  Op donkere vlakken staat #FF66A0 als lichte variant van magenta (5,4:1 op #1F2937),
+  net als in homepage-aaas-v2. Grijze lopende tekst #4B5563 haalt 7,6:1 op wit en 6,9:1 op #F5F5F5.
+  Inhoud die in de front matter staat: trust (namen), paginanav en faqs (ook voor de FAQ-JSON-LD).
+*/}}
+{{ $check := `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF66A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 7"/></svg>` | safeHTML }}
+
+<div class="ecx">
+
+<!-- HERO -->
+<section class="ecx-hero">
+  <div class="ecx-wrap ecx-hero__grid">
+    <div>
+      <p class="ecx-eyebrow ecx-eyebrow--dot"><span aria-hidden="true"></span>For webshops selling in the Netherlands</p>
+      <h1 class="ecx-h1">Your webshop has to become accessible. We make the work <span class="ecx-accent">concrete</span>.</h1>
+      <p class="ecx-hero__lead">A manual audit of your whole customer journey, from search to payment confirmation. A solution per element, a plan per team. So you know <strong>what it costs, who does what and when you are done</strong>.</p>
+      <div class="ecx-actions">
+        <a href="#offerte" class="ecx-btn ecx-btn--primary">Request a quote</a>
+        <a href="/rapporten/202508_igc/" hreflang="nl" class="ecx-btn ecx-btn--outline">View a sample report<span class="ecx-sr"> (in Dutch)</span></a>
+      </div>
+      <p class="ecx-hero__note">Quote within 2 business days</p>
+    </div>
+
+    <div class="ecx-finding" aria-label="Example of a finding from a report" role="group">
+      <div class="ecx-finding__top">
+        <div>
+          <p class="ecx-finding__kicker">Checkout · step 3 of 4</p>
+          <p class="ecx-finding__title">iDEAL bank selection</p>
+        </div>
+        <div class="ecx-finding__tags">
+          <span class="ecx-tag ecx-tag--impact">High impact</span>
+          <span class="ecx-tag ecx-tag--type">Technical</span>
+        </div>
+      </div>
+      <p class="ecx-finding__meta"><span>WCAG <b>4.1.2</b></span><span>Level <b>A</b></span><span>Disability <b>blind</b></span></p>
+      <div class="ecx-finding__story">
+        <span class="ecx-finding__avatar" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg></span>
+        <div>
+          <p class="ecx-finding__label">User story</p>
+          <p class="ecx-finding__quote">As a blind visitor I want to hear which bank I am choosing, so that I can check out on my own.</p>
+        </div>
+      </div>
+      <div class="ecx-finding__fix">
+        <p class="ecx-finding__label ecx-finding__label--light">Solution</p>
+        <p>Link each bank option to a <code>&lt;label&gt;</code> with the name of the bank. To a screen reader, the logo alone is empty.</p>
+      </div>
+    </div>
+  </div>
+
+  {{ with .Params.trust }}
+  <div class="ecx-trust">
+    <p class="ecx-wrap ecx-trust__row">
+      <span>{{ .label }}</span>
+      {{ range $i, $n := .names }}{{ if $i }}<span class="ecx-trust__sep" aria-hidden="true">·</span>{{ end }}{{ if reflect.IsMap $n }}<span><a href="{{ $n.url }}" lang="nl" class="ecx-trust__name">{{ $n.naam }}</a>{{ with $n.uitleg }}, {{ . }}{{ end }}</span>{{ else }}<span class="ecx-trust__name">{{ $n }}</span>{{ end }}{{ end }}
+    </p>
+  </div>
+  {{ end }}
+</section>
+
+{{ partial "pagina-nav.html" . }}
+
+<!-- DE OPDRACHT -->
+<section id="opdracht" class="ecx-section">
+  <div class="ecx-wrap">
+    <div class="ecx-head">
+      <p class="ecx-eyebrow">The task is yours</p>
+      <h2 class="ecx-h2">The webshop has to be accessible. But where do you start?</h2>
+    </div>
+    <div class="ecx-grid ecx-grid--300 ecx-grid--gap40">
+      <div class="ecx-numbered">
+        <p class="ecx-numbered__n" aria-hidden="true">01</p>
+        <h3 class="ecx-h3">The law already applies.</h3>
+        <p>Since 28 June 2025 your webshop falls under the European Accessibility Act (EAA). In the Netherlands the ACM, the Authority for Consumers and Markets, checks webshops. It goes through the checkout, from basket to payment. If you don't comply, you get three months to fix it.</p>
+        <a href="/en/european-accessibility-act/" class="ecx-more">Does your webshop fall under it? <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="ecx-numbered">
+        <p class="ecx-numbered__n" aria-hidden="true">02</p>
+        <h3 class="ecx-h3">You don't know how big the job is.</h3>
+        <p>A scanner finds some of the problems, but not whether your checkout works with a keyboard. Without a manual audit you can't plan or budget.</p>
+      </div>
+      <div class="ecx-numbered">
+        <p class="ecx-numbered__n" aria-hidden="true">03</p>
+        <h3 class="ecx-h3">Several teams have work to do.</h3>
+        <p>Developers, content, design and the supplier of your chat widget or payment provider. Everyone needs to know what is expected of them, and why.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SELF-ASSESSMENT EN TOEZICHT -->
+<section id="toezicht" class="ecx-section ecx-section--top0">
+  <div class="ecx-wrap ecx-grid ecx-grid--440 ecx-grid--gap56">
+    <div>
+      <p class="ecx-eyebrow">Already started with a self-assessment?</p>
+      <h2 class="ecx-h2">That is how almost every webshop that came to us this year started.</h2>
+      <p class="ecx-lead">And almost all of them reached the same conclusion: testing it yourself takes more time than expected, and you never know for sure whether you missed something.</p>
+      <ul class="ecx-points">
+        <li><span class="ecx-points__n" aria-hidden="true">55</span><span><b>Success criteria at level A and AA in WCAG 2.2.</b> Each with its own exceptions and techniques. Without experience, chances are you apply a criterion the wrong way.</span></li>
+        <li><span class="ecx-points__n" aria-hidden="true">?</span><span><b>You don't know what you are missing.</b> A checkout that works with a mouse can be unusable with a screen reader. You only see that when you test with one.</span></li>
+        <li><span class="ecx-points__n" aria-hidden="true">1</span><span><b>It remains your own judgement.</b> A self-assessment is your opinion of your own webshop. If the ACM sees it differently, you face that on your own.</span></li>
+      </ul>
+      <p class="ecx-lead">Read <a href="/en/eaa-acm-e-commerce/">how the ACM enforces the EAA for webshops</a>.</p>
+    </div>
+
+    <div class="ecx-darkcard">
+      <p class="ecx-eyebrow ecx-eyebrow--light">When the ACM gets in touch</p>
+      <h3 class="ecx-darkcard__title">The regulator finds something inaccessible. You don't. Who is right?</h3>
+      <p class="ecx-darkcard__text">Then you need an independent third party that knows the standard and can back up your choices. We are at your side in that conversation.</p>
+      <ul class="ecx-checks">
+        <li>{{ $check }}<span><b>Reasoning per finding:</b> which success criterion, which technique and why.</span></li>
+        <li>{{ $check }}<span><b>We join the meeting</b> with the regulator and explain how we tested.</span></li>
+        <li>{{ $check }}<span><b>Tested the way the ACM tests:</b> using WCAG-EM, through the whole checkout.</span></li>
+        <li>{{ $check }}<span><b>A re-check as a dated record</b> of what you have fixed.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- KLANTPAD -->
+<section id="klantpad" class="ecx-section ecx-section--grey">
+  <div class="ecx-wrap">
+    <div class="ecx-head">
+      <p class="ecx-eyebrow">What we test</p>
+      <h2 class="ecx-h2">A webshop rarely fails on the homepage.</h2>
+      <p class="ecx-lead">We go through the whole customer journey, with a screen reader, a keyboard and on mobile. And we actually check out.</p>
+    </div>
+    <ol class="ecx-path">
+      <li class="ecx-path__step">
+        <div class="ecx-path__head"><span class="ecx-path__n" aria-hidden="true">1</span><h3 class="ecx-h3 ecx-h3--sm">Search and filters</h3></div>
+        <p>Filters that only work with a mouse. A screen reader that is not told the results have been updated.</p>
+        <p class="ecx-path__flag">This is where we log the most findings</p>
+      </li>
+      <li class="ecx-path__step">
+        <div class="ecx-path__head"><span class="ecx-path__n" aria-hidden="true">2</span><h3 class="ecx-h3 ecx-h3--sm">Product page</h3></div>
+        <p>Images without a text alternative, a size chart as an image, variants you can't select without a mouse.</p>
+      </li>
+      <li class="ecx-path__step ecx-path__step--hl">
+        <div class="ecx-path__head"><span class="ecx-path__n" aria-hidden="true">3</span><h3 class="ecx-h3 ecx-h3--sm">Basket and payment</h3></div>
+        <p>Error messages shown only in red, fields without a label, an iDEAL step you can't get past with a keyboard.</p>
+        <p class="ecx-path__flag">This is the part the ACM goes through</p>
+      </li>
+      <li class="ecx-path__step">
+        <div class="ecx-path__head"><span class="ecx-path__n" aria-hidden="true">4</span><h3 class="ecx-h3 ecx-h3--sm">Customer service</h3></div>
+        <p>Chat widgets, return forms and PDF invoices. Often forgotten, because an external supplier provides them.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- WAAROM -->
+<section id="waarom" class="ecx-section ecx-section--dark ecx-section--lg">
+  <div class="ecx-wrap">
+    <div class="ecx-grid ecx-grid--420 ecx-grid--gap56 ecx-why__top">
+      <div>
+        <p class="ecx-eyebrow ecx-eyebrow--light">Why Proper Access</p>
+        <h2 class="ecx-h2 ecx-h2--light">A report your team can start working with tomorrow.</h2>
+        <p class="ecx-lead ecx-lead--light">All problems grouped per element, with a user story, a solution and code. And an action plan you can put straight into your backlog.</p>
+      </div>
+      <div class="ecx-stack">
+        <img src="/images/ecommerce/rapport-voorkant.jpg" alt="" class="ecx-stack__l" loading="lazy" width="900" height="1273">
+        <img src="/images/ecommerce/rapport-onderdelen.jpg" alt="" class="ecx-stack__r" loading="lazy" width="900" height="1273">
+        <img src="/images/ecommerce/rapport-plan-van-aanpak.jpg" alt="Page from an action plan, in Dutch: who is affected most" class="ecx-stack__c" loading="lazy" width="900" height="1273">
+      </div>
+    </div>
+    <div class="ecx-grid ecx-grid--320 ecx-why__list">
+      <div class="ecx-why__item">
+        <h3 class="ecx-h3 ecx-h3--sm">Report per element</h3>
+        <p>Your developer sees everything that is wrong per filter, button or form. Not spread over fifty success criteria.</p>
+      </div>
+      <div class="ecx-why__item">
+        <h3 class="ecx-h3 ecx-h3--sm">Action plan per team</h3>
+        <p>Development, content, design and external suppliers each get their own list, ordered by impact.</p>
+      </div>
+      <div class="ecx-why__item">
+        <h3 class="ecx-h3 ecx-h3--sm">The six-eyes principle</h3>
+        <p>A senior auditor carries out the audit, a second auditor reviews it. Three people check every report.</p>
+      </div>
+      <div class="ecx-why__item">
+        <h3 class="ecx-h3 ecx-h3--sm">We work within your platform</h3>
+        <p>We know around 150 systems. If something can't be done within your platform, we look for an alternative or write it up for your supplier.</p>
+      </div>
+      <div class="ecx-why__item">
+        <h3 class="ecx-h3 ecx-h3--sm">Independent</h3>
+        <p>We don't build or manage webshops. So we never assess our own work, and we don't sell you a build project.</p>
+      </div>
+      <div class="ecx-why__item">
+        <h3 class="ecx-h3 ecx-h3--sm">Re-check as evidence</h3>
+        <p>After your fixes we record which findings are solved. You show that when the ACM gets in touch.</p>
+      </div>
+    </div>
+    <a href="/rapporten/202508_igc/" hreflang="nl" class="ecx-btn ecx-btn--white ecx-why__btn">View a sample report<span class="ecx-sr"> (in Dutch)</span></a>
+  </div>
+</section>
+
+<!-- PORTAAL -->
+<section id="portaal" class="ecx-section ecx-section--lg">
+  <div class="ecx-wrap ecx-grid ecx-grid--420 ecx-grid--gap56 ecx-grid--center">
+    <div>
+      <p class="ecx-eyebrow">The Proper Access portal</p>
+      <h2 class="ecx-h2">All findings in one private environment.</h2>
+      <p class="ecx-lead">Your team and our auditors work in the same portal, from the first finding to the published accessibility statement.</p>
+      <ul class="ecx-features">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span><b>Discussion per finding.</b> Ask your question right at the finding. The auditor who found it answers.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><span><b>Re-check in the same file.</b> After your fixes we test again. Per finding you see what is fixed and what is still open.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg><span><b>Accessibility statement.</b> Draw up a statement from the portal with the current state of your webshop.</span></li>
+      </ul>
+      <div class="ecx-actions ecx-actions--mt">
+        <a href="https://portaal.properaccess.nl/demo" class="ecx-btn ecx-btn--primary">View the portal demo</a>
+      </div>
+    </div>
+    <div>
+      <img src="/images/ecommerce/portaal-bevindingen.jpg" alt="The portal: a list of findings, showing the impact, the type and the disability for each finding" class="ecx-shot" loading="lazy" width="1600" height="900">
+    </div>
+  </div>
+</section>
+
+<!-- AANPAK -->
+<section id="aanpak" class="ecx-section ecx-section--top0">
+  <div class="ecx-wrap">
+    <div class="ecx-head">
+      <p class="ecx-eyebrow">Approach</p>
+      <h2 class="ecx-h2">From quote to re-check. In three steps.</h2>
+    </div>
+    <ol class="ecx-grid ecx-grid--300 ecx-steps">
+      <li class="ecx-step">
+        <p class="ecx-step__big">2 business days</p>
+        <h3 class="ecx-h3 ecx-h3--sm">1. Introduction and quote</h3>
+        <p>In a short call we discuss your webshop, platform, team and deadline. Within two business days you have a tailored quote.</p>
+      </li>
+      <li class="ecx-step">
+        <p class="ecx-step__big">3 to 5 weeks</p>
+        <h3 class="ecx-h3 ecx-h3--sm">2. Manual audit</h3>
+        <p>Using WCAG-EM, tested against WCAG 2.2 AA. On your live webshop: your customers notice nothing.</p>
+      </li>
+      <li class="ecx-step">
+        <p class="ecx-step__big">{{ partial "feit.html" "hercontrole" }}</p>
+        <h3 class="ecx-h3 ecx-h3--sm">3. Report, fixes, re-check</h3>
+        <p>Your team works through the plan. Then we test again and record what is fixed. Our guideline is a re-check within {{ partial "feit.html" "hercontrole" }}.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRIJZEN -->
+<section id="prijzen" class="ecx-section ecx-section--grey">
+  <div class="ecx-wrap ecx-grid ecx-grid--440 ecx-grid--gap48">
+    <div>
+      <p class="ecx-eyebrow">What it costs</p>
+      <h2 class="ecx-h2">The price depends on your templates, not on your product range.</h2>
+      <p class="ecx-lead">Ten thousand products on four templates costs less than a hundred products with a configurator. You get a tailored quote in advance.</p>
+      <div class="ecx-mini">
+        <div class="ecx-mini__head">
+          <h3 class="ecx-h3 ecx-h3--sm">Want to know where you stand first?</h3>
+          <p class="ecx-mini__price">{{ partial "feit.html" "prijzen.mini_audit" }}</p>
+        </div>
+        <p>Mini audit: a senior auditor spends up to 5 hours manually reviewing your webshop. Within 5 business days you have the biggest problems listed.</p>
+        <a href="/en/mini-audit/" class="ecx-more">Request a mini audit <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ecx-tablecard">
+      <table class="ecx-table">
+        <caption>Indicative prices for a full audit</caption>
+        <thead><tr><th scope="col">Type of webshop</th><th scope="col">Around</th></tr></thead>
+        <tbody>
+          <tr><td>Simple: standard template, one language</td><td>{{ partial "feit.html" "prijzen.webshop.eenvoudig" }}</td></tr>
+          <tr><td>Medium: filters, account, several payment methods</td><td>{{ partial "feit.html" "prijzen.webshop.gemiddeld" }}</td></tr>
+          <tr><td>Complex: login, configurator or complex filters</td><td>{{ partial "feit.html" "prijzen.webshop.complex" }}</td></tr>
+          <tr><td>International or custom, a lot of interaction</td><td>{{ partial "feit.html" "prijzen.webshop.maatwerk" }}</td></tr>
+        </tbody>
+      </table>
+      <p class="ecx-table__note">Prices exclude 21% Dutch VAT. The first re-check is included.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BEWIJS -->
+<section class="ecx-section" aria-labelledby="ecx-bewijs-titel">
+  <div class="ecx-wrap">
+    <h2 id="ecx-bewijs-titel" class="ecx-sr">Experience in numbers</h2>
+    <div class="ecx-grid ecx-grid--220 ecx-stats">
+      <div><p class="ecx-stats__n">{{ partial "feit.html" "track_record.audits" }}+</p><p>audits since {{ partial "feit.html" "track_record.sinds" }}</p></div>
+      <div><p class="ecx-stats__n">{{ partial "feit.html" "track_record.opdrachtgevers" }}</p><p>clients, together accounting for {{ partial "feit.html" "track_record.opdrachten" }} assignments</p></div>
+      <div><p class="ecx-stats__n">4 in 10</p><p>clients come back for a second assignment</p></div>
+    </div>
+    <p class="ecx-stats__date">As of {{ partial "feit.html" "track_record.peildatum_maand" }}.</p>
+    <p class="ecx-stats__case">What does such a collaboration look like? Read <a href="/blog/case-nrc-de-klant-die-de-meeste-vragen-stelt/" hreflang="nl">the story about NRC<span class="ecx-sr"> (in Dutch)</span></a>, the Dutch national newspaper.</p>
+  </div>
+</section>
+
+<!-- VRAGEN -->
+{{ with .Params.faqs }}
+<section id="vragen" class="ecx-section ecx-section--grey">
+  <div class="ecx-wrap">
+    <h2 class="ecx-h2 ecx-faq__title">Questions from product owners</h2>
+    <div class="ecx-faq">
+      {{ range . }}
+      <details class="ecx-faq__item">
+        <summary><h3>{{ .question }}</h3><span class="ecx-faq__sign" aria-hidden="true"></span></summary>
+        <div class="ecx-faq__answer">{{ partial "feiten-invullen.html" .answer | markdownify }}</div>
+      </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- OFFERTE -->
+<section id="offerte" class="ecx-section ecx-section--dark ecx-section--lg">
+  <div class="ecx-wrap ecx-grid ecx-grid--440 ecx-grid--gap56 ecx-grid--center">
+    <div>
+      <p class="ecx-eyebrow ecx-eyebrow--light">Request a quote</p>
+      <h2 class="ecx-h2 ecx-h2--light ecx-h2--xl">Know within two business days what it costs.</h2>
+      <p class="ecx-lead ecx-lead--light">Send us your webshop URL. We take a look beforehand and call you for a short conversation about platform, team and deadline. Then you get a tailored quote.</p>
+      <div class="ecx-person">
+        <img src="/images/phi.jpeg" alt="" width="96" height="96" loading="lazy">
+        <div><p class="ecx-person__name">Phi Pham</p><p class="ecx-person__role">Project manager</p></div>
+      </div>
+      <p class="ecx-call">Prefer to call? <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a></p>
+    </div>
+
+    <div class="ecx-formcard">
+      <form id="ecx-offerte-form" class="ecx-form" novalidate>
+        <input type="hidden" name="_subject" value="Offerte-aanvraag e-commerce pagina (Engels)">
+        <input type="hidden" name="taal_formulier" value="Engels">
+        <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
+        <div class="ecx-field">
+          <label for="ecx-url">Your webshop URL</label>
+          <input id="ecx-url" name="website_url" type="url" required autocomplete="url" placeholder="https://">
+        </div>
+        <div class="ecx-form__row">
+          <div class="ecx-field">
+            <label for="ecx-naam">Your name</label>
+            <input id="ecx-naam" name="naam" type="text" required autocomplete="name">
+          </div>
+          <div class="ecx-field">
+            <label for="ecx-email">Email address</label>
+            <input id="ecx-email" name="email" type="email" required autocomplete="email">
+          </div>
+        </div>
+        <div class="ecx-field">
+          <label for="ecx-bericht">Platform and deadline <span class="ecx-optional">(optional)</span></label>
+          <textarea id="ecx-bericht" name="bericht" rows="3" placeholder="For example: Shopify, live before 1 March"></textarea>
+        </div>
+        <button type="submit" class="ecx-btn ecx-btn--primary ecx-btn--full">Request a quote</button>
+        <p class="ecx-form__note">No obligation. We reply within {{ partial "feit.html" "reactietermijn" }}.</p>
+      </form>
+      <div id="ecx-offerte-ok" class="ecx-sent" role="status" hidden>
+        <span class="ecx-sent__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12l5 5L20 7"/></svg></span>
+        <h3 class="ecx-h3">Thank you, we have received your request.</h3>
+        <p>You will hear from us within {{ partial "feit.html" "reactietermijn" }}, or sooner.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('ecx-offerte-form');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    window.paFormSubmit(form, {
+      bron: 'offerte-ecommerce',
+      onSuccess: function () {
+        var ok = document.getElementById('ecx-offerte-ok');
+        form.hidden = true;
+        ok.hidden = false;
+        ok.setAttribute('tabindex', '-1');
+        ok.focus();
+      }
+    });
+  });
+})();
+</script>
+
+{{ partial "ecommerce-stijl.html" . }}
+{{ end }}

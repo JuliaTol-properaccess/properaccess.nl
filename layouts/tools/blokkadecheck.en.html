@@ -1,0 +1,83 @@
+{{/* Engelse kopie van blokkadecheck.html. Wijzig design in beide. */}}
+{{ define "main" }}
+{{/* Success criteria: number -> English title */}}
+{{ $scTitels := hugo.Data.apps.sc_titels_en.succescriteria }}
+{{ $config := dict
+  "api" .Params.blokkadecheck_api
+  "sitekey" .Params.turnstile_sitekey
+  "koppeling" hugo.Data.apps.blokkadecheck
+  "scTitels" $scTitels
+  "taal" "en"
+}}
+
+<section class="section pt-14">
+  <div class="tool-container tool-container--wide bc">
+
+    <h1 class="bc__title">{{ .Title }}</h1>
+    <p class="bc__intro">Enter the address of a page. You get back a screenshot with the parts covered that someone using a screen reader, or someone with low vision, cannot use.</p>
+
+    <form class="bc-form" id="bc-form" novalidate>
+      <label class="bc-form__label" for="bc-url">Page address</label>
+      <div class="bc-form__row">
+        <input class="bc-form__input" id="bc-url" name="url" type="text" inputmode="url" autocomplete="url" spellcheck="false" placeholder="https://www.example.com/page" aria-describedby="bc-hint">
+        <button class="bc-btn" id="bc-submit" type="submit">Check the page</button>
+      </div>
+      <p class="bc-form__error" id="bc-error" role="alert"></p>
+      <p class="bc-form__hint" id="bc-hint">Free and without an account. We do not store the address or the screenshot.</p>
+      <div class="bc-form__turnstile" id="bc-turnstile"></div>
+    </form>
+
+    <p class="bc-loading" id="bc-status" role="status"></p>
+
+    <section class="bc-result" id="bc-result" aria-labelledby="bc-result-title" hidden>
+      <h2 class="bc-result__title" id="bc-result-title" tabindex="-1"></h2>
+      <p class="bc-result__summary" id="bc-summary"></p>
+
+      <div class="bc-profiles" id="bc-profiles" role="group" aria-label="Choose a disability"></div>
+
+      <div class="bc-grid">
+        <div class="bc-shot">
+          <div class="bc-shot__bar" aria-hidden="true"><span></span><span></span><span></span><em id="bc-shot-host"></em></div>
+          <div class="bc-shot__scroll" id="bc-shot-scroll" tabindex="0" role="region" aria-label="Screenshot, scrollable">
+            <div class="bc-shot__page" id="bc-shot-page">
+              <img class="bc-shot__img" id="bc-shot-img" alt="">
+            </div>
+          </div>
+          <p class="bc-shot__note" id="bc-shot-note" hidden></p>
+        </div>
+
+        <div class="bc-lists" id="bc-lists"></div>
+      </div>
+
+      <div class="bc-limits">
+        <h3>What this check does not see</h3>
+        <ul>
+          <li>Whether you can operate the page with the keyboard alone.</li>
+          <li>Whether the description of an image matches what the image shows.</li>
+          <li>Whether someone with a cognitive disability can follow the page.</li>
+        </ul>
+        <p>A page without covered parts is therefore not accessible by default. An auditor establishes that in an <a href="/en/accessibility-audit/">accessibility audit</a>.</p>
+      </div>
+
+      <p class="bc-again"><button class="bc-btn bc-btn--outline" id="bc-again" type="button">Check another page</button></p>
+    </section>
+
+  </div>
+</section>
+
+<section class="bc-cta">
+  <div class="tool-container tool-container--wide bc-cta__inner">
+    <img class="bc-cta__photo" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="128" height="128" loading="lazy">
+    <div class="bc-cta__text">
+      <h2>Want to know what goes wrong on the rest of your website?</h2>
+      <p>Phi Pham, project manager at Proper Access, tells you what an audit of your website involves and what it costs.</p>
+      {{ $offerte := "/en/contact/" }}{{ with site.GetPage "/diensten/offerte-wcag-onderzoek" }}{{ range .Translations }}{{ if eq .Lang "en" }}{{ $offerte = .RelPermalink }}{{ end }}{{ end }}{{ end }}
+      <a class="bc-btn bc-btn--light" href="{{ $offerte }}">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="bc-config">{{ $config | jsonify | safeJS }}</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" defer></script>
+<script src="{{ "js/tool-blokkadecheck.js" | relURL }}" defer></script>
+{{ end }}

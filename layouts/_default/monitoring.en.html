@@ -1,0 +1,487 @@
+{{ define "main" }}
+{{/* Engelse kopie van monitoring.html. Wijzig design in beide. De stijl staat in partials/monitoring-stijl.html en is gedeeld. */}}
+{{/*
+  De Engelse pagina over monitoring, /en/automated-monitoring/.
+  Inhoud en prijzen gelijk aan monitoring.html (bronnen staan daar).
+  Formulier: zelfde bron "monitoring" als NL, met verborgen veld taal_formulier=Engels.
+  De radiowaarden van "verzoek" blijven Nederlands, zodat de inzending gelijk blijft.
+*/}}
+{{ $paginatrappen := slice
+  (dict "id" "p1" "label" "up to 1,000" "toeslag" 0)
+  (dict "id" "p2" "label" "up to 2,500" "toeslag" 100)
+  (dict "id" "p3" "label" "up to 5,000" "toeslag" 250)
+  (dict "id" "p4" "label" "up to 10,000" "toeslag" 500)
+}}
+{{ $blokjes := slice
+  (dict "id" "seo" "naam" "Search engine visibility" "prijs" 75)
+  (dict "id" "geo" "naam" "AI visibility" "prijs" 75)
+  (dict "id" "snelheid" "naam" "Speed" "prijs" 75)
+  (dict "id" "co2" "naam" "Sustainability" "prijs" 50)
+  (dict "id" "stats" "naam" "Web analytics" "prijs" 25)
+}}
+<div class="mo">
+
+<!-- ════════════════ 1. HERO ════════════════ -->
+<section class="mo-hero">
+  <div class="mo-container">
+    <p class="mo-hero__kenmerken">
+      <span>Website monitoring</span>
+      <span class="mo-hero__kenmerk-grijs">Every month</span>
+      <span class="mo-hero__kenmerk-grijs">From €395 per month</span>
+    </p>
+    <h1 class="mo-hero__titel">
+      <span class="mo-hero__groot">Your website changes every week. Know each month where it stands</span>
+      <span class="mo-hero__klein">8 themes to choose from.</span>
+    </h1>
+    <p class="mo-hero__lead">
+      A dashboard shows how your website is doing, per theme, with specific recommendations.
+    </p>
+    <p class="mo-hero__knoppen">
+      <a class="mo-knop" href="#contact" data-verzoek="Een demo">Request a demo</a>
+      <a class="mo-knop mo-knop--tekst" href="#prijzen">Calculate your price <span aria-hidden="true">↓</span></a>
+    </p>
+    <ul class="mo-bewijs" role="list" aria-label="Features of the monitoring">
+      <li class="mo-bewijs__cijfer">From 500 pages per round</li>
+      <li>Everything on servers in the EU</li>
+      <li>{{ partial "feit.html" "track_record.audits" }}+ audits since {{ partial "feit.html" "track_record.sinds" }}</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─── OP DEZE PAGINA ─── -->
+{{ partial "pagina-nav.html" . }}
+
+
+<!-- ════════════════ 2. WAT JE KRIJGT ════════════════ -->
+<section class="mo-dashboard" id="wat-je-krijgt" aria-labelledby="mo-dashboard-titel">
+  <div class="mo-container">
+    <p class="mo-label"><span aria-hidden="true">01 </span>The dashboard</p>
+    <h2 class="mo-h2" id="mo-dashboard-titel">What you get every month</h2>
+
+    <figure class="mo-figuur">
+      <img src="/images/automatische-monitoring/db-onderwerpen.jpg"
+           alt="The themes of one website as tiles side by side: accessibility 7 out of 100 with the message action needed, search engine visibility 93.5 percent, AI visibility 3 out of 3, sustainability 0.08 grams of CO2 per page, speed 3.4 seconds, broken links 99.3 percent working, and connection security 2 out of 8 checks passed. Below each tile is the number of findings and recommendations."
+           width="1600" height="608">
+      <figcaption>Each theme in its own unit. There is no total and no average.</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<!-- ════════════════ 3. WAT WE METEN ════════════════ -->
+<section class="mo-onderwerpen" id="onderwerpen" aria-labelledby="mo-onderwerpen-titel">
+  <div class="mo-container">
+    <p class="mo-label"><span aria-hidden="true">02 </span>What we measure</p>
+    <h2 class="mo-h2" id="mo-onderwerpen-titel">A base package, plus add-ons you choose</h2>
+
+    <div class="mo-blok">
+      <h3 class="mo-blok__titel">In the base package</h3>
+      <ul class="mo-modules" role="list">
+        <li class="mo-module">
+          <h4>Accessibility</h4>
+          <p class="mo-module__eenheid">Score from 0 to 100</p>
+          <p class="mo-module__prijs">€395 per month, up to 1,000 pages</p>
+          <p>We open every measured page in a real browser and test it against WCAG 2.2 level AA.
+            For each issue you see where it is, which element it concerns and how to find that element.</p>
+          <p class="mo-module__checks">650 checkpoints per page</p>
+        </li>
+      </ul>
+      <figure class="mo-figuur">
+        <img src="/images/automatische-monitoring/db-problemen.jpg" loading="lazy"
+             alt="On the left the list of open issues, per success criterion and with the number of variants, for example 1.4.3 contrast with 14 variants. On the right the issues you need to check yourself, which do not count in the figures."
+             width="1600" height="550">
+        <figcaption>The action list for accessibility, grouped by cause. The issues to check yourself are listed separately and do not count anywhere.</figcaption>
+      </figure>
+    </div>
+
+    <div class="mo-blok">
+      <h3 class="mo-blok__titel">Add-ons you choose</h3>
+      <ul class="mo-modules" role="list">
+        <li class="mo-module" data-thema="seo">
+          <h4>Search engine visibility</h4>
+          <p class="mo-module__vraag">Can search engines read your pages properly?</p>
+          <p class="mo-module__prijs">€75 per month</p>
+          <p>A page without a title or a description does badly in search results. Two pages with the same
+            title compete with each other. We check the technical setup of every page and tell you which
+            page is missing what.</p>
+          <p class="mo-module__checks">14 checks per page</p>
+        </li>
+        <li class="mo-module" data-thema="geo">
+          <h4>AI visibility</h4>
+          <p class="mo-module__vraag">Is ChatGPT allowed to read your website?</p>
+          <p class="mo-module__prijs">€75 per month</p>
+          <p>More and more people ask their question to an AI assistant. It can only mention you if it is
+            allowed in and finds something it can read. We check for each crawler whether it has access, and
+            whether your text can be read without JavaScript.</p>
+          <p class="mo-module__checks">10 checks, for 11 AI crawlers</p>
+        </li>
+        <li class="mo-module" data-thema="performance">
+          <h4>Speed</h4>
+          <p class="mo-module__vraag">How long does your visitor wait for a page?</p>
+          <p class="mo-module__prijs">€75 per month</p>
+          <p>We use Google Lighthouse to measure how fast your pages open on a mobile phone. You see how
+            many seconds it takes before the page is actually on screen, and which files take up the most
+            time.</p>
+          <p class="mo-module__checks">15 checks, on a sample of your pages</p>
+        </li>
+        <li class="mo-module" data-thema="co2">
+          <h4>Sustainability</h4>
+          <p class="mo-module__vraag">How heavy is your website?</p>
+          <p class="mo-module__prijs">€50 per month</p>
+          <p>The more data a visitor downloads, the more electricity it uses. You get an estimate in grams
+            of CO<sub>2</sub> per visit and a rating from A+ to F, plus what makes your pages heavy: images
+            that load too early, or files your server does not compress.</p>
+          <p class="mo-module__checks">9 checks, on a sample of your pages</p>
+        </li>
+        <li class="mo-module" data-thema="stats">
+          <h4>Web analytics</h4>
+          <p class="mo-module__vraag">Which issue affects the most visitors?</p>
+          <p class="mo-module__prijs">€25 per month</p>
+          <p>You see how many visits your website gets and which pages people open. We also measure what
+            your visitors have set themselves: zoom level, high contrast, reduced motion or a larger font.
+            Next to the issues, that tells you where to start. This needs one line of JavaScript on your
+            website.</p>
+          <p class="mo-module__checks">No cookies, and no session recordings</p>
+        </li>
+        <li class="mo-module" data-thema="links">
+          <h4>Broken links</h4>
+          <p class="mo-module__vraag">Does every link still lead somewhere?</p>
+          <p class="mo-module__prijs">Included in the base subscription</p>
+          <p>Links expire. A page disappears, a supplier stops, an address changes. We request every
+            address on your website once and tell you which address is broken and on which page the link
+            is.</p>
+          <p class="mo-module__checks">4 checks per address</p>
+        </li>
+        <li class="mo-module" data-thema="beveiliging">
+          <h4>Connection security</h4>
+          <p class="mo-module__vraag">Are the settings that protect your visitors switched on?</p>
+          <p class="mo-module__prijs">Included in the base subscription</p>
+          <p>With every page, your server sends instructions that determine what the browser is allowed to
+            do. If they are missing, another website can show your page inside its own window, or your
+            server reveals which software it runs.</p>
+          <p class="mo-module__checks">9 checks on 8 settings</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════ 4. PRIJZEN EN REKENHULP ════════════════ -->
+<section class="mo-prijzen" id="prijzen" aria-labelledby="mo-prijzen-titel">
+  <div class="mo-container">
+    <p class="mo-label mo-label--licht"><span class="mo-label__blokje" aria-hidden="true"></span>Pricing</p>
+    <h2 class="mo-h2" id="mo-prijzen-titel">Calculate your price</h2>
+    <p class="mo-intro">Choose the type, the number of pages and the add-ons you want. All amounts are
+      per website per month and exclude 21% Dutch VAT.</p>
+
+    <div class="mo-rekenhulp">
+      <form class="mo-rekenhulp__keuzes" id="mo-rekenhulp" novalidate>
+
+        <fieldset class="mo-fieldset">
+          <legend>Which type?</legend>
+          <div class="mo-keuzerij">
+            <label class="mo-optie">
+              <input type="radio" name="vorm" value="automatisch" checked data-prijs="395">
+              <span class="mo-optie__naam">Automated monitoring</span>
+              <span class="mo-optie__prijs">€395</span>
+            </label>
+            <label class="mo-optie">
+              <input type="radio" name="vorm" value="semi" data-prijs="1545">
+              <span class="mo-optie__naam">Semi-automated monitoring<span class="mo-optie__uitleg">base package, all add-ons, a monthly review by an auditor, and updates to your accessibility statement or VPAT</span></span>
+              <span class="mo-optie__prijs">€1,545</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="mo-fieldset">
+          <legend>How many pages does your website have?</legend>
+          <div class="mo-keuzerij">
+            {{ range $i, $trap := $paginatrappen }}
+            <label class="mo-optie">
+              <input type="radio" name="paginas" value="{{ $trap.id }}" data-prijs="{{ $trap.toeslag }}"{{ if eq $i 0 }} checked{{ end }}>
+              <span class="mo-optie__naam">{{ $trap.label }} pages</span>
+              <span class="mo-optie__prijs">{{ if eq $trap.toeslag 0 }}included{{ else }}+ €{{ $trap.toeslag }}{{ end }}</span>
+            </label>
+            {{ end }}
+            <label class="mo-optie">
+              <input type="radio" name="paginas" value="p5" data-prijs="0" data-opmaat="ja">
+              <span class="mo-optie__naam">more than 10,000 pages</span>
+              <span class="mo-optie__prijs">custom</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="mo-fieldset" id="mo-blokjes-veld">
+          <legend>Which add-ons do you want?</legend>
+          <p class="mo-fieldset__hint" id="mo-blokjes-hint">You never pay more than €250 for the add-ons together. Broken links and connection security are part of the base package, so they are not listed here.</p>
+          <div class="mo-keuzerij">
+            {{ range $blokjes }}
+            <label class="mo-optie">
+              <input type="checkbox" name="blokje" value="{{ .id }}" data-prijs="{{ .prijs }}" aria-describedby="mo-blokjes-hint">
+              <span class="mo-optie__naam">{{ .naam }}</span>
+              <span class="mo-optie__prijs">€{{ .prijs }}</span>
+            </label>
+            {{ end }}
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="mo-uitkomst">
+        <h3 class="mo-uitkomst__titel">Your price</h3>
+        <p class="mo-uitkomst__bedrag" id="mo-totaal">€395</p>
+        <p class="mo-uitkomst__eenheid">per month, per website, excluding VAT</p>
+        <ul class="mo-uitkomst__regels" id="mo-regels" role="list"></ul>
+        <p class="sr-only" role="status" aria-live="polite" id="mo-status"></p>
+        <p class="mo-uitkomst__voet" id="mo-voet">With semi-automated monitoring, a one-off audit at the
+          start is added, from {{ partial "feit.html" "prijzen.audit.eenvoudig" }} to {{ partial "feit.html" "prijzen.audit.complex" }}. That price depends on how large and how complex your
+          website is.</p>
+        <a class="mo-knop mo-knop--licht" href="#contact" data-verzoek="Een offerte">Request a quote</a>
+      </div>
+    </div>
+
+    <p class="mo-vergelijking">For comparison, prices on 19 September 2026: for 5,000 pages, the monitoring tools
+      Silktide and Siteimprove charge €878 and €1,268 per month. Neither includes an auditor who reviews the results.</p>
+  </div>
+</section>
+
+
+<!-- ════════════════ 5. VRAGEN ════════════════ -->
+<section class="mo-faq" id="vragen" aria-labelledby="mo-faq-titel">
+  <div class="mo-container">
+    <p class="mo-label mo-label--licht"><span class="mo-label__blokje" aria-hidden="true"></span>Questions</p>
+    <h2 class="mo-h2 mo-h2--licht" id="mo-faq-titel">Frequently asked questions</h2>
+
+    <div class="mo-faq__lijst">
+      <details class="mo-vraag">
+        <summary><span>Do we need to install anything?</span></summary>
+        <div class="mo-vraag__antwoord">
+          <p>No. We measure from the outside, on pages that anyone can visit. Only the web analytics add-on
+            needs one line of JavaScript on your website.</p>
+        </div>
+      </details>
+      <details class="mo-vraag">
+        <summary><span>Does this work with our CMS?</span></summary>
+        <div class="mo-vraag__antwoord">
+          <p>Yes. We open your pages the way a visitor does, so it does not matter what your website is
+            built with. We also measure pages whose content only appears through JavaScript.</p>
+        </div>
+      </details>
+      <details class="mo-vraag">
+        <summary><span>We already had an audit. Is this still useful?</span></summary>
+        <div class="mo-vraag__antwoord">
+          <p>Yes, especially then. An audit shows how your website was doing at that moment. Monitoring shows
+            whether the fixes were made and whether anything new has broken since.</p>
+        </div>
+      </details>
+      <details class="mo-vraag">
+        <summary><span>Can we use this to support our accessibility statement?</span></summary>
+        <div class="mo-vraag__antwoord">
+          <p>With semi-automated monitoring, yes: it includes a manual audit, and an auditor updates your
+            accessibility statement or VPAT. With automated monitoring, no.</p>
+        </div>
+      </details>
+      <details class="mo-vraag">
+        <summary><span>Who can access the dashboard?</span></summary>
+        <div class="mo-vraag__antwoord">
+          <p>Anyone with an email address at your organisation, through a login link sent to that address.
+            You invite people from outside, such as your web developer, separately. Organisations never see
+            each other's websites.</p>
+        </div>
+      </details>
+      <details class="mo-vraag">
+        <summary><span>Can we cancel?</span></summary>
+        <div class="mo-vraag__antwoord">
+          <p>The subscription runs per month. If you choose to spread the audit of semi-automated monitoring
+            over the months, a 12-month contract applies.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════ 6. CONTACT ════════════════ -->
+<section class="mo-contact" id="contact" aria-labelledby="mo-contact-titel">
+  <div class="mo-container mo-contact__grid">
+    <div>
+      <h2 class="mo-contact__titel" id="mo-contact-titel">A demo or a quote?</h2>
+      <p class="mo-contact__tekst">
+        In a demo we show you the dashboard of a website we already measure. If you prefer a price on
+        paper, request a quote. Call <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>, email
+        <a href="mailto:info@properaccess.nl">info@properaccess.nl</a> or leave your details in the form.
+        Add your website address, and we will check how large it is beforehand. You will hear from us within
+        {{ partial "feit.html" "reactietermijn" }}.
+      </p>
+      <ul class="mo-contact__mensen" role="list">
+        <li class="mo-persoon">
+          <img class="mo-persoon__foto" src="{{ "images/julia.webp" | relURL }}" alt="" width="64" height="64" loading="lazy">
+          <span><span class="mo-contact__naam">Julia Tol</span><span class="mo-contact__functie">Director</span></span>
+        </li>
+        <li class="mo-persoon">
+          <img class="mo-persoon__foto" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="64" height="64" loading="lazy">
+          <span><span class="mo-contact__naam">Phi Pham</span><span class="mo-contact__functie">Project manager</span></span>
+        </li>
+      </ul>
+    </div>
+
+    <form
+      class="mo-form"
+      id="mo-contact-form"
+      novalidate
+      onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'monitoring', successMessage: 'Thank you, we have received your message. You will hear from us within {{ partial "feit.html" "reactietermijn" }}.', errorMessage: 'Something went wrong. Please try again later, or email info@properaccess.nl.' });">
+      <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
+      <input type="hidden" name="taal_formulier" value="Engels">
+      <fieldset class="mo-veld mo-keuzeveld">
+        <legend class="mo-veld__label">What is it about?</legend>
+        <label class="mo-keuzeveld__optie">
+          <input type="radio" name="verzoek" value="Een demo" checked>
+          <span>A demo</span>
+        </label>
+        <label class="mo-keuzeveld__optie">
+          <input type="radio" name="verzoek" value="Een offerte">
+          <span>A quote</span>
+        </label>
+        <label class="mo-keuzeveld__optie">
+          <input type="radio" name="verzoek" value="Iets anders">
+          <span>Something else</span>
+        </label>
+      </fieldset>
+      <div class="mo-veld">
+        <label class="mo-veld__label" for="mo-naam">Name</label>
+        <input class="mo-veld__invoer" id="mo-naam" name="naam" autocomplete="name" required type="text">
+      </div>
+      <div class="mo-veld">
+        <label class="mo-veld__label" for="mo-email">Email address</label>
+        <input class="mo-veld__invoer" id="mo-email" name="email" autocomplete="email" required type="email">
+      </div>
+      <div class="mo-veld">
+        <label class="mo-veld__label" for="mo-website">Your website address</label>
+        <input class="mo-veld__invoer" id="mo-website" name="website" autocomplete="url" type="text">
+      </div>
+      <div class="mo-veld">
+        <label class="mo-veld__label" for="mo-bericht">What would you like to discuss?</label>
+        <textarea class="mo-veld__invoer" id="mo-bericht" name="bericht" rows="4"></textarea>
+      </div>
+      <button class="mo-knop mo-knop--verstuur" type="submit">Send</button>
+      <div role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById("mo-rekenhulp");
+  if (!form) return;
+
+  var totaalEl = document.getElementById("mo-totaal");
+  var regelsEl = document.getElementById("mo-regels");
+  var statusEl = document.getElementById("mo-status");
+  var blokjesVeld = document.getElementById("mo-blokjes-veld");
+  var hintEl = document.getElementById("mo-blokjes-hint");
+
+  var ALLE_BLOKJES_SAMEN = 250;
+  var hintTekst = hintEl.textContent;
+
+  function euro(bedrag) {
+    return "€" + bedrag.toLocaleString("en-GB");
+  }
+
+  function gekozen(naam) {
+    return form.querySelector('input[name="' + naam + '"]:checked');
+  }
+
+  function reken() {
+    var vorm = gekozen("vorm");
+    var paginas = gekozen("paginas");
+    var semi = vorm.value === "semi";
+    var opMaat = paginas.dataset.opmaat === "ja";
+
+    var regels = [];
+    var totaal = Number(vorm.dataset.prijs);
+
+    if (semi) {
+      regels.push(["Semi-automated monitoring, up to 1,000 pages", 395]);
+      regels.push(["All add-ons", ALLE_BLOKJES_SAMEN]);
+      regels.push(["Review by an auditor", 750]);
+      regels.push(["Updating your statement or VPAT", 150]);
+    } else {
+      regels.push(["Automated monitoring, up to 1,000 pages", 395]);
+    }
+
+    var toeslag = Number(paginas.dataset.prijs);
+    if (toeslag > 0) {
+      regels.push([paginas.parentNode.querySelector(".mo-optie__naam").textContent, toeslag]);
+      totaal += toeslag;
+    }
+
+    if (!semi) {
+      var aangevinkt = Array.prototype.filter.call(
+        form.querySelectorAll('input[name="blokje"]'),
+        function (b) { return b.checked; }
+      );
+      var som = aangevinkt.reduce(function (t, b) { return t + Number(b.dataset.prijs); }, 0);
+      if (som > ALLE_BLOKJES_SAMEN) {
+        // Boven het bundelbedrag betaal je het bundelbedrag.
+        regels.push([
+          aangevinkt.length + " add-ons together, instead of " + euro(som),
+          ALLE_BLOKJES_SAMEN
+        ]);
+        totaal += ALLE_BLOKJES_SAMEN;
+      } else {
+        aangevinkt.forEach(function (b) {
+          var prijs = Number(b.dataset.prijs);
+          regels.push([b.parentNode.querySelector(".mo-optie__naam").textContent, prijs]);
+          totaal += prijs;
+        });
+      }
+    }
+
+    regelsEl.innerHTML = "";
+    regels.forEach(function (regel) {
+      var li = document.createElement("li");
+      var naam = document.createElement("span");
+      naam.textContent = regel[0];
+      var prijs = document.createElement("span");
+      prijs.className = "mo-uitkomst__regelprijs";
+      prijs.textContent = euro(regel[1]);
+      li.appendChild(naam);
+      li.appendChild(prijs);
+      regelsEl.appendChild(li);
+    });
+
+    if (opMaat) {
+      totaalEl.textContent = "Custom price";
+      statusEl.textContent = "Above 10,000 pages we make a custom price.";
+    } else {
+      totaalEl.textContent = euro(totaal);
+      statusEl.textContent = "Your price: " + euro(totaal) + " per month.";
+    }
+
+    blokjesVeld.hidden = semi;
+    hintEl.textContent = hintTekst;
+  }
+
+  form.addEventListener("change", reken);
+  reken();
+})();
+
+// De knop waarop iemand klikt, zet de keuze in het contactformulier alvast goed.
+(function () {
+  var knoppen = document.querySelectorAll("[data-verzoek]");
+  for (var i = 0; i < knoppen.length; i++) {
+    knoppen[i].addEventListener("click", function () {
+      var keuze = document.querySelector(
+        'input[name="verzoek"][value="' + this.dataset.verzoek + '"]'
+      );
+      if (keuze) keuze.checked = true;
+    });
+  }
+})();
+</script>
+
+{{ partial "monitoring-stijl.html" . }}
+
+{{ end }}

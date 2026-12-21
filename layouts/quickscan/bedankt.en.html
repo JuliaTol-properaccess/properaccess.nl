@@ -1,0 +1,28 @@
+{{/* Engelse kopie van quickscan/bedankt.html. Wijzig design in beide. */}}
+{{ define "main" }}
+
+<section style="padding: 6rem 0;">
+  <div class="hp-container" style="text-align: center; max-width: 36rem;">
+
+    <div class="qs-thankyou-check" aria-hidden="true">
+      <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+    </div>
+
+    <h1 class="hp-heading-lg" style="margin-top: 1.5rem;">Thank you! Your mini audit has been requested.</h1>
+    <p style="color: #4B5563; font-size: 1.125rem; font-weight: 500; margin-top: 1rem;">We will contact you to schedule it.</p>
+
+    <div class="qs-expect-card">
+      <p style="font-weight: 700; color: #1F2937; margin-bottom: 0.5rem;">What to expect:</p>
+      <p style="color: #4B5563;">We confirm your request and send you the invoice ({{ partial "feit.html" "prijzen.mini_audit" }} excl. VAT). After that, you receive your report by email within 5 working days.</p>
+    </div>
+
+    <p style="margin-top: 2rem; color: #4B5563;">Curious which problems we come across most often?</p>
+    <a href="/en/blog/" class="hp-btn hp-btn--outline" style="margin-top: 1rem;">
+      Read our articles
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+    </a>
+
+  </div>
+</section>
+
+{{ end }}

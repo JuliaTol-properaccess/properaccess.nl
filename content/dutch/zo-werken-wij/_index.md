@@ -6,6 +6,7 @@ layout: "list"
 date: 2026-05-30
 slug: "zo-werken-wij"
 url: "/zo-werken-wij/"
+translationKey: "zo-werken-wij"
 weight: 10
 description: "Van scope tot hercontrole: hoe wij een WCAG-audit aanpakken, in vijf stappen. Geen black box; je weet vooraf wat er gebeurt, wie het doet en wat je krijgt."
 keywords:
