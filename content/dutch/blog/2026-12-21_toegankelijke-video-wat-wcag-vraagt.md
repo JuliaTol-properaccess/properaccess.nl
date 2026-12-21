@@ -4,7 +4,7 @@ meta_title: "Toegankelijke video volgens WCAG | Proper Access"
 date: 2026-12-21
 slug: "toegankelijke-video-wat-wcag-vraagt"
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "webredactie"
   - "manager"

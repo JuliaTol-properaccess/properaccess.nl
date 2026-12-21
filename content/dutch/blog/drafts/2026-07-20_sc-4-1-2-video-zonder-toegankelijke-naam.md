@@ -4,7 +4,7 @@ date: 2026-09-12
 slug: "sc-4-1-2-video-zonder-toegankelijke-naam"
 categories:
   - "html-en-aria"
-  - "afbeeldingen-en-media"
+  - "multimedia"
 doelgroepen:
   - "developer"
 tags:

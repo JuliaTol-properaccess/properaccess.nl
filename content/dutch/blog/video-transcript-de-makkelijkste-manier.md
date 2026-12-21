@@ -3,7 +3,7 @@ title: "Video transcript: goed resultaat met een gratis tool"
 date: 2025-07-18
 slug: "video-transcript-de-makkelijkste-manier"
 categories:
-  - "afbeeldingen-en-media"
+  - "multimedia"
   - "tips-en-tools"
 doelgroepen:
   - "webredactie"
