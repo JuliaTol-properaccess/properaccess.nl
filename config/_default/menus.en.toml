@@ -3,8 +3,8 @@
 # Main menu of the English header (layouts/partials/essentials/header-nieuw.html).
 # Since 20-12-2026 the English header is the same as the Dutch one, which has
 # its links fixed in that partial. Same order as NL: Audit, Training, Tools,
-# Blog, Academy, Community, About us, Contact. Training, Academy and Community
-# have no English page yet and are left out; add them here when they exist.
+# Blog, Academy, Community, About us, Contact. Academy has no English page and
+# is left out.
 # An item with children renders as a submenu button. params.onder lists the
 # paths under which the link counts as current (aria-current="true").
 
@@ -13,7 +13,13 @@ name = "Audit"
 url = "/en/accessibility-audit/"
 weight = 1
 [main.params]
-onder = ["/en/accessibility-audit/", "/en/app-accessibility-audit/"]
+onder = ["/en/accessibility-audit/", "/en/app-accessibility-audit/", "/en/content-audit/", "/en/technical-audit/"]
+[[main]]
+name = "Training"
+url = "/en/accessibility-training-web-editors/"
+weight = 2
+[main.params]
+onder = ["/en/accessibility-training-web-editors/"]
 
 [[main]]
 name = "Tools"
@@ -48,6 +54,12 @@ weight = 4
 [main.params]
 onder = ["/en/blog/", "/en/categories/", "/en/european-accessibility-act/"]
 
+[[main]]
+name = "Community"
+url = "/en/community/"
+weight = 6
+[main.params]
+onder = ["/en/community/"]
 [[main]]
 name = "About us"
 url = "/en/about-us/"

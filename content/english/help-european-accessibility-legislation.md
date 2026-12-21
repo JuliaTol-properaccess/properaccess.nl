@@ -158,7 +158,7 @@ There comes a point where carrying on yourself costs more than it gives. You rec
 
 You can start small. A [mini audit](/en/mini-audit/) for {{< feit prijzen.mini_audit >}} is up to 5 hours of manual checking by a senior auditor, with a report within 5 working days. If you want the complete picture, a [full audit](/en/accessibility-audit/) tests your site against all success criteria following WCAG-EM, from about {{< feit prijzen.audit.eenvoudig >}}.
 
-It does not stop there. With [accessibility credits](/en/accessibility-credits/) someone stays available while you fix, and with a <a href="/hercontrole/" hreflang="nl">re-check<span class="sr-only"> (in Dutch)</span></a> you record that the findings are gone.
+It does not stop there. With [accessibility credits](/en/accessibility-credits/) someone stays available while you fix, and with a <a href="/en/re-check/">re-check</a> you record that the findings are gone.
 
 {{< /section-highlight >}}
 
@@ -201,7 +201,7 @@ Someone records that the problems have really been fixed. Without that step you 
 {{< /route-stap >}}
 
 {{< route-stap n="04" title="Accountability" >}}
-Under the BDTO, an <a href="/toegankelijkheidsverklaring-overheid/" hreflang="nl">accessibility statement in the Register<span class="sr-only"> (in Dutch)</span></a>, the public register of the Dutch government. Under the EAA, the information about accessibility that you publish on a page of your own website in an <a href="/toegankelijkheidsverklaring-markt/" hreflang="nl">EAA accessibility statement<span class="sr-only"> (in Dutch)</span></a>.
+Under the BDTO, an <a href="/toegankelijkheidsverklaring-overheid/" hreflang="nl">accessibility statement in the Register<span class="sr-only"> (in Dutch)</span></a>, the public register of the Dutch government. Under the EAA, the information about accessibility that you publish on a page of your own website in an <a href="/en/accessibility-statement-eaa/">EAA accessibility statement</a>.
 {{< /route-stap >}}
 
 {{< /section-route >}}
@@ -217,16 +217,16 @@ Which type of audit fits depends on what you can change yourself. If you want an
 {{< dienst-kaart title="Questions while fixing" prijs="{{< feit prijzen.strippenkaart.per_vraag_10 >}} per question" link="/en/accessibility-credits/" cta="See accessibility credits" >}}
 Your own team does the fixing. The questions that come up almost always concern what a good alternative is. With a credit we look at alternatives, review code or test in between, without a whole project around it.
 
-If you want to train your team, there is a <a href="/training-devteams/" hreflang="nl">training for development teams<span class="sr-only"> (in Dutch)</span></a> and one for your <a href="/trainen-van-webredactie/" hreflang="nl">web editors<span class="sr-only"> (in Dutch)</span></a>.
+If you want to train your team, there is a <a href="/en/accessibility-training-developers/">training for development teams</a> and one for your <a href="/en/accessibility-training-web-editors/">web editors</a>.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Re-check" prijs="First re-check included in the audit price" link="/hercontrole/" cta="See the re-check (in Dutch)" >}}
+{{< dienst-kaart title="Re-check" prijs="First re-check included in the audit price" link="/en/re-check/" cta="See the re-check" >}}
 We test the fixed findings again and record that they are gone. That is the evidence a regulator wants to see.
 
 What it costs depends on the number of findings in your report. You get that price in a separate quote once the report is ready, so you know what you are agreeing to.
 {{< /dienst-kaart >}}
 
-{{< dienst-kaart title="Accountability" prijs="Part of the audit, no separate fee" link="/toegankelijkheidsverklaring-overheid/" cta="See the statement (in Dutch)" >}}
+{{< dienst-kaart title="Accountability" prijs="Part of the audit, no separate fee" link="/toegankelijkheidsverklaring-overheid/" cta="See the statement" >}}
 We deliver the report in the form the Register of Accessibility Statements asks for, and help you fill in the Mijn-omgeving (your account) on DigiToegankelijk, the Dutch government website on digital accessibility.
 
 The Register asks for a well-documented evaluation method: WCAG-EM or equivalent. We work following WCAG-EM. If you fall under the EAA, it is about the information you publish yourself.

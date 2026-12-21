@@ -103,7 +103,7 @@ accessible.
 
 Does the report explain how to find these problems on other pages too? With that knowledge you no longer depend on an audit company in the long run.
 
-You can check things yourself with the [WCAG Radar by Proper Access](/tools/wcag-radar/) (in Dutch), which runs 29 of its 50 checks for free in your own browser.
+You can check things yourself with the [WCAG Radar by Proper Access](/en/tools/wcag-radar/), which runs 29 of its 50 checks for free in your own browser.
 
 {{< /section-card >}}
 
@@ -257,7 +257,7 @@ and browser from our own observation.
 
 {{< /section-full >}}
 
-{{< section-highlight title="Why we report per component" image="/images/pages/auditbureau-rapport-per-element-en.svg" link="/zo-werken-wij/rapport-en-bevindingen/" link_text="See what our report looks like (in Dutch)" >}}
+{{< section-highlight title="Why we report per component" image="/images/pages/auditbureau-rapport-per-element-en.svg" link="/en/how-we-work/the-report/" link_text="See what our report looks like" >}}
 
 A classic WCAG report is organised per success criterion. That makes sense for the people who wrote WCAG and works
 badly for the people who have to fix the problems. One date picker shows up under several success criteria. Your developer

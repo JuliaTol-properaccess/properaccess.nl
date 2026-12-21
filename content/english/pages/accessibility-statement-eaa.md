@@ -74,7 +74,7 @@ Which of the six Dutch regulators applies to you depends on what you sell. For w
 that is the ACM, the Netherlands Authority for Consumers and Markets. Read
 [what the ACM checks and what you must report](/en/eaa-acm-e-commerce/). All six regulators are on
 the page about
-<a href="/hulp-bij-europese-toegankelijkheidswetgeving/" hreflang="nl">help with European accessibility legislation</a> (in Dutch).
+<a href="/en/help-with-european-accessibility-legislation/">help with European accessibility legislation</a>.
 
 {{< /section-full >}}
 

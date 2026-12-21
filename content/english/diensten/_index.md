@@ -18,8 +18,8 @@ someone else.
 | Audit | What we test | Success criteria (level A and AA) | For whom |
 | --- | --- | --- | --- |
 | [Full accessibility audit](/en/accessibility-audit/) | Technology and content together, following WCAG-EM | 55 of 55 | Organisations that must show they meet the European Accessibility Act or the Besluit digitale toegankelijkheid overheid (BDTO), the Dutch accessibility decree for government bodies |
-| <a href="/contentaudit/" hreflang="nl">Content audit <span class="sr-only">(in Dutch)</span></a> | Only what your editors manage: texts, heading structure, alt texts, link texts, language attributes and PDFs | 33 of 55 | Organisations where an external supplier handles the technology. Only possible if the technology has also been audited |
-| <a href="/techniekaudit/" hreflang="nl">Technical audit <span class="sr-only">(in Dutch)</span></a> | The building blocks of your product: components, code and interaction patterns, separate from the content | 48 of 55 | Software suppliers, product teams and SaaS companies |
+| <a href="/en/content-audit/">Content audit</a> | Only what your editors manage: texts, heading structure, alt texts, link texts, language attributes and PDFs | 33 of 55 | Organisations where an external supplier handles the technology. Only possible if the technology has also been audited |
+| <a href="/en/technical-audit/">Technical audit</a> | The building blocks of your product: components, code and interaction patterns, separate from the content | 48 of 55 | Software suppliers, product teams and SaaS companies |
 | [App audit](/en/app-accessibility-audit/) | An iOS or Android app on real devices, with VoiceOver and TalkBack | WCAG 2.1 with EN 301 549 | Organisations with a mobile app |
 | [Mini audit](/en/mini-audit/) | A first manual look at technology, design and content | Sample, up to 5 hours | Organisations that do not yet know where they stand |
 
@@ -55,7 +55,7 @@ together and tell you what we would do.
 - Screenshots and code examples with the findings.
 - A CSV with all findings, so you can import them into your own project management tool.
 
-You do a <a href="/hercontrole/" hreflang="nl">re-check <span class="sr-only">(in Dutch)</span></a>
+You do a <a href="/en/re-check/">re-check</a>
 when you are ready. We advise doing it within {{< feit hercontrole >}} after the audit, because
 the longer you wait, the more changes in the meantime. Later is also possible.
 

@@ -35,11 +35,11 @@ WCAG 2.1 level A and AA. We test against WCAG 2.2, as an extra on top of that st
 Want to know straight away which audit fits your situation? See how our
 [accessibility audit](/en/accessibility-audit/) works. For a general explanation of what you can
 do yourself, there is one
-<a href="/digitale-toegankelijkheid/" hreflang="nl">page about digital accessibility<span class="sr-only"> (in Dutch)</span></a>.
+<a href="/en/digital-accessibility/">page about digital accessibility</a>.
 
 Want to know what this means for your organisation? Read more about
 [the European Accessibility Act](/en/european-accessibility-act/) or about
-<a href="/hulp-bij-europese-toegankelijkheidswetgeving/" hreflang="nl">help with digital accessibility<span class="sr-only"> (in Dutch)</span></a>,
+<a href="/en/help-with-european-accessibility-legislation/">help with digital accessibility</a>,
 from audit to accountability.
 
 {{< /section-full >}}

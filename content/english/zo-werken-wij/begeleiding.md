@@ -109,6 +109,6 @@ That means we will sometimes say: you should bring in a developer for this, your
 
 While you fix the findings, you are not on your own. You ask your question with a direct link to the finding, and you get an answer from an auditor within 3 to 5 working days. When you have finished fixing, the re-check follows.
 
-[Send us an email](/en/contact/) [See the accessibility credits](/en/accessibility-credits/) <a href="/hercontrole/" hreflang="nl">Read about the re-check<span class="sr-only"> (in Dutch)</span></a>
+[Send us an email](/en/contact/) [See the accessibility credits](/en/accessibility-credits/) <a href="/en/re-check/">Read about the re-check</a>
 
 {{< /section-cta >}}

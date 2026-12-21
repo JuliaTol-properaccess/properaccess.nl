@@ -33,5 +33,5 @@ faqs:
   - question: Do you also fix the issues?
     answer: "No. We are independent: our findings do not depend on work we might get afterwards. Your own team or agency fixes the issues, using the solutions in the report."
   - question: Can you also audit an app or PDF files?
-    answer: "Yes. We test an app on real phones, with VoiceOver and TalkBack: see the [app audit](/en/app-accessibility-audit/). PDF files on your website are part of the content audit. That page is only available in Dutch for now: [contentaudit](/contentaudit/)."
+    answer: "Yes. We test an app on real phones, with VoiceOver and TalkBack: see the [app audit](/en/app-accessibility-audit/). PDF files on your website are part of the [content audit](/en/content-audit/)."
 ---
