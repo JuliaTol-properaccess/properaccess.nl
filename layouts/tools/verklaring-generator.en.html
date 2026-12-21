@@ -1,0 +1,318 @@
+{{/* Engelse kopie van verklaring-generator.html. Wijzig design in beide. */}}
+{{ define "main" }}
+<section class="section pt-14">
+  <div class="tool-container">
+
+    <h1 class="mb-2">{{ .Title }}</h1>
+
+    <div id="toolContent">
+    <p class="tool-verklaring__intro">
+      Answer the questions step by step and generate an accessibility statement for your
+      company under the European Accessibility Act (EAA), in English or Dutch. You can copy the
+      result and place it on your website straight away.
+    </p>
+
+    <div class="tool-verklaring__info-box">
+      <h2 class="tool-verklaring__info-box-title">Who is this tool for?</h2>
+      <p>This tool is for companies that offer e-commerce services or electronic communication services
+      to consumers in the Netherlands, such as a web shop, a booking site or an app. Since 28 June 2025
+      they publish information about the accessibility of their service. Where your company is based
+      does not matter. Micro-enterprises are exempt: fewer than 10 employees <strong>and</strong> an
+      annual turnover or annual balance sheet total of at most 2 million euros.</p>
+      <p>The <a href="https://www.acm.nl/en" rel="noopener">ACM (Netherlands Authority for Consumers and Markets)</a>
+      supervises these services. An independent audit is not mandatory, but it helps you support
+      your statement.</p>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="tool-verklaring__progress" role="progressbar" aria-label="Progress" aria-valuenow="1" aria-valuemin="1" aria-valuemax="6" id="progressBar">
+      <div class="tool-verklaring__progress-step tool-verklaring__progress-step--active" data-step="1"></div>
+      <div class="tool-verklaring__progress-step" data-step="2"></div>
+      <div class="tool-verklaring__progress-step" data-step="3"></div>
+      <div class="tool-verklaring__progress-step" data-step="4"></div>
+      <div class="tool-verklaring__progress-step" data-step="5"></div>
+      <div class="tool-verklaring__progress-step" data-step="6"></div>
+    </div>
+    <div class="tool-verklaring__step-indicator" id="stepIndicator" aria-live="polite">Step 1 of 6</div>
+
+    <form id="wizardForm" novalidate>
+
+      <!-- STEP 1: Organisatie -->
+      <div class="tool-verklaring__step tool-verklaring__step--active" id="step1" role="group" aria-labelledby="step1-title">
+        <h2 id="step1-title">Your company and service</h2>
+        <p class="tool-verklaring__step-desc">Basic details about your company and the service the statement is for.</p>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Language of the statement <span class="tool-verklaring__required">*</span></legend>
+          <span class="tool-verklaring__hint">Choose the language of the website or app the statement is for.</span>
+          <div class="tool-verklaring__radio-group">
+            <label><input type="radio" name="statementLang" value="en" checked> English</label>
+            <label><input type="radio" name="statementLang" value="nl"> Dutch</label>
+          </div>
+        </fieldset>
+
+        <div class="tool-verklaring__field">
+          <label for="orgName">Company name <span class="tool-verklaring__required">*</span></label>
+          <input type="text" id="orgName" required autocomplete="organization">
+        </div>
+
+        <div class="tool-verklaring__field">
+          <label for="siteUrl">URL of the website or app <span class="tool-verklaring__required">*</span></label>
+          <span class="tool-verklaring__hint">For example https://www.example.com</span>
+          <input type="url" id="siteUrl" required placeholder="https://" autocomplete="url">
+        </div>
+
+        <div class="tool-verklaring__field">
+          <label for="siteName">Name of the website or app</label>
+          <span class="tool-verklaring__hint">Optional. For example "My Web Shop" or "Customer portal"</span>
+          <input type="text" id="siteName">
+        </div>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Type <span class="tool-verklaring__required">*</span></legend>
+          <div class="tool-verklaring__radio-group">
+            <label><input type="radio" name="siteType" value="website" checked> Website</label>
+            <label><input type="radio" name="siteType" value="mobiele applicatie"> Mobile application</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Type of service <span class="tool-verklaring__required">*</span></legend>
+          <span class="tool-verklaring__hint">Which type of service do you offer? This determines which EAA obligations apply.</span>
+          <div class="tool-verklaring__radio-group">
+            <label>
+              <input type="radio" name="serviceType" value="e-handel" checked>
+              <span><strong>E-commerce service</strong>: you sell products or services online to consumers (web shop, booking site)</span>
+            </label>
+            <label>
+              <input type="radio" name="serviceType" value="elektronische communicatie">
+              <span><strong>Electronic communication service</strong>: you offer communication services (calling, chat, email)</span>
+            </label>
+            <label>
+              <input type="radio" name="serviceType" value="beide">
+              <span><strong>Both</strong></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="tool-verklaring__buttons">
+          <div></div>
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="nextStep()">Next</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: Nalevingsstatus -->
+      <div class="tool-verklaring__step" id="step2" role="group" aria-labelledby="step2-title">
+        <h2 id="step2-title">Compliance status</h2>
+        <p class="tool-verklaring__step-desc">How well does your website or app meet the accessibility requirements?</p>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Which standard was tested? <span class="tool-verklaring__required">*</span></legend>
+          <span class="tool-verklaring__hint">In practice the EAA is measured against the European standard EN 301 549.
+          Version V3.2.1 of that standard is based on WCAG 2.1 AA. Version V4.1.1 adopts WCAG 2.2, but has
+          not been designated in the Official Journal of the EU yet.</span>
+          <div class="tool-verklaring__radio-group">
+            <label>
+              <input type="radio" name="standard" value="EN 301 549 / WCAG 2.1 niveau AA" checked>
+              <span>EN 301 549 / WCAG 2.1 level AA</span>
+            </label>
+            <label>
+              <input type="radio" name="standard" value="EN 301 549 / WCAG 2.2 niveau AA">
+              <span>EN 301 549 / WCAG 2.2 level AA (future standard)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Compliance status <span class="tool-verklaring__required">*</span></legend>
+          <span class="tool-verklaring__hint">Choose the status that best fits the current situation.</span>
+          <div class="tool-verklaring__radio-group">
+            <label>
+              <input type="radio" name="complianceStatus" value="voldoet volledig">
+              <span><strong>Fully compliant</strong>: all content meets the standard, without exceptions</span>
+            </label>
+            <label>
+              <input type="radio" name="complianceStatus" value="voldoet gedeeltelijk" checked>
+              <span><strong>Partially compliant</strong>: most content meets the standard, but some parts do not</span>
+            </label>
+            <label>
+              <input type="radio" name="complianceStatus" value="voldoet niet">
+              <span><strong>Not compliant</strong>: there has been no or too little testing, or there are many problems</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="tool-verklaring__buttons">
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="prevStep()">Previous</button>
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="nextStep()">Next</button>
+        </div>
+      </div>
+
+      <!-- STEP 3: Niet-toegankelijke content -->
+      <div class="tool-verklaring__step" id="step3" role="group" aria-labelledby="step3-title">
+        <h2 id="step3-title">Content that is not accessible</h2>
+        <p class="tool-verklaring__step-desc">Which parts do not meet the standard? Add them here. You can add several items.</p>
+
+        <div class="tool-verklaring__item-list" id="issuesList"></div>
+        <button type="button" class="tool-verklaring__btn-add" onclick="addIssue()" id="addIssueBtn">
+          + Add an inaccessible part
+        </button>
+
+        <div class="tool-verklaring__field" style="margin-top: 1.5rem;">
+          <label for="disproportionateBurden">Disproportionate burden</label>
+          <span class="tool-verklaring__hint">Under the EAA you can claim a disproportionate burden. This is not automatic: the assessment
+          has to be documented, and you inform your regulator. Are there parts for which making them accessible
+          is a disproportionate burden? If so, describe which parts and why.</span>
+          <textarea id="disproportionateBurden" placeholder="Leave empty if this does not apply"></textarea>
+        </div>
+
+        <div class="tool-verklaring__buttons">
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="prevStep()">Previous</button>
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="nextStep()">Next</button>
+        </div>
+      </div>
+
+      <!-- STEP 4: Onderzoek -->
+      <div class="tool-verklaring__step" id="step4" role="group" aria-labelledby="step4-title">
+        <h2 id="step4-title">Audit</h2>
+        <p class="tool-verklaring__step-desc">Information about the accessibility audit that was carried out.
+        An independent audit is not mandatory under the EAA, but it supports your statement.</p>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Was an accessibility audit carried out?</legend>
+          <div class="tool-verklaring__radio-group">
+            <label><input type="radio" name="auditMethod" value="extern" checked> Yes, by an external auditor</label>
+            <label><input type="radio" name="auditMethod" value="intern"> Yes, internally (by our own staff)</label>
+            <label><input type="radio" name="auditMethod" value="geautomatiseerd"> Automated tests only (for example axe, WAVE)</label>
+            <label><input type="radio" name="auditMethod" value="geen"> No, no audit has been carried out (yet)</label>
+          </div>
+        </fieldset>
+
+        <div class="tool-verklaring__field" id="auditorField">
+          <label for="auditorName">Name of the auditor</label>
+          <input type="text" id="auditorName" placeholder="For example Proper Access">
+        </div>
+
+        <div class="tool-verklaring__field tool-verklaring__field--short" id="auditDateField">
+          <label for="auditDate">Date of the audit</label>
+          <input type="date" id="auditDate">
+        </div>
+
+        <fieldset class="tool-verklaring__field" id="auditMethodologyField">
+          <legend>Methodology used</legend>
+          <div class="tool-verklaring__radio-group">
+            <label><input type="radio" name="auditMethodology" value="WCAG-EM" checked> WCAG-EM (the evaluation methodology of the W3C)</label>
+            <label><input type="radio" name="auditMethodology" value="anders"> Other methodology</label>
+            <label><input type="radio" name="auditMethodology" value="onbekend"> Unknown or not applicable</label>
+          </div>
+        </fieldset>
+
+        <div class="tool-verklaring__field tool-verklaring__field--short">
+          <label for="statementDate">Date of this statement <span class="tool-verklaring__required">*</span></label>
+          <input type="date" id="statementDate" required>
+        </div>
+
+        <div class="tool-verklaring__buttons">
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="prevStep()">Previous</button>
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="nextStep()">Next</button>
+        </div>
+      </div>
+
+      <!-- STEP 5: Feedback en contact -->
+      <div class="tool-verklaring__step" id="step5" role="group" aria-labelledby="step5-title">
+        <h2 id="step5-title">Feedback and contact</h2>
+        <p class="tool-verklaring__step-desc">Visitors who run into an accessibility problem need a way
+        to reach you. Enter the contact details for accessibility questions.</p>
+
+        <div class="tool-verklaring__field">
+          <label for="feedbackEmail">Email address for accessibility questions <span class="tool-verklaring__required">*</span></label>
+          <input type="email" id="feedbackEmail" required autocomplete="email">
+        </div>
+
+        <div class="tool-verklaring__field">
+          <label for="feedbackPhone">Phone number</label>
+          <input type="tel" id="feedbackPhone" autocomplete="tel">
+        </div>
+
+        <div class="tool-verklaring__field">
+          <label for="feedbackUrl">URL of the contact form or feedback page</label>
+          <input type="url" id="feedbackUrl" placeholder="https://">
+        </div>
+
+        <fieldset class="tool-verklaring__field">
+          <legend>Response time</legend>
+          <span class="tool-verklaring__hint">Within how many working days does your company respond to reports about accessibility?</span>
+          <div class="tool-verklaring__radio-group">
+            <label><input type="radio" name="responseTime" value="5 werkdagen" checked> 5 working days</label>
+            <label><input type="radio" name="responseTime" value="10 werkdagen"> 10 working days</label>
+            <label><input type="radio" name="responseTime" value="14 werkdagen"> 14 working days</label>
+          </div>
+        </fieldset>
+
+        <div class="tool-verklaring__field">
+          <label for="extraAccessibility">Additional accessibility measures</label>
+          <span class="tool-verklaring__hint">Do you offer additional support? For example help with ordering by phone,
+          assistance with using your service, or other alternatives.</span>
+          <textarea id="extraAccessibility" rows="3" placeholder="For example 'Customers who find it hard to order online can order by phone on 0800-1234'"></textarea>
+        </div>
+
+        <div class="tool-verklaring__buttons">
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="prevStep()">Previous</button>
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="nextStep()">Next</button>
+        </div>
+      </div>
+
+      <!-- STEP 6: Controleren -->
+      <div class="tool-verklaring__step" id="step6" role="group" aria-labelledby="step6-title">
+        <h2 id="step6-title">Check and generate</h2>
+        <p class="tool-verklaring__step-desc">Check your details and generate the statement.</p>
+
+        <div id="reviewSummary"></div>
+
+        <div class="tool-verklaring__buttons">
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="prevStep()">Previous</button>
+          <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="generateStatement()">Generate statement</button>
+        </div>
+      </div>
+
+    </form>
+
+    <!-- OUTPUT -->
+    <div class="tool-verklaring__output" id="outputContainer">
+      <h2>Your accessibility statement</h2>
+      <p>Copy the text below and place it on a separate page on your website.</p>
+
+      <div class="tool-verklaring__output-note">
+        <strong>Please note:</strong> check the text yourself before you publish it. The statement has to be
+        correct for your service and must not promise accessibility you cannot deliver. Update it when your
+        service or website changes.
+      </div>
+
+      <div class="tool-verklaring__output-actions">
+        <button type="button" class="tool-verklaring__btn tool-verklaring__btn--primary" onclick="copyAsText()">Copy as text</button>
+        <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="copyAsHtml()">Copy as HTML</button>
+        <span class="tool-verklaring__copy-feedback" id="copyFeedback">Copied</span>
+      </div>
+
+      <div class="tool-verklaring__output-box" id="outputBox"></div>
+
+      <div class="tool-verklaring__output-actions">
+        <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="startOver()">Start over</button>
+        <button type="button" class="tool-verklaring__btn tool-verklaring__btn--secondary" onclick="editStatement()">Back to editing</button>
+      </div>
+
+      <div class="tool-cta">
+        <p>This tool gives you a first version. To know whether the statement is correct, you need to know
+        where your website actually stands. A manual WCAG audit shows you that, and supports your statement
+        when the ACM asks about it.</p>
+        <p><a href="/en/accessibility-audit/">Read about the accessibility audit</a>, <a href="/en/contact/">get in touch</a>
+        or call {{ partial "feit.html" "contact.telefoon" }}.</p>
+      </div>
+    </div>
+    </div><!-- /toolContent -->
+
+  </div>
+</section>
+
+<script src="{{ "js/tool-verklaring.js" | relURL }}" defer></script>
+{{ end }}

@@ -5,6 +5,132 @@
 (function () {
   "use strict";
 
+  // Taal van de interface volgt de pagina (<html lang>). De taal van de
+  // verklaring volgt het keuzerondje "statementLang" als dat er is (alleen op
+  // de Engelse pagina), anders de taal van de pagina.
+  var UI =
+    (document.documentElement.lang || "nl").slice(0, 2) === "en" ? "en" : "nl";
+
+  var T = {
+    nl: {
+      step: function (a, b) { return "Stap " + a + " van " + b; },
+      part: "Onderdeel",
+      remove: "Verwijder",
+      removePart: "Verwijder onderdeel ",
+      issueDesc: "Beschrijving van het probleem",
+      issueDescHint:
+        'Bijv. "Het bestelproces is niet volledig met het toetsenbord te doorlopen" of "Productafbeeldingen missen alt-teksten"',
+      issueSc: "Welk(e) succescriterium/criteria (optioneel)",
+      issueScHint: 'Bijv. "2.1.1 Toetsenbord" of "1.1.1 Niet-tekstuele content"',
+      issueScPh: "Bijv. 2.1.1, 1.1.1",
+      issueReason: "Reden en planning",
+      issueReasonHint: "Waarom voldoet dit niet en wanneer wordt het opgelost?",
+      issueReasonPh: "Bijv. 'Wordt opgelost bij de volgende release in Q3 2026'",
+      services: {
+        "e-handel": "E-handelsdienst",
+        "elektronische communicatie": "Elektronische communicatiedienst",
+        beide: "E-handel en elektronische communicatie",
+      },
+      company: "Bedrijf",
+      app: "App",
+      website: "Website",
+      serviceType: "Type dienst",
+      standard: "Standaard",
+      status: "Status",
+      parts: "Niet-toegankelijke onderdelen",
+      partsCount: function (n) { return n + " onderdeel(en)"; },
+      partsNone: "Geen opgegeven",
+      burden: "Onevenredige last",
+      burdenNone: "Niet van toepassing",
+      audit: "Onderzoek",
+      date: "Datum verklaring",
+      contact: "Contact",
+      lang: "Taal verklaring",
+      statuses: {
+        "voldoet volledig": "Voldoet volledig",
+        "voldoet gedeeltelijk": "Voldoet gedeeltelijk",
+        "voldoet niet": "Voldoet niet",
+      },
+      auditNone: "Nog niet uitgevoerd",
+      auditAuto: "Geautomatiseerde tests",
+      auditExt: "Extern onderzoek",
+      auditInt: "Intern onderzoek",
+      by: " door ",
+      on: " op ",
+      langs: { nl: "Nederlands", en: "Engels" },
+    },
+    en: {
+      step: function (a, b) { return "Step " + a + " of " + b; },
+      part: "Item",
+      remove: "Remove",
+      removePart: "Remove item ",
+      issueDesc: "Description of the problem",
+      issueDescHint:
+        'For example "The checkout cannot be completed with the keyboard alone" or "Product images have no alt text"',
+      issueSc: "Success criterion or criteria (optional)",
+      issueScHint: 'For example "2.1.1 Keyboard" or "1.1.1 Non-text Content"',
+      issueScPh: "For example 2.1.1, 1.1.1",
+      issueReason: "Reason and timeline",
+      issueReasonHint: "Why does this not meet the standard, and when will it be fixed?",
+      issueReasonPh: "For example 'Will be fixed in the next release in Q3 2026'",
+      services: {
+        "e-handel": "E-commerce service",
+        "elektronische communicatie": "Electronic communication service",
+        beide: "E-commerce and electronic communication",
+      },
+      company: "Company",
+      app: "App",
+      website: "Website",
+      serviceType: "Type of service",
+      standard: "Standard",
+      status: "Status",
+      parts: "Inaccessible parts",
+      partsCount: function (n) { return n + (n === 1 ? " item" : " items"); },
+      partsNone: "None entered",
+      burden: "Disproportionate burden",
+      burdenNone: "Not applicable",
+      audit: "Audit",
+      date: "Date of statement",
+      contact: "Contact",
+      lang: "Language of statement",
+      statuses: {
+        "voldoet volledig": "Fully compliant",
+        "voldoet gedeeltelijk": "Partially compliant",
+        "voldoet niet": "Not compliant",
+      },
+      auditNone: "Not carried out yet",
+      auditAuto: "Automated tests",
+      auditExt: "External audit",
+      auditInt: "Internal audit",
+      by: " by ",
+      on: " on ",
+      langs: { nl: "Dutch", en: "English" },
+    },
+  };
+  var t = T[UI];
+
+  function outLang() {
+    var r = radio("statementLang");
+    return r === "en" || r === "nl" ? r : UI;
+  }
+
+  // De waarde van het keuzerondje is de Nederlandse tekst; de versie bepaalt
+  // de tekst in de taal van de verklaring.
+  function standardText(value, lang) {
+    var version = value.indexOf("2.2") !== -1 ? "2.2" : "2.1";
+    return (
+      "EN 301 549 / WCAG " +
+      version +
+      (lang === "en" ? " level AA" : " niveau AA")
+    );
+  }
+
+  function responseText(value, lang) {
+    var n = parseInt(value, 10);
+    if (isNaN(n)) return value;
+    return n + (lang === "en" ? " working days" : " werkdagen");
+  }
+
   var currentStep = 1;
   var totalSteps = 6;
   var issueCount = 0;
@@ -84,7 +210,7 @@
 
     var stepIndicator = document.getElementById("stepIndicator");
     if (stepIndicator)
-      stepIndicator.textContent = "Stap " + currentStep + " van " + totalSteps;
+      stepIndicator.textContent = t.step(currentStep, totalSteps);
 
     // Focus the step heading
     if (newStep) {
@@ -136,20 +262,20 @@
     entry.id = "issue-" + issueCount;
     entry.innerHTML =
       '<div class="tool-verklaring__item-header">' +
-      "<strong>Onderdeel " +
+      "<strong>" + t.part + " " +
       issueCount +
       "</strong>" +
       '<button type="button" class="tool-verklaring__btn-remove" onclick="removeIssue(' +
       issueCount +
-      ')" aria-label="Verwijder onderdeel ' +
+      ')" aria-label="' + t.removePart +
       issueCount +
-      '">Verwijder</button>' +
+      '">' + t.remove + "</button>" +
       "</div>" +
       '<div class="tool-verklaring__field">' +
       '<label for="issueDesc-' +
       issueCount +
-      '">Beschrijving van het probleem</label>' +
-      '<span class="tool-verklaring__hint">Bijv. "Het bestelproces is niet volledig met het toetsenbord te doorlopen" of "Productafbeeldingen missen alt-teksten"</span>' +
+      '">' + t.issueDesc + "</label>" +
+      '<span class="tool-verklaring__hint">' + t.issueDescHint + "</span>" +
       '<textarea id="issueDesc-' +
       issueCount +
       '" rows="2"></textarea>' +
@@ -157,20 +283,20 @@
       '<div class="tool-verklaring__field">' +
       '<label for="issueSc-' +
       issueCount +
-      '">Welk(e) succescriterium/criteria (optioneel)</label>' +
-      '<span class="tool-verklaring__hint">Bijv. "2.1.1 Toetsenbord" of "1.1.1 Niet-tekstuele content"</span>' +
+      '">' + t.issueSc + "</label>" +
+      '<span class="tool-verklaring__hint">' + t.issueScHint + "</span>" +
       '<input type="text" id="issueSc-' +
       issueCount +
-      '" placeholder="Bijv. 2.1.1, 1.1.1">' +
+      '" placeholder="' + t.issueScPh + '">' +
       "</div>" +
       '<div class="tool-verklaring__field">' +
       '<label for="issueReason-' +
       issueCount +
-      '">Reden en planning</label>' +
-      '<span class="tool-verklaring__hint">Waarom voldoet dit niet en wanneer wordt het opgelost?</span>' +
+      '">' + t.issueReason + "</label>" +
+      '<span class="tool-verklaring__hint">' + t.issueReasonHint + "</span>" +
       '<textarea id="issueReason-' +
       issueCount +
-      '" rows="2" placeholder="Bijv. \'Wordt opgelost bij de volgende release in Q3 2026\'"></textarea>' +
+      '" rows="2" placeholder="' + t.issueReasonPh.replace(/"/g, "&quot;") + '"></textarea>' +
       "</div>";
     list.appendChild(entry);
 
@@ -228,6 +354,7 @@
       feedbackUrl: val("feedbackUrl"),
       responseTime: radio("responseTime"),
       extraAccessibility: val("extraAccessibility"),
+      statementLang: outLang(),
     };
   }
 
@@ -246,37 +373,29 @@
     var d = collectData();
     var siteLabel = d.siteName ? d.siteName + " (" + d.siteUrl + ")" : d.siteUrl;
 
-    var serviceLabels = {
-      "e-handel": "E-handelsdienst",
-      "elektronische communicatie": "Elektronische communicatiedienst",
-      beide: "E-handel en elektronische communicatie",
-    };
-
     var html =
       '<table class="tool-verklaring__review-table">';
     var rows = [
-      ["Bedrijf", d.orgName],
+      [t.company, d.orgName],
       [
-        d.siteType === "mobiele applicatie" ? "App" : "Website",
+        d.siteType === "mobiele applicatie" ? t.app : t.website,
         siteLabel,
       ],
-      ["Type dienst", serviceLabels[d.serviceType] || d.serviceType],
-      ["Standaard", d.standard],
-      ["Status", statusLabel(d.complianceStatus)],
+      [t.serviceType, t.services[d.serviceType] || d.serviceType],
+      [t.standard, standardText(d.standard, UI)],
+      [t.status, statusLabel(d.complianceStatus)],
       [
-        "Niet-toegankelijke onderdelen",
-        d.issues.length > 0
-          ? d.issues.length + " onderdeel(en)"
-          : "Geen opgegeven",
+        t.parts,
+        d.issues.length > 0 ? t.partsCount(d.issues.length) : t.partsNone,
       ],
-      [
-        "Onevenredige last",
-        d.disproportionateBurden || "Niet van toepassing",
-      ],
-      ["Onderzoek", auditLabel(d)],
-      ["Datum verklaring", formatDate(d.statementDate)],
-      ["Contact", d.feedbackEmail],
+      [t.burden, d.disproportionateBurden || t.burdenNone],
+      [t.audit, auditLabel(d)],
+      [t.date, formatDate(d.statementDate, UI)],
+      [t.contact, d.feedbackEmail],
     ];
+    if (document.querySelector('input[name="statementLang"]')) {
+      rows.push([t.lang, t.langs[d.statementLang]]);
+    }
 
     for (var i = 0; i < rows.length; i++) {
       html +=
@@ -296,25 +415,19 @@
   }
 
   function statusLabel(status) {
-    var labels = {
-      "voldoet volledig": "Voldoet volledig",
-      "voldoet gedeeltelijk": "Voldoet gedeeltelijk",
-      "voldoet niet": "Voldoet niet",
-    };
-    return labels[status] || status;
+    return t.statuses[status] || status;
   }
 
   function auditLabel(d) {
-    if (d.auditMethod === "geen") return "Nog niet uitgevoerd";
+    if (d.auditMethod === "geen") return t.auditNone;
     if (d.auditMethod === "geautomatiseerd") {
-      var label = "Geautomatiseerde tests";
-      if (d.auditDate) label += " op " + formatDate(d.auditDate);
+      var label = t.auditAuto;
+      if (d.auditDate) label += t.on + formatDate(d.auditDate, UI);
       return label;
     }
-    var lbl =
-      d.auditMethod === "extern" ? "Extern onderzoek" : "Intern onderzoek";
-    if (d.auditorName) lbl += " door " + d.auditorName;
-    if (d.auditDate) lbl += " op " + formatDate(d.auditDate);
+    var lbl = d.auditMethod === "extern" ? t.auditExt : t.auditInt;
+    if (d.auditorName) lbl += t.by + d.auditorName;
+    if (d.auditDate) lbl += t.on + formatDate(d.auditDate, UI);
     return lbl;
   }
 
@@ -327,12 +440,12 @@
     return descriptions[serviceType] || "digitale diensten";
   }
 
-  // Generate statement
-  window.generateStatement = function () {
-    var d = collectData();
+  function statementNl(d) {
     var siteLabel = d.siteName || d.siteUrl;
     var typeLabel =
       d.siteType === "mobiele applicatie" ? "mobiele applicatie" : "website";
+    var std = standardText(d.standard, "nl");
+    var fd = function (x) { return formatDate(x, "nl"); };
 
     var html = "";
 
@@ -373,19 +486,19 @@
         "Deze " +
         typeLabel +
         " voldoet volledig aan <strong>" +
-        escapeHtml(d.standard) +
+        escapeHtml(std) +
         "</strong>.",
       "voldoet gedeeltelijk":
         "Deze " +
         typeLabel +
         " voldoet gedeeltelijk aan <strong>" +
-        escapeHtml(d.standard) +
+        escapeHtml(std) +
         "</strong>. De niet-toegankelijke onderdelen en de reden(en) daarvoor zijn hieronder vermeld.",
       "voldoet niet":
         "Deze " +
         typeLabel +
         " voldoet nog niet aan <strong>" +
-        escapeHtml(d.standard) +
+        escapeHtml(std) +
         "</strong>. De bekende niet-toegankelijke onderdelen zijn hieronder vermeld.",
     };
     html += "<p>" + (statusTexts[d.complianceStatus] || "") + "</p>";
@@ -426,7 +539,7 @@
     if (d.auditMethod === "extern") {
       var auditText = "Een extern toegankelijkheidsonderzoek is uitgevoerd";
       if (d.auditorName) auditText += " door " + escapeHtml(d.auditorName);
-      if (d.auditDate) auditText += " op " + formatDate(d.auditDate);
+      if (d.auditDate) auditText += " op " + fd(d.auditDate);
       auditText += ".";
       html += "<ul><li>" + auditText + "</li>";
       if (d.auditMethodology === "WCAG-EM") {
@@ -436,12 +549,12 @@
       html += "</ul>";
     } else if (d.auditMethod === "intern") {
       var internText = "Een intern toegankelijkheidsonderzoek is uitgevoerd";
-      if (d.auditDate) internText += " op " + formatDate(d.auditDate);
+      if (d.auditDate) internText += " op " + fd(d.auditDate);
       internText += ".";
       html += "<ul><li>" + internText + "</li></ul>";
     } else if (d.auditMethod === "geautomatiseerd") {
       var autoText = "Geautomatiseerde toegankelijkheidstests zijn uitgevoerd";
-      if (d.auditDate) autoText += " op " + formatDate(d.auditDate);
+      if (d.auditDate) autoText += " op " + fd(d.auditDate);
       autoText +=
         ". Geautomatiseerde tests detecteren circa 30-40% van de mogelijke toegankelijkheidsproblemen. Een handmatig onderzoek wordt aanbevolen voor een volledig beeld.";
       html += "<ul><li>" + autoText + "</li></ul>";
@@ -483,7 +596,7 @@
     html += "</ul>";
     html +=
       "<p>We streven ernaar om binnen " +
-      escapeHtml(d.responseTime) +
+      escapeHtml(responseText(d.responseTime, "nl")) +
       " te reageren op je melding.</p>";
 
     // Enforcement — ACM
@@ -495,8 +608,149 @@
     html += "<h3>Over deze verklaring</h3>";
     html +=
       "<p>Deze verklaring is opgesteld op " +
-      formatDate(d.statementDate) +
+      fd(d.statementDate) +
       ".</p>";
+
+    return html;
+  }
+
+  function statementEn(d) {
+    var siteLabel = d.siteName || d.siteUrl;
+    var typeLabel =
+      d.siteType === "mobiele applicatie" ? "mobile application" : "website";
+    var std = standardText(d.standard, "en");
+    var fd = function (x) { return formatDate(x, "en"); };
+    var org = escapeHtml(d.orgName);
+    var services = {
+      "e-handel": "e-commerce services",
+      "elektronische communicatie": "electronic communication services",
+      beide: "e-commerce services and electronic communication services",
+    };
+    var html = "";
+
+    html += "<h2>Accessibility statement " + org + "</h2>";
+    html +=
+      "<p>" + org + " aims to make the " + typeLabel + " <strong>" +
+      escapeHtml(siteLabel) +
+      "</strong> accessible to everyone, in line with the European Accessibility Act (EAA) and the European standard EN 301 549.</p>";
+    html +=
+      "<p>This accessibility statement applies to the " + typeLabel +
+      ': <a href="' + escapeHtml(d.siteUrl) + '">' + escapeHtml(d.siteUrl) +
+      "</a>.</p>";
+    html +=
+      "<p>Through this " + typeLabel + ", " + org + " provides " +
+      (services[d.serviceType] || "digital services") + ".</p>";
+
+    html += "<h3>Compliance status</h3>";
+    var statusTexts = {
+      "voldoet volledig":
+        "This " + typeLabel + " fully complies with <strong>" +
+        escapeHtml(std) + "</strong>.",
+      "voldoet gedeeltelijk":
+        "This " + typeLabel + " partially complies with <strong>" +
+        escapeHtml(std) +
+        "</strong>. The parts that are not accessible, and the reasons, are listed below.",
+      "voldoet niet":
+        "This " + typeLabel + " does not yet comply with <strong>" +
+        escapeHtml(std) +
+        "</strong>. The known parts that are not accessible are listed below.",
+    };
+    html += "<p>" + (statusTexts[d.complianceStatus] || "") + "</p>";
+
+    if (d.issues.length > 0) {
+      html += "<h3>Content that is not accessible</h3>";
+      html += "<p>The following content is not (fully) accessible:</p>";
+      html += "<ul>";
+      for (var i = 0; i < d.issues.length; i++) {
+        var issue = d.issues[i];
+        var li = escapeHtml(issue.desc);
+        if (issue.sc) li += " (" + escapeHtml(issue.sc) + ")";
+        if (issue.reason) li += ". " + escapeHtml(issue.reason);
+        html += "<li>" + li + "</li>";
+      }
+      html += "</ul>";
+    }
+
+    if (d.disproportionateBurden) {
+      html += "<h3>Disproportionate burden</h3>";
+      html +=
+        "<p>For the following parts, we claim a disproportionate burden as referred to in the EAA:</p>";
+      html += "<p>" + escapeHtml(d.disproportionateBurden) + "</p>";
+    }
+
+    html += "<h3>How we work on accessibility</h3>";
+    html +=
+      "<p>" + org +
+      " takes the following measures to keep " + escapeHtml(siteLabel) +
+      " accessible:</p>";
+
+    if (d.auditMethod === "extern") {
+      var auditText = "An external accessibility audit was carried out";
+      if (d.auditorName) auditText += " by " + escapeHtml(d.auditorName);
+      if (d.auditDate) auditText += " on " + fd(d.auditDate);
+      auditText += ".";
+      html += "<ul><li>" + auditText + "</li>";
+      if (d.auditMethodology === "WCAG-EM") {
+        html +=
+          "<li>The audit followed the WCAG-EM evaluation methodology.</li>";
+      }
+      html += "</ul>";
+    } else if (d.auditMethod === "intern") {
+      var internText = "An internal accessibility audit was carried out";
+      if (d.auditDate) internText += " on " + fd(d.auditDate);
+      internText += ".";
+      html += "<ul><li>" + internText + "</li></ul>";
+    } else if (d.auditMethod === "geautomatiseerd") {
+      var autoText = "Automated accessibility tests were carried out";
+      if (d.auditDate) autoText += " on " + fd(d.auditDate);
+      autoText +=
+        ". Automated tests cover about 30% of the WCAG success criteria. A manual audit is recommended for a complete picture.";
+      html += "<ul><li>" + autoText + "</li></ul>";
+    } else {
+      html +=
+        "<p>No formal accessibility audit has been carried out yet. " + org +
+        " plans to have one carried out.</p>";
+    }
+
+    if (d.extraAccessibility) {
+      html += "<h3>Additional support</h3>";
+      html += "<p>" + escapeHtml(d.extraAccessibility) + "</p>";
+    }
+
+    html += "<h3>Feedback and contact details</h3>";
+    html +=
+      "<p>Do you run into an accessibility problem on this " + typeLabel +
+      "? Let us know, so we can fix it. You can reach us in the following ways:</p>";
+    html += "<ul>";
+    html +=
+      '<li>Email: <a href="mailto:' + escapeHtml(d.feedbackEmail) + '">' +
+      escapeHtml(d.feedbackEmail) + "</a></li>";
+    if (d.feedbackPhone)
+      html += "<li>Phone: " + escapeHtml(d.feedbackPhone) + "</li>";
+    if (d.feedbackUrl)
+      html +=
+        '<li>Contact form: <a href="' + escapeHtml(d.feedbackUrl) + '">' +
+        escapeHtml(d.feedbackUrl) + "</a></li>";
+    html += "</ul>";
+    html +=
+      "<p>We aim to respond to your report within " +
+      escapeHtml(responseText(d.responseTime, "en")) + ".</p>";
+
+    html += "<h3>Enforcement</h3>";
+    html +=
+      '<p>The <a href="https://www.acm.nl/en" rel="noopener">Netherlands Authority for Consumers and Markets (ACM)</a> supervises compliance with the accessibility requirements of the European Accessibility Act. If you feel we have not responded properly to your report, you can report this to the ACM.</p>';
+
+    html += "<h3>About this statement</h3>";
+    html +=
+      "<p>This statement was drawn up on " + fd(d.statementDate) + ".</p>";
+
+    return html;
+  }
+
+  // Generate statement
+  window.generateStatement = function () {
+    var d = collectData();
+    var html = d.statementLang === "en" ? statementEn(d) : statementNl(d);
 
     // Show output
     var outputBox = document.getElementById("outputBox");
@@ -587,10 +841,10 @@
   };
 
   // Helpers
-  function formatDate(dateStr) {
+  function formatDate(dateStr, lang) {
     if (!dateStr) return "";
     var d = new Date(dateStr + "T00:00:00");
-    return d.toLocaleDateString("nl-NL", {
+    return d.toLocaleDateString(lang === "en" ? "en-GB" : "nl-NL", {
       day: "numeric",
       month: "long",
       year: "numeric",

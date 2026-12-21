@@ -7,6 +7,7 @@ hide_cta: true
 date: 2026-10-28
 slug: "toegankelijkheidsverklaring-markt"
 url: "/toegankelijkheidsverklaring-markt/"
+translationKey: "toegankelijkheidsverklaring-markt"
 description: "Wat vraagt de European Accessibility Act van bedrijven? Publiceer een toegankelijkheidsverklaring op je eigen website en onderbouw je keuzes."
 keywords:
   - toegankelijkheidsverklaring EAA
