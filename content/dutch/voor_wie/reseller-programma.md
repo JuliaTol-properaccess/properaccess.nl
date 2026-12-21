@@ -5,6 +5,7 @@ meta_title: "Reseller-programma | Proper Access"
 date: 2026-03-07
 slug: "reseller-programma"
 url: "/reseller-programma/"
+translationKey: "reseller"
 layout: "reseller"
 robots: "noindex, nofollow"
 sitemap_exclude: true
