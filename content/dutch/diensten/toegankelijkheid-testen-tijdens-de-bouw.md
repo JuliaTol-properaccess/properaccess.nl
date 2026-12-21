@@ -1,5 +1,6 @@
 ---
 title: "Testen tijdens de bouw"
+translationKey: "testen-bouw"
 hide_cta: true
 meta_title: "Toegankelijkheid testen tijdens development: sprint-testing | Proper Access"
 weight: 8
