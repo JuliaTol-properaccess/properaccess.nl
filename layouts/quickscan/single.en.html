@@ -1,0 +1,516 @@
+{{/* Engelse kopie van quickscan/single.html. Wijzig design in beide. */}}
+{{ define "main" }}
+
+<!-- ─── HERO ─── -->
+<section class="hp-hero">
+  <div class="hp-container">
+    <div class="hp-hero__grid">
+      <div class="hp-hero__text">
+        <span class="hp-hero__badge">Mini audit</span>
+        <h1 class="hp-hero__title">
+          You want to sell in the Netherlands and need to know how accessible your website <span class="hp-hero__title-accent">really</span> is
+        </h1>
+        <p class="hp-hero__subtitle">
+          An automated scan looks at code. A senior auditor sees what it means for your visitors.
+          In the mini audit, an IAAP-certified senior auditor spends up to 5 hours checking
+          your website or app by hand, with a keyboard, a screen reader and real browsers.
+          You get a clear document with what is wrong and what it costs to fix it.
+        </p>
+        <div class="hp-hero__actions">
+          <a href="#bestel" class="hp-btn hp-btn--primary">
+            Request the mini audit
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#aanbod" class="hp-btn hp-btn--outline">
+            See what you get
+          </a>
+        </div>
+      </div>
+      <div class="hp-hero__visual">
+        <div class="qs-hero-card">
+          <div class="qs-hero-card__header">
+            <span class="qs-hero-card__dot qs-hero-card__dot--red"></span>
+            <span class="qs-hero-card__dot qs-hero-card__dot--yellow"></span>
+            <span class="qs-hero-card__dot qs-hero-card__dot--green"></span>
+            <span class="qs-hero-card__title">Mini audit report</span>
+          </div>
+          <div class="qs-hero-card__body">
+            <div class="qs-hero-card__row">
+              <span>Keyboard</span>
+              <span class="qs-badge qs-badge--red">High risk</span>
+            </div>
+            <div class="qs-hero-card__row">
+              <span>Contrast</span>
+              <span class="qs-badge qs-badge--yellow">Medium</span>
+            </div>
+            <div class="qs-hero-card__row">
+              <span>Screen reader</span>
+              <span class="qs-badge qs-badge--red">High risk</span>
+            </div>
+            <div class="qs-hero-card__row">
+              <span>Forms</span>
+              <span class="qs-badge qs-badge--green">Low risk</span>
+            </div>
+            <div class="qs-hero-card__row">
+              <span>Navigation</span>
+              <span class="qs-badge qs-badge--yellow">Medium</span>
+            </div>
+          </div>
+        </div>
+        <div class="hp-hero__stats-card" aria-label="Risk score">
+          <div class="hp-hero__stat">
+            <span class="hp-hero__stat-number">3<span style="font-weight:400;color:#6B7280">/5</span></span>
+            <span class="hp-hero__stat-label">areas at risk</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── TRUST BAR ─── -->
+<section class="hp-trust">
+  <div class="hp-container">
+    <p class="hp-trust__label">Trusted by</p>
+    <div class="hp-trust__names">
+      <span><a href="https://www.rijksmuseum.nl/en" lang="nl">Rijksmuseum</a>, the national museum of the Netherlands</span>
+      <span><a href="https://www.vangoghmuseum.nl/en">Van Gogh Museum</a> in Amsterdam</span>
+      <span><a href="https://www.nrc.nl/" lang="nl">NRC</a>, a Dutch national newspaper</span>
+      <span><a href="https://www.noord-holland.nl/" lang="nl">Provincie Noord-Holland</a>, the province of North Holland</span>
+      <span><a href="https://www.museumvereniging.nl/" lang="nl">Museumvereniging</a>, the association of Dutch museums</span>
+    </div>
+  </div>
+</section>
+
+{{ partial "pagina-nav.html" . }}
+
+
+<!-- ─── HET PROBLEEM ─── -->
+<section class="qs-section">
+  <div class="hp-container">
+    <div style="text-align: center; max-width: 48rem; margin-inline: auto;">
+      <span class="hp-hero__badge" style="margin-bottom: 1rem;">The problem</span>
+      <h2 class="hp-heading-lg">An automated scan recognises about 30% of the WCAG success criteria</h2>
+      <p class="qs-section__intro">
+        There are dozens of free tools that scan your website and produce a report.
+        They test the code. They do not test how your website works for the people who use it.
+        The 30% is an estimate from the field, not a measurement of ours.
+      </p>
+    </div>
+
+    <div class="qs-features-grid">
+      <div class="hp-service-card">
+        <div class="hp-service-card__icon">
+          <span class="material-symbols-outlined" aria-hidden="true">keyboard</span>
+        </div>
+        <h3 class="hp-service-card__title">Keyboard</h3>
+        <p class="hp-service-card__desc">Can people use your website with a keyboard alone?</p>
+      </div>
+      <div class="hp-service-card">
+        <div class="hp-service-card__icon">
+          <span class="material-symbols-outlined" aria-hidden="true">record_voice_over</span>
+        </div>
+        <h3 class="hp-service-card__title">Screen reader</h3>
+        <p class="hp-service-card__desc">Does a screen reader read out the right information?</p>
+      </div>
+      <div class="hp-service-card">
+        <div class="hp-service-card__icon">
+          <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+        </div>
+        <h3 class="hp-service-card__title">Error messages</h3>
+        <p class="hp-service-card__desc">Do forms give error messages people understand?</p>
+      </div>
+      <div class="hp-service-card">
+        <div class="hp-service-card__icon">
+          <span class="material-symbols-outlined" aria-hidden="true">swap_vert</span>
+        </div>
+        <h3 class="hp-service-card__title">Focus order</h3>
+        <p class="hp-service-card__desc">Is the focus order logical?</p>
+      </div>
+    </div>
+
+    <div class="qs-blockquote">
+      <p>In the Netherlands, the <a href="https://www.acm.nl/en">ACM</a> (Authority for Consumers and Markets)
+        supervises the accessibility of webshops under the European Accessibility Act. In 2026 it
+        looked at one key function on the websites of more than a hundred companies. When it tests,
+        it goes through the whole checkout, from product in the basket to payment.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── HET AANBOD ─── -->
+<section class="hp-services" id="aanbod">
+  <div class="hp-container">
+    <div class="qs-offer-grid">
+      <div class="qs-offer-text">
+        <span class="hp-hero__badge" style="margin-bottom: 1rem;">The offer</span>
+        <h2 class="hp-heading-lg">Mini audit: a senior auditor assesses your website</h2>
+        <div class="qs-price-tag">{{ partial "feit.html" "prijzen.mini_audit" }} <span style="font-weight:400;font-size:1rem;color:#6B7280;">excl. VAT</span></div>
+        <p class="qs-offer-desc">
+          No algorithm and no AI scan. A senior auditor checks your website or app by hand,
+          the way a visitor uses it. With a keyboard, a screen reader and different browsers.
+          You get an extensive document with what is wrong in the technology, the design and
+          the content, and how to fix it.
+        </p>
+        <a href="#bestel" class="hp-btn hp-btn--primary" style="margin-top: 1.5rem;">
+          Request the mini audit
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+      <div class="qs-offer-items">
+        <div class="hp-service-card">
+          <div class="hp-service-card__icon">
+            <span class="material-symbols-outlined" aria-hidden="true">description</span>
+          </div>
+          <h3 class="hp-service-card__title">Extensive document</h3>
+          <p class="hp-service-card__desc">All technical, design and content issues, with advice on how to fix them.</p>
+        </div>
+        <div class="hp-service-card">
+          <div class="hp-service-card__icon">
+            <span class="material-symbols-outlined" aria-hidden="true">extension</span>
+          </div>
+          <h3 class="hp-service-card__title">List of problem components</h3>
+          <p class="hp-service-card__desc">Parts of your site you are probably better off replacing with an alternative.</p>
+        </div>
+        <div class="hp-service-card">
+          <div class="hp-service-card__icon">
+            <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+          </div>
+          <h3 class="hp-service-card__title">Estimate of the work</h3>
+          <p class="hp-service-card__desc">How long it takes and how much work your website still needs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── VERGELIJKINGSTABEL ─── -->
+<section class="qs-section" id="vergelijking">
+  <div class="hp-container">
+    <div class="qs-diff-header">
+      <div>
+        <span class="hp-hero__badge" style="margin-bottom: 1rem;">The difference</span>
+        <h2 class="hp-heading-lg">Not every scan is the same</h2>
+      </div>
+      <div class="qs-diff-person">
+        <img src="{{ "images/victoria.jpeg" | relURL }}" alt="" class="hp-contact__photo qs-diff-photo" loading="lazy" />
+        <span class="qs-diff-name">Victoria, Proper Access</span>
+      </div>
+    </div>
+
+    <div class="qs-table-wrap">
+      <table class="qs-compare-table">
+        <thead>
+          <tr>
+            {{/* De hoek linksboven is geen kop, dus een lege td. */}}
+            <td></td>
+            <th scope="col">Automated scan</th>
+            <th scope="col">Proper Access mini audit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Method</th>
+            <td>Software scans your code</td>
+            <td>A senior auditor checks by hand</td>
+          </tr>
+          <tr>
+            <th scope="row">What is tested</th>
+            <td>HTML structure and colour contrast</td>
+            <td>Technology, design and content</td>
+          </tr>
+          <tr>
+            <th scope="row">Coverage</th>
+            <td>About 30% of the success criteria</td>
+            <td>The issues that stop people from using your site</td>
+          </tr>
+          <tr>
+            <th scope="row">Result</th>
+            <td>Technical report with hundreds of warnings</td>
+            <td>Extensive document with priorities and advice</td>
+          </tr>
+          <tr>
+            <th scope="row">Who does it</th>
+            <td>Software</td>
+            <td>An IAAP-certified senior auditor</td>
+          </tr>
+          <tr>
+            <th scope="row">Other interest</th>
+            <td>Selling you paid software</td>
+            <td>None, we do not build or maintain websites</td>
+          </tr>
+          <tr>
+            <th scope="row">Delivery</th>
+            <td>Immediately</td>
+            <td>Within 5 working days</td>
+          </tr>
+          <tr>
+            <th scope="row">Price</th>
+            <td>Free</td>
+            <td>{{ partial "feit.html" "prijzen.mini_audit" }} excl. VAT</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── SOCIAL PROOF ─── -->
+<section class="hp-legal-cta">
+  <div class="hp-container">
+    <div class="hp-legal-cta__card">
+      <div class="hp-legal-cta__gradient" aria-hidden="true"></div>
+      <div class="hp-legal-cta__columns">
+        <div class="hp-legal-cta__content">
+          <span class="hp-hero__stat-number" style="color: #fff; font-size: 3.5rem;">{{ partial "feit.html" "track_record.audits" }}+</span>
+          <span class="hp-hero__stat-label" style="color: rgba(255,255,255,0.7); display: block;">audits since 2019</span>
+          <span class="hp-hero__stat-number" style="color: #fff; font-size: 3.5rem; margin-top: 0.5rem;">50+</span>
+          <span class="hp-hero__stat-label" style="color: rgba(255,255,255,0.7); margin-bottom: 1.5rem; display: block;">apps audited</span>
+          <blockquote class="qs-blockquote qs-blockquote--dark">
+            <p lang="nl">&ldquo;Proper Access denkt echt mee. Geen dik rapport met jargon, maar concrete
+              oplossingen die ons team direct kon doorvoeren.&rdquo;</p>
+            <p>Translation: Proper Access thinks along with us. No thick report full of jargon, but
+              practical solutions our team could put in place straight away.</p>
+          </blockquote>
+        </div>
+        <div class="hp-legal-cta__content">
+          <div class="qs-stats-mini">
+            <div class="qs-stats-mini__item">
+              <span class="qs-stats-mini__number">63</span>
+              <span class="qs-stats-mini__label">clients</span>
+            </div>
+            <div class="qs-stats-mini__item">
+              <span class="qs-stats-mini__number">40%</span>
+              <span class="qs-stats-mini__label">repeat clients</span>
+            </div>
+          </div>
+          <p class="stats-peildatum">As of {{ partial "feit.html" "track_record.peildatum" }}.</p>
+          <p class="hp-legal-cta__desc">
+            From Dutch provinces to the <span lang="nl">Rijksmuseum</span>. From the newspaper
+            <span lang="nl">NRC</span> to the supermarket chain <a href="https://www.jumbo.com/" style="color:#fff;">Jumbo</a>.
+            We work for organisations that want to get it right.
+          </p>
+          <a href="/en/contact/" class="hp-btn hp-btn--white">
+            Request a quote
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── WAAROM EEN MINI-AUDIT ─── -->
+<section class="qs-section">
+  <div class="hp-container">
+    <div style="text-align: center; max-width: 42rem; margin-inline: auto;">
+      <span class="hp-hero__badge" style="margin-bottom: 1rem;">Why</span>
+      <h2 class="hp-heading-lg">Why a mini audit?</h2>
+      <p class="qs-section__intro">
+        Many website owners put accessibility off because a full audit costs thousands of euros.
+        For {{ partial "feit.html" "prijzen.mini_audit" }}, the mini audit gives you the overview
+        to make a good decision, without a large investment up front.
+      </p>
+      <p class="qs-section__intro">
+        A senior auditor spends up to 5 hours on your site by hand and gives you a realistic
+        picture of where you stand: what is wrong, how much work it is and what it will cost to fix.
+      </p>
+      <p class="qs-section__intro">
+        And yes, we hope you come back to us if you want to go further. That is up to you.
+        No sales pitch and no follow-up emails you did not ask for.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── VOORBEELD BEVINDING ─── -->
+<section class="qs-section" id="voorbeeld-bevinding">
+  <div class="hp-container">
+    <div style="max-width: 52rem; margin-inline: auto;">
+      <span class="hp-hero__badge" style="margin-bottom: 1rem;">Sample report</span>
+      <h2 class="hp-heading-lg">What a finding looks like</h2>
+      <p class="qs-section__intro">
+        You get more than an error message: the impact, the steps to reproduce it and a first
+        solution your team can test.
+      </p>
+      {{ partial "voorbeeld-bevinding-en.html" . }}
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── HOE HET WERKT ─── -->
+<section class="hp-services" id="werkwijze">
+  <div class="hp-container">
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <span class="hp-hero__badge" style="margin-bottom: 1rem;">How it works</span>
+      <h2 class="hp-heading-lg">3 steps</h2>
+    </div>
+
+    <div class="qs-steps-grid">
+      <div class="hp-service-card qs-step-card">
+        <div class="qs-step-number">1</div>
+        <h3 class="hp-service-card__title">Request the mini audit</h3>
+        <p class="hp-service-card__desc">Your URL and email address. We contact you to schedule the mini audit and send you the invoice.</p>
+      </div>
+      <div class="hp-service-card qs-step-card">
+        <div class="qs-step-number">2</div>
+        <h3 class="hp-service-card__title">A senior auditor checks by hand</h3>
+        <p class="hp-service-card__desc">Up to 5 hours of manual checking of technology, design and content. With a keyboard, a screen reader and different devices.</p>
+      </div>
+      <div class="hp-service-card qs-step-card">
+        <div class="qs-step-number">3</div>
+        <h3 class="hp-service-card__title">You receive your report</h3>
+        <p class="hp-service-card__desc">An extensive document with all issues, advice on how to fix them, and an estimate of the work. Within 5 working days.</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 3rem; text-align: center;">
+      <a href="#bestel" class="hp-btn hp-btn--primary">
+        Request the mini audit
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── FAQ ─── -->
+<section class="hp-faq" id="vragen">
+  <div class="hp-container">
+    <h2 class="hp-heading-lg hp-faq__title">Frequently asked questions</h2>
+    <div class="hp-faq__container faq-container">
+      <details class="faq-item">
+        <summary class="faq-question">What does the mini audit cost?</summary>
+        <div class="faq-answer"><p>{{ partial "feit.html" "prijzen.mini_audit" }} excl. VAT. A fixed price, with no extra costs afterwards.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">How is this different from a free online scanner?</summary>
+        <div class="faq-answer"><p>Online scanners are automated and only test the code. We test by hand, with a keyboard and a screen reader. A scanner can tell you an image has no alt text. It cannot tell you whether a form can be completed without a mouse.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">Is this an automated scan?</summary>
+        <div class="faq-answer"><p>No. A person checks your website. We test with a keyboard, a screen reader and different browsers. Automated tools recognise about 30% of the WCAG success criteria.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">How many pages do you test?</summary>
+        <div class="faq-answer"><p>The homepage and a number of other important pages that matter most to your visitors. A senior auditor spends up to 5 hours on your website or app.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">Can I use this to write an accessibility statement?</summary>
+        <div class="faq-answer"><p>No, that requires a full audit. The mini audit does give you a clear picture of what is needed and what it will cost.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">What if my site scores well?</summary>
+        <div class="faq-answer"><p>Then you know that too, and you have something to share inside your organisation. We tell you exactly where you stand, also when the news is good.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">Can I have a full audit done afterwards?</summary>
+        <div class="faq-answer"><p>Yes. We include the findings from your mini audit in the quote, so you do not pay twice for the same work.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-question">Do you sell software or widgets?</summary>
+        <div class="faq-answer"><p>No overlays and no widgets. We do make our own tools, built and hosted in the EU, such as the <a href="/tools/wcag-radar/" hreflang="nl">WCAG Radar <span class="sr-only">(in Dutch)</span></a>. What keeps us independent is that we do not build or maintain websites, so we never assess our own work.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── BESTELFORMULIER ─── -->
+<section class="qs-form-section" id="bestel">
+  <div class="hp-container">
+    <div class="qs-form-wrapper">
+      <h2 class="hp-heading-lg" style="color: #1F2937; margin-bottom: 1.5rem;">Request the mini audit</h2>
+
+      <form class="hp-form" id="qs-order-form" novalidate>
+        <input type="hidden" name="_subject" value="Nieuwe mini-audit aanvraag (Engels)" />
+        <input type="hidden" name="taal_formulier" value="Engels" />
+        <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
+
+        <div class="hp-form__field">
+          <label class="hp-form__label qs-form-label--light" for="qs-url">
+            URL of your website or app (https://) <span aria-label="required">*</span>
+          </label>
+          <input class="hp-form__input" type="url" id="qs-url" name="website_url" required autocomplete="url" placeholder="https://yourwebsite.com" />
+        </div>
+
+        <div class="hp-form__field">
+          <label class="hp-form__label qs-form-label--light" for="qs-email">
+            Email address <span aria-label="required">*</span>
+          </label>
+          <input class="hp-form__input" type="email" id="qs-email" name="email" required autocomplete="email" placeholder="name@company.com" />
+        </div>
+
+        <div class="hp-form__field">
+          <label class="hp-form__label qs-form-label--light" for="qs-company">Company name</label>
+          <input class="hp-form__input" type="text" id="qs-company" name="bedrijfsnaam" autocomplete="organization" placeholder="Your Company Ltd" />
+        </div>
+
+        <div class="hp-form__field">
+          <label class="hp-form__label qs-form-label--light" for="qs-notes">Comments (optional)</label>
+          <textarea class="hp-form__input hp-form__textarea" id="qs-notes" name="opmerkingen" placeholder="Are there specific pages or functions that matter most to you?" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="hp-btn hp-btn--primary hp-btn--full">
+          Request mini audit
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </button>
+
+        <p class="qs-form-note">After your request, we contact you to schedule the mini audit and send you the invoice ({{ partial "feit.html" "prijzen.mini_audit" }} excl. VAT). You receive your report within 5 working days.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── UPSELL / DIRECT MEER WETEN ─── -->
+<section class="qs-upsell-section">
+  <div class="hp-container">
+    <div class="qs-upsell">
+      <div class="qs-upsell__text">
+        <h2 class="qs-upsell__title">Want to know more right away?</h2>
+        <p class="qs-upsell__body">
+          A full audit goes further than the mini audit: all important pages and components,
+          and every finding with a concrete solution in code. If you get stuck while fixing,
+          you put that question to a senior auditor with accessibility credits, one credit per
+          question. From about {{ partial "feit.html" "prijzen.audit.eenvoudig" }}.
+        </p>
+        <a href="/en/accessibility-audit/" class="hp-btn hp-btn--primary">
+          Request a quote
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+      <div class="qs-upsell__photo">
+        <img src="{{ "images/phi.jpeg" | relURL }}" alt="" loading="lazy" width="180" height="180" />
+        <span class="qs-upsell__name">Phi Pham</span>
+        <span class="qs-upsell__role">Project manager</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script>
+(function() {
+  var form = document.getElementById('qs-order-form');
+  if (!form) return;
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    window.paFormSubmit(form, {
+      bron: 'mini-audit-quickscan',
+      errorMessage: 'Something went wrong. Please try again later.',
+      onSuccess: function() { window.location.href = '/en/mini-audit-thank-you/'; }
+    });
+  });
+})();
+</script>
+
+{{ end }}

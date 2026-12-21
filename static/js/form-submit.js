@@ -24,12 +24,14 @@
 
     opts = opts || {};
     form._paSubmitting = true;
+    form._paEn = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
 
     var btn = form.querySelector('button[type="submit"]');
     var btnText = btn ? btn.textContent : "";
     if (btn) {
       btn.disabled = true;
-      btn.textContent = "Verzenden...";
+      // Engelse pagina's (<html lang="en">) krijgen Engelse meldingen.
+      btn.textContent = form._paEn ? "Sending..." : "Verzenden...";
     }
 
     // Collect form data.
@@ -78,7 +80,7 @@
     workerRequest
       .then(function () {
         if (typeof form.reset === "function") form.reset();
-        showStatus(form, opts.successMessage || "Verstuurd! We nemen contact op.", "success");
+        showStatus(form, opts.successMessage || (form._paEn ? "Sent! We will be in touch." : "Verstuurd! We nemen contact op."), "success");
         if (window.plausible) {
           window.plausible('form_submission', {
             props: { form_bron: data.bron || 'onbekend' }
@@ -92,7 +94,7 @@
         if (opts.successRedirect) window.location.assign(opts.successRedirect);
       })
       .catch(function () {
-        showStatus(form, opts.errorMessage || "Er ging iets mis. Probeer het later opnieuw.", "error");
+        showStatus(form, opts.errorMessage || (form._paEn ? "Something went wrong. Please try again later." : "Er ging iets mis. Probeer het later opnieuw."), "error");
         if (opts.onError) opts.onError();
       })
       .finally(function () {

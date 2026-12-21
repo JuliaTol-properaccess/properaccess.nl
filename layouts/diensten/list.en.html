@@ -1,0 +1,94 @@
+{{/* Engelse kopie van diensten/list.html. Wijzig design in beide. */}}
+{{ define "main" }}
+
+<!-- ─── Hero ─── -->
+<section class="dn-hero">
+  <div class="container">
+    <h1 class="dn-hero__title">{{ .Params.hero_title | default .Title }}</h1>
+    <p class="dn-hero__subtitle">{{ .Description }}</p>
+  </div>
+</section>
+
+<!-- ─── Service cards ─── -->
+{{/* De Engelse dienstpagina's staan los in content/english/ en niet in een
+     sectie. Daarom lopen we de Nederlandse dienstenpagina's langs, in dezelfde
+     volgorde en met dezelfde filters als list.html, en tonen we van elke pagina
+     de Engelse vertaling (via translationKey). Zonder Engelse versie geen kaart. */}}
+{{ $nl := index (where .AllTranslations "Lang" "nl") 0 }}
+<section class="section dn-services">
+  <div class="container">
+    <div class="dn-services__grid">
+
+      <!-- Mini audit (separate section, hardcoded) -->
+      <a href="/en/mini-audit/" class="dn-card">
+        <div class="dn-card__inner">
+          <h2 class="dn-card__title">Mini audit</h2>
+          <p class="dn-card__desc">A senior auditor checks your website by hand for technical, design and content issues. A good starting point. {{ partial "feit.html" "prijzen.mini_audit" }} excl. VAT.</p>
+          <span class="dn-card__link">
+            More information <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </div>
+      </a>
+
+      {{ with $nl }}
+      {{ $visible := where .Pages "Params.url" "!=" "/offerte-wcag-onderzoek/" }}
+      {{ $visible = where $visible "Params.hide_from_overview" "ne" true }}
+      {{ $pages := sort $visible "Weight" }}
+      {{ range $pages }}
+      {{ with index (where .Translations "Lang" "en") 0 }}
+      <a href="{{ .RelPermalink }}" class="dn-card{{ if .Params.featured }} dn-card--featured{{ end }}">
+        <div class="dn-card__inner">
+          {{ if .Params.featured }}
+          <span class="dn-card__badge">Most chosen</span>
+          {{ end }}
+          <h2 class="dn-card__title">{{ .Title }}</h2>
+          <p class="dn-card__desc">{{ .Description }}</p>
+          <span class="dn-card__link">
+            More information <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </div>
+      </a>
+      {{ end }}
+      {{ end }}
+      {{ end }}
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── Content (if any) ─── -->
+{{ with .Content }}
+<article class="offerte-content">
+  {{ . }}
+</article>
+{{ end }}
+
+<!-- ─── Stats bar ─── -->
+<section class="vw-stats">
+  <div class="container">
+    <div class="vw-stats__grid">
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">{{ partial "feit.html" "track_record.audits" }}+</span>
+        <span class="vw-stats__label">audits completed</span>
+      </div>
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">63</span>
+        <span class="vw-stats__label">clients</span>
+      </div>
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">40%</span>
+        <span class="vw-stats__label">repeat clients</span>
+      </div>
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">&lt; 1 day</span>
+        <span class="vw-stats__label">response time</span>
+      </div>
+    </div>
+    <p class="stats-peildatum stats-peildatum--center">As of {{ partial "feit.html" "track_record.peildatum" }}.</p>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+{{ partial "call-to-action.html" . }}
+
+{{ end }}
