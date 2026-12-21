@@ -58,14 +58,16 @@ Het uitgangspunt in onze toetsing: de tekst moet kloppen, zodat je kunt volgen w
 
 Automatische ondertiteling is een goed begin. Download het bestand, lees het na terwijl de video speelt, verbeter de fouten en upload het weer. In ons artikel [Video transcript: goed resultaat met een gratis tool](/blog/video-transcript-de-makkelijkste-manier/) staat een tool die Nederlandse tekst goed omzet.
 
-## Ondertitels in beeld of als los bestand
+## Ondertitels in beeld of aan te zetten in de speler
 
 Er zijn twee manieren:
 
 - **Open ondertiteling** zit in het beeld gemonteerd. Je kunt hem niet uitzetten. Op sociale media werkt dat goed, want daar speelt een video vaak zonder geluid af.
-- **Closed captions** staan in een los bestand, meestal `.srt` of `.vtt`. De kijker zet ze aan of uit met een knop in de speler.
+- **Closed captions** staan in een apart ondertitelbestand, meestal `.srt` of `.vtt`. Dat bestand upload je bij de video in de speler. De kijker ziet het bestand niet en zet de ondertitels aan of uit met een knop in de speler.
 
-Allebei voldoen ze aan 1.2.2. Ons advies is een los bestand. Een fout verbeter je dan zonder de video opnieuw te exporteren, en dezelfde ondertitels werken op elke plek waar je de video plaatst. Bied je de video ook als download aan, lever dan het ondertitelbestand mee.
+Allebei voldoen ze aan 1.2.2. Ons advies is closed captions. De kijker kan de ondertitels dan aan- en uitzetten, en in veel spelers ook groter maken of een andere kleur en achtergrond kiezen. Dat werkt alleen als de knop voor ondertiteling met het toetsenbord te bedienen is en een schermlezer hem voorleest. Voor jou is het ook makkelijker: een fout verbeter je in het ondertitelbestand zonder de video opnieuw te exporteren, en hetzelfde bestand upload je op elke plek waar je de video plaatst.
+
+Bied je de video ook als download aan, kies dan voor die download een versie met ondertitels in beeld. Een los `.srt`-bestand moet de kijker zelf in een mediaspeler laden, en dat weet niet iedereen.
 
 ## Gelijk met het beeld
 

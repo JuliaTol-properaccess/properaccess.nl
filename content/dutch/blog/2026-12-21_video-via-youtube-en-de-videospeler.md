@@ -71,7 +71,7 @@ Een onderzoek is een momentopname. De speler kan sindsdien veranderd zijn: een p
 
 ## Wat je kunt doen
 
-Voor een video die alleen op YouTube staat, kun je de speler niet veranderen. Maak de video zelf zo toegankelijk mogelijk: ondertitels als los bestand, en de beschrijving van het beeld in de voice-over.
+Voor een video die alleen op YouTube staat, kun je de speler niet veranderen. Maak de video zelf zo toegankelijk mogelijk: ondertitels die je bij de video op YouTube uploadt, en de beschrijving van het beeld in de voice-over.
 
 Voor een video op je website heb je meer keus:
 
