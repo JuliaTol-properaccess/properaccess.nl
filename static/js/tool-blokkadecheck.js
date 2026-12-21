@@ -15,12 +15,27 @@
     if (override) api = override;
   }
 
-  var PROFIEL_LABEL = {
+  // Taal van de pagina: de Engelse layout zet "taal": "en" in #bc-config.
+  var EN = cfg.taal === 'en';
+
+  var PROFIEL_LABEL = EN ? {
+    schermlezer: 'Blind, using a screen reader',
+    slechtziend: 'Low vision'
+  } : {
     schermlezer: 'Blind, met een schermlezer',
     slechtziend: 'Slechtziend'
   };
 
-  var FOUTEN = {
+  var FOUTEN = EN ? {
+    'ongeldige-url': 'This is not a valid address. Start with https://, for example https://www.example.com.',
+    'niet-bereikbaar': 'We cannot reach this page. Check the address.',
+    'pagina-weigert': 'This page does not allow an automated check. Try another page on the same website.',
+    'te-druk-ip': 'You have reached the maximum number of checks for now. Try again later.',
+    'te-druk': 'Too many checks are running at the same time. Try again in half a minute.',
+    'te-lang': 'The page loads too slowly to check. Try again later.',
+    'controle-mislukt': 'The security check failed. Reload this page and try again.',
+    'algemeen': 'Something went wrong during the check. Try again later.'
+  } : {
     'ongeldige-url': 'Dit is geen geldig adres. Begin met https://, bijvoorbeeld https://www.voorbeeld.nl.',
     'niet-bereikbaar': 'We kunnen deze pagina niet bereiken. Controleer het adres.',
     'pagina-weigert': 'Deze pagina laat geen automatische controle toe. Probeer een andere pagina van dezelfde website.',
@@ -29,6 +44,47 @@
     'te-lang': 'De pagina laadt te langzaam om te controleren. Probeer het later opnieuw.',
     'controle-mislukt': 'De beveiligingscontrole is niet gelukt. Laad deze pagina opnieuw en probeer het nog een keer.',
     'algemeen': 'Er ging iets mis bij de controle. Probeer het later opnieuw.'
+  };
+
+  // Teksten die het script zelf schrijft. Nederlands is de standaard.
+  var T = EN ? {
+    robot: 'First tick the box "I am not a robot". The check starts after that.',
+    laden: function (host) { return 'We are opening ' + host + ' and checking the page. This can take a moment.'; },
+    klaar: 'The check is done. The result is below.',
+    resultaat: function (host) { return 'Result for ' + host; },
+    shotAlt: function (host) { return 'Screenshot of ' + host + '. The list next to this image describes the covered parts.'; },
+    shotNote: function (h) { return 'The screenshot shows the top ' + h.toLocaleString('en-GB') + ' pixels of the page. Parts lower down the page are in the list.'; },
+    geenKnop: 'Without covering',
+    geenSamenvatting: 'The page without covering.',
+    geenUitleg: 'This is the page as someone without a disability sees it.',
+    leeg: 'The automated check found no parts to cover for this profile. Read below what the check does not see.',
+    eldersKop: 'Not on the screenshot',
+    eldersUitleg: 'These parts apply to the whole page, or are lower down than the screenshot reaches.',
+    onderdelen: function (n) { return n === 1 ? '1 part' : n + ' parts'; },
+    nulSchermlezer: 'The check found no parts that someone using a screen reader cannot use. That does not mean the page is accessible.',
+    nulSlechtziend: 'The check found no parts that someone with low vision cannot read. That does not mean the page is accessible.',
+    schermlezer: ['Someone using a screen reader cannot use ', ' of this page.'],
+    slechtziend: ['Someone with low vision finds ', ' of this page hard or impossible to read.'],
+    afgedekt: ' covered.'
+  } : {
+    robot: 'Vink eerst het vakje "Ik ben geen robot" aan. Daarna start de controle.',
+    laden: function (host) { return 'We openen ' + host + ' en controleren de pagina. Dit kan even duren.'; },
+    klaar: 'De controle is klaar. Het resultaat staat hieronder.',
+    resultaat: function (host) { return 'Resultaat voor ' + host; },
+    shotAlt: function (host) { return 'Schermafbeelding van ' + host + '. De lijst bij deze afbeelding beschrijft de afgedekte onderdelen.'; },
+    shotNote: function (h) { return 'De schermafbeelding toont de bovenste ' + h.toLocaleString('nl-NL') + ' pixels van de pagina. Onderdelen lager op de pagina staan wel in de lijst.'; },
+    geenKnop: 'Zonder afdekking',
+    geenSamenvatting: 'De pagina zonder afdekking.',
+    geenUitleg: 'Dit is de pagina zoals iemand zonder beperking hem ziet.',
+    leeg: 'De automatische controle vond voor dit profiel geen afgedekte onderdelen. Lees hieronder wat de controle niet ziet.',
+    eldersKop: 'Niet op de schermafbeelding',
+    eldersUitleg: 'Deze onderdelen gelden voor de hele pagina, of staan lager dan de schermafbeelding reikt.',
+    onderdelen: function (n) { return n === 1 ? '1 onderdeel' : n + ' onderdelen'; },
+    nulSchermlezer: 'De controle vond geen onderdelen die iemand met een schermlezer niet kan gebruiken. Dat zegt niet dat de pagina toegankelijk is.',
+    nulSlechtziend: 'De controle vond geen onderdelen die iemand die slecht ziet niet kan lezen. Dat zegt niet dat de pagina toegankelijk is.',
+    schermlezer: ['Iemand met een schermlezer kan ', ' van deze pagina niet gebruiken.'],
+    slechtziend: ['Iemand die slecht ziet kan ', ' van deze pagina moeilijk of niet lezen.'],
+    afgedekt: ' afgedekt.'
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -77,7 +133,7 @@
         if (widgetId === null) {
           widgetId = window.turnstile.render('#bc-turnstile', {
             sitekey: cfg.sitekey,
-            language: 'nl',
+            language: EN ? 'en' : 'nl',
             appearance: 'interaction-only',
             execution: 'execute',
             callback: function (token) { if (pendingToken) { pendingToken.resolve(token); pendingToken = null; } },
@@ -85,7 +141,7 @@
             // Turnstile vraagt soms om een vinkje. De laadtekst klopt dan niet: de controle wacht op de bezoeker.
             'before-interactive-callback': function () {
               statusEl.classList.remove('bc-loading--busy');
-              statusEl.textContent = 'Vink eerst het vakje "Ik ben geen robot" aan. Daarna start de controle.';
+              statusEl.textContent = T.robot;
             },
             'after-interactive-callback': function () {
               if (busy) { statusEl.classList.add('bc-loading--busy'); statusEl.textContent = laadTekst; }
@@ -144,7 +200,7 @@
     var host = new URL(url).host;
 
     result.hidden = true;
-    laadTekst = 'We openen ' + host + ' en controleren de pagina. Dit kan even duren.';
+    laadTekst = T.laden(host);
     setBusy(true, laadTekst);
 
     getToken()
@@ -165,7 +221,7 @@
           if (code === 'te-druk' && r.status === 429) code = 'te-druk-ip';
           throw { code: code };
         }
-        setBusy(false, 'De controle is klaar. Het resultaat staat hieronder.');
+        setBusy(false, T.klaar);
         toonResultaat(r.data, host);
       })
       .catch(function (err) {
@@ -209,17 +265,16 @@
 
     state = { data: data, host: host, groepen: groepen };
 
-    title.textContent = 'Resultaat voor ' + host;
+    title.textContent = T.resultaat(host);
     shotHost.textContent = host;
     shotImg.src = 'data:image/' + shot.format + ';base64,' + shot.base64;
-    shotImg.alt = 'Schermafbeelding van ' + host + '. De lijst bij deze afbeelding beschrijft de afgedekte onderdelen.';
+    shotImg.alt = T.shotAlt(host);
     shotPage.style.aspectRatio = shot.width + ' / ' + shot.height;
     shotScroll.scrollTop = 0;
 
     if (data.page && data.page.height > shot.height) {
       shotNote.hidden = false;
-      shotNote.textContent = 'De schermafbeelding toont de bovenste ' + shot.height.toLocaleString('nl-NL') +
-        ' pixels van de pagina. Onderdelen lager op de pagina staan wel in de lijst.';
+      shotNote.textContent = T.shotNote(shot.height);
     } else {
       shotNote.hidden = true;
     }
@@ -230,9 +285,9 @@
     cfg.koppeling.profielen.forEach(function (p) {
       var n = groepen[p.id].opBeeld.length + groepen[p.id].elders.length;
       if (!eerste && n > 0) eerste = p.id;
-      profilesEl.appendChild(maakKnop(p.id, (PROFIEL_LABEL[p.id] || p.label) + ' (' + n + ')'));
+      profilesEl.appendChild(maakKnop(p.id, (PROFIEL_LABEL[p.id] || (EN && p.label_en) || p.label) + ' (' + n + ')'));
     });
-    profilesEl.appendChild(maakKnop('geen', 'Zonder afdekking'));
+    profilesEl.appendChild(maakKnop('geen', T.geenKnop));
 
     kiesProfiel(eerste || cfg.koppeling.profielen[0].id);
 
@@ -251,7 +306,7 @@
     return b;
   }
 
-  function onderdelen(n) { return n === 1 ? '1 onderdeel' : n + ' onderdelen'; }
+  function onderdelen(n) { return T.onderdelen(n); }
 
   function kiesProfiel(id) {
     Array.prototype.forEach.call(profilesEl.children, function (b) {
@@ -263,9 +318,9 @@
     listsEl.innerHTML = '';
 
     if (id === 'geen') {
-      summary.textContent = 'De pagina zonder afdekking.';
+      summary.textContent = T.geenSamenvatting;
       var p = document.createElement('p');
-      p.textContent = 'Dit is de pagina zoals iemand zonder beperking hem ziet.';
+      p.textContent = T.geenUitleg;
       listsEl.appendChild(p);
       return;
     }
@@ -276,7 +331,7 @@
 
     if (totaal === 0) {
       var leeg = document.createElement('p');
-      leeg.textContent = 'De automatische controle vond voor dit profiel geen afgedekte onderdelen. Lees hieronder wat de controle niet ziet.';
+      leeg.textContent = T.leeg;
       listsEl.appendChild(leeg);
       return;
     }
@@ -300,10 +355,10 @@
     if (g.elders.length) {
       var h = document.createElement('h3');
       h.className = 'bc-lists__kop';
-      h.textContent = 'Niet op de schermafbeelding';
+      h.textContent = T.eldersKop;
       var uitleg = document.createElement('p');
       uitleg.className = 'bc-lists__uitleg';
-      uitleg.textContent = 'Deze onderdelen gelden voor de hele pagina, of staan lager dan de schermafbeelding reikt.';
+      uitleg.textContent = T.eldersUitleg;
       var ul = document.createElement('ul');
       ul.className = 'bc-list bc-list--elders';
       g.elders.forEach(function (item) { ul.appendChild(maakItem(item, null)); });
@@ -318,17 +373,15 @@
     var strong = document.createElement('strong');
     strong.textContent = onderdelen(n);
     if (n === 0) {
-      summary.textContent = id === 'schermlezer'
-        ? 'De controle vond geen onderdelen die iemand met een schermlezer niet kan gebruiken. Dat zegt niet dat de pagina toegankelijk is.'
-        : 'De controle vond geen onderdelen die iemand die slecht ziet niet kan lezen. Dat zegt niet dat de pagina toegankelijk is.';
+      summary.textContent = id === 'schermlezer' ? T.nulSchermlezer : T.nulSlechtziend;
       return;
     }
     if (id === 'schermlezer') {
-      summary.append('Iemand met een schermlezer kan ', strong, ' van deze pagina niet gebruiken.');
+      summary.append(T.schermlezer[0], strong, T.schermlezer[1]);
     } else if (id === 'slechtziend') {
-      summary.append('Iemand die slecht ziet kan ', strong, ' van deze pagina moeilijk of niet lezen.');
+      summary.append(T.slechtziend[0], strong, T.slechtziend[1]);
     } else {
-      summary.append(strong, ' afgedekt.');
+      summary.append(strong, T.afgedekt);
     }
   }
 
@@ -365,9 +418,9 @@
       li.appendChild(badge);
     }
     var h = document.createElement('h3');
-    h.textContent = item.regel.titel;
+    h.textContent = (EN && item.regel.titel_en) || item.regel.titel;
     var p = document.createElement('p');
-    p.textContent = item.regel.uitleg;
+    p.textContent = (EN && item.regel.uitleg_en) || item.regel.uitleg;
     var sc = document.createElement('p');
     sc.className = 'bc-list__sc';
     sc.textContent = item.regel.sc.map(function (n) {
