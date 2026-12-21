@@ -10,4 +10,5 @@ doelgroep: ["Webredactie", "Webdesigner", "Webdeveloper"]
 blokkadecheck_api: "https://tools.properaccess.nl/blokkadecheck"
 # Sitekey van Turnstile (widget blokkadecheck, hostnames www.properaccess.nl en localhost).
 turnstile_sitekey: "0x4AAAAAAGZikyJOICSxoMJw"
+translationKey: "tool-blokkadecheck"
 ---

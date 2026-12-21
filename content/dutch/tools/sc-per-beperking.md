@@ -10,4 +10,5 @@ doelgroep:
 aliases:
   - "/blog/indeling-van-succescriteria-per-type-beperking/"
   - "/indeling-van-succescriteria-per-type-beperking/"
+translationKey: "tool-sc-per-beperking"
 ---
