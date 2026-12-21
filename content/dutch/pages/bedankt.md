@@ -12,6 +12,7 @@ description: "Contact met auditbureau Proper Access"
 keywords: ["WCAG", "toegankelijke websites", "web accessibility"]
 slug: "bedankt"
 url: "/bedankt/"
+translationKey: "bedankt"
 layout: "second-page"
 
 # Features
