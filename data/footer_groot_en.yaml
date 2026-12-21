@@ -1,0 +1,46 @@
+# Link columns of the large footer on /en/ (partial essentials/footer-groot.html).
+# Same columns as data/footer_groot.yaml (NL). Only pages that exist in English
+# are listed; each step of the plan "EN gelijk aan NL" adds its own pages here,
+# in the same place as in the Dutch file.
+# The ACM, AFM, ILT and software-supplier pages exist only in English.
+# A link to a Dutch page gets taal: nl (hreflang plus a hidden "(in Dutch)").
+
+kolommen:
+  - titel: "Services"
+    links:
+      - { naam: "Accessibility audit", url: "/en/accessibility-audit/" }
+      - { naam: "App audit", url: "/en/app-accessibility-audit/" }
+      - { naam: "Get in touch", url: "/en/contact/" }
+
+  - titel: "Who we help"
+    links:
+      - { naam: "E-commerce", url: "/en/e-commerce-digital-accessibility/" }
+      - { naam: "Webshops and online services (ACM)", url: "/en/eaa-acm-e-commerce/" }
+      - { naam: "Banks and financial services (AFM)", url: "/en/eaa-afm-financial-services/" }
+      - { naam: "Passenger transport (ILT)", url: "/en/eaa-ilt-passenger-transport/" }
+      - { naam: "Software suppliers to government", url: "/en/software-suppliers-dutch-government/" }
+
+  - titel: "Tools"
+    links:
+      - { naam: "WCAG Radar", url: "/en/tools/wcag-radar/" }
+      - { naam: "PDF tool", url: "https://pdf.properaccess.nl/taal/en?terug=/controleren" }
+      - { naam: "All tools and quizzes", url: "/en/tools/" }
+
+  - titel: "Knowledge"
+    links:
+      - { naam: "The European Accessibility Act", url: "/en/european-accessibility-act/" }
+      - { naam: "Blog: WCAG explained", url: "/en/categories/wcag-explained/" }
+      - { naam: "Blog: Dutch rules", url: "/en/categories/dutch-rules/" }
+      - { naam: "All blog articles", url: "/en/blog/" }
+
+  - titel: "About us"
+    links:
+      - { naam: "About Proper Access", url: "/en/about-us/" }
+      - { naam: "Contact", url: "/en/contact/" }
+      - { naam: "Portal", url: "https://portaal.properaccess.nl/" }
+
+# Not translated yet: these go to the Dutch pages (step 21 of the plan).
+juridisch:
+  - { naam: "Privacy", url: "/privacyverklaring/", taal: "nl" }
+  - { naam: "Terms and conditions", url: "/algemene-voorwaarden/", taal: "nl" }
+  - { naam: "Complaints procedure", url: "/klachtenregeling/", taal: "nl" }

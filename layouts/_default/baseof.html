@@ -43,17 +43,12 @@
     {{ partialCached "announcement.html" . }}
 
 
-    <!-- header (don't cache it). Sinds 19-09-2026 krijgt elke Nederlandse pagina
-         de grote footer. De Engelse site houdt de oude header en footer, want
-         die twee zijn in het Nederlands geschreven. Sinds 22-11-2026 is de
-         Nederlandse header header-nieuw.html (prototype); de vorige,
-         header-minimaal.html, blijft bestaan om terug te kunnen. -->
-    {{ $nieuw := or (eq site.Language.Name "nl") .Params.header_minimaal }}
-    {{ if $nieuw }}
-      {{ partial "essentials/header-nieuw.html" . }}
-    {{ else }}
-      {{ partial "essentials/header.html" . }}
-    {{ end }}
+    <!-- header (don't cache it). Sinds 20-12-2026 krijgen beide talen
+         header-nieuw.html en footer-groot.html; de teksten komen uit i18n, de
+         Engelse menu-items uit menus.en.toml en de Engelse footerlinks uit
+         data/footer_groot_en.yaml. De oude header.html en footer.html worden
+         niet meer gebruikt en gaan weg in de opruimstap van het EN-plan. -->
+    {{ partial "essentials/header-nieuw.html" . }}
     {{ partial "search-modal.html" (dict "Context" . ) }}
 
 
@@ -65,11 +60,7 @@
     {{ if ne .Layout "landing" }}{{ partial "source-context.html" . }}{{ end }}
 
     <!-- footer -->
-    {{ if or $nieuw .Params.footer_groot }}
-      {{ partial "essentials/footer-groot.html" . }}
-    {{ else }}
-      {{ partial "essentials/footer.html" . }}
-    {{ end }}
+    {{ partial "essentials/footer-groot.html" . }}
 
     <!-- chat widget; zonder_chatknop op pagina's die de chat zelf in de pagina hebben -->
     {{ if not .Params.zonder_chatknop }}
