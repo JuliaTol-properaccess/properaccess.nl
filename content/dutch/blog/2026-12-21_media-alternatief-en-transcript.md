@@ -61,17 +61,19 @@ Een decoratieve video, zoals een achtergrondfilmpje in een banner, heeft geen al
 
 Een los geluidsbestand, zoals een podcast of een opgenomen interview, heeft een uitgeschreven tekst nodig met dezelfde informatie. Dat valt ook onder 1.2.1. Geluiden die iets betekenen komen in de tekst, net als bij ondertiteling.
 
-Is het geluid een voorleesversie van de tekst op de pagina, zoals een voorleesknop, dan is er geen extra tekst nodig. De tekst staat er al.
+Is het geluid een voorleesversie van de tekst op de pagina, zoals een voorleesknop, dan is er geen extra tekst nodig, als er bij het geluid staat dat het de tekst van de pagina voorleest. De tekst staat er al.
 
 ## Een media-alternatief voor tekst: video in plaats van tekst
 
 Het tweede begrip werkt andersom. Een media-alternatief voor tekst is een video of geluidsbestand dat niets toevoegt aan een tekst die al op de pagina staat. De definitie: "media that presents no more information than is already presented in text". Een video in gebarentaal bij een artikel is een voorbeeld, of een video waarin iemand de tekst van de pagina voorleest.
 
-Voor zo'n video gelden de eisen voor ondertiteling, audiodescriptie en een alternatief niet. Daar zijn twee voorwaarden voor:
+Voor zo'n video gelden 1.2.1, 1.2.2 en 1.2.3 niet. Daar zijn twee voorwaarden voor:
 
 1. De tekst op de pagina bevat alle informatie uit de video. Zegt de video één ding meer, dan geldt de uitzondering niet.
 2. Bij de video staat dat het een alternatief is voor de tekst. Bijvoorbeeld: "In deze video lees ik de tekst hierboven voor."
 
 Ontbreekt een van de twee, dan toetsen we de video als een gewone video.
+
+Succescriterium 1.2.5 kent deze uitzondering niet. Staat er in beeld iets wat je niet hoort, dan is op niveau AA nog steeds audiodescriptie nodig.
 
 In het volgende en laatste deel gaat het over de plek waar je video staat. Lees verder in [Video via YouTube: wat meetelt en wat de speler moet kunnen](/blog/video-via-youtube-en-de-videospeler/).

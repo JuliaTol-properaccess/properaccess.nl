@@ -68,12 +68,12 @@ Wat niet beschreven hoeft te worden: sfeerbeelden, decoratieve beweging, de kleu
 
 Een klant die korte animaties laat maken legde ons dit probleem voor. De animaties duren een minuut of twee, de voice-over praat vrijwel door, en tussen de zinnen is geen ruimte voor een beschrijving.
 
-Voor dat probleem heeft WCAG een apart criterium: uitgebreide audiodescriptie, 1.2.7. Daarbij pauzeert de video om tijd te maken voor de beschrijving. Volgens de definitie is die techniek bedoeld voor situaties waarin "the pauses between dialogue/narration are too short". Maar 1.2.7 staat op niveau AAA, en dat vraagt de wet niet.
+Voor dat probleem heeft WCAG een apart criterium: uitgebreide audiodescriptie, 1.2.7. Daarbij pauzeert de video om tijd te maken voor de beschrijving. Volgens de definitie is die techniek bedoeld voor situaties waarin "the pauses between dialogue/narration are too short". Verplicht is 1.2.7 niet, want het staat op niveau AAA. Een aparte versie met verlengde audiodescriptie telt wel voor 1.2.5.
 
 Toch moet de informatie de kijker bereiken. Het W3C noemt onder meer deze drie technieken als manier om aan 1.2.5 te voldoen:
 
-1. **Zet de beschrijving in de voice-over zelf.** Het W3C noemt dit "incorporating narration in the soundtrack" (techniek G226). Schrijf het script zo dat de stem zegt wat er in beeld staat. "Op de kaart zie je de vijf regio's" in plaats van "Kijk maar". Er is dan geen apart spoor nodig, en de video wordt er niet langer van.
-2. **Maak een tweede versie van de video met audiodescriptie** (techniek G173). Die versie mag langer zijn, zodat er ruimte is tussen de zinnen. Plaats hem bij de gewone versie, met een duidelijke link: "Bekijk de versie met audiodescriptie".
+1. **Zet de beschrijving in de voice-over zelf.** Het W3C noemt dit "incorporating narration in the soundtrack" (techniek G226, als onderdeel van G173). Schrijf het script zo dat de stem zegt wat er in beeld staat. "Op de kaart zie je de vijf regio's" in plaats van "Kijk maar". Er is dan geen apart spoor nodig, en de video wordt er niet langer van.
+2. **Maak een tweede versie met audiodescriptie** (G173). Die versie mag pauzes krijgen, zodat er tijd is voor de beschrijving (G8). Plaats hem bij de gewone versie, met een duidelijke link: "Bekijk de versie met audiodescriptie".
 3. **Bied een tweede geluidsspoor aan** dat de kijker in de speler kiest (techniek G78). Dat werkt alleen als je speler een tweede spoor ondersteunt, en die beschrijving moet in de bestaande pauzes passen.
 
 Bij korte animaties raden wij de eerste aanpak aan. Er is maar één versie om te onderhouden, en de beschrijving helpt ook kijkers die het beeld wel zien maar de tekst in beeld niet snel genoeg lezen. Het werkt alleen als je het vóór de opname afspreekt. Achteraf een beschrijving in een volle voice-over passen lukt bijna nooit.

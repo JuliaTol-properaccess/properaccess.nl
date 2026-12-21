@@ -33,7 +33,7 @@ Allebei goede vragen, en allebei vragen waar een tabel met succescriteria geen a
 
 ## Welke eisen gelden voor een video
 
-Een video op een website valt onder WCAG. Voor overheden en voor bedrijven onder de European Accessibility Act geldt WCAG 2.1 op niveau A en AA. Wij toetsen aan WCAG 2.2, maar voor video zijn die twee versies gelijk: de criteria hieronder bestaan al sinds WCAG 2.0.
+Een video op een website valt onder WCAG. Voor overheden en voor bedrijven onder de European Accessibility Act geldt WCAG 2.1 op niveau A en AA. Wij toetsen aan WCAG 2.2, maar voor de criteria hieronder zijn die twee versies gelijk: ze bestaan al sinds WCAG 2.0. Voor de speler zijn er in 2.2 wel criteria bijgekomen.
 
 | Succescriterium | Niveau | Waar het over gaat |
 | --- | --- | --- |
@@ -42,8 +42,8 @@ Een video op een website valt onder WCAG. Voor overheden en voor bedrijven onder
 | 1.2.3 Audiodescriptie of media-alternatief | A | Wat alleen in beeld te zien is, krijgt een audiodescriptie of een uitgeschreven alternatief. |
 | 1.2.4 Ondertitels (live) | AA | Een livestream met gesproken tekst heeft live ondertiteling. |
 | 1.2.5 Audiodescriptie (vooraf opgenomen) | AA | Wat alleen in beeld te zien is, krijgt een audiodescriptie. Een uitgeschreven tekst is op dit niveau niet genoeg. |
-| 1.4.2 Geluidsbediening | A | Speelt er vanzelf langer dan 3 seconden geluid, dan kan de bezoeker het stoppen of zachter zetten. |
-| 2.2.2 Pauzeren, stoppen, verbergen | A | Beweegt er vanzelf iets langer dan 5 seconden naast andere inhoud, dan kan de bezoeker het pauzeren. |
+| 1.4.2 Geluidsbediening | A | Speelt er vanzelf langer dan 3 seconden geluid, dan kan de bezoeker het pauzeren of stoppen, of het volume regelen los van het systeemvolume. |
+| 2.2.2 Pauzeren, stoppen, verbergen | A | Beweegt er vanzelf iets langer dan 5 seconden naast andere inhoud, dan kan de bezoeker het pauzeren, stoppen of verbergen. |
 | 2.3.1 Drie flitsen of onder de drempel | A | Niets flitst meer dan 3 keer per seconde, tenzij het onder de drempelwaarden blijft. |
 
 Daar komt de videospeler bij. Elke knop moet met het toetsenbord werken (2.1.1) en een naam hebben die een schermlezer voorleest (4.1.2). Ook als de video zelf in orde is, kan de speler een bezoeker tegenhouden.
@@ -80,9 +80,9 @@ Meer over de uitzonderingen staat op [DigiToegankelijk: geluid, bewegend beeld e
 
 ## Geluid en beweging die vanzelf starten
 
-Een video die vanzelf begint te spelen raakt aan twee criteria. Bij geluid langer dan 3 seconden moet de bezoeker het kunnen stoppen of het volume los van het systeemvolume kunnen regelen (1.4.2). Iemand met een schermlezer hoort anders de eigen schermlezer niet meer boven de video uit.
+Een video die vanzelf begint te spelen raakt aan twee criteria. Bij geluid langer dan 3 seconden moet de bezoeker het kunnen pauzeren of stoppen, of het volume los van het systeemvolume kunnen regelen (1.4.2). Iemand met een schermlezer hoort anders de eigen schermlezer niet meer boven de video uit.
 
-Bij beweging langer dan 5 seconden die naast andere inhoud staat, moet de bezoeker de video kunnen pauzeren (2.2.2). Een achtergrondvideo in een banner is daar het bekendste voorbeeld van. Zo'n video heeft meestal ook geen alternatief nodig als hij alleen decoratief is, maar een pauzeknop blijft verplicht.
+Bij beweging langer dan 5 seconden die naast andere inhoud staat, moet de bezoeker de video kunnen pauzeren, stoppen of verbergen (2.2.2). Een achtergrondvideo in een banner is daar het bekendste voorbeeld van. Zo'n video heeft meestal ook geen alternatief nodig als hij alleen decoratief is, maar een pauzeknop blijft verplicht.
 
 ## Waar je begint
 
