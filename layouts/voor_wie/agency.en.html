@@ -1,0 +1,456 @@
+{{ define "main" }}
+{{/* Engelse kopie van voor_wie/agency.html. Wijzig design in beide. */}}
+
+<!-- ─── HERO ─── -->
+{{ with .Params.banner }}
+<section class="hp-hero">
+  <div class="hp-container">
+    <div class="hp-hero__grid">
+      <div class="hp-hero__text">
+        <span class="hp-hero__badge">{{ .badge | default $.Params.title }}</span>
+        <h1 class="hp-hero__title">{{ .title | markdownify }}</h1>
+        <p class="hp-hero__subtitle">{{ .content | markdownify }}</p>
+        {{ with .bullets }}
+        <div class="hp-contrast__checks" style="margin-top: 0.25rem;">
+          {{ range . }}
+          <div class="hp-contrast__check">
+            <span class="material-symbols-outlined hp-contrast__check-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <span>{{ . | markdownify }}</span>
+          </div>
+          {{ end }}
+        </div>
+        {{ end }}
+        {{ with .button }}
+          {{ if .enable }}
+            <div class="hp-hero__actions">
+              <a class="hp-btn hp-btn--primary" href="{{ .link | absURL }}"
+                {{ if strings.HasPrefix .link "http" }}target="_blank" rel="noopener"{{ end }}>
+                {{ .label }}
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
+                Call {{ partial "feit.html" "contact.telefoon" }}
+              </a>
+            </div>
+          {{ end }}
+        {{ end }}
+      </div>
+      <div class="hp-hero__visual" aria-hidden="true">
+        {{ partial "voor-wie/svg-agency.html" . }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- ─── TRUST BAR ─── -->
+{{ partial "trust-bar.html" . }}
+
+<!-- ─── ON THIS PAGE ─── -->
+{{ partial "pagina-nav.html" . }}
+
+
+<!-- ─── PAIN POINT / AGENCY ─── -->
+<section class="hp-pain">
+  <div class="hp-container">
+    <div class="hp-pain__grid">
+      <div class="hp-pain__text">
+        <h2 class="hp-pain__title">
+          The EAA requires WCAG,
+          <span class="hp-pain__title-accent">and your <span class="hp-pain__title-highlight">clients</span> look to you</span>
+        </h2>
+        <p class="hp-pain__body">
+          The European Accessibility Act has applied since 28 June 2025. Your clients, from webshops
+          to cultural institutions, must make their websites and apps meet the standard
+          EN 301 549. In version V3.2.1 that standard points to WCAG 2.1 level AA. They expect you to take care of it.
+        </p>
+        <p class="hp-pain__body">
+          But accessibility is not <em>&ldquo;just install a plugin&rdquo;</em>. It
+          takes knowledge of semantic HTML, ARIA, keyboard navigation, screen readers,
+          colour contrast and form validation. And your developers already
+          have a full sprint.
+        </p>
+        <div class="hp-pain__cta">
+          <a href="/en/contact/" class="hp-btn hp-btn--primary">
+            Ask your question, we will think along
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hp-pain__visuals">
+        <div class="hp-pain-card hp-pain-card--summary">
+          <span class="hp-pain-card__eyebrow">
+            <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+            What is coming your way
+          </span>
+          <h3 class="hp-pain-card__title">Why agencies have to act now</h3>
+          <ul class="hp-pain-card__list">
+            <li><strong>25%</strong> of website visitors has some form of disability: permanent, temporary or situational.</li>
+            <li><strong>Accessibility belongs in the delivery</strong>, not in a final check afterwards.</li>
+            <li><strong>Damage to your reputation</strong> if complaints come in, for your client and for you.</li>
+            <li><strong>The client looks to you</strong> when a letter from the <abbr title="Autoriteit Consument en Markt, the Dutch consumer and market authority" lang="nl">ACM</abbr> arrives.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── VALUE PROPS ─── -->
+<section class="hp-vp">
+  <div class="hp-container">
+
+    <div class="hp-vp__header">
+      <h2 class="hp-vp__section-title">How we work with agencies</h2>
+    </div>
+
+    <!-- VP 1: Audits during the build -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-finding" aria-hidden="true">
+          <div class="hp-vp-finding__header">
+            <span class="hp-vp-finding__priority">Sprint 14 &middot; Mini audit</span>
+            <span class="hp-vp-finding__element">Component <code>&lt;Navbar /&gt;</code></span>
+          </div>
+          <div class="hp-vp-finding__story">
+            <span class="hp-vp-finding__label">Reviewer note</span>
+            <p>
+              The dropdown opens with a mouse, but gets no focus on Tab. <em>aria-expanded</em>
+              is missing on the trigger button.
+            </p>
+          </div>
+          <div class="hp-vp-finding__code">
+            <span class="hp-vp-finding__label">Suggested fix</span>
+            <pre><code>&lt;button
+  aria-expanded={isOpen}
+  aria-controls="menu"
+  onClick={toggle}&gt;</code></pre>
+          </div>
+          <div class="hp-vp-finding__export">
+            <span class="hp-vp-finding__export-label">Added to</span>
+            <span class="hp-vp-finding__export-btn">Jira</span>
+            <span class="hp-vp-finding__export-btn">PR comment</span>
+          </div>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">In sprints</span>
+        <h3 class="hp-vp__title">Audits during the build, not only at delivery</h3>
+        <p class="hp-vp__body">
+          Mini audits during your sprints catch problems before they become expensive.
+          Feedback per component, ready to use in Jira or as a PR comment. Your team gets
+          concrete suggestions back, not an explanation of WCAG.
+        </p>
+        <a href="/toegankelijkheid-testen-tijdens-de-bouw/" hreflang="nl" class="hp-btn hp-btn--primary">
+          More about testing during the build<span class="sr-only"> (in Dutch)</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- VP 2: System knowledge -->
+    <div class="hp-vp__row hp-vp__row--reverse">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-methods" aria-hidden="true">
+          <span class="hp-vp-methods__label">We know your stack:</span>
+          <p class="hp-vp-methods__stat"><strong>150</strong> different systems</p>
+          <ul class="hp-vp-methods__list">
+            <li><span class="material-symbols-outlined" aria-hidden="true">code</span> Custom frameworks</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">widgets</span> Standard CMSs</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">storefront</span> Webshop platforms</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">lock</span> Portals behind a login</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">smartphone</span> Apps on iOS and Android</li>
+            <li><span class="material-symbols-outlined" aria-hidden="true">school</span> Learning environments</li>
+          </ul>
+          <p class="hp-vp-methods__footer">We give solutions that fit your stack, not a generic explanation of WCAG.</p>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">System knowledge</span>
+        <h3 class="hp-vp__title">We know around 150 systems, and where accessibility goes wrong in them</h3>
+        <p class="hp-vp__body">
+          Is your developer unsure about the best way to make a dropdown accessible? About
+          how to keep navigation in a single-page app readable for a screen reader? About
+          labelling a modal? We review it with you, share code examples and explain why a
+          particular choice works better in the system you use.
+        </p>
+        <a href="/toegankelijkheidsonderzoek/#voorbeeldrapporten" hreflang="nl" class="hp-btn hp-btn--primary">
+          View a sample report<span class="sr-only"> (in Dutch)</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- VP 3: Training + support -->
+    <div class="hp-vp__row">
+      <div class="hp-vp__visual">
+        <div class="hp-vp-chat" aria-hidden="true">
+          <div class="hp-vp-chat__message hp-vp-chat__message--dev">
+            <span class="hp-vp-chat__avatar">AG</span>
+            <div class="hp-vp-chat__bubble">
+              <span class="hp-vp-chat__name">Agency &middot; Dev</span>
+              <p>Quick check: is <code>role="dialog"</code> enough on a full-page takeover, or is <code>aria-modal</code> required?</p>
+              <span class="hp-vp-chat__time">11:20</span>
+            </div>
+          </div>
+          <div class="hp-vp-chat__message hp-vp-chat__message--auditor">
+            <span class="hp-vp-chat__avatar hp-vp-chat__avatar--auditor">PA</span>
+            <div class="hp-vp-chat__bubble hp-vp-chat__bubble--auditor">
+              <span class="hp-vp-chat__name">Proper Access</span>
+              <p>Both, plus a focus trap and <code>Escape</code> handling. I'll send a snippet with <code>@floating-ui</code>.</p>
+              <span class="hp-vp-chat__time">11:22</span>
+            </div>
+          </div>
+          <div class="hp-vp-chat__typing">
+            <span class="hp-vp-chat__dot"></span>
+            <span class="hp-vp-chat__dot"></span>
+            <span class="hp-vp-chat__dot"></span>
+          </div>
+        </div>
+      </div>
+      <div class="hp-vp__content">
+        <span class="hp-vp__eyebrow">Keeping the knowledge</span>
+        <h3 class="hp-vp__title">Knowledge in your team, not only with us</h3>
+        <p class="hp-vp__body">
+          Practical workshops for developers, designers and content teams, aimed at your
+          stack. Hands-on, with code examples. During implementation you ask your questions with
+          <a href="/en/accessibility-credits/">accessibility credits</a>: one credit is one question, {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question.
+        </p>
+        <a href="/en/contact/" class="hp-btn hp-btn--primary">
+          Plan an introduction
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── AGENCY SITUATIONS (4 cards) ─── -->
+<section class="hp-diff ec-issues">
+  <div class="hp-container">
+
+    <div class="hp-diff__header">
+      <h2 class="hp-diff__title">Sound familiar? This is what we see in agency projects</h2>
+    </div>
+
+    <div class="hp-diff__grid ec-issues__grid">
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">description</span>
+        <h3 class="hp-diff__card-title">The client asks for an accessibility statement</h3>
+        <p class="hp-diff__card-body">
+          But you have no audit. You cannot just write a statement:
+          you first need to know where you stand. An audit gives you the facts, and with them a
+          realistic planning.
+        </p>
+      </div>
+
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">rule</span>
+        <h3 class="hp-diff__card-title">Best practices followed, and that turns out not to be enough</h3>
+        <p class="hp-diff__card-body">
+          Alt texts added, headings used, contrast checked in Figma. But a test
+          with a screen reader shows the navigation is not logical, forms give no feedback,
+          and modals do not work with the keyboard.
+        </p>
+      </div>
+
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">feedback</span>
+        <h3 class="hp-diff__card-title">The client gets complaints from visitors</h3>
+        <p class="hp-diff__card-body">
+          Someone cannot reach the shopping cart with a screen reader. Another visitor
+          cannot see buttons because the contrast is too low. The client calls: <em>&ldquo;This has to
+          be fixed quickly.&rdquo;</em>
+        </p>
+      </div>
+
+      <div class="hp-diff__card">
+        <span class="material-symbols-outlined hp-diff__icon" aria-hidden="true">block</span>
+        <h3 class="hp-diff__card-title">The developer says: "That is not possible in this framework"</h3>
+        <p class="hp-diff__card-body">
+          Sometimes that is true. Usually it is possible, if you know how. We have often already
+          solved the pattern you need in another system, and otherwise we look together
+          for the alternative that does work.
+        </p>
+      </div>
+    </div>
+
+    <div class="hp-diff__cta">
+      <a href="/en/contact/" class="hp-btn hp-btn--primary">
+        Ask your question, we will think along
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── HOW IT WORKS ─── -->
+<section class="hp-how" id="werkwijze">
+  <div class="hp-container">
+
+    <div class="hp-how__header">
+      <h2 class="hp-how__title">
+        From sprint review to delivery, in 3 steps
+      </h2>
+    </div>
+
+    <ol class="hp-how__grid">
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">1</span>
+        <h3 class="hp-how__step-title">Introduction + scope</h3>
+        <p class="hp-how__step-body">
+          We discuss the project: which frameworks, which deadlines, which pages are crucial.
+          A quote within 2 working days, or quick questions answered with accessibility credits
+          for agile teams.
+        </p>
+      </li>
+
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">2</span>
+        <h3 class="hp-how__step-title">Audit or sprint review</h3>
+        <p class="hp-how__step-body">
+          A full audit before delivery, or mini audits during the build.
+          Tested by hand, six-eyes principle, with NVDA, VoiceOver and TalkBack,
+          and with the keyboard in several browsers.
+        </p>
+      </li>
+
+      <li class="hp-how__step">
+        <span class="hp-how__step-number">3</span>
+        <h3 class="hp-how__step-title">Report + support during the fix</h3>
+        <p class="hp-how__step-body">
+          A report per component, per user story, with code examples in your framework.
+          During implementation we are there for questions, with accessibility credits:
+          {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question. After the fixes we do the re-check.
+        </p>
+      </li>
+    </ol>
+
+    <div class="hp-how__cta">
+      <a href="/en/contact/" class="hp-btn hp-btn--primary">
+        Ask your question, we will think along
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ─── SOCIAL PROOF ─── -->
+<section class="hp-proof">
+  <div class="hp-container">
+    <div class="hp-proof__header">
+      <h2 class="hp-proof__title">Agencies that trust us</h2>
+      <p class="hp-proof__intro">
+        From design studios to full-service agencies: we work along in your sprints,
+        not only at delivery.
+      </p>
+    </div>
+
+    <div class="hp-proof__grid">
+      <div class="hp-proof__card hp-proof__card--stats">
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">{{ partial "feit.html" "track_record.audits" }}+</span>
+          <span class="hp-proof__stat-label">website audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">50+</span>
+          <span class="hp-proof__stat-label">app audits</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">63</span>
+          <span class="hp-proof__stat-label">organisations</span>
+          <span class="hp-proof__stat-sub">Eidra &middot; Fabrique &middot; Q42 &middot; Wirelab</span>
+        </div>
+        <div class="hp-proof__stat">
+          <span class="hp-proof__stat-number">4 in 10</span>
+          <span class="hp-proof__stat-label">clients come back for a second audit</span>
+        </div>
+        <p class="stats-peildatum">As of {{ partial "feit.html" "track_record.peildatum" }}.</p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--case">
+        <h3 class="hp-proof__case-title">Mini audits across 12 sprints</h3>
+        <p class="hp-proof__case-body">Working along in the sprint, not only at delivery:</p>
+        <ul class="hp-proof__case-list">
+          <li>Sprint review per component</li>
+          <li>PR comments &amp; Jira tickets</li>
+          <li>Code snippets in your stack</li>
+          <li>A final audit without surprises</li>
+        </ul>
+        <p class="hp-proof__case-plus">
+          Plus <strong>questions during implementation</strong> with accessibility credits:
+          {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question.
+        </p>
+        <p class="hp-proof__case-result">
+          <span class="material-symbols-outlined hp-proof__case-icon" aria-hidden="true" style="font-variation-settings: 'FILL' 1;">verified</span>
+          <span><strong>Result:</strong> delivery without rebuild tickets.</span>
+        </p>
+      </div>
+
+      <div class="hp-proof__card hp-proof__card--quote">
+        <span class="material-symbols-outlined hp-proof__quote-icon" aria-hidden="true">format_quote</span>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            Jullie rapport gebruiken we als basis voor onze interne review.
+            Dat scheelt ons uren per week.
+          </p>
+          <footer class="hp-proof__quote-attribution">
+            Tech lead, digital agency
+          </footer>
+        </blockquote>
+        <p class="hp-proof__quote-note">Translation: we use your report as the basis for our internal review. That saves us hours every week.</p>
+        <blockquote class="hp-proof__quote">
+          <p class="hp-proof__quote-text" lang="nl">
+            De framework-specifieke adviezen zijn goud waard. Geen generieke WCAG-uitleg,
+            maar concrete suggesties in onze stack.
+          </p>
+          <footer class="hp-proof__quote-attribution">
+            Senior developer, agency
+          </footer>
+        </blockquote>
+        <p class="hp-proof__quote-note">Translation: the framework-specific advice is very valuable. No generic WCAG explanation, but concrete suggestions in our stack.</p>
+        <p class="hp-proof__quote-note">Out of respect for their privacy, we leave out the names of our clients.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─── CONTENT ─── -->
+<article class="offerte-content">
+  {{ .Content }}
+</article>
+
+
+<!-- ─── FAQ ─── -->
+{{ with .Params.faqs }}
+<section class="hp-faq" id="vragen">
+  <div class="hp-container">
+    <h2 class="hp-heading-lg hp-faq__title">Questions agencies often ask us</h2>
+    <div class="hp-faq__container faq-container">
+      {{ range . }}
+        <details class="faq-item">
+          <summary class="faq-question">{{ .question }}</summary>
+          <div class="faq-answer">
+            <p>{{ partial "feiten-invullen.html" .answer | markdownify }}</p>
+          </div>
+        </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+
+<!-- ─── CTA ─── -->
+{{ partial "call-to-action.html" . }}
+
+{{ end }}

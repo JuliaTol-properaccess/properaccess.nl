@@ -1,0 +1,91 @@
+{{/* Engelse kopie van voor_wie/list.html. Wijzig design in beide.
+  Overzichtspagina /en/sectors/. De Engelse sectorpagina's staan deels los in
+  content/english/ en niet in deze sectie. Daarom lopen we de Nederlandse
+  sectorpagina's langs, met dezelfde volgorde en filters als list.html, en tonen
+  we van elke pagina de Engelse vertaling (via translationKey). Zonder Engelse
+  versie geen kaart, dus overheid en gemeenten vallen vanzelf weg. Daarna volgen
+  de pagina's die alleen in het Engels bestaan (ACM, AFM, ILT, softwareleveranciers). */}}
+{{ define "main" }}
+
+<!-- ─── Hero ─── -->
+<section class="dn-hero">
+  <div class="container">
+    <h1 class="dn-hero__title">{{ .Params.hero_title | default .Title }}</h1>
+    <p class="dn-hero__subtitle">{{ .Description }}</p>
+  </div>
+</section>
+
+<!-- ─── Sector cards ─── -->
+{{ $nl := index (where .AllTranslations "Lang" "nl") 0 }}
+{{ $kaarten := slice }}
+{{ with $nl }}
+  {{ $zichtbaar := where .Pages "Params.hide_from_overview" "ne" true }}
+  {{ range sort $zichtbaar "Weight" }}
+    {{ if not (or (in (.Params.robots | default "") "noindex") .Params.noindex) }}
+      {{ with index (where .Translations "Lang" "en") 0 }}
+        {{ $kaarten = $kaarten | append . }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ range slice "/eaa-acm-e-commerce" "/eaa-afm-financial-services" "/eaa-ilt-passenger-transport" "/software-suppliers-dutch-government" }}
+  {{ with site.GetPage . }}{{ $kaarten = $kaarten | append . }}{{ end }}
+{{ end }}
+<section class="section dn-services">
+  <div class="container">
+    <div class="dn-services__grid">
+      {{ $getoond := slice }}
+      {{ range $kaarten }}
+        {{ if not (in $getoond .RelPermalink) }}
+          {{ $getoond = $getoond | append .RelPermalink }}
+          <a href="{{ .RelPermalink }}" class="dn-card">
+            <div class="dn-card__inner">
+              <h2 class="dn-card__title">{{ .Title }}</h2>
+              <p class="dn-card__desc">{{ .Description }}</p>
+              <span class="dn-card__link">
+                More information <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- ─── Body of _index.md ─── -->
+{{ with .Content }}
+<article class="offerte-content">
+  {{ . }}
+</article>
+{{ end }}
+
+<!-- ─── Stats ─── -->
+<section class="vw-stats">
+  <div class="container">
+    <div class="vw-stats__grid">
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">{{ partial "feit.html" "track_record.audits" }}+</span>
+        <span class="vw-stats__label">audits carried out</span>
+      </div>
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">63</span>
+        <span class="vw-stats__label">clients</span>
+      </div>
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">40%</span>
+        <span class="vw-stats__label">repeat clients</span>
+      </div>
+      <div class="vw-stats__item">
+        <span class="vw-stats__number">{{ partial "feit.html" "track_record.opdrachten" }}</span>
+        <span class="vw-stats__label">assignments</span>
+      </div>
+    </div>
+    <p class="stats-peildatum stats-peildatum--center">As of {{ partial "feit.html" "track_record.peildatum" }}.</p>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+{{ partial "call-to-action.html" . }}
+
+{{ end }}
