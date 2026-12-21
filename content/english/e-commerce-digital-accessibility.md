@@ -1,11 +1,14 @@
 ---
 title: "The EAA for e-commerce and e-services"
-meta_title: "WCAG audit for webshops and e-services | Proper Access"
+weight: 3
+meta_title: "WCAG audit and guidance for webshops in the Netherlands | Proper Access"
 date: 2026-05-31
+lastmod: 2026-12-20
 slug: "e-commerce-digital-accessibility"
-layout: "service-en"
+type: "voor_wie"
+layout: "ecommerce"
 llms_group: "sectors"
-description: "Is your webshop ready for the European Accessibility Act? We test the whole buying journey, report per element and help your team fix what we find."
+description: "The EAA has applied since 28 June 2025, and the Dutch regulator ACM tests webshops itself. Have your webshop tested manually against WCAG 2.2 and know where you stand."
 keywords:
   - e-commerce accessibility
   - webshop WCAG
@@ -14,85 +17,48 @@ keywords:
   - accessible checkout
   - WCAG e-commerce
   - webshop audit
+  - ACM webshop
   - EN 301 549
 
-banner:
-  badge: "WCAG 2.2 and the EAA"
-  title: "Your webshop has to meet the European Accessibility Act, and the ACM checks the checkout. Find the problems before a customer or the regulator does"
-  content: "We guide you to an accessible webshop in clear steps, with a plan your team can actually carry out."
-  bullets:
-    - "**Per element:** what are the issues and how do you fix them?"
-    - "**An action plan** worked out per team"
-    - "**We think along** about alternatives"
-  button:
-    enable: true
-    label: "Request a quote"
-    link: "/en/contact/"
-
 trust:
-  label: "Experience with"
+  label: "E-commerce experience with"
   names:
-    - "Jumbo"
-    - "Plus"
-    - "NRC"
-    - "Eteck"
+    - { naam: "De Bijenkorf", url: "https://www.debijenkorf.nl", uitleg: "Dutch department store chain" }
+    - { naam: "Jumbo", url: "https://www.jumbo.com", uitleg: "Dutch supermarket chain" }
+    - { naam: "Plus", url: "https://www.plus.nl", uitleg: "Dutch supermarket chain" }
+    - { naam: "NRC", url: "https://www.nrc.nl", uitleg: "Dutch national newspaper" }
+    - { naam: "Crisp", url: "https://crisp.nl", uitleg: "Dutch grocery delivery app" }
+    - { naam: "Eteck", url: "https://www.eteck.nl", uitleg: "Dutch supplier of heating and cooling" }
 
-sections_header: "Accessible commerce, in practice"
-sections:
-  - eyebrow: "The obligation"
-    title: "The EAA applies now, not someday"
-    body: "Since June 2025 the European Accessibility Act requires most consumer-facing digital services to be accessible: webshops, banking, travel booking, e-books and communication services. The benchmark is the harmonised standard EN 301 549, which currently points to WCAG 2.1 (A + AA). We test against WCAG 2.2, one version ahead of the standard, at no extra cost. In the Netherlands the regulator for webshops and online services is the ACM; it takes reports from consumers, tests webshops itself and requires you to report non-compliance within a week or a month. Read [how the ACM enforces the EAA](/en/eaa-acm-e-commerce/)."
-    card_eyebrow: "What the rules ask"
-    card_icon: "shopping_cart"
-    card_title: "Who this covers"
-    card_list:
-      - "Webshops and marketplaces"
-      - "Banking and payment services"
-      - "Travel and ticketing"
-      - "E-books and communication services"
-  - eyebrow: "What you get"
-    title: "An accessible checkout converts better, for everyone"
-    body: "Accessibility and usability overlap heavily. A checkout that works with a keyboard, a screen reader and on a small screen is simply a better checkout. Fewer dropped carts, fewer support tickets, more customers who complete the purchase."
-    card_eyebrow: "The full journey"
-    card_icon: "check_circle"
-    card_title: "We test all of it"
-    card_list:
-      - "From product listing to payment"
-      - "Payment methods and providers"
-      - "Forms, filters and error messages"
-      - "On multiple browsers and devices"
-  - eyebrow: "Any platform"
-    title: "Shopify, Magento, WooCommerce or custom"
-    body: "We can test any platform, including custom modules and plug-ins. If something can't be solved within the limits of your platform, we think along about an alternative. And because search engines and screen readers read the same code, accessibility helps your SEO too."
-    card_eyebrow: "Independent"
-    card_icon: "balance"
-    card_title: "No conflict of interest"
-    card_list:
-      - "We don't build webshops"
-      - "We don't manage content"
-      - "We never audit our own work"
-
-steps_header: "From baseline to closed file, in 3 steps"
-steps:
-  - title: "Introduction + quote"
-    body: "We discuss your webshop, your platform and your deadlines. You get a clear quote with fixed hourly rates: no standard price list."
-  - title: "Thorough audit"
-    body: "A manual test by a senior auditor across the whole customer journey, with real assistive technology and the six-eyes principle: a second auditor reviews the work and every report is checked by three people before delivery. Your customers notice nothing: no downtime."
-  - title: "Report + retest"
-    body: "You receive a report per element with user stories and an action plan per team. After your fixes we run the retest, so your compliance is demonstrable."
+paginanav:
+  - { label: "The task", id: "opdracht" }
+  - { label: "Self-assessment and the ACM", id: "toezicht" }
+  - { label: "What we test", id: "klantpad" }
+  - { label: "Why us", id: "waarom" }
+  - { label: "Portal", id: "portaal" }
+  - { label: "Approach", id: "aanpak" }
+  - { label: "Prices", id: "prijzen" }
+  - { label: "Questions", id: "vragen" }
+  - { label: "Quote", id: "offerte" }
 
 faqs:
-  - question: "Does digital accessibility also help SEO and conversion?"
-    answer: "Yes. Search engine crawlers and screen readers use the same code. Good semantic HTML, clear headings and meaningful alt text improve both your findability and your user experience. And an accessible checkout is simply a better checkout."
-  - question: "Can you audit a live webshop without affecting customers?"
-    answer: "Certainly. We use the website the way a customer would: navigating, filtering, ordering. But your customers won't notice a thing. No downtime, no hassle."
-  - question: "Do you test the checkout and payment processes too?"
-    answer: "Yes. We test the full customer journey, from the product overview through to payment. That includes payment methods such as card, iDEAL and other payment providers."
-  - question: "What if my webshop runs on Shopify, Magento or WooCommerce?"
-    answer: "We can test any platform, including custom modules or plug-ins. If something can't be fixed within the limits of your platform, we think along about an alternative."
-  - question: "How long until my webshop is accessible?"
-    answer: "A mini audit gives you results within a week. A full audit takes three to five weeks. Implementation depends on your development capacity, and we're happy to help you plan realistically."
+  - question: "We already did a self-assessment. Why do we still need an audit?"
+    answer: "A self-assessment is a good start, but it remains your own judgement. We test manually with a screen reader and a keyboard, find what you missed, and deliver an independent report that you can show to a regulator."
+  - question: "Will you help if the ACM asks questions about our webshop?"
+    answer: "Yes. The ACM (Authority for Consumers and Markets) is the Dutch regulator for webshops under the EAA. We explain our findings and how we reached them, and we join the conversation if the regulator disagrees on a point. As an independent third party we can back up a difference of opinion with arguments from the standard."
+  - question: "Can you test on our live webshop?"
+    answer: "Yes. We use the webshop the way a customer does: navigating, filtering, ordering. Your customers notice nothing, and no downtime is needed."
+  - question: "Do you also test the checkout and payment providers?"
+    answer: "Yes. We actually place orders and test iDEAL (the most used online payment method in the Netherlands), credit card and other payment providers. If a problem lies with the provider, we write it up so you can pass it on to them."
+  - question: "Does our platform matter?"
+    answer: "No. We know around 150 systems, from standard platforms to custom builds, including plug-ins. If you can't fix something within your platform, we help you find an alternative."
+  - question: "How long until we are done?"
+    answer: "The audit takes 3 to 5 weeks. Fixing the issues depends on your development capacity; the action plan helps you estimate that. After that comes the re-check."
+  - question: "Do you test against WCAG 2.1 or 2.2?"
+    answer: "The EAA refers to the European standard EN 301 549, which is currently at WCAG 2.1 level AA. We test against WCAG 2.2 level AA as an extra service. If you meet 2.2, you also meet 2.1."
   - question: "What does an audit cost?"
-    answer: "It depends on the size and complexity of your webshop. A simple shop on a standard template starts from approximately {{< feit prijzen.webshop.eenvoudig >}}, a medium shop with filters, accounts and several payment methods is around {{< feit prijzen.webshop.gemiddeld >}}, a shop with login, a configurator or complex filters around {{< feit prijzen.webshop.complex >}}, and an international or custom shop around {{< feit prijzen.webshop.maatwerk >}}. A webshop starts higher than a plain website because we test the full checkout. All prices exclude 21% VAT; you get a quote with the scope and the hours before we start."
+    answer: "It depends on the number of templates and the amount of interaction, not on the number of products. A full audit costs around {{< feit prijzen.webshop.eenvoudig >}} for a simple webshop and around {{< feit prijzen.webshop.maatwerk >}} for an international or custom webshop, excluding VAT. The first re-check is included in the price."
+  - question: "Which agency tests a webshop against the European Accessibility Act?"
+    answer: "At Proper Access we test webshops manually against WCAG 2.2 level AA using WCAG-EM, the evaluation methodology of the W3C. The applicable standard under EN 301 549 is currently WCAG 2.1 level AA; we test against WCAG 2.2 as an extra service. We go through the whole customer journey: searching, filtering, choosing a product, adding it to the basket, checking out and paying. We don't build or manage webshops ourselves, so we never assess our own work. Our clients include De Bijenkorf (Dutch department store chain), Plus and Jumbo (Dutch supermarket chains), NRC (Dutch national newspaper) and Crisp (Dutch grocery delivery app)."
 translationKey: "e-commerce"
 ---

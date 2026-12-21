@@ -1,0 +1,130 @@
+{{/* Stijl van de communitypagina, gedeeld door community.html en community.en.html. */}}
+<style>
+.cm{font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1F2937;background:#fff}
+.cm *,.cm *::before,.cm *::after{box-sizing:border-box}
+.cm h1,.cm h2,.cm h3,.cm p,.cm ul,.cm ol{margin:0}
+.cm ul,.cm ol{padding:0;list-style:none}
+.cm a{color:#004050}.cm a:hover{color:#A30D4B}
+.cm a:focus-visible{outline:3px solid #A30D4B;outline-offset:2px}
+.cm-m{font-family:'JetBrains Mono',ui-monospace,monospace}
+.cm-sans{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700}
+.cm-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14px;color:#A30D4B}
+.cm-grijs{color:#4B5563}
+.cm-klein{font-size:13px;color:#4B5563}
+.cm-nr{font-size:13px;color:#4B5563}
+.cm-label{font-size:12px;color:#4B5563}
+.cm-mini{font-size:11px;color:#4B5563}
+.cm-vet{font-weight:700;color:#1F2937}
+.cm-b{font-weight:700}
+.cm-link{color:#004050;font-weight:700}
+.cm-mt16{margin-top:16px!important}
+.cm-max{max-width:760px}
+.cm-chip{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;background:#F5F5F5;border:1px solid #D1D5DB;border-radius:6px;padding:3px 10px;color:#1F2937;white-space:nowrap}
+.cm-lk{color:#004050;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.cm-h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(44px,6vw,64px);line-height:1.05;letter-spacing:-0.01em;color:#1F2937}
+.cm-h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(32px,4vw,44px);letter-spacing:-0.01em;line-height:1.12;color:#1F2937}
+.cm-h3{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:21px;letter-spacing:-0.01em;line-height:1.25;color:#1F2937}
+.cm-uitgelicht{border-left:4px solid #A30D4B;padding-left:16px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:19px}
+.cm-lead{font-size:21px;line-height:1.55}
+.cm-sub{font-size:19px}
+.cm-wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+.cm-split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;align-items:center}
+.cm-split--start{align-items:start}
+.cm-pad{padding-top:96px;padding-bottom:96px}
+.cm-band{background:#F5F5F5;border-top:1px solid #E5E7EB;border-bottom:1px solid #E5E7EB}
+.cm-tekst{display:flex;flex-direction:column;gap:20px}
+.cm-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #E5E7EB}
+.cm-row--last{border-bottom:0}
+.cm-row--top{align-items:flex-start}
+
+/* hero */
+.cm-top{padding-top:88px;padding-bottom:96px}
+.cm-intro{display:flex;flex-direction:column;gap:24px;padding-top:48px}
+.cm-crumb{font-size:14px;color:#4B5563}
+.cm-voor{display:flex;flex-direction:column;gap:10px}
+.cm-rollen{display:flex;flex-wrap:wrap;gap:10px}
+.cm-rollen li{flex:1 1 auto;border:1.5px solid #1F2937;border-radius:10px;padding:10px 14px}
+.cm-rollen .cm-nr{font-size:12px}
+.cm-inhoud{margin-top:48px;border:1px solid #D1D5DB;border-radius:14px;background:#fff;box-shadow:0 1px 0 #E5E7EB,0 12px 32px rgba(31,41,55,.08);overflow:hidden}
+.cm-inhoud__balk{display:flex;justify-content:space-between;gap:12px;padding:14px 24px;background:#F5F5F5;border-bottom:1px solid #E5E7EB;font-size:13px}
+.cm-inhoud__body{padding:24px 24px 8px}
+.cm-inhoud__kop{margin:0 0 8px!important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:26px;letter-spacing:-0.01em;line-height:1.3}
+.cm-num{font-size:13px;color:#4B5563;width:36px;flex:none}
+.cm-inhoud .cm-lk{flex:1}
+.cm-inhoud .cm-row .cm-grijs{font-size:13px}
+.cm-inhoud__voet{padding:16px 24px 24px}
+.cm a.cm-naar{display:inline-flex;align-items:center;gap:8px;color:#A30D4B;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;text-decoration:none}
+
+/* schetsen */
+.cm-panel{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 #E5E7EB,0 12px 32px rgba(31,41,55,.10)}
+.cm-ph{background:#004050;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+.cm-ph__t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:14px;letter-spacing:0.02em}
+.cm-ph__s{font-size:12px;color:#CFE3E8}
+.cm-pb{padding:22px;display:flex;flex-direction:column;gap:16px}
+.cm-pb--14{gap:14px}
+.cm-pt{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px}
+.cm-zoek{display:flex;gap:8px}
+.cm-zoek__veld{flex:1;border:1.5px solid #4B5563;border-radius:8px;padding:9px 12px;font-size:14px;color:#4B5563}
+.cm-knop{background:#A30D4B;color:#fff;border-radius:8px;padding:9px 16px;font-weight:700;font-size:14px}
+.cm-knop--klein{padding:7px 14px}
+.cm-knop--filter{margin-left:auto;padding:6px 12px;font-size:13px}
+.cm-thema{background:#1F2937;color:#fff;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.cm-thema .cm-m{font-size:12px;color:#D1D5DB}
+.cm-thema__t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:17px}
+.cm-thema__balk{height:6px;border-radius:3px;background:#4B5563}
+.cm-thema__balk div{width:55%;height:6px;border-radius:3px;background:#fff}
+.cm-twee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cm-twee--10{gap:10px}
+.cm-kaart{border:1px solid #E5E7EB;border-radius:10px;padding:12px 14px;font-size:14px}
+.cm-kaart .cm-label{margin-bottom:6px}
+.cm-kaart__r{padding:6px 0;border-bottom:1px solid #E5E7EB}
+.cm-kaart__r:last-child{border-bottom:0}
+.cm-dag-r{display:flex;align-items:center;gap:10px}
+.cm-dag{background:#004050;color:#fff;border-radius:6px;padding:2px 6px;font-size:12px}
+.cm-dag--groot{border-radius:8px;padding:8px 9px;font-size:13px;font-weight:700}
+.cm-tabs{display:flex;background:#F5F5F5;border-bottom:1px solid #E5E7EB}
+.cm-tab{flex:1;text-align:center;padding:14px 8px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;color:#4B5563}
+.cm-tab--on{background:#fff;color:#004050;font-weight:700;box-shadow:inset 0 -3px 0 #004050}
+.cm-lijst{padding:8px 22px 0}
+.cm-vraag{flex:1}
+.cm-meta{display:flex;gap:8px;align-items:center;margin-top:6px}
+.cm-goed{color:#004050;font-weight:700}
+.cm-rondje{width:22px;height:22px;border:2px solid #9CA3AF;border-radius:50%;flex:none;margin-top:2px}
+.cm-pa{width:26px;height:26px;background:#004050;color:#fff;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700}
+.cm-pvoet{display:flex;justify-content:space-between;padding:14px 22px;border-top:1px solid #E5E7EB;background:#FAFAFA}
+.cm-weken{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cm-week{border:1px solid #D1D5DB;border-radius:10px;padding:12px}
+.cm-week--nu{border:2px solid #004050;padding:11px;background:#EEF5F7}
+.cm-week--nu .cm-mini{color:#004050;font-weight:700}
+.cm-week--later{border:1px dashed #9CA3AF}
+.cm-week__t{font-weight:700;font-size:14px;margin-top:4px}
+.cm-klein14{font-size:14px}
+.cm-w130{width:130px;flex:none}
+.cm-terug{padding:14px 22px 20px;border-top:1px dashed #D1D5DB;margin-top:8px}
+.cm-terug .cm-label{margin-bottom:6px}
+.cm-terug .cm-link{font-size:15px}
+.cm-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cm-item{border:1px solid #D1D5DB;border-radius:10px;padding:12px 14px}
+.cm-item__t{font-weight:700;margin:4px 0;color:#004050}
+.cm-checks{margin-top:8px!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));column-gap:28px;border-top:2px solid #4B5563}
+.cm-checks .cm-row{align-items:baseline}
+.cm-vink{color:#A30D4B;font-size:14px}
+
+/* thema's, lidmaatschap, aanmelden */
+.cm-themas{padding-top:104px;padding-bottom:80px}
+.cm-themalijst{margin-top:40px!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));column-gap:32px;border-top:2px solid #4B5563}
+.cm-themalijst li{padding:24px 0 26px;border-bottom:1px solid #D1D5DB;display:flex;flex-direction:column;gap:10px}
+.cm-themalijst__kop{display:flex;justify-content:space-between;font-size:13px;color:#4B5563}
+.cm-krijgt{margin-top:40px!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.cm-krijgt li{background:#fff;border:1px solid #D1D5DB;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.cm-krijgt li.cm-krijgt--pakket{border:1.5px solid #004050}
+.cm-krijgt--pakket .cm-nr{color:#004050;font-weight:700}
+.cm-aanmelden{padding-top:88px;padding-bottom:104px}
+.cm-cta{border:1.5px solid #004050;border-radius:14px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.cm-cta__tekst{flex:1 1 520px;display:flex;flex-direction:column;gap:8px}
+.cm-cta__kop{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:28px;letter-spacing:-0.01em}
+.cm a.cm-cta__knop{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:#A30D4B;color:#fff;border-radius:10px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;text-decoration:none}
+.cm a.cm-cta__knop:hover{background:#1F2937;color:#fff}
+@media (max-width:1000px){.cm-inhoud{margin-top:0}}
+@media (max-width:600px){.cm-weken{grid-template-columns:1fr}.cm-twee{grid-template-columns:1fr}}
+</style>

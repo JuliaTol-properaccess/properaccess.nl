@@ -6,6 +6,7 @@ description: "De algemene voorwaarden van Proper Access, auditbureau voor digita
 date: 2026-11-12
 slug: "algemene-voorwaarden"
 url: "/algemene-voorwaarden/"
+translationKey: "algemene-voorwaarden"
 layout: sectie
 subtitle: "Afspraken over onze onderzoeken en adviezen"
 sectie_layout: true

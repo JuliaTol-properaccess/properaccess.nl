@@ -1,4 +1,6 @@
 {{ define "main" }}
+{{/* Vaste teksten kiezen hun taal via $en; de rest komt uit de content. */}}
+{{ $en := eq site.Language.Lang "en" }}
 {{/* Labels in JetBrains Mono met een schuine streep, zoals op de homepagina. De streep is decoratief en wordt niet voorgelezen. */}}
 <style>
 .hp-hero__badge,.hp-trust__label{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;text-transform:none;letter-spacing:0}
@@ -45,7 +47,7 @@
                 <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
               <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}" class="hp-btn hp-btn--outline">
-                Bel {{ partial "feit.html" "contact.telefoon" }}
+                {{ if $en }}Call{{ else }}Bel{{ end }} {{ partial "feit.html" "contact.telefoon" }}
               </a>
             </div>
           {{ end }}
@@ -58,22 +60,22 @@
               <div class="hp-service-card__icon">
                 <span class="material-symbols-outlined" aria-hidden="true">description</span>
               </div>
-              <h3 class="hp-service-card__title">Rapport per element</h3>
-              <p class="hp-service-card__desc">Per pagina en per onderdeel, in plaats van per succescriterium.</p>
+              <h3 class="hp-service-card__title">{{ if $en }}A report per component{{ else }}Rapport per element{{ end }}</h3>
+              <p class="hp-service-card__desc">{{ if $en }}Per page and per component, instead of per success criterion.{{ else }}Per pagina en per onderdeel, in plaats van per succescriterium.{{ end }}</p>
             </div>
             <div class="hp-service-card">
               <div class="hp-service-card__icon">
                 <span class="material-symbols-outlined" aria-hidden="true">forum</span>
               </div>
-              <h3 class="hp-service-card__title">Vragen na oplevering</h3>
-              <p class="hp-service-card__desc">Bij de auditor die je rapport schreef, via de strippenkaart. Eén strip is één vraag.</p>
+              <h3 class="hp-service-card__title">{{ if $en }}Questions after delivery{{ else }}Vragen na oplevering{{ end }}</h3>
+              <p class="hp-service-card__desc">{{ if $en }}To the auditor who wrote your report, with accessibility credits. One credit is one question.{{ else }}Bij de auditor die je rapport schreef, via de strippenkaart. Eén strip is één vraag.{{ end }}</p>
             </div>
             <div class="hp-service-card">
               <div class="hp-service-card__icon">
                 <span class="material-symbols-outlined" aria-hidden="true">science</span>
               </div>
-              <h3 class="hp-service-card__title">Eigen research</h3>
-              <p class="hp-service-card__desc">We testen zelf op echte hulpsoftware en browsers.</p>
+              <h3 class="hp-service-card__title">{{ if $en }}Our own research{{ else }}Eigen research{{ end }}</h3>
+              <p class="hp-service-card__desc">{{ if $en }}We test on real assistive technology and browsers ourselves.{{ else }}We testen zelf op echte hulpsoftware en browsers.{{ end }}</p>
             </div>
           </div>
         </div>
@@ -138,7 +140,7 @@
 {{ with .Params.faqs }}
 <section class="hp-faq">
   <div class="hp-container">
-    <h2 class="hp-heading-lg hp-faq__title">Veelgestelde vragen</h2>
+    <h2 class="hp-heading-lg hp-faq__title">{{ if $en }}Frequently asked questions{{ else }}Veelgestelde vragen{{ end }}</h2>
     <div class="hp-faq__container faq-container">
       {{ range . }}
         <details class="faq-item">

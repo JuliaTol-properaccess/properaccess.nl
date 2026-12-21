@@ -1,0 +1,155 @@
+{{ define "main" }}
+{{/* Engelse kopie van diensten/offerte.html. Wijzig design in beide; de stijl staat in partials/offerte-stijl.html. */}}
+{{/*
+  Offertepagina naar het prototype in ~/Downloads/properaccess-prototype/offerte.html
+  (plan: ~/.claude/plans/properaccess-website-redesign-home-offerte-contact.md, stap 4).
+  De oude rekentool (partials/offerte-calculator.html + js/offerte-form.js) staat nog in
+  layouts/diensten/second-page.html en wordt hier niet meer aangeroepen.
+
+  Verzending: static/js/offerte-stappen.js, via paFormSubmit (js/form-submit.js, in de footer).
+  Stap 1 stuurt fase "aanvraag", stap 2/3 fase "aanvulling"; beide met bron "offerte-audit".
+
+  Kleuren: alleen het palet. Grijs uit het prototype is donkerblauw met opacity
+  (--ho-zacht ±6,3:1 op wit, ±5,8:1 op #f5f5f5); veldranden volledig donkerblauw.
+  Lettermaten in px: onder 48rem is 1rem hier 12.8px.
+*/}}
+<div class="ho">
+
+<section>
+  <div class="ho-wrap ho-intro">
+    <div class="ho-hoofd">
+      <div class="ho-kop">
+        <p class="ho-label ho-magenta">/ quote</p>
+        <h1 class="ho-h1">Find out what your accessibility audit will cost</h1>
+        <p class="ho-lead">Fill in your details and you will have a quote within {{ partial "feit.html" "reactietermijn" }}.</p>
+      </div>
+
+      <ol class="ho-voortgang" aria-label="Progress">
+        <li id="ho-stap-1" class="ho-voortgang__stap" aria-current="step">step 1 · details<span class="ho-voortgang__klaar" hidden><span aria-hidden="true"> ✓</span><span class="sr-only"> (done)</span></span></li>
+        <li id="ho-stap-2" class="ho-voortgang__stap">step 2 · project<span class="ho-voortgang__klaar" hidden><span aria-hidden="true"> ✓</span><span class="sr-only"> (done)</span></span></li>
+        <li id="ho-stap-3" class="ho-voortgang__stap">step 3 · optional<span class="ho-voortgang__klaar" hidden><span aria-hidden="true"> ✓</span><span class="sr-only"> (done)</span></span></li>
+      </ol>
+
+      <form class="ho-kaart" id="ho-form-1">
+        <h2 class="ho-h2">Step 1. Your details</h2>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+        <input type="hidden" name="fase" value="aanvraag">
+        <input type="hidden" name="taal_formulier" value="Engels">
+        <input type="hidden" name="url" id="ho-url-1" value="">
+        <div class="ho-velden">
+          <div class="ho-veld">
+            <label for="ho-naam">Name</label>
+            <input class="ho-invoer" id="ho-naam" name="naam" type="text" autocomplete="name" required>
+          </div>
+          <div class="ho-veld">
+            <label for="ho-email">Email address</label>
+            <input class="ho-invoer" id="ho-email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="ho-knoprij" id="ho-knop-1">
+          <button class="ho-knop" type="submit">Request a quote</button>
+          <p class="ho-klein ho-zacht">Or email Phi directly: <a href="mailto:phi@properaccess.nl">phi@properaccess.nl</a></p>
+        </div>
+        <p class="ho-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="na-stap-1" hidden>
+        <form class="ho-kaart ho-kaart--ruim" id="ho-form-2">
+          <h2 class="ho-h2">Step 2. Tell us more about your project</h2>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+          <input type="hidden" name="fase" value="aanvulling">
+          <input type="hidden" name="taal_formulier" value="Engels">
+          <input type="hidden" name="naam" id="ho-naam-2" value="">
+          <input type="hidden" name="email" id="ho-email-2" value="">
+          <div class="ho-veld">
+            <label for="url">Your website address</label>
+            <input class="ho-invoer ho-invoer--mono" id="url" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourwebsite.com">
+          </div>
+          <fieldset class="ho-groep">
+            <legend>What would you like us to audit?</legend>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Weet ik niet, denk met me mee" checked> I don't know yet, help me choose</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Volledige audit, content en techniek"> Full audit, content and technology</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Alleen content"> Content only</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Alleen techniek"> Technology only</label>
+          </fieldset>
+
+          <div class="ho-stap3">
+            <h2 class="ho-h2">Step 3. One optional question</h2>
+            <fieldset class="ho-groep">
+              <legend>Extras</legend>
+              <label class="ho-keuze ho-keuze--lang"><input type="checkbox" name="strippenkaart" value="ja"> <span>Help from an auditor while your team fixes the issues. Through accessibility credits: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question.</span></label>
+            </fieldset>
+          </div>
+
+          <div id="ho-knop-2">
+            <button class="ho-knop" type="submit">Send these details</button>
+          </div>
+          <p class="ho-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <aside class="ho-waarom" aria-labelledby="ho-waarom">
+      <h2 class="ho-h2 ho-h2--zwaar" id="ho-waarom">Why Proper Access?</h2>
+      <ul class="ho-redenen">
+        <li><span class="ho-label ho-label--klein" aria-hidden="true">01</span><div><p class="ho-reden">Independent</p><p>We do not fix anything ourselves. Our findings do not depend on work we might get afterwards.</p></div></li>
+        <li><span class="ho-label ho-label--klein" aria-hidden="true">02</span><div><p class="ho-reden">Concrete solutions</p><p>For each issue, the cause and the code to fix it. A screenshot where that helps.</p></div></li>
+        <li><span class="ho-label ho-label--klein" aria-hidden="true">03</span><div><p class="ho-reden">Ready for the law</p><p>You can use the report straight away to fill in your accessibility statement.</p></div></li>
+        <li><span class="ho-label ho-label--klein" aria-hidden="true">04</span><div><p class="ho-reden">Clear up front</p><p>A fixed price, and a quote within {{ partial "feit.html" "reactietermijn" }}.</p></div></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+{{/* Cijfers: ~/.claude/proper-access-merk.md, "Track record", stand augustus 2026 (zoals homepage-e). */}}
+<section class="ho-trust" aria-labelledby="ho-vertrouwd">
+  <div class="ho-wrap ho-trust__wrap">
+    <h2 class="ho-label ho-label--klein ho-trust__titel" id="ho-vertrouwd">trusted by</h2>
+    <ul class="ho-trust__namen">
+      <li><a href="https://www.rijksmuseum.nl/en" lang="nl">Rijksmuseum</a><span class="ho-trust__wat">national museum of the Netherlands</span></li>
+      <li><a href="https://www.debijenkorf.nl" lang="nl">De Bijenkorf</a><span class="ho-trust__wat">Dutch department store chain</span></li>
+      <li><a href="https://www.nrc.nl" lang="nl">NRC</a><span class="ho-trust__wat">Dutch national newspaper</span></li>
+      <li><a href="https://www.jumbo.com" lang="nl">Jumbo</a><span class="ho-trust__wat">Dutch supermarket chain</span></li>
+      <li><a href="https://www.noord-holland.nl" lang="nl">Provincie Noord-Holland</a><span class="ho-trust__wat">provincial government of North Holland</span></li>
+      <li><a href="https://www.s-hertogenbosch.nl" lang="nl">Gemeente <span class="ho-nowrap">'s-Hertogenbosch</span></a><span class="ho-trust__wat">municipality in the south of the Netherlands</span></li>
+    </ul>
+    <p class="ho-label ho-label--klein">{{ partial "feit.html" "track_record.audits" }}+ audits since {{ partial "feit.html" "track_record.sinds" }} · {{ partial "feit.html" "track_record.opdrachtgevers" }} clients · 40% come back (as of {{ partial "feit.html" "track_record.peildatum_maand" }})</p>
+  </div>
+</section>
+
+{{/* De prijsvraag staat als enige vraag in de front matter (faqs), zodat eventuele FAQ-data gelijk blijft aan de pagina. */}}
+{{ with .Params.faqs }}
+<section class="ho-faq">
+  <div class="ho-wrap ho-faq__wrap">
+    <p class="ho-label ho-magenta">/ frequently asked questions</p>
+    {{ range $i, $v := . }}
+    <details class="ho-vraag"{{ if eq $i 0 }} open{{ end }}>
+      <summary>{{ $v.question }}</summary>
+      <p>{{ partial "feiten-invullen.html" $v.answer | markdownify }}</p>
+    </details>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+<section>
+  <div class="ho-wrap ho-sparren">
+    <figure class="ho-persoon">
+      <img class="ho-persoon__foto" src="{{ "images/phi.jpeg" | relURL }}" alt="" width="240" height="280" loading="lazy">
+      <figcaption class="ho-label ho-label--klein">Phi Pham, project manager</figcaption>
+    </figure>
+    <div class="ho-sparren__tekst">
+      <p class="ho-label ho-magenta">/ get to know us</p>
+      <h2 class="ho-h2 ho-h2--groot">Would you rather talk first?</h2>
+      <p class="ho-lead">Schedule a video call with Phi or call <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}"><strong>{{ partial "feit.html" "contact.telefoon" }}</strong></a>. There is no obligation. After the call you know which risks you run.</p>
+      <div><a class="ho-knop ho-knop--donker" href="/en/contact/">Schedule a video call with Phi</a></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+{{ partial "offerte-stijl.html" . }}
+
+<script src="{{ "js/offerte-stappen.js" | relURL }}" defer></script>
+{{ end }}

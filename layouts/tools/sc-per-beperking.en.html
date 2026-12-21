@@ -1,0 +1,90 @@
+{{/* Engelse kopie van sc-per-beperking.html. Wijzig design in beide.
+     De indeling komt uit data/apps/sc_per_beperking.json, de Engelse titels uit sc_titels_en.json. */}}
+{{ define "main" }}
+{{ $data := hugo.Data.apps.sc_per_beperking }}
+{{ $en := hugo.Data.apps.sc_titels_en }}
+
+{{/* Count all SC */}}
+{{ $total := 0 }}
+{{ range $data.principes }}
+  {{ range .richtlijnen }}
+    {{ $total = add $total (len .succescriteria) }}
+  {{ end }}
+{{ end }}
+
+<section class="section pt-14">
+  <div class="tool-container tool-container--wide">
+
+    <h1 class="mb-2">{{ .Title }}</h1>
+    <p class="webapp-sc__intro">
+      {{ .Description }}
+    </p>
+
+    <section class="webapp-sc" id="webapp-sc-beperking" aria-labelledby="webapp-sc__title">
+
+      <h2 class="webapp-sc__title" id="webapp-sc__title">Success criteria by type of disability</h2>
+      <p class="webapp-sc__intro">Choose a type of disability to see the WCAG 2.2 success criteria that go with it.</p>
+
+      <!-- Filter buttons -->
+      <div class="webapp-sc__controls" role="group" aria-label="Filter by type of disability">
+        <button class="webapp-sc__filter webapp-sc__filter--active" data-filter="alle" aria-pressed="true" type="button">
+          All ({{ $total }})
+        </button>
+        {{ range $data.beperkingen }}
+        <button class="webapp-sc__filter" data-filter="{{ .id }}" aria-pressed="false" type="button">
+          {{ index $en.beperkingen .id }}
+        </button>
+        {{ end }}
+      </div>
+
+      <!-- Live region for screen readers -->
+      <div class="sr-only" aria-live="polite" aria-atomic="true" id="webapp-sc__live"></div>
+
+      <!-- Result count -->
+      <p class="webapp-sc__count">
+        <span id="webapp-sc__count-number">{{ $total }}</span> success criteria
+      </p>
+
+      <!-- SC list by principle and guideline -->
+      <div class="webapp-sc__results" id="webapp-sc__results">
+        {{ range $data.principes }}
+        <div class="webapp-sc__principe" data-principe="{{ .nummer }}">
+          <h3 class="webapp-sc__principe-titel">Principle {{ .nummer }}: {{ index $en.principes (string .nummer) }}</h3>
+
+          {{ range .richtlijnen }}
+          <div class="webapp-sc__richtlijn">
+            <h4 class="webapp-sc__richtlijn-titel">Guideline {{ .nummer }}: {{ index $en.richtlijnen .nummer }}</h4>
+            <ul class="webapp-sc__lijst" role="list">
+              {{ range .succescriteria }}
+              <li class="webapp-sc__item" data-beperkingen='{{ .beperkingen | jsonify }}'>
+                <span class="webapp-sc__nummer">SC {{ .nummer }}</span>
+                <span class="webapp-sc__naam">{{ index $en.succescriteria .nummer }}</span>
+                <span class="webapp-sc__niveau">{{ .niveau }}</span>
+                <span class="webapp-sc__tags">
+                  {{ range .beperkingen }}
+                  <span class="webapp-sc__tag webapp-sc__tag--{{ . }}">{{ index $en.tags . }}</span>
+                  {{ end }}
+                </span>
+              </li>
+              {{ end }}
+            </ul>
+          </div>
+          {{ end }}
+
+        </div>
+        {{ end }}
+      </div>
+
+    </section>
+
+    <!-- CTA -->
+    <div class="tool-cta">
+      <p>Want to know which success criteria apply to your website and how to meet them?</p>
+      <p><a href="/en/contact/">Request an audit</a> or call <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ replace (partial "feit.html" "contact.telefoon") " " "\u00a0" }}</a>.</p>
+    </div>
+
+  </div>
+</section>
+
+<script src="{{ "js/webapp-sc-beperking.js" | relURL }}" defer></script>
+{{ end }}

@@ -1,6 +1,10 @@
 {{/*
   Header uit het prototype van 22-11-2026 (~/Downloads/properaccess-prototype/).
-  Staat op elke Nederlandse pagina (zie baseof.html). De vorige header,
+  Staat sinds 20-12-2026 op elke pagina, in beide talen (zie baseof.html).
+  De Nederlandse links staan hieronder vast in $links. De Engelse komen uit
+  config/_default/menus.en.toml: een item met kinderen wordt een submenu, en
+  params.onder geeft de paden waaronder de link actief is. Knopteksten komen
+  uit i18n (hn_*). De vorige header,
   header-minimaal.html, blijft bestaan: terugzetten is één regel in baseof.
 
   Logo, zes links, de link "English", de knop "Zoeken" en de knop "Offerte
@@ -29,7 +33,10 @@
   blijft de knop verborgen en staat de lijst gewoon open onder het logo.
 */}}
 {{ $hier := .RelPermalink }}
-{{ $links := slice
+{{ $nl := eq site.Language.Name "nl" }}
+{{ $links := slice}}
+{{ if $nl }}
+{{ $links = slice
   (dict "label" "Onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
   (dict "label" "Training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
   (dict "label" "Tools" "href" "/tools/" "onder" (slice "/tools/") "kinderen" (slice
@@ -42,13 +49,22 @@
   (dict "label" "Over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
   (dict "label" "Contact" "href" "/contact/" "onder" (slice "/contact/"))
 }}
+{{ else }}
+  {{ range site.Menus.main }}
+    {{ $kinderen := slice }}
+    {{ range .Children }}{{ $kinderen = $kinderen | append (dict "label" .Name "href" .URL) }}{{ end }}
+    {{ $item := dict "label" .Name "href" .URL "onder" (.Params.onder | default (slice .URL)) }}
+    {{ with $kinderen }}{{ $item = merge $item (dict "kinderen" .) }}{{ end }}
+    {{ $links = $links | append $item }}
+  {{ end }}
+{{ end }}
 <header class="hn" id="hn">
   {{ partial "essentials/topbalk.html" . }}
   <div class="hn__bar">
     <a class="hn__logo" href="{{ site.Home.RelPermalink }}">
       {{ partial "logo" }}
     </a>
-    <nav class="hn__nav" aria-label="Hoofdmenu">
+    <nav class="hn__nav" aria-label="{{ i18n "hn_hoofdmenu" }}">
       <button
         type="button"
         class="hn__toggle"
@@ -67,10 +83,11 @@
           {{ else }}
             {{ range .onder }}{{ if hasPrefix $hier . }}{{ $huidig = "true" }}{{ end }}{{ end }}
           {{ end }}
+          {{ $label := .label }}
           {{ with .kinderen }}
             <li class="hn__sub" data-hn-sub>
               <button type="button" class="hn__link hn__subknop{{ with $huidig }} is-huidig{{ end }}" aria-expanded="false" aria-controls="hn-sub-tools">
-                Tools
+                {{ $label }}
                 <svg class="hn__pijl" width="12" height="12" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
               <ul class="hn__sublijst" id="hn-sub-tools">
@@ -83,17 +100,19 @@
             <li><a class="hn__link" href="{{ .href }}"{{ with $huidig }} aria-current="{{ . }}"{{ end }}>{{ .label }}</a></li>
           {{ end }}
         {{ end }}
-        {{- $en := "/en/" -}}
-        {{- range .Translations -}}{{- if eq .Language.Name "en" -}}{{- $en = .RelPermalink -}}{{- end -}}{{- end }}
-        <li>{{ partial "essentials/taalvlag.html" (dict "href" $en "taal" "en") }}</li>
+        {{- $ander := cond $nl "en" "nl" -}}
+        {{- $doel := cond $nl "/en/" "/" -}}
+        {{- range .Translations -}}{{- if eq .Language.Name $ander -}}{{- $doel = .RelPermalink -}}{{- end -}}{{- end }}
+        <li>{{ partial "essentials/taalvlag.html" (dict "href" $doel "taal" $ander) }}</li>
       </ul>
     </nav>
     <div class="hn__acties">
       <button type="button" class="hn__zoek" data-target="search-modal">
         {{ partial "icoon-zoek.html" 18 }}
-        <span class="hn__zoek-tekst">Zoeken</span>
+        <span class="hn__zoek-tekst">{{ i18n "hn_zoeken" }}</span>
       </button>
-      <a class="hn__cta" href="/offerte-wcag-onderzoek/"{{ if eq $hier "/offerte-wcag-onderzoek/" }} aria-current="page"{{ end }}>Offerte audit</a>
+      {{ $cta := site.Params.navigation_button }}
+      <a class="hn__cta" href="{{ $cta.link }}"{{ if eq $hier $cta.link }} aria-current="page"{{ end }}>{{ $cta.label }}</a>
     </div>
   </div>
 </header>

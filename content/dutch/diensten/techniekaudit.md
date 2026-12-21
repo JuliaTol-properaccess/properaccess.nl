@@ -3,6 +3,7 @@ title: "Techniekaudit"
 hide_cta: true
 meta_title: "Techniekaudit voor je platform | Proper Access"
 layout: "techniekaudit"
+translationKey: "techniekaudit"
 weight: 5
 date: 2026-05-30
 slug: "techniekaudit"

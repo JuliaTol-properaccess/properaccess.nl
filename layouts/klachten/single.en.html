@@ -1,0 +1,148 @@
+{{/* Engelse kopie van klachten/single.html. Wijzig design in beide. */}}
+{{ define "main" }}
+
+<section class="section klacht">
+  <div class="container">
+    <div class="klacht__wrapper">
+
+      <header class="klacht__head">
+        <span class="klacht__label">Complaints procedure</span>
+        <h1 class="klacht__title">{{ .Title }}</h1>
+        <div class="klacht__intro">{{ .Content }}</div>
+      </header>
+
+      <!-- ─── Zo gaan we met je klacht om ─── -->
+      <div class="klacht__block">
+        <h2 class="klacht__h2">How we handle your complaint</h2>
+        <p>
+          We take every complaint seriously. Your complaint goes straight to Julia Tol,
+          our director, and gets high priority. No intermediaries, no queue.
+          We would rather solve it today than tomorrow.
+        </p>
+
+        <ol class="klacht__steps">
+          <li>
+            <strong>You get a quick confirmation.</strong>
+            Within 2 business days we let you know personally that we received your complaint
+            and who will handle it.
+          </li>
+          <li>
+            <strong>We find out what happened.</strong>
+            We look into what happened and contact you to discuss your complaint.
+            That way we make sure we understand it correctly.
+          </li>
+          <li>
+            <strong>We come up with a solution.</strong>
+            We aim to resolve your complaint within 10 business days. If that is not possible,
+            we tell you how much time we need and why.
+          </li>
+          <li>
+            <strong>We learn from it.</strong>
+            We record what went wrong and what we change, so the same thing does not
+            happen again.
+          </li>
+        </ol>
+      </div>
+
+      <!-- ─── Formulier ─── -->
+      <div class="klacht__block">
+        <h2 class="klacht__h2">Submit your complaint</h2>
+        <p class="klacht__form-sub">
+          Describe as specifically as possible what your complaint is about. The more you tell us,
+          the faster we can help you. Fields marked with an asterisk are required.
+        </p>
+
+        <form
+          id="klacht-form"
+          class="hp-form klacht__form"
+          novalidate
+          onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'klacht', successMessage: 'Thank you, we received your complaint. Within 2 business days you get a personal confirmation from us.' });">
+
+          <!-- Honeypot tegen bots, niet zichtbaar voor bezoekers -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"
+                 style="position:absolute;left:-9999px" />
+          <input type="hidden" name="taal_formulier" value="Engels" />
+
+          <div class="hp-form__row">
+            <div class="hp-form__field">
+              <label class="hp-form__label" for="klacht-naam">Name <span class="klacht__req">*</span></label>
+              <input class="hp-form__input" type="text" id="klacht-naam" name="naam"
+                     autocomplete="name" required />
+            </div>
+            <div class="hp-form__field">
+              <label class="hp-form__label" for="klacht-email">Email address <span class="klacht__req">*</span></label>
+              <input class="hp-form__input" type="email" id="klacht-email" name="email"
+                     autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="hp-form__field">
+            <label class="hp-form__label" for="klacht-telefoon">Phone number</label>
+            <input class="hp-form__input" type="tel" id="klacht-telefoon" name="telefoon"
+                   autocomplete="tel" placeholder="So we can call you if that is faster" />
+          </div>
+
+          <div class="hp-form__field">
+            <label class="hp-form__label" for="klacht-bericht">Your complaint <span class="klacht__req">*</span></label>
+            <textarea class="hp-form__input hp-form__textarea" id="klacht-bericht" name="bericht"
+                      rows="7" required
+                      placeholder="What is your complaint about? What happened and what did you expect?"></textarea>
+          </div>
+
+          <button type="submit" class="hp-btn hp-btn--primary hp-btn--full">
+            Send my complaint
+          </button>
+          <div role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  .klacht__wrapper { max-width: 46rem; margin: 0 auto; }
+  .klacht__label {
+    display: inline-block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.12em; color: #A30D4B; margin-bottom: 0.5rem;
+  }
+  .klacht__title { color: #1F2937; margin: 0 0 0.75rem; }
+  .klacht__intro { color: #4B5563; font-size: 1.0625rem; margin-bottom: 2.5rem; }
+
+  .klacht__block { margin: 0 0 2.5rem; }
+  .klacht__block:last-child { margin-bottom: 0; }
+  .klacht__h2 {
+    font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif; font-weight: 700;
+    font-size: 1.375rem; color: #1F2937; padding: 0 0 1rem; margin: 0 0 1rem;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .klacht__block p { color: #1F2937; line-height: 1.6; margin: 0 0 1rem; }
+  .klacht__block p:last-child { margin-bottom: 0; }
+
+  .klacht__steps { margin: 1.25rem 0 0; padding: 0; list-style: none; counter-reset: klacht; }
+  .klacht__steps li {
+    position: relative; counter-increment: klacht; padding: 0 0 1.25rem 3rem;
+    color: #1F2937; line-height: 1.6;
+  }
+  .klacht__steps li:last-child { padding-bottom: 0; }
+  .klacht__steps li::before {
+    content: counter(klacht); position: absolute; left: 0; top: 0;
+    width: 2rem; height: 2rem; border: 2px solid #A30D4B; border-radius: 50%;
+    color: #A30D4B; font-weight: 700; font-size: 0.9375rem;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
+  }
+  .klacht__steps strong { color: #1F2937; }
+
+  .klacht__form-sub { color: #4B5563 !important; font-size: 0.9375rem; margin-bottom: 1.5rem !important; }
+  .klacht__req { color: #A30D4B; }
+
+  .klacht__form .hp-form__field { margin-bottom: 1.5rem; }
+  .klacht__form .hp-form__field:last-of-type { margin-bottom: 1.75rem; }
+
+  /* Voldoende randcontrast op invoervelden: #6b7280 op wit is ongeveer 4,8:1 (WCAG 1.4.11) */
+  .klacht__form .hp-form__input { border-color: #6b7280; }
+  .klacht__form .hp-form__input:focus { border-color: #A30D4B; }
+</style>
+
+{{ end }}

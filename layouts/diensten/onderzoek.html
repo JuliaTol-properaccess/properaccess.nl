@@ -2,19 +2,7 @@
 {{/* Toegankelijkheidsonderzoek: 1-op-1 naar het ontwerp van Julia (november 2026).
      De secties staan als HTML in het md-bestand; de FAQ komt uit de front matter,
      zodat de zichtbare vragen gelijk zijn aan het FAQPage-schema. */}}
-<style>
-.pa-onderzoek{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#18202B;background:#fff;font-size:17px;line-height:1.6}
-.pa-onderzoek h1,.pa-onderzoek h2,.pa-onderzoek h3,.pa-onderzoek h4{color:inherit;font-family:inherit}
-.pa-onderzoek a{color:#A30D4B}
-.pa-onderzoek a:hover{color:#7E0C3A}
-.pa-onderzoek a:focus-visible,.pa-onderzoek summary:focus-visible{outline:3px solid #A30D4B;outline-offset:3px}
-.pa-onderzoek summary::-webkit-details-marker{display:none}
-.pa-onderzoek details[open] .pa-faq-icon{transform:rotate(180deg);stroke:#A30D4B}
-.pa-onderzoek details:not([open]) .pa-toggle-icon{transform:rotate(180deg)}
-/* Labels in JetBrains Mono met een schuine streep, zoals op de homepagina. De streep is decoratief en wordt niet voorgelezen. */
-.pa-label{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-weight:500!important;text-transform:none!important;letter-spacing:0!important}
-.pa-label::before{content:"/ ";content:"/ " / ""}
-</style>
+{{ partial "onderzoek-stijl.html" . }}
 <div class="pa-onderzoek">
 {{ .Content }}
 

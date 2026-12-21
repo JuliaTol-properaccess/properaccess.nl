@@ -6,6 +6,7 @@ date: 2025-07-12
 lastmod: 2026-09-20
 slug: "sectoren"
 url: "/sectoren/"
+translationKey: "sectoren"
 keywords:
   - toegankelijkheidsonderzoek sector
   - WCAG-audit overheid

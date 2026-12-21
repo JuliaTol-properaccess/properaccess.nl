@@ -198,3 +198,27 @@
   translation: "Pagina"
 - id: related_posts
   translation: "Gerelateerde artikelen"
+
+# Header (header-nieuw.html) en grote footer (footer-groot.html), sinds 20-12-2026 in beide talen.
+- id: hn_hoofdmenu
+  translation: "Hoofdmenu"
+- id: hn_zoeken
+  translation: "Zoeken"
+- id: fg_tagline
+  translation: "Onafhankelijk auditbureau voor digitale toegankelijkheid."
+- id: fg_nieuw_tabblad
+  translation: "(opent in een nieuw tabblad)"
+- id: fg_in_het_nederlands
+  translation: "(in het Nederlands)"
+- id: fg_volg_ons
+  translation: "Volg ons"
+- id: fg_adres
+  translation: "Adres"
+- id: fg_kvk
+  translation: "KvK"
+- id: fg_btw
+  translation: "BTW"
+- id: fg_certificeringen
+  translation: "Certificeringen"
+- id: fg_certs_tekst
+  translation: "Onze auditors zijn gecertificeerd door de International Association of Accessibility Professionals (IAAP)."

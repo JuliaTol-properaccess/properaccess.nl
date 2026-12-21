@@ -4,6 +4,7 @@ meta_title: "Auditbureau kiezen voor digitale toegankelijkheid: 7 vragen"
 date: 2026-08-21
 slug: "auditbureau-kiezen"
 url: "/auditbureau-kiezen/"
+translationKey: "auditbureau-kiezen"
 layout: sectie
 sectie_layout: true
 subtitle: "Zeven vragen die het verschil maken tussen een rapport dat niemand gebruikt en een rapport waar je team mee vooruit kan"

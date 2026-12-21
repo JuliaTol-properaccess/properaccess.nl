@@ -12,7 +12,9 @@
             "1.1.1"
           ],
           "titel": "Afbeelding zonder beschrijving",
-          "uitleg": "De schermlezer kan niet vertellen wat er op de afbeelding staat."
+          "uitleg": "De schermlezer kan niet vertellen wat er op de afbeelding staat.",
+          "titel_en": "Image without a description",
+          "uitleg_en": "The screen reader cannot tell what is in the image."
         },
         {
           "regel": "svg-img-alt",
@@ -20,7 +22,9 @@
             "1.1.1"
           ],
           "titel": "Afbeelding of pictogram zonder beschrijving",
-          "uitleg": "De schermlezer zegt niet wat de afbeelding of het pictogram laat zien."
+          "uitleg": "De schermlezer zegt niet wat de afbeelding of het pictogram laat zien.",
+          "titel_en": "Image or icon without a description",
+          "uitleg_en": "The screen reader does not say what the image or icon shows."
         },
         {
           "regel": "role-img-alt",
@@ -28,7 +32,9 @@
             "1.1.1"
           ],
           "titel": "Afbeelding of pictogram zonder beschrijving",
-          "uitleg": "De schermlezer zegt niet wat de afbeelding of het pictogram laat zien."
+          "uitleg": "De schermlezer zegt niet wat de afbeelding of het pictogram laat zien.",
+          "titel_en": "Image or icon without a description",
+          "uitleg_en": "The screen reader does not say what the image or icon shows."
         },
         {
           "regel": "area-alt",
@@ -38,7 +44,9 @@
             "4.1.2"
           ],
           "titel": "Klikbaar deel van een afbeelding zonder beschrijving",
-          "uitleg": "De schermlezer zegt niet waar dit deel van de afbeelding heen gaat."
+          "uitleg": "De schermlezer zegt niet waar dit deel van de afbeelding heen gaat.",
+          "titel_en": "Clickable part of an image without a description",
+          "uitleg_en": "The screen reader does not say where this part of the image leads."
         },
         {
           "regel": "input-image-alt",
@@ -47,7 +55,9 @@
             "4.1.2"
           ],
           "titel": "Knop van een afbeelding zonder beschrijving",
-          "uitleg": "De schermlezer kan niet vertellen wat deze knop doet."
+          "uitleg": "De schermlezer kan niet vertellen wat deze knop doet.",
+          "titel_en": "Image button without a description",
+          "uitleg_en": "The screen reader cannot tell what this button does."
         },
         {
           "regel": "button-name",
@@ -55,7 +65,9 @@
             "4.1.2"
           ],
           "titel": "Knop zonder tekst",
-          "uitleg": "De schermlezer kan niet vertellen wat deze knop doet."
+          "uitleg": "De schermlezer kan niet vertellen wat deze knop doet.",
+          "titel_en": "Button without text",
+          "uitleg_en": "The screen reader cannot tell what this button does."
         },
         {
           "regel": "input-button-name",
@@ -63,7 +75,9 @@
             "4.1.2"
           ],
           "titel": "Knop zonder tekst",
-          "uitleg": "De schermlezer kan niet vertellen wat deze knop doet."
+          "uitleg": "De schermlezer kan niet vertellen wat deze knop doet.",
+          "titel_en": "Button without text",
+          "uitleg_en": "The screen reader cannot tell what this button does."
         },
         {
           "regel": "aria-command-name",
@@ -71,7 +85,9 @@
             "4.1.2"
           ],
           "titel": "Knop zonder tekst",
-          "uitleg": "De schermlezer kan niet vertellen wat dit onderdeel doet."
+          "uitleg": "De schermlezer kan niet vertellen wat dit onderdeel doet.",
+          "titel_en": "Button without text",
+          "uitleg_en": "The screen reader cannot tell what this control does."
         },
         {
           "regel": "link-name",
@@ -80,7 +96,9 @@
             "4.1.2"
           ],
           "titel": "Link zonder tekst",
-          "uitleg": "De schermlezer kan niet vertellen waar deze link heen gaat."
+          "uitleg": "De schermlezer kan niet vertellen waar deze link heen gaat.",
+          "titel_en": "Link without text",
+          "uitleg_en": "The screen reader cannot tell where this link goes."
         },
         {
           "regel": "label",
@@ -89,7 +107,9 @@
             "4.1.2"
           ],
           "titel": "Invulveld zonder omschrijving",
-          "uitleg": "De schermlezer kan niet vertellen wat de bezoeker hier moet invullen."
+          "uitleg": "De schermlezer kan niet vertellen wat de bezoeker hier moet invullen.",
+          "titel_en": "Input field without a label",
+          "uitleg_en": "The screen reader cannot tell the visitor what to enter here."
         },
         {
           "regel": "aria-input-field-name",
@@ -97,7 +117,9 @@
             "4.1.2"
           ],
           "titel": "Invulveld zonder omschrijving",
-          "uitleg": "De schermlezer zegt niet wat de bezoeker hier moet invullen of kiezen."
+          "uitleg": "De schermlezer zegt niet wat de bezoeker hier moet invullen of kiezen.",
+          "titel_en": "Input field without a label",
+          "uitleg_en": "The screen reader does not say what the visitor should enter or choose here."
         },
         {
           "regel": "select-name",
@@ -105,7 +127,9 @@
             "4.1.2"
           ],
           "titel": "Keuzelijst zonder omschrijving",
-          "uitleg": "De schermlezer noemt de gekozen optie, maar niet waar de keuze over gaat."
+          "uitleg": "De schermlezer noemt de gekozen optie, maar niet waar de keuze over gaat.",
+          "titel_en": "Drop-down list without a label",
+          "uitleg_en": "The screen reader reads the selected option, but not what the choice is about."
         },
         {
           "regel": "aria-toggle-field-name",
@@ -113,7 +137,9 @@
             "4.1.2"
           ],
           "titel": "Aan/uit-knop of vinkje zonder omschrijving",
-          "uitleg": "De schermlezer zegt wel of het aan of uit staat, maar niet waarvoor."
+          "uitleg": "De schermlezer zegt wel of het aan of uit staat, maar niet waarvoor.",
+          "titel_en": "Switch or checkbox without a label",
+          "uitleg_en": "The screen reader says whether it is on or off, but not what it is for."
         },
         {
           "regel": "nested-interactive",
@@ -121,7 +147,9 @@
             "4.1.2"
           ],
           "titel": "Knop of link binnen een andere knop of link",
-          "uitleg": "De schermlezer leest het binnenste onderdeel niet apart voor, dus de bezoeker kan het niet vinden of gebruiken."
+          "uitleg": "De schermlezer leest het binnenste onderdeel niet apart voor, dus de bezoeker kan het niet vinden of gebruiken.",
+          "titel_en": "Button or link inside another button or link",
+          "uitleg_en": "The screen reader does not read the inner control separately, so the visitor cannot find or use it."
         },
         {
           "regel": "aria-hidden-focus",
@@ -129,7 +157,9 @@
             "4.1.2"
           ],
           "titel": "Onderdeel dat verborgen is voor de schermlezer",
-          "uitleg": "De bezoeker komt met de Tab-toets op dit onderdeel, maar de schermlezer zegt niets."
+          "uitleg": "De bezoeker komt met de Tab-toets op dit onderdeel, maar de schermlezer zegt niets.",
+          "titel_en": "Control hidden from the screen reader",
+          "uitleg_en": "The visitor reaches this control with the Tab key, but the screen reader says nothing."
         },
         {
           "regel": "aria-hidden-body",
@@ -139,7 +169,9 @@
           ],
           "titel": "Hele pagina verborgen voor de schermlezer",
           "uitleg": "De schermlezer leest niets van deze pagina voor.",
-          "paginabreed": true
+          "paginabreed": true,
+          "titel_en": "Whole page hidden from the screen reader",
+          "uitleg_en": "The screen reader reads nothing on this page."
         },
         {
           "regel": "no-autoplay-audio",
@@ -147,9 +179,12 @@
             "1.4.2"
           ],
           "titel": "Geluid dat vanzelf start",
-          "uitleg": "Het geluid speelt tegelijk met de schermlezer, waardoor de bezoeker de schermlezer niet meer verstaat."
+          "uitleg": "Het geluid speelt tegelijk met de schermlezer, waardoor de bezoeker de schermlezer niet meer verstaat.",
+          "titel_en": "Sound that starts by itself",
+          "uitleg_en": "The sound plays over the screen reader, so the visitor can no longer hear the screen reader."
         }
-      ]
+      ],
+      "label_en": "Screen reader"
     },
     {
       "id": "slechtziend",
@@ -161,7 +196,9 @@
             "1.4.3"
           ],
           "titel": "Tekst met te weinig contrast",
-          "uitleg": "De tekst verschilt te weinig van de achtergrond. Wie slecht ziet, kan de tekst moeilijk of niet lezen."
+          "uitleg": "De tekst verschilt te weinig van de achtergrond. Wie slecht ziet, kan de tekst moeilijk of niet lezen.",
+          "titel_en": "Text with too little contrast",
+          "uitleg_en": "The text differs too little from the background. Someone with low vision finds the text hard or impossible to read."
         },
         {
           "regel": "meta-viewport",
@@ -170,9 +207,12 @@
           ],
           "titel": "Vergroten uitgezet op de telefoon",
           "uitleg": "Op een telefoon kan de bezoeker de pagina niet of nauwelijks groter maken.",
-          "paginabreed": true
+          "paginabreed": true,
+          "titel_en": "Zoom turned off on phones",
+          "uitleg_en": "On a phone, the visitor cannot enlarge the page, or only a little."
         }
-      ]
+      ],
+      "label_en": "Low vision"
     }
   ]
 }

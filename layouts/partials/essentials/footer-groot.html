@@ -1,8 +1,11 @@
 {{/*
   Grote footer met de structuur van de site, naar het voorbeeld van q42.nl.
-  Staat op elke Nederlandse pagina (zie baseof.html).
+  Staat sinds 20-12-2026 op elke pagina, in beide talen (zie baseof.html).
   Ontwerp: "Homepage D papier" (Claude Design, 19-09-2026).
-  De linkkolommen komen uit data/footer_groot.yaml.
+  De linkkolommen komen uit data/footer_groot.yaml (NL) en
+  data/footer_groot_en.yaml (EN); de vaste teksten uit i18n (fg_*). Een link
+  met taal: nl gaat naar een Nederlandse pagina en krijgt hreflang plus een
+  verborgen "(in Dutch)".
 
   Bewust niet overgenomen uit het ontwerp: ISO 27001 en W3C WAI (niet
   bevestigd), "Nieuwsbrief" (staat uit) en "Het team" en "Werken bij"
@@ -11,17 +14,18 @@
   "Volg ons" hoort er sinds 06-10-2026 wel bij: Julia zei er ja op en
   data/social.json heeft nu onze echte adressen. Het is de laatste kolom in
   fg__kolommen, met tekstlinks in de vorm van de andere kolommen. De
-  linktekst komt uit het veld naam; het veld name is de Engelse vorm voor
-  essentials/footer.html.
+  linktekst komt uit het veld naam (NL) of name (EN).
 */}}
-{{ $data := hugo.Data.footer_groot }}
+{{ $nl := eq site.Language.Name "nl" }}
+{{ $data := cond $nl hugo.Data.footer_groot hugo.Data.footer_groot_en }}
+{{ $nieuwTabblad := i18n "fg_nieuw_tabblad" }}
 <footer class="fg">
   <div class="fg__inner">
 
     <div class="fg__top">
       <div>
         <a class="fg__logo" href="{{ site.Home.RelPermalink }}">{{ partial "logo" }}</a>
-        <p class="fg__tagline">Onafhankelijk auditbureau voor digitale toegankelijkheid.</p>
+        <p class="fg__tagline">{{ i18n "fg_tagline" }}</p>
       </div>
       <div class="fg__contact">
         <a href="tel:{{ partial "feit.html" "contact.telefoon_tel" }}">{{ partial "feit.html" "contact.telefoon" }}</a>
@@ -37,10 +41,12 @@
             {{ range .links }}
               <li>
                 <a class="fg__link{{ if .icoon }} fg__link--icoon{{ end }}" href="{{ .url }}"
+                  {{ with .taal }}hreflang="{{ . }}"{{ end }}
                   {{ if findRE `^http` .url }}target="_blank" rel="noopener"{{ end }}>
                   {{- if eq .icoon "zoek" }}{{ partial "icoon-zoek.html" 16 }}{{ end -}}
                   {{- .naam -}}
-                  {{ if findRE `^http` .url }}<span class="sr-only"> (opent in een nieuw tabblad)</span>{{ end }}
+                  {{- if eq .taal "nl" }}<span class="sr-only"> {{ i18n "fg_in_het_nederlands" }}</span>{{ end -}}
+                  {{ if findRE `^http` .url }}<span class="sr-only"> {{ $nieuwTabblad }}</span>{{ end }}
                 </a>
               </li>
             {{ end }}
@@ -49,13 +55,13 @@
       {{ end }}
 
       <div class="fg__kolom">
-        <h2 class="fg__titel">Volg ons</h2>
+        <h2 class="fg__titel">{{ i18n "fg_volg_ons" }}</h2>
         <ul class="fg__lijst">
           {{ range hugo.Data.social.main }}
             <li>
               <a class="fg__link" href="{{ .link }}" target="_blank" rel="noopener">
-                {{- .naam | default .name -}}
-                <span class="sr-only"> (opent in een nieuw tabblad)</span>
+                {{- cond $nl (.naam | default .name) .name -}}
+                <span class="sr-only"> {{ $nieuwTabblad }}</span>
               </a>
             </li>
           {{ end }}
@@ -65,19 +71,19 @@
 
     <div class="fg__adressen">
       <address class="fg__adres">
-        <span class="fg__adres-kop">Adres</span>
-        {{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>{{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}
+        <span class="fg__adres-kop">{{ i18n "fg_adres" }}</span>
+        {{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>{{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}{{ if not $nl }}<br>{{ i18n "footer_country" }}{{ end }}
       </address>
       <p class="fg__adres">
         <span class="fg__adres-kop">Proper Access B.V.</span>
-        KvK 95350985<br>BTW NL867096755B01
+        {{ i18n "fg_kvk" }} 95350985<br>{{ i18n "fg_btw" }} NL867096755B01
       </p>
     </div>
 
     <div class="fg__certs">
       <div>
-        <h2 class="fg__titel">Certificeringen</h2>
-        <p class="fg__certs-tekst">Onze auditors zijn gecertificeerd door de International Association of Accessibility Professionals (IAAP).</p>
+        <h2 class="fg__titel">{{ i18n "fg_certificeringen" }}</h2>
+        <p class="fg__certs-tekst">{{ i18n "fg_certs_tekst" }}</p>
       </div>
       <div class="fg__certs-logos">
         <span class="fg__cert"><img src="{{ "images/iaap.png" | relURL }}" alt="IAAP, International Association of Accessibility Professionals" loading="lazy" width="108" height="50"></span>
@@ -91,7 +97,7 @@
     <div class="fg__onder-inner">
       <ul class="fg__juridisch">
         {{ range $data.juridisch }}
-          <li><a href="{{ .url }}">{{ .naam }}</a></li>
+          <li><a href="{{ .url }}"{{ with .taal }} hreflang="{{ . }}"{{ end }}>{{ .naam }}{{ if eq .taal "nl" }}<span class="sr-only"> {{ i18n "fg_in_het_nederlands" }}</span>{{ end }}</a></li>
         {{ end }}
       </ul>
       <span>&copy; {{ now.Year }} Proper Access</span>
