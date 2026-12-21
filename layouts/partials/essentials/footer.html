@@ -101,10 +101,9 @@
           <h2 class="site-footer__col-title">{{ i18n "footer_legal_title" | default "Juridisch" }}</h2>
           <ul class="site-footer__links">
             {{ if eq site.Language.Name "en" }}
-            <li><a href="/privacyverklaring/" hreflang="nl">Privacy <span class="sr-only">(in Dutch)</span></a></li>
-            <li><a href="/algemene-voorwaarden/" hreflang="nl">{{ i18n "footer_terms" | default "Terms and conditions" }} <span class="sr-only">(in Dutch)</span></a></li>
-            <li><a href="/klachtenregeling/" hreflang="nl">{{ i18n "footer_complaints" | default "Complaints procedure" }} <span class="sr-only">(in Dutch)</span></a></li>
-            <li class="site-footer__note">Our legal pages are in Dutch. Ask us for an English copy of the terms.</li>
+            <li><a href="/en/privacy-statement/">Privacy</a></li>
+            <li><a href="/en/terms-and-conditions/">{{ i18n "footer_terms" | default "Terms and conditions" }}</a></li>
+            <li><a href="/en/complaints-procedure/">{{ i18n "footer_complaints" | default "Complaints procedure" }}</a></li>
             {{ else }}
             <li><a href="/privacyverklaring/">Privacy</a></li>
             <li><a href="/algemene-voorwaarden/">{{ i18n "footer_terms" | default "Algemene voorwaarden" }}</a></li>

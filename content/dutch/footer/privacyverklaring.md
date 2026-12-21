@@ -6,6 +6,7 @@ description: "Hoe Proper Access omgaat met jouw persoonsgegevens. Transparant en
 date: 2022-02-12
 slug: "privacyverklaring"
 url: "/privacyverklaring/"
+translationKey: "privacyverklaring"
 layout: sectie
 subtitle: "Hoe wij omgaan met jouw gegevens"
 sectie_layout: true

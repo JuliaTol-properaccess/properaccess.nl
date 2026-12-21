@@ -5,6 +5,7 @@ description: "Ben je niet tevreden over ons werk of onze samenwerking? Laat het 
 date: 2026-07-03
 slug: "klachtenregeling"
 url: "/klachtenregeling/"
+translationKey: "klachtenregeling"
 type: klachten
 layout: single
 ---

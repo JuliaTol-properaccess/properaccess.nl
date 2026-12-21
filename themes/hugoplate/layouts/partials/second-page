@@ -34,7 +34,7 @@
                   {{ .label }}
                   <i class="fa fa-arrow-right pl-2"></i>
                 </a>
-                <span> of bel 085 5055 890</span>
+                <span> {{ cond (eq site.Language.Lang "en") "or call" "of bel" }} {{ partial "feit.html" "contact.telefoon" }}</span>
                 </div>
               {{ end }}
             {{ end }}
@@ -92,7 +92,7 @@
                   {{ .label }}
                   <i class="fa fa-arrow-right pl-2"></i>
                 </a>
-                <span> of bel 085 5055 890</span>
+                <span> {{ cond (eq site.Language.Lang "en") "or call" "of bel" }} {{ partial "feit.html" "contact.telefoon" }}</span>
               {{ end }}
             {{ end }}
           </div>
@@ -103,7 +103,7 @@
   <!-- /Features -->
 
 <section class="faq-section">
-  <h2>Veelgestelde vragen</h2>
+  <h2>{{ cond (eq site.Language.Lang "en") "Frequently asked questions" "Veelgestelde vragen" }}</h2>
 
   {{ if .Params.faqs }}
     <div class="faq-container">
@@ -117,7 +117,7 @@
       {{ end }}
     </div>
   {{ else }}
-    <p>Er zijn nog geen veelgestelde vragen toegevoegd aan deze pagina.</p>
+    <p>{{ cond (eq site.Language.Lang "en") "This page has no frequently asked questions yet." "Er zijn nog geen veelgestelde vragen toegevoegd aan deze pagina." }}</p>
   {{ end }}
 </section>
 
@@ -145,7 +145,7 @@
                   <a class="btn btn-primary" href="{{ .link | absURL }}">
                     {{ .label }}
                   </a>
-                  <span> of bel 085 5055 890</span>
+                  <span> {{ cond (eq site.Language.Lang "en") "or call" "of bel" }} {{ partial "feit.html" "contact.telefoon" }}</span>
                 {{ end }}
               {{ end }}
             </div>
