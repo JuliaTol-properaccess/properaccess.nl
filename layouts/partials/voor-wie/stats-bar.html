@@ -1,3 +1,4 @@
+{{- $en := eq site.Language.Lang "en" -}}
 <section class="hp-legal-cta" style="padding: 3rem 0;">
   <div class="hp-container">
     <div class="hp-legal-cta__card" style="padding: 3rem;">
@@ -5,22 +6,22 @@
       <div class="vw-stats-grid">
         <div class="vw-stat">
           <span class="vw-stat__number">{{ partial "feit.html" "track_record.audits" }}+</span>
-          <span class="vw-stat__label">websites geaudit</span>
+          <span class="vw-stat__label">{{ cond $en "websites audited" "websites geaudit" }}</span>
         </div>
         <div class="vw-stat">
           <span class="vw-stat__number">50+</span>
-          <span class="vw-stat__label">apps geaudit</span>
+          <span class="vw-stat__label">{{ cond $en "apps audited" "apps geaudit" }}</span>
         </div>
         <div class="vw-stat">
           <span class="vw-stat__number">63</span>
-          <span class="vw-stat__label">opdrachtgevers</span>
+          <span class="vw-stat__label">{{ cond $en "clients" "opdrachtgevers" }}</span>
         </div>
         <div class="vw-stat">
           <span class="vw-stat__number">40%</span>
-          <span class="vw-stat__label">herhalingsklanten</span>
+          <span class="vw-stat__label">{{ cond $en "repeat clients" "herhalingsklanten" }}</span>
         </div>
       </div>
-      <p class="stats-peildatum stats-peildatum--center">Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.</p>
+      <p class="stats-peildatum stats-peildatum--center">{{ if $en }}As of {{ partial "feit.html" "track_record.peildatum" }}.{{ else }}Peildatum {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.{{ end }}</p>
     </div>
   </div>
 </section>

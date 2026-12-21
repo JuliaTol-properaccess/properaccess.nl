@@ -2,6 +2,7 @@
 title: "Hulp bij de Europese toegankelijkheidswetgeving"
 meta_title: "Hulp bij de EAA en het BDTO: audit, herstel en verantwoording | Proper Access"
 layout: "agency"
+translationKey: "hulp-eaa"
 weight: 12
 date: 2026-08-14
 slug: "hulp-europese-toegankelijkheidswetgeving"
