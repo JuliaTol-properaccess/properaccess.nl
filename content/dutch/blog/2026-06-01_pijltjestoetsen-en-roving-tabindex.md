@@ -50,6 +50,9 @@ Gaat iemand met Tab de component uit en later weer terug, dan komt de focus op h
   <button role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" tabindex="-1">Specificaties</button>
   <button role="tab" id="tab-3" aria-selected="false" aria-controls="panel-3" tabindex="-1">Reviews</button>
 </div>
+<div role="tabpanel" id="panel-1" aria-labelledby="tab-1">Wollen trui met ronde hals.</div>
+<div role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>100% merinowol, maat S tot en met XL.</div>
+<div role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>Nog geen reviews.</div>
 ```
 
 ```js
@@ -58,7 +61,11 @@ const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
 
 function moveFocus(from, to) {
   tabs[from].setAttribute("tabindex", "-1");
+  tabs[from].setAttribute("aria-selected", "false");
+  document.getElementById(tabs[from].getAttribute("aria-controls")).hidden = true;
   tabs[to].setAttribute("tabindex", "0");
+  tabs[to].setAttribute("aria-selected", "true");
+  document.getElementById(tabs[to].getAttribute("aria-controls")).hidden = false;
   tabs[to].focus();
 }
 
@@ -78,7 +85,7 @@ tablist.addEventListener("keydown", (event) => {
 });
 ```
 
-Dit voorbeeld verplaatst alleen de focus. Of het tabblad bij een pijltje ook meteen opent, is een aparte keuze. De [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) beschrijven beide varianten.
+In dit voorbeeld opent een tabblad zodra het de focus krijgt. Dat raden de [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) aan. Wil je dat iemand eerst op Enter of Spatie drukt, dan beschrijft de APG die variant ook. Let er dan op dat de focus bij terugkomst op het geopende tabblad komt.
 
 ## Wat er misgaat als de tabindex niet klopt
 
@@ -90,7 +97,7 @@ Dit voorbeeld verplaatst alleen de focus. Of het tabblad bij een pijltje ook met
 
 ## Alleen bij rollen waar gebruikers pijltjes verwachten
 
-Pijltjesnavigatie hoort bij samengestelde widgets uit de ARIA Authoring Practices. Dit zijn de rollen die je het vaakst tegenkomt:
+Pijltjesnavigatie hoort bij de componenten waarvoor de ARIA Authoring Practices pijltjestoetsen beschrijven. Dit zijn de rollen die je het vaakst tegenkomt:
 
 - `tablist` met `tab`
 - `toolbar`
@@ -119,7 +126,7 @@ Er is een tweede techniek. De focus blijft op de container, bijvoorbeeld een `li
 1. Druk op Tab tot je bij de component bent. Je moet er met één druk in komen.
 2. Druk nog een keer op Tab. De focus moet de component uit gaan, naar het volgende element na de component.
 3. Ga terug met Shift+Tab en gebruik de pijltjes. Elk item moet bereikbaar zijn, ook het eerste en het laatste.
-4. Ga met Tab de component uit en weer in. De focus moet terugkomen op het item waar je was.
+4. Ga met Tab de component uit en weer in. Bij tabbladen moet de focus op het geopende tabblad komen.
 5. Zet een schermlezer aan en controleer of de rol wordt voorgelezen. Hoor je alleen "link" of "knop", dan weet een gebruiker niet dat de pijltjes werken.
 
 Hoe je de focusvolgorde van een hele pagina test, lees je in [Hoe test ik focusvolgorde?](/blog/hoe-test-ik-focusvolgorde/). Over rollen en wanneer je ze nodig hebt gaat het artikel over [ARIA-rollen en -attributen](/blog/aria-rollen-en-attributen/).
