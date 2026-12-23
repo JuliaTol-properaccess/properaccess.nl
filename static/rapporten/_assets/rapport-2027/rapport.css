@@ -1,0 +1,295 @@
+/* Proper Access, onderzoeksrapporten.
+   Volgorde van de lagen: basis (elementen en vaste onderdelen), onderdelen (opmaak per blok). */
+@layer basis, onderdelen;
+@font-face{font-family:'Fraunces';font-weight:100 900;font-style:normal;font-display:swap;src:url(fonts/fraunces.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:100 800;font-style:normal;font-display:swap;src:url(fonts/jetbrains-mono.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:200 1000;font-style:normal;font-display:swap;src:url(fonts/nunito.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:200 800;font-style:normal;font-display:swap;src:url(fonts/plus-jakarta-sans.woff2) format('woff2')}
+
+@layer basis {
+[hidden]{display:none!important}
+body{background:#FFFFFF}
+.page{color:#1F2937;background:#FFFFFF;font-family:Nunito,'Segoe UI',sans-serif;font-size:18px;line-height:1.6}
+main:focus{outline:none}
+.skiplink{position:absolute;left:16px;top:-80px;z-index:10;background:#FFFFFF;color:#1F2937;padding:12px 18px;border-radius:0 0 8px 8px;font:700 17px Nunito,sans-serif}
+.skiplink:focus{top:0}
+body{margin:0}
+a{color:#A30D4B}a:hover{color:#004050}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;text-wrap:balance}
+h3,h4{font-family:'Plus Jakarta Sans','Segoe UI',sans-serif;font-weight:700;letter-spacing:-0.015em}
+.mono{font-family:'JetBrains Mono',Consolas,monospace;font-size:16px;line-height:1.5;color:#4B5563}
+.side h2{font-family:'JetBrains Mono',Consolas,monospace;font-weight:400}
+a:focus-visible,button:focus-visible{outline:3px solid #004050;outline-offset:3px;border-radius:4px}
+.side a:focus-visible,.side button:focus-visible{outline-color:#fff}
+.side a{color:#E5E7EB;text-decoration:none}.side a:hover{color:#fff;text-decoration:underline}
+.page{display:flex;align-items:stretch}
+.side{width:288px;flex:none;box-sizing:border-box}
+.navbtn{display:none}
+@media screen and (min-width:900px) and (min-height:481px){.side{position:sticky;top:0;align-self:flex-start;height:100vh;overflow-y:auto}}
+.row:hover{background:#F5F5F5}
+main [id],main a,main button{scroll-margin-top:96px}
+main section[id]{padding-top:112px;scroll-margin-top:0}
+.inpage{position:sticky;top:0;z-index:5}
+.inpage a{color:#1F2937;text-decoration:none;border-bottom:3px solid transparent;border-top:3px solid transparent}
+.inpage a:hover{color:#A30D4B;border-bottom-color:#D1D5DB}
+.inpage a[aria-current]{color:#A30D4B;border-bottom-color:#A30D4B}
+@media (max-width:1319px){.inpage .prod{display:none!important}}
+@media (max-width:1099px),(max-height:480px){.inpage{position:static}main [id],main a,main button{scroll-margin-top:16px}main section[id]{padding-top:72px;scroll-margin-top:0}}
+.vg{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:0 48px}
+.vr{padding:16px 0 18px;border-top:1px solid #E5E7EB}
+.vr dt{margin-bottom:4px}.vr dd{margin:0}
+.wide{grid-column:1/-1}
+.sc{border-collapse:separate;border-spacing:0;font-size:16px;line-height:1.4}
+.sc th,.sc td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid #E5E7EB;font-weight:400}
+.sc tbody th:has(.mono){padding-left:62px;text-indent:-62px}
+.sc thead th{font-weight:700;border-bottom-color:#1F2937}
+.vt{border-collapse:separate;border-spacing:0;font-size:17px;line-height:1.4;min-width:640px}.vt th,.vt td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid #E5E7EB;font-weight:400}.vt thead th,.vt thead td{font-weight:700;border-bottom-color:#1F2937}.vt tbody tr{scroll-margin-top:96px}
+.taal{display:flex;gap:4px}
+.taal a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:3px 14px 0;border-bottom:3px solid transparent;color:#1F2937;font-size:16px;font-weight:600;text-decoration:none}
+.taal a:hover{border-bottom-color:#D1D5DB}
+.taal a[aria-current]{color:#A30D4B;border-bottom-color:#A30D4B}
+.filterknop{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #1F2937;background:#FFFFFF;color:#1F2937;font:600 16px Nunito,sans-serif;cursor:pointer}
+.filterknop[aria-pressed="true"]{background:#1F2937;color:#FFFFFF}
+.row svg{flex:none}
+.row[aria-expanded="true"] svg{transform:rotate(90deg)}
+@media (max-width:899px){
+.page{flex-direction:column}.side{width:100%}
+.js .navbtn{display:flex}.js .navbtn[aria-expanded="false"]+.navlist{display:none}
+}
+@media print{
+@page{size:A4;margin:14mm 12mm 16mm}
+.skiplink{display:none}
+.page{display:block;zoom:.76;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.side{width:100%;padding:16px 22px!important}.side>:not(img){display:none!important}
+.niet-printen,.inpage,main button:not(.row){display:none!important}
+.row svg{display:none}#begin{display:block!important;padding-bottom:24px!important}#begin>section{display:block!important;margin-top:32px;box-shadow:none!important}
+main section[id]{padding-top:40px}
+h2,h3,h4,.mono,h3+p,thead{break-after:avoid}tr,li,article,.vr,figure,pre,section:not([id]),#platform>div{break-inside:avoid}
+#vragen{break-inside:avoid;margin-top:32px}
+}
+}
+
+@layer onderdelen {
+.blok-1{background: #1F2937; color: #E5E7EB; padding: 28px 24px 48px; font-size: 16px; line-height: 1.4}
+.img-1{display: block; width: 194px; height: auto; margin-left: 2px}
+.menu-knop{margin-top: 20px; min-height: 48px; width: 100%; align-items: center; justify-content: center; background: #FFFFFF; color: #1F2937; border: 0; border-radius: 10px; font: 700 16px Nunito, sans-serif; cursor: pointer}
+.nav-1{margin-top: 40px}
+.kop-1{margin: 0 0 8px; padding: 0 10px; font-size: 15px; color: #B6BDC8}
+.lijst-1{list-style: none; margin: 0 0 36px; padding: 0}
+.link-1{display: flex; align-items: center; min-height: 42px; padding: 0 10px}
+.lijst-2{list-style: none; margin: 0; padding: 0}
+.link-2{display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 10px}
+.side a[aria-current]{background: #374151; box-shadow: inset 4px 0 0 #FFFFFF; border-radius: 0 6px 6px 0; color: #FFFFFF; font-weight: 700}
+.tekst-deel-1{flex: 0 0 auto; width: 20px; font-size: 15px; color: #B6BDC8}
+.tekst-deel-2{flex: 1 1 0%}
+.tekst-deel-3{flex: 0 0 auto; border: 1px solid #B6BDC8; border-radius: 4px; padding: 1px 7px; font-size: 14px}
+.blok-2{margin-top: 40px; padding: 28px 10px 0; border-top: 1px solid #6B7280; line-height: 1.6}
+.kop-2{margin: 0 0 10px; font-size: 15px; color: #B6BDC8}
+.address-1{font-style: normal}
+.tekst-deel-4{color: #FFFFFF}
+.link-3{display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline}
+.main-1{flex: 1 1 0%; min-width: 0}
+.paginakop{border-top: 10px solid var(--klantkleur); padding: 20px clamp(20px, 4.5vw, 64px) 80px; display: flex; flex-wrap: wrap; align-items: stretch; gap: 32px 64px}
+.werkbalk{flex: 0 0 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 20px}
+.pdf-knop{min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 10px; background: #FFFFFF; color: #1F2937; border: 1px solid #1F2937; border-radius: 10px; font: 600 16px Nunito, sans-serif; cursor: pointer}
+.blok-3{flex: 1 1 440px; min-width: 0}
+.klantlogo{width: 200px; height: 80px; box-sizing: border-box; background: #F5F5F5; color: #1F2937; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 16px; font-weight: 700}
+img.klantlogo{object-fit: contain; padding: 8px}
+.tekst-1{margin: 72px 0 0; font-size: 17px}
+.titel{margin: 16px 0 0; font-size: clamp(42px, 5.1vw, 74px); line-height: 1.06; letter-spacing: -0.02em}
+.tekst-2{margin: 20px 0 0; font-size: 23px; line-height: 1.5}
+.klantcitaat{margin-top: 40px; border-left: 5px solid var(--klantkleur); padding-left: 22px}
+.kop-3{margin: 0 0 8px; font-family: "JetBrains Mono", Consolas, monospace; font-weight: 400}
+.tekst-3{margin: 0; font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; font-weight: 700; font-size: 21px; line-height: 1.5; letter-spacing: -0.015em; text-wrap: pretty}
+.tekst-4{margin: 12px 0 0; font-size: 17px}
+.bewijskaart{flex: 1 1 380px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; border: 1px solid #D1D5DB; border-radius: 16px; overflow: hidden; background: #FFFFFF; box-shadow: rgba(31, 41, 55, 0.09) 0 18px 44px}
+.blok-4{display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 18px 28px; background: #F5F5F5; border-bottom: 1px solid #D1D5DB}
+.tekst-deel-5{color: #1F2937}
+.blok-5{flex: 1 1 0%; display: flex; flex-direction: column; padding: 36px 28px 28px}
+.kop-4{margin: 0 0 12px; font-size: 29px; line-height: 1.25; letter-spacing: -0.01em}
+.gegevens-1{margin: 0; flex: 1 1 0%; display: flex; flex-direction: column}
+.blok-6{display: flex; flex-wrap: wrap; flex: 1 0 auto; align-items: center; align-content: center; gap: 0 16px; padding: 15px 0; border-bottom: 1px solid #E5E7EB}
+.gegevens-naam-1{flex: 1 1 130px}
+.gegevens-waarde-1{margin: 0; font-weight: 700; font-size: 18px}
+.tekst-5{margin: 22px 0 0}
+.link-4{display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif; font-weight: 700; text-decoration: none}
+.nav-2{background: #FFFFFF; border-top: 1px solid #D1D5DB; border-bottom: 1px solid #D1D5DB; padding: 0 clamp(20px, 4.5vw, 64px); display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 17px; line-height: 1.4}
+.tekst-deel-6{display: inline-flex; align-items: center; min-height: 58px; font-weight: 700; white-space: nowrap}
+.lijst-3{list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 20px}
+.pagina-link{display: inline-flex; align-items: center; min-height: 58px; font-weight: 600}
+.inhoud{padding: 0 clamp(20px, 4.5vw, 64px) 128px; display: flex; flex-direction: column; gap: 16px}
+.tekst-6{margin: 0 0 12px}
+.kop-5{margin: 0; max-width: 800px; font-size: 42px; line-height: 1.2; letter-spacing: -0.015em}
+.tekst-7{margin: 16px 0 0; max-width: 700px; font-size: 20px; text-wrap: pretty}
+.blok-7{margin-top: 40px; display: flex; flex-wrap: wrap; gap: 28px 32px}
+.blok-8{display: flex; gap: 9px}
+.balk-open{position: relative; display: block; box-sizing: border-box; width: 5px; height: 40px; background: #FFFFFF; border: 1.5px solid #A30D4B}
+.balk-dicht{position: relative; display: block; box-sizing: border-box; width: 5px; height: 40px; background: #1F2937; border: 0}
+.tekst-8{margin: 10px 0 0; font-size: 16px; line-height: 1.35}
+.tekst-9{margin: 24px 0 0; font-size: 17px; max-width: 720px}
+.gegevens-2{margin: 44px 0 0; padding-top: 28px; border-top: 1px solid #D1D5DB; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 24px 32px; font-size: 17px; line-height: 1.45}
+.gegevens-waarde-2{margin: 2px 0 0; font-weight: 700}
+.tekst-10{margin: 28px 0 0; font-size: 16px; color: #4B5563; max-width: 720px}
+.tekst-11{margin: 16px 0 0; font-size: 17px; max-width: 720px}
+.section-titel{margin: 0; font-size: 42px; line-height: 1.2; letter-spacing: -0.015em}
+.tekst-12{margin: 12px 0 0; max-width: 680px}
+.lijst-4{list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 20px}
+.stap{border: 2px solid #1F2937; border-radius: 12px; padding: 22px 22px 26px}
+.tekst-13{margin: 0; display: flex; justify-content: space-between; gap: 8px}
+.kop-6{margin: 20px 0 0; font-size: 21px; line-height: 1.3}
+.tekst-14{margin: 4px 0 0; font-size: 17px}
+.tekst-15{margin: 10px 0 0; font-size: 17px; line-height: 1.5}
+.stap-open{border: 2px dashed #1F2937; border-radius: 12px; padding: 22px 22px 26px}
+.blok-9{margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 40px 64px}
+.tekst-16{margin: 0}
+.kop-7{margin: 28px 0 4px; font-size: 20px}
+.link-5{display: inline-flex; align-items: center; min-height: 44px}
+.gegevens-3{margin: 0; font-size: 17px; line-height: 1.5; border-bottom: 1px solid #C9CED6; align-self: start}
+.blok-10{display: flex; flex-wrap: wrap; gap: 0 16px; padding: 12px 0; border-top: 1px solid #C9CED6}
+.gegevens-naam-2{flex: 0 0 190px; color: #4B5563}
+.gegevens-waarde-3{margin: 0; flex: 1 1 180px; font-weight: 700; overflow-wrap: anywhere}
+.compleet{margin-top: 48px; background: #F5F5F5; border-radius: 16px; padding: clamp(24px, 3vw, 40px)}
+.kop-8{margin: 0; font-size: 24px; line-height: 1.3}
+.compleet-antwoord{margin-top: 24px; background: #FFFFFF; border: 2px solid #1F2937; border-radius: 12px; padding: 24px 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px}
+.tekst-17{margin: 0; flex: 0 0 auto}
+.tekst-deel-8{display: block}
+.tekst-deel-9{display: block; margin-top: 4px; font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 60px; line-height: 1.1; letter-spacing: -0.02em}
+.tekst-18{margin: 0; flex: 1 1 320px; font-size: 19px; line-height: 1.5; text-wrap: pretty}
+.blok-11{margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 28px 48px}
+.kop-9{margin: 0; font-size: 18px}
+.tekst-19{margin: 6px 0 0}
+.blok-12{box-sizing: border-box; padding: 0; background: #FFFFFF; color: #1F2937; font-family: Nunito, "Segoe UI", sans-serif; font-size: 18px; line-height: 1.6; display: flex; flex-direction: column; gap: 16px}
+.tekst-20{margin: 12px 0 36px; max-width: 700px}
+.blok-13{border-top: 1px solid #1F2937; padding: 24px 0 36px}
+.kop-10{margin: 0 0 8px; font-size: 22px; display: flex; gap: 14px; align-items: baseline}
+.tekst-deel-10{font-weight: 400; letter-spacing: 0}
+.lijst-5{list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 0 32px}
+.item-1{display: flex; gap: 12px; padding: 8px 0; border-top: 1px solid #E5E7EB; line-height: 1.4}
+.tekst-deel-11{flex: 0 0 auto; width: 22px; font-size: 15px}
+.tekst-deel-12{min-width: 0}
+.tekst-deel-13{font-weight: 700}
+.tekst-deel-14{font-size: 16px; overflow-wrap: break-word}
+.table-1{width: 100%; max-width: 760px}
+.kolom-1{width: 40%}
+.kolom-2{width: 25%}
+.kolom-3{width: 35%}
+.blok-14{display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px}
+.knop{min-height: 46px; padding: 0 20px; background: #A30D4B; color: #FFFFFF; border: 0; border-radius: 10px; font: 700 16px Nunito, sans-serif; cursor: pointer}
+.blok-15{margin-top: 24px; display: flex; flex-wrap: wrap; gap: 16px 40px}
+.blok-16{display: flex; flex-wrap: wrap; align-items: center; gap: 8px}
+.tekst-deel-15{font-weight: 700; margin-right: 4px}
+.tekst-21{margin: 20px 0 0; font-size: 17px; color: #4B5563}
+.blok-17{margin-top: 36px}
+.kop-11{margin: 0 0 12px; font-size: 24px; line-height: 1.3}
+.blok-18{border-top: 1px solid #D1D5DB}
+.bevinding-kop{width: 100%; min-height: 64px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 14px 8px; background: none; border: 0; color: #1F2937; text-align: left; cursor: pointer; font: 700 19px / 1.4 "Plus Jakarta Sans", "Segoe UI", sans-serif}
+.tekst-deel-16{flex: 1 1 260px}
+.tekst-deel-17{font-family: "JetBrains Mono", Consolas, monospace; font-size: 16px; min-width: 72px; font-weight: 500; color: #A30D4B}
+.tekst-deel-18{font-weight: 400; min-width: 82px}
+.blok-19{padding: 12px 8px 44px clamp(8px, 3vw, 42px); font-size: 17px}
+.user-story{background: #F5F5F5; border-radius: 12px; padding: 20px 24px 22px}
+.tekst-22{margin: 0 0 6px}
+.tekst-23{margin: 0; max-width: 760px; font-size: 19px; line-height: 1.5; text-wrap: pretty}
+.blok-20{margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 28px 48px}
+.bevinding-oplossing{grid-column: 1 / -1}
+.bevinding-voet{margin-top: 32px; padding-top: 12px; border-top: 1px solid #D1D5DB; display: flex; flex-wrap: wrap; gap: 4px 32px; color: #4B5563; font-size: 15px}
+.bevinding-voet>p{margin: 0}
+.kleurstaal{display: inline-block; width: .85em; height: .85em; margin-left: .3em; border: 1px solid rgba(0, 0, 0, .35); border-radius: 2px; vertical-align: -.05em}
+.compleet>.compleet-antwoord:first-child{margin-top: 0}
+.code{margin: 16px 0 0; padding: 16px 18px; background: #1F2937; color: #FFFFFF; border-radius: 12px; font: 15px / 1.6 "JetBrains Mono", Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere}
+.tekst-deel-20{font-family: "JetBrains Mono", Consolas, monospace; font-size: 16px; min-width: 72px; font-weight: 500; color: #1F2937}
+.figure-1{margin: 28px 0 0}
+.blok-21{border: 1px solid #D1D5DB; border-radius: 12px; padding: 32px clamp(16px, 3vw, 40px); background: #FFFFFF}
+.blok-22{max-width: 520px; display: flex; flex-direction: column; gap: 14px; font-size: 16px; color: #6B7280}
+.blok-23{font-weight: 700; font-size: 22px; color: #1F2937}
+.blok-24{outline: 3px solid #A30D4B; outline-offset: 8px; border-radius: 2px; display: flex; flex-direction: column; gap: 14px; margin: 8px 0}
+.blok-25{border: 1px solid #6B7280; border-radius: 4px; padding: 11px 14px}
+.blok-26{border: 1px solid #6B7280; border-radius: 4px; padding: 11px 14px 60px}
+.blok-27{align-self: flex-start; background: #1D4ED8; color: #FFFFFF; border-radius: 4px; padding: 10px 20px; font-weight: 700}
+.figcaption-1{margin-top: 10px; font-size: 16px; color: #4B5563}
+.tekst-deel-21{font-family: "JetBrains Mono", Consolas, monospace; font-size: 16px; min-width: 72px; font-weight: 400; color: #1F2937}
+.lijst-6{list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 40px}
+.item-2{display: flex; align-items: center; gap: 12px; min-height: 52px; border-top: 1px solid #C9CED6}
+.tekst-deel-22{width: 24px}
+.blok-28{margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 52px 56px}
+.kop-12{margin: 0 0 2px; font-size: 20px}
+.tekst-26{margin: 0 0 10px; font-size: 16px; color: #4B5563}
+.table-2{width: 100%}
+.kolom-4{width: 58%}
+.kolom-5{width: 14%}
+.kolom-6{width: 28%}
+.criterium-code{display: inline-block; text-indent: 0; min-width: 62px; font-size: 15px}
+.blok-29{display: flex; flex-direction: column; gap: 52px}
+.voet{background: #1F2937; color: #FFFFFF; padding: 56px clamp(20px, 4.5vw, 64px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px 64px}
+.kop-13{margin: 0; font-size: 24px}
+.tekst-27{margin: 10px 0 0}
+.tekst-28{margin: 16px 0 0}
+.tekst-29{margin: 12px 0 0; max-width: 700px}
+.blok-30{display: flex; gap: 9px}
+.tekst-deel-23{display: block; box-sizing: border-box; width: 5px; height: 40px; background: #1F2937; border: 0}
+.tekst-deel-24{display: block; box-sizing: border-box; width: 5px; height: 40px; background: #FFFFFF; border: 1.5px solid #1F2937}
+.kop-14{margin: 0; max-width: 820px; font-size: 42px; line-height: 1.2; letter-spacing: -0.015em}
+.tekst-30{margin: 16px 0 0; max-width: 700px}
+.blok-31{margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 44px 40px}
+.tekst-31{margin: 0 0 4px}
+.kop-15{margin: 0 0 14px; font-size: 21px; line-height: 1.3}
+.lijst-7{list-style: none; margin: 0; padding: 0; font-size: 17px; line-height: 1.4}
+.item-3{display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid #D1D5DB}
+.tekst-deel-25{flex: 0 0 auto; width: 58px; font-size: 15px}
+.kop-16{margin: 0; font-size: 42px; line-height: 1.2; letter-spacing: -0.015em; max-width: 820px}
+.blok-32{margin-top: 28px; border: 2px solid #1F2937; border-radius: 12px; padding: 12px 28px}
+.blok-33{display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 22px 0; border-top: 0}
+.kop-17{margin: 0; flex: 0 0 110px; font-size: 20px}
+.blok-34{flex: 1 1 300px}
+.blok-35{display: flex; flex-wrap: wrap; gap: 10px 9px}
+.tekst-deel-26{display: block; box-sizing: border-box; width: 5px; height: 40px; align-self: flex-end; background: #1F2937; border: 0}
+.tekst-deel-27{display: block; box-sizing: border-box; width: 5px; height: 40px; align-self: flex-end; background: #FFFFFF; border: 1.5px solid #A30D4B}
+.tekst-32{margin: 0; flex: 0 0 210px; font-size: 18px}
+.blok-36{display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 22px 0; border-top: 1px solid #D1D5DB}
+.tekst-33{margin: 20px 0 0; font-size: 17px; max-width: 760px}
+.kop-18{margin: 72px 0 0; font-size: 28px; line-height: 1.3}
+.tekst-34{margin: 10px 0 0; max-width: 700px}
+.blok-37{margin-top: 28px; display: grid; gap: 30px}
+.tekst-35{margin: 0 0 14px}
+.tekst-36{margin: 0 0 22px}
+.balk-nieuw{display: block; width: 5px; height: 52px; align-self: flex-end; background: linear-gradient(#1F2937, #1F2937) left bottom / 5px 40px no-repeat, linear-gradient(#1F2937, #1F2937) left top / 5px 6px no-repeat}
+.blok-38{margin-top: 20px; overflow-x: auto}
+.kolom-7{width: 36%}
+.kolom-8{width: 13%}
+.tekst-deel-28{display: inline-block; width: 40px; font-size: 15px}
+.kolom-9{font-weight: 400}
+.blok-39{display: flex; gap: 7px}
+.tekst-deel-29{display: block; box-sizing: border-box; width: 5px; height: 22px; align-self: flex-end; background: #1F2937; border: 0}
+.tekst-deel-30{display: block; box-sizing: border-box; width: 5px; height: 22px; align-self: flex-end; background: #FFFFFF; border: 1.5px solid #A30D4B}
+.gegevens-4{margin: 56px 0 0; padding-top: 28px; border-top: 1px solid #D1D5DB; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 24px 32px; font-size: 17px; line-height: 1.45}
+.tekst-37{margin: 28px 0 0; max-width: 700px}
+.blok-40{margin-top: 32px}
+.open-bevinding{border-top: 1px solid #C9CED6; padding: 24px 0 28px}
+.blok-41{display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px}
+.kop-19{margin: 0; font-size: 20px; line-height: 1.4}
+.tekst-38{margin: 0; display: flex; flex-wrap: wrap; gap: 0 20px}
+.blok-42{margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px 48px; font-size: 17px; line-height: 1.5}
+.kop-20{margin: 0; font-size: 17px}
+.tekst-39{margin: 2px 0 0}
+.tekst-40{margin: 8px 0 0; color: #4B5563}
+.tekst-deel-31{color: #A30D4B}
+.blok-43{margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 36px 56px}
+.kop-21{margin: 0 0 8px; font-size: 20px}
+.item-4{display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-top: 1px solid #D1D5DB}
+.icoon-1{flex: 0 0 auto; margin-top: 2px}
+.tekst-deel-32{flex: 0 0 auto; width: 34px; font-size: 15px}
+.tekst-deel-33{flex: 0 0 auto; width: 52px; font-size: 15px}
+.kolom-10{width: 47%}
+.kolom-11{width: 20%}
+@media (max-width:480px){
+h1,h2,h3{hyphens:auto;overflow-wrap:break-word}main section[id]>h2{font-size:32px}
+.compleet-antwoord{padding:20px;gap:12px}.compleet-antwoord>p{flex:1 1 100%;min-width:0}
+.sc{table-layout:fixed;font-size:15px}.sc th,.sc td{hyphens:auto;overflow-wrap:break-word;padding-right:8px}
+.sc tbody th:has(.mono){padding-left:0;text-indent:0}.criterium-code{display:block}
+}
+}
+/* Stap 5, Wat nog beter kan: zonder JavaScript staat alles open en zijn de bediening en de statusregel weg */
+html:not(.js) [data-alles],html:not(.js) [data-filters],html:not(.js) #problemen [role="status"]{display:none!important}
+.impact-kritiek{font-weight:700}
+.r27-tekst>*{margin:0}.r27-tekst>*+*+*{margin-top:12px}
+.r27-screenshot{display:block;max-width:100%;height:auto;border:1px solid #D1D5DB;border-radius:12px}
