@@ -90,8 +90,9 @@ whether that really meets PDF/UA follows from the check and not from this line.
 ## Where your document stays
 
 Every step runs on our own server in the EU, at Hetzner in Falkenstein, Germany. Your document does
-not go to Adobe, to Google, to a language model or to any other supplier. We tested that by running
-the repair with the network connection closed. Hetzner makes a copy of the whole server every night,
+not go to Adobe, to Google, to a language model, to an AI service or to any other supplier. We tested
+that by running the repair with the network connection closed. Text recognition for a scan runs on
+that server too: it is Tesseract, which is open source. Hetzner makes a copy of the whole server every night,
 and that copy stays in Germany.
 
 After a check your file is gone as soon as the check is done. If you have a document repaired, we
