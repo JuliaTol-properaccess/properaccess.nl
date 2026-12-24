@@ -18,7 +18,7 @@
   };
   const alleenKnop = () => { if (alles) alles.textContent = bevindingen.every(isOpen) ? alles.dataset.in : alles.dataset.uit; };
   bevindingen.forEach((b) => {
-    if ('dicht' in b.dataset) zet(b, false);
+    zet(b, false);
     rij(b).addEventListener('click', () => { zet(b, !isOpen(b)); alleenKnop(); });
   });
   if (alles) alles.addEventListener('click', () => { const open = !bevindingen.every(isOpen); bevindingen.forEach((b) => zet(b, open)); alleenKnop(); });
