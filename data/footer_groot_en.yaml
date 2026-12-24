@@ -44,7 +44,7 @@ kolommen:
       - { naam: "Digital accessibility", url: "/en/digital-accessibility/" }
       - { naam: "The European Accessibility Act", url: "/en/european-accessibility-act/" }
       - { naam: "Blog: WCAG explained", url: "/en/categories/wcag-explained/" }
-      - { naam: "Blog: Dutch rules", url: "/en/categories/dutch-rules/" }
+      - { naam: "Blog: Dutch Rules and Laws", url: "/en/categories/dutch-rules/" }
       - { naam: "All blog articles", url: "/en/blog/" }
 
   - titel: "About us"

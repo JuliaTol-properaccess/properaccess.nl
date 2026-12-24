@@ -1,5 +1,5 @@
 ---
-title: "Dutch rules"
+title: "Dutch Rules and Laws"
 meta_title: "Web accessibility in the Netherlands: the rules | Proper Access"
 description: "How the Dutch rules on web accessibility work: the European Accessibility Act, the standard behind it, the regulators and what the law asks of a company."
 indexable: true
