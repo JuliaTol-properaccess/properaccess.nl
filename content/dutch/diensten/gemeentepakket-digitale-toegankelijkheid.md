@@ -72,7 +72,7 @@ service:
 <p class="gp-card__num">5</p>
 <h3 class="gp-h3">Volledige audits</h3>
 <p class="gp-muted">We toetsen de techniek en de content van een website aan WCAG 2.2, niveau A en AA.</p>
-<a href="/toegankelijkheidsaudit/">Lees over de volledige audit</a>
+<a href="/toegankelijkheidsonderzoek/">Lees over de volledige audit</a>
 </article>
 <article class="gp-card">
 <p class="gp-card__num">10</p>
