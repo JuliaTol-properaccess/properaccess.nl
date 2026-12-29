@@ -325,11 +325,12 @@
       </ul>
     </div>
 
-    <form
+    <form method="post" action="{{ site.Params.form_submit_endpoint }}"
       class="mo-form"
       id="mo-contact-form"
       novalidate
       onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'monitoring', successMessage: 'Thank you, we have received your message. You will hear from us within {{ partial "feit.html" "reactietermijn" }}.', errorMessage: 'Something went wrong. Please try again later, or email info@properaccess.nl.' });">
+      {{ partial "form-post-fields.html" (dict "bron" "monitoring" "next" "/en/message-sent/") }}
       <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
       <input type="hidden" name="taal_formulier" value="Engels">
       <fieldset class="mo-veld mo-keuzeveld">

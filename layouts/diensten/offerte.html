@@ -29,7 +29,8 @@
         <li id="ho-stap-3" class="ho-voortgang__stap">stap 3 · optioneel<span class="ho-voortgang__klaar" hidden><span aria-hidden="true"> ✓</span><span class="sr-only"> (klaar)</span></span></li>
       </ol>
 
-      <form class="ho-kaart" id="ho-form-1">
+      <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="ho-kaart" id="ho-form-1">
+        {{ partial "form-post-fields.html" (dict "bron" "offerte-audit" "next" "/offerte-verstuurd/") }}
         <h2 class="ho-h2">Stap 1. Jouw gegevens</h2>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
         <input type="hidden" name="fase" value="aanvraag">
@@ -44,6 +45,27 @@
             <input class="ho-invoer" id="ho-email" name="email" type="email" autocomplete="email" required>
           </div>
         </div>
+        {{/* Zonder JavaScript blijft stap 2 verborgen (die verschijnt pas na stap 1, via
+             offerte-stappen.js). Daarom staan dezelfde vragen hier, binnen formulier 1, zodat
+             alles in één post meegaat. Met JavaScript is dit blok geen HTML, en verandert de
+             JSON van stap 1 niet. Een leeg verborgen veld url voegt de Worker niet samen. */}}
+        <noscript>
+          <div class="ho-veld">
+            <label for="ho-url-zonder-js">Adres van je website</label>
+            <input class="ho-invoer ho-invoer--mono" id="ho-url-zonder-js" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="jouwwebsite.nl">
+          </div>
+          <fieldset class="ho-groep">
+            <legend>Wat mogen we voor je onderzoeken?</legend>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Weet ik niet, denk met me mee" checked> Weet ik niet, denk met me mee</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Volledige audit, content en techniek"> Volledige audit, content én techniek</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Alleen content"> Alleen content</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Alleen techniek"> Alleen techniek</label>
+          </fieldset>
+          <fieldset class="ho-groep">
+            <legend>Extra's</legend>
+            <label class="ho-keuze ho-keuze--lang"><input type="checkbox" name="strippenkaart" value="ja"> <span>Hulp van een auditor terwijl je team oplost. Via de strippenkaart: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per vraag.</span></label>
+          </fieldset>
+        </noscript>
         <div class="ho-knoprij" id="ho-knop-1">
           <button class="ho-knop" type="submit">Offerte aanvragen</button>
           <p class="ho-klein ho-zacht">Of mail Phi direct: <a href="mailto:phi@properaccess.nl">phi@properaccess.nl</a></p>
@@ -52,7 +74,8 @@
       </form>
 
       <div class="na-stap-1" hidden>
-        <form class="ho-kaart ho-kaart--ruim" id="ho-form-2">
+        <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="ho-kaart ho-kaart--ruim" id="ho-form-2">
+          {{ partial "form-post-fields.html" (dict "bron" "offerte-audit" "next" "/offerte-verstuurd/") }}
           <h2 class="ho-h2">Stap 2. Vertel ons meer over je project</h2>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
           <input type="hidden" name="fase" value="aanvulling">

@@ -36,7 +36,8 @@
         <div class="hp-contact__form-card">
           <h3 class="hp-heading-md" style="margin-bottom: 0.5rem;">{{ cond $en "Want to talk it through?" "Wil je even sparren?" }}</h3>
           <p class="hp-contact__form-sub">{{ cond $en "Send us the URL of your organisation. We will email you our view on what needs to be done." "Stuur ons de URL van je organisatie. We mailen je onze visie op wat er moet gebeuren." }}</p>
-          <form class="hp-form" novalidate onsubmit="event.preventDefault(); paFormSubmit(this, { bron: '{{ cond $en "contactformulier-en" "contactformulier" }}', successMessage: '{{ if $en }}Sent! We will email you our view within {{ partial "feit.html" "reactietermijn" }}.{{ else }}Verstuurd! We mailen je binnen {{ partial "feit.html" "reactietermijn" }} onze visie.{{ end }}' });">
+          <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="hp-form" novalidate onsubmit="event.preventDefault(); paFormSubmit(this, { bron: '{{ cond $en "contactformulier-en" "contactformulier" }}', successMessage: '{{ if $en }}Sent! We will email you our view within {{ partial "feit.html" "reactietermijn" }}.{{ else }}Verstuurd! We mailen je binnen {{ partial "feit.html" "reactietermijn" }} onze visie.{{ end }}' });">
+            {{ partial "form-post-fields.html" (dict "bron" (cond $en "contactformulier-en" "contactformulier") "next" (cond $en "/en/message-sent/" "/bericht-verstuurd/")) }}
             <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
             <div class="hp-form__field">
               <label class="hp-form__label" for="split-name">{{ cond $en "Name" "Naam" }}</label>
