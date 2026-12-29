@@ -32,6 +32,10 @@ Only use a table for data. A table used to arrange text on the page is announced
 - A table that continues on the next page is two tables in the structure. According to [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/toegankelijke-pdf-tabellen/) that is not helpful: a table that continues should be tagged as one table. In our test set of 33 documents: 2 of the 55 tables.
 - The table is inside a paragraph tag. According to [documenten-en-toegankelijkheid.nl](https://documenten-en-toegankelijkheid.nl/toegankelijke-pdf-tabellen/) that is not correct, and it happens regularly with tables from InDesign. In our test set, all 6 cases are in one document, made with InDesign.
 - A table only serves to put text side by side. A screen reader announces a table while there is no data.
+- A row has fewer cells than the other rows, for example a title row or an intermediate row in one cell. A cell can then fall under the wrong column header. In our test set of 694 PDFs we could read 670 documents. In those, 292 of the 3,975 tables have a row with fewer cells. They all have tags from the program the PDF was made with. One table is missing 325 cells.
+- To the eye the table has dozens of rows, but the tags contain one row. Each cell contains the values of all rows below each other.
+- Each cell is a separate paragraph, without a table around it. You hear separate words and numbers, without a column header. We see this after text recognition and automatic tagging, but also in a PDF that Word tagged itself. In a report from Word with 14 tables, 9 were tagged this way.
+- Two tables are tagged as one table, with a row of one cell at the top. The column headers are then wrong or missing.
 
 ## Where you fix it
 

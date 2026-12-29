@@ -18,7 +18,7 @@ Tekst heeft genoeg contrast met de achtergrond nodig, en informatie mag nooit al
 
 Tekst heeft genoeg contrast met de achtergrond, en informatie zit nooit alleen in kleur. In een grafiek met een legenda die alleen op kleur werkt, valt de hele grafiek weg voor wie kleuren niet onderscheidt.
 
-De kleur van tekst is in een PDF een toestand van de tekenopdracht en de achtergrond is een vorm die eerder is getekend. Wie contrast wil meten, moet de pagina dus tekenen. Onze controle doet dat, en meet per tekstkleur het contrast tegen wat eronder staat. De eis is 4,5 op 1, en 3 op 1 als alle tekst in die kleur 18 punt of groter is. Tekst in een afbeelding meet hij niet, en hij leest de eerste 12 pagina's. Het kleurscherm in de editor stelt een betere kleur voor en houdt 4,5 op 1 aan voor alle tekst. Of een grafiek alleen op kleur werkt en of lijnen en vlakken genoeg contrast hebben, kijk je zelf na.
+De kleur van tekst is in een PDF een toestand van de tekenopdracht en de achtergrond is een vorm die eerder is getekend. Wie contrast wil meten, moet de pagina dus tekenen. Onze controle doet dat, op alle pagina's, en meet per plek het contrast van de tekst tegen wat eronder staat. De eis is 4,5 op 1, en 3 op 1 voor tekst van 18 punt of groter. Tekst in een afbeelding meet hij niet. In de PDF met de originele opmaak geeft onze tool tekst met te weinig contrast een andere kleur. Op een gescande pagina zijn de letters pixels. Daar teken je in de editor een kader en kies je een kleur voor de letters, zie [Tekstkleur op een scan aanpassen](/blog/tekstkleur-op-een-scan-aanpassen/). Of een grafiek alleen op kleur werkt en of lijnen en vlakken genoeg contrast hebben, kijk je zelf na.
 
 ## Wat er vaak misgaat
 
