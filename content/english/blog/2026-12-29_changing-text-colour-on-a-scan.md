@@ -31,15 +31,15 @@ If the text is real text in the PDF, read [Colour and contrast in an accessible 
 
 2.  Mark the frame. Drag with the mouse over the page, or fill in the four measurements under **Frame in millimetres**: **From the left**, **From the top**, **Width** and **Height**. You measure from the top left corner of the page.
 
-    ![The dialog Text colour in a frame, page 1, with a sample scan. A blue frame sits just around the white letters Sign up before 1 March, inside the light green bar.](/images/blog/tekstkleur-scan-kader-en.webp)
+    ![The dialog Text colour in a frame, page 1, with a sample scan. A blue frame sits just around the light yellow letters Sign up before 1 March, inside the light green bar.](/images/blog/tekstkleur-scan-kader-en.webp)
 
 3.  Under **Colour of the letters**, choose the **Suggestion from the tool**, **Black**, **White** or **Your own colour**. You type your own colour as a hex code, for example #3A7D44.
 
-    ![The fields under Frame in millimetres: from the left 20, from the top 47, width 170 and height 21. Below them Colour of the letters, with Suggestion from the tool (#3b3f39) selected.](/images/blog/tekstkleur-scan-kleur-en.webp)
+    ![The fields under Frame in millimetres: from the left 20, from the top 47, width 170 and height 21. Below them Colour of the letters, with Suggestion from the tool (#453d00) selected.](/images/blog/tekstkleur-scan-kleur-en.webp)
 
 4.  Look at **Preview of the colour**. It shows the frame **Now** next to the frame **With the new colour**, with the contrast below in text. Every change to the frame or the colour gives a new preview.
 
-    ![Preview of the colour. On the left under Now, white letters on light green; on the right under With the new colour, dark letters on the same green. Below: Contrast 2.2:1 becomes 4.9:1, requirement 4.5:1. The colour #3b3f39 meets the requirement.](/images/blog/tekstkleur-scan-voorbeeld-en.webp)
+    ![Preview of the colour. On the left under Now, light yellow letters on light green; on the right under With the new colour, dark brown letters on the same green. Below: Contrast 1.8:1 becomes 5.0:1, requirement 4.5:1. The colour #453d00 meets the requirement.](/images/blog/tekstkleur-scan-voorbeeld-en.webp)
 
 5.  Choose **Save**. The frame then appears under **Frames on this page**. With **Remove** you undo it.
 

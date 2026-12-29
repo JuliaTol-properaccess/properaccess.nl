@@ -31,15 +31,15 @@ Staat de tekst als echte tekst in de PDF, lees dan [Kleur en contrast in een toe
 
 2.  Geef het kader aan. Sleep met de muis over de pagina, of vul bij **Kader in millimeters** de vier maten in: **Van links**, **Van boven**, **Breedte** en **Hoogte**. Je meet vanaf de linkerbovenhoek van de pagina.
 
-    ![Het venster Tekstkleur in een kader, pagina 1, met een voorbeeldscan. Een blauw kader staat net om de witte letters Inschrijven kan tot 1 maart, binnen de lichtgroene balk.](/images/blog/tekstkleur-scan-kader-nl.webp)
+    ![Het venster Tekstkleur in een kader, pagina 1, met een voorbeeldscan. Een blauw kader staat net om de lichtgele letters Inschrijven kan tot 1 maart, binnen de lichtgroene balk.](/images/blog/tekstkleur-scan-kader-nl.webp)
 
 3.  Kies bij **Kleur van de letters** het **Voorstel van de tool**, **Zwart**, **Wit** of **Eigen kleur**. Een eigen kleur typ je als hexcode, bijvoorbeeld #3A7D44.
 
-    ![De velden onder Kader in millimeters: van links 20, van boven 47, breedte 170 en hoogte 21. Daaronder Kleur van de letters, met Voorstel van de tool (#3a3f39) gekozen.](/images/blog/tekstkleur-scan-kleur-nl.webp)
+    ![De velden onder Kader in millimeters: van links 20, van boven 47, breedte 170 en hoogte 21. Daaronder Kleur van de letters, met Voorstel van de tool (#453d00) gekozen.](/images/blog/tekstkleur-scan-kleur-nl.webp)
 
 4.  Kijk bij **Voorbeeld van de kleur**. Daar staat het kader **Nu** naast het kader **Met de nieuwe kleur**, met het contrast eronder in tekst. Elke wijziging van het kader of de kleur geeft een nieuw voorbeeld.
 
-    ![Voorbeeld van de kleur. Links bij Nu witte letters op lichtgroen, rechts bij Met de nieuwe kleur donkere letters op hetzelfde groen. Daaronder: Contrast 2,2:1 wordt 4,9:1, eis 4,5:1. De kleur #3a3f39 haalt de eis.](/images/blog/tekstkleur-scan-voorbeeld-nl.webp)
+    ![Voorbeeld van de kleur. Links bij Nu lichtgele letters op lichtgroen, rechts bij Met de nieuwe kleur donkerbruine letters op hetzelfde groen. Daaronder: Contrast 1,8:1 wordt 5,0:1, eis 4,5:1. De kleur #453d00 haalt de eis.](/images/blog/tekstkleur-scan-voorbeeld-nl.webp)
 
 5.  Kies **Bewaren**. Het kader staat dan onder **Kaders op deze pagina**. Met **Weghalen** maak je het ongedaan.
 
