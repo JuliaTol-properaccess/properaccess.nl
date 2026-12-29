@@ -11,7 +11,7 @@ tags:
 description: "Zo geef je de letters op een gescande pagina een andere kleur, zodat ze het contrast van WCAG 1.4.3 halen, en wanneer dat niet werkt."
 ---
 
-In een gescande pagina zijn de letters pixels. De editor van [onze PDF-tool](https://pdf.properaccess.nl/controleren) kan ze daarom niet als tekst een andere kleur geven. Haalt een tekst in een scan het contrast niet, dan geef je een kader aan en kies je een kleur voor de letters daarin.
+In een gescande pagina zijn de letters pixels. De editor van [onze PDF-tool](https://pdf.properaccess.nl/omzetten) kan ze daarom niet als tekst een andere kleur geven. Haalt een tekst in een scan het contrast niet, dan geef je een kader aan en kies je een kleur voor de letters daarin.
 
 **WCAG-succescriterium:** 1.4.3 Contrast (minimum) (AA)
 
