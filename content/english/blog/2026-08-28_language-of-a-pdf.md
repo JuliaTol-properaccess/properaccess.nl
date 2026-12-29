@@ -31,4 +31,8 @@ A wrong language is worse than a missing one, because then it goes wrong and the
 
 Set the language in the source file, and set it separately for a piece of text in another language. In Word you do this under Review, Language; in InDesign the language is in the Character panel.
 
-We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.
+## How to do it in our tool
+
+[Checking a PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren) is free and needs no account.
+
+Word and PowerPoint sometimes set a different language on a heading or a paragraph. That is why, when converting to HTML, all text gets the language of the document. If a paragraph had a different language in your PDF, the editor reports it. If the text really is in that language, you set it back with one button. In the editor you can also choose the language of a paragraph yourself, or of several paragraphs at once.

@@ -33,4 +33,8 @@ Een link hoort in een /Link-tag te staan en een naam te hebben waar een lezer ie
 
 Bladwijzers maakt de export uit je koppen, dus zet die optie aan. Geef elke link een naam die ook los van de zin te begrijpen is, dus niet lees meer.
 
-Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.
+## Zo doe je het in onze tool
+
+[Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
+
+Staat een link in je PDF in een regel met de tag Verwijzing, kies dan in de editor bij die regel **Alinea met link maken**. De regel wordt een alinea met een link. Het adres haalt de tool uit je PDF. Vindt de tool geen adres of meer dan één, dan zegt de editor dat.
