@@ -42,4 +42,4 @@ The tags come from the source file. Export from Word for Windows with Save As PD
 1. Convert the PDF to HTML. If the whole document is a scan, every page gets text recognition. In a document with typed and scanned pages, the tool decides per page. A page with little text, such as a photo, a signature or a cover with only a title, then stays an image.
 2. Check that every scanned page got text, and read the recognised text against the page.
 3. If there is a logo or a QR code in the scan, choose **Take image from the PDF** and **Mark a frame on the page**. Enter the frame in millimetres, or drag with the mouse across the page. The frame becomes an image with its own text alternative. For a QR code, put where the code leads in the text alternative, for example the URL.
-4. Recognised text that falls entirely inside the frame is taken out of the text by the tool. Put that text in the text alternative.
+4. Recognised text that falls entirely inside the frame is taken out of the text by the tool. Put that text in the text alternative. Text that only touches the frame stays. The editor then tells you to check that text yourself.
