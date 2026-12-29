@@ -56,7 +56,7 @@ trust:
 
 faqs:
   - question: "Kan ik met jullie rapport aantonen dat ik voldoe aan het Besluit digitale toegankelijkheid overheid (BDTO)?"
-    answer: "Ja, daar is het rapport voor gemaakt. We onderzoeken volgens WCAG-EM en volgens de richtlijnen van DigiToegankelijk. Het Register van Toegankelijkheidsverklaringen vraagt een goed gedocumenteerde evaluatiemethode: WCAG-EM of gelijkwaardig, en dat geldt voor status A en ook voor status B. De geldende norm is WCAG 2.1 niveau AA; wij toetsen aan WCAG 2.2 als extra service. Je gebruikt het rapport om je toegankelijkheidsverklaring te onderbouwen, en we helpen bij het invullen in de Mijn-omgeving van DigiToegankelijk."
+    answer: "Ja, daar is het rapport voor gemaakt. We onderzoeken volgens WCAG-EM en volgens de richtlijnen van DigiToegankelijk. Het Register van Toegankelijkheidsverklaringen vraagt een goed gedocumenteerde evaluatiemethode: WCAG-EM of gelijkwaardig, en dat geldt voor status A en ook voor status B. Je gebruikt het rapport om je toegankelijkheidsverklaring te onderbouwen, en we helpen bij het invullen in de Mijn-omgeving van DigiToegankelijk."
   - question: "Kunnen jullie helpen bij het opstellen of actualiseren van een toegankelijkheidsverklaring?"
     answer: "Zeker. Na de audit helpen we je bij het opstellen van een correcte en actuele toegankelijkheidsverklaring, conform het format van toegankelijkheidsverklaring.nl. We begeleiden je ook in de Mijn-omgeving van DigiToegankelijk en bij het verwerken van feedback via DIP."
   - question: "Kunnen jullie ook apps en intranetten toetsen?"
@@ -69,12 +69,22 @@ faqs:
     answer: "Je krijgt een presentatie van het rapport aan je team. Vragen daarna, ook weken of maanden later, stel je met een [strippenkaart](/strippenkaart/): één strip is één vraag over één onderwerp. We voeren hercontroles uit op punten die zijn aangepast. En als je doorlopende ondersteuning wilt: we bieden ook abonnementen aan voor organisaties die structureel willen borgen."
   - question: "Wie doet het werk?"
     answer: "Een senior auditor voert het onderzoek uit en een tweede auditor doet de interne review. Zodra je je rapport hebt, heb je rechtstreeks toegang tot de auditor voor inhoudelijke vragen. Die vragen lopen via een strippenkaart. In de fase daarvoor is een relatiebeheerder je aanspreekpunt."
+  - question: "Wat is het BDTO en aan welke norm moet je voldoen?"
+    answer: "Het Besluit digitale toegankelijkheid overheid (BDTO) komt uit de Europese richtlijn (EU) 2016/2102 voor de websites en apps van de overheid. Je toetst aan de Europese norm EN 301 549. De versie die nu juridisch geldt, V3.2.1, gaat uit van WCAG 2.1 op niveau A en AA: samen 50 succescriteria. Versie V4.1.1 is in september 2026 verschenen en gaat uit van WCAG 2.2. Die versie is nog niet aangewezen in het Publicatieblad van de EU. Wij toetsen al aan WCAG 2.2, als extra boven de geldende norm."
+  - question: "Hoe vaak moet je je toegankelijkheidsverklaring bijwerken?"
+    answer: "Heeft je verklaring status A of B, dan werk je hem minstens één keer per jaar bij. In die update moet vooruitgang zichtbaar zijn."
+  - question: "Wie houdt toezicht op het BDTO?"
+    answer: "Er is geen toezichthouder op het BDTO. Volgens de nota van toelichting \"gaat dit besluit uit van vertrouwen in overheidsinstanties en verantwoording via de reguliere (interbestuurlijke) lijnen\". Die toelichting staat in Staatsblad 2018, 141. Logius beheert DigiToegankelijk en het Register van Toegankelijkheidsverklaringen, maar houdt geen toezicht."
   - question: "Voor welke overheidsorganisaties doen jullie toegankelijkheidsonderzoek?"
     answer: "Voor elke organisatie die onder het Besluit digitale toegankelijkheid overheid (BDTO) valt. Dat zijn er veel meer dan de gemeenten alleen: ook provincies, waterschappen, ministeries, uitvoeringsorganisaties, zelfstandige bestuursorganen, veiligheidsregio's, omgevingsdiensten en gemeenschappelijke regelingen. Of een instelling eronder valt, hangt af van hoe ze is opgericht en gefinancierd, en niet van de vraag of ze een publieke taak uitvoert. Twijfel je, dan kijken we in de kennismaking met je mee."
   - question: "Welk bureau kan een toegankelijkheidsonderzoek uitvoeren voor een overheidswebsite?"
     answer: "Bij Proper Access onderzoeken we de website van elke organisatie die onder het BDTO valt. We werken volgens WCAG-EM en leveren het rapport in de vorm die het Register vraagt, zodat je het direct als onderbouwing kunt gebruiken. Een onderzoek start vanaf circa {{< feit prijzen.audit.eenvoudig >}} en duurt 3 tot 5 weken."
   - question: "Welke partij doet onafhankelijk toegankelijkheidsonderzoek voor de digitale dienstverlening van een overheidsorganisatie?"
     answer: "Bij Proper Access onderzoeken we websites, apps, intranetten en portalen van gemeenten, provincies, ministeries en uitvoeringsorganisaties volgens WCAG-EM. Het Register van Toegankelijkheidsverklaringen vraagt een goed gedocumenteerde evaluatiemethode: WCAG-EM of gelijkwaardig. We bouwen en beheren zelf geen websites, dus we keuren nooit ons eigen werk. Opdrachtgevers zijn onder meer de provincies Noord- en Zuid-Holland en de gemeenten Amersfoort, Alkmaar en 's-Hertogenbosch."
+faq_cta:
+  tekst: "Staat je verklaring op C, D of E, of verloopt je rapport binnen een jaar?"
+  label: "Vraag een offerte aan voor een onderzoek"
+  link: "/offerte-wcag-onderzoek/"
 paginanav:
   - label: "Werkwijze"
     id: "werkwijze"
@@ -110,17 +120,17 @@ valt en waaraan een auditor het afmeet, staat op onze pagina over
 {{< section-cards columns="3" bg="light" title="Wat betekent dit voor je toegankelijkheidsverklaring?" id="verklaring" >}}
 {{< section-card title="Vijf statussen in het Register" >}}
 
-- **A:** je voldoet volledig
-- **B:** je voldoet gedeeltelijk
-- **C:** het onderzoek loopt of er zijn eerste maatregelen genomen
-- **D:** je voldoet niet
-- **E:** er is geen eigenaar
+- **A:** compleet onderzoek, en je voldoet aan alle eisen
+- **B:** compleet onderzoek, maar je voldoet nog niet aan alle eisen. Je voldoet aan de wet als je maatregelen beschrijft en elk jaar verbetert.
+- **C:** nog geen onderzoek, maar de site wordt binnen 6 maanden onderzocht of opgeheven. Dat voldoet aan de wet, maximaal 6 maanden vanaf publicatie. Daarna wordt het automatisch D.
+- **D:** wel een verklaring, maar geen onderzoek en niets gepland binnen 6 maanden. Je voldoet niet aan de wet.
+- **E:** er is geen verklaring
 
 {{< /section-card >}}
 {{< section-card title="Een rapport vervalt na 36 maanden" >}}
 
-Zodra het oudste deelonderzoek die leeftijd bereikt, verdwijnt de onderbouwing en zakt je
-status. Organisaties komen daarom bij ons terug voordat die termijn verstrijkt, en niet pas als
+Zodra het oudste deelonderzoek die leeftijd bereikt, verdwijnt de onderbouwing en krijgt je
+verklaring automatisch status D. Organisaties komen daarom bij ons terug voordat die termijn verstrijkt, en niet pas als
 het dashboard rood kleurt.
 
 {{< /section-card >}}
@@ -185,6 +195,6 @@ redactie-laag, dus een contentaudit op zichzelf levert je een halve onderbouwing
 Proper Access bouwt en beheert zelf geen websites. Er is dus geen situatie waarin we ons eigen
 werk beoordelen, en geen belang bij een gunstige uitkomst. Voor een overheidsorganisatie is dat
 niet alleen prettig, het is ook wat een auditrapport bruikbaar maakt als bewijs richting
-toezicht en gemeenteraad.
+bestuur en gemeenteraad.
 
 {{< /section-full >}}
