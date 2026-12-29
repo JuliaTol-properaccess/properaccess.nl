@@ -51,11 +51,12 @@
           hoe sneller we je kunnen helpen. Velden met een sterretje zijn verplicht.
         </p>
 
-        <form
+        <form method="post" action="{{ site.Params.form_submit_endpoint }}"
           id="klacht-form"
           class="hp-form klacht__form"
           novalidate
           onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'klacht', successMessage: 'Bedankt, je klacht is binnen. Je krijgt binnen 2 werkdagen een persoonlijke bevestiging van ons.' });">
+          {{ partial "form-post-fields.html" (dict "bron" "klacht" "next" "/bericht-verstuurd/") }}
 
           <!-- Honeypot tegen bots, niet zichtbaar voor bezoekers -->
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"

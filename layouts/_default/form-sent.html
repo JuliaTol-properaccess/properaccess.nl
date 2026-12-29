@@ -1,0 +1,9 @@
+{{/* Bedankpagina na een formulierpost zonder JavaScript. Titel en tekst staan in de content. */}}
+{{ define "main" }}
+<section class="section">
+  <div class="hp-container" style="max-width: 40rem;">
+    <h1 class="hp-heading-lg">{{ .Title }}</h1>
+    {{ with .Content }}<div class="content">{{ . }}</div>{{ end }}
+  </div>
+</section>
+{{ end }}

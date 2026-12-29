@@ -30,7 +30,8 @@
         <li id="ho-stap-3" class="ho-voortgang__stap">step 3 · optional<span class="ho-voortgang__klaar" hidden><span aria-hidden="true"> ✓</span><span class="sr-only"> (done)</span></span></li>
       </ol>
 
-      <form class="ho-kaart" id="ho-form-1">
+      <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="ho-kaart" id="ho-form-1">
+        {{ partial "form-post-fields.html" (dict "bron" "offerte-audit" "next" "/en/quote-sent/") }}
         <h2 class="ho-h2">Step 1. Your details</h2>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
         <input type="hidden" name="fase" value="aanvraag">
@@ -46,6 +47,24 @@
             <input class="ho-invoer" id="ho-email" name="email" type="email" autocomplete="email" required>
           </div>
         </div>
+        {{/* Zonder JavaScript blijft stap 2 verborgen; zie diensten/offerte.html. */}}
+        <noscript>
+          <div class="ho-veld">
+            <label for="ho-url-zonder-js">Your website address</label>
+            <input class="ho-invoer ho-invoer--mono" id="ho-url-zonder-js" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourwebsite.com">
+          </div>
+          <fieldset class="ho-groep">
+            <legend>What would you like us to audit?</legend>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Weet ik niet, denk met me mee" checked> I don't know yet, help me choose</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Volledige audit, content en techniek"> Full audit, content and technology</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Alleen content"> Content only</label>
+            <label class="ho-keuze"><input type="radio" name="soort" value="Alleen techniek"> Technology only</label>
+          </fieldset>
+          <fieldset class="ho-groep">
+            <legend>Extras</legend>
+            <label class="ho-keuze ho-keuze--lang"><input type="checkbox" name="strippenkaart" value="ja"> <span>Help from an auditor while your team fixes the issues. Through accessibility credits: {{ partial "feit.html" "prijzen.strippenkaart.per_vraag_10" }} per question.</span></label>
+          </fieldset>
+        </noscript>
         <div class="ho-knoprij" id="ho-knop-1">
           <button class="ho-knop" type="submit">Request a quote</button>
           <p class="ho-klein ho-zacht">Or email Phi directly: <a href="mailto:phi@properaccess.nl">phi@properaccess.nl</a></p>
@@ -54,7 +73,8 @@
       </form>
 
       <div class="na-stap-1" hidden>
-        <form class="ho-kaart ho-kaart--ruim" id="ho-form-2">
+        <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="ho-kaart ho-kaart--ruim" id="ho-form-2">
+          {{ partial "form-post-fields.html" (dict "bron" "offerte-audit" "next" "/en/quote-sent/") }}
           <h2 class="ho-h2">Step 2. Tell us more about your project</h2>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
           <input type="hidden" name="fase" value="aanvulling">

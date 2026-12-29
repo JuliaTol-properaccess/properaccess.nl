@@ -321,7 +321,8 @@
     </div>
 
     <div class="ecx-formcard">
-      <form id="ecx-offerte-form" class="ecx-form" novalidate>
+      <form method="post" action="{{ site.Params.form_submit_endpoint }}" id="ecx-offerte-form" class="ecx-form" novalidate>
+        {{ partial "form-post-fields.html" (dict "bron" "offerte-ecommerce" "next" "/offerte-verstuurd/") }}
         <input type="hidden" name="_subject" value="Offerte-aanvraag e-commerce pagina">
         <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
         <div class="ecx-field">

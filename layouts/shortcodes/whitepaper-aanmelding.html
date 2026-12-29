@@ -44,7 +44,8 @@
       </ul>
     </div>
     <div class="wpa__kaart">
-      <form class="wpa__form" novalidate data-wpa-form data-bron="{{ $bron }}" data-pdf="{{ $pdf }}">
+      <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="wpa__form" novalidate data-wpa-form data-bron="{{ $bron }}" data-pdf="{{ $pdf }}">
+        {{ partial "form-post-fields.html" (dict "bron" $bron "next" "/whitepaper-downloaden/") }}
         {{/* Honeypot. Geen aria-hidden: display:none verbergt hem al, en de Radar meldt aria-hidden op een veld als fout. */}}
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
         <div class="hp-form__field">
