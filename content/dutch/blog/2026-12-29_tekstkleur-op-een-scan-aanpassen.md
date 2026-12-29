@@ -43,7 +43,9 @@ Staat de tekst als echte tekst in de PDF, lees dan [Kleur en contrast in een toe
 
 5.  Kies **Bewaren**. Het kader staat dan onder **Kaders op deze pagina**. Met **Weghalen** maak je het ongedaan.
 
-Het voorstel van de tool is zwart of wit als de letters geen kleur hebben. Hebben ze wel een kleur, zoals groen, dan houdt het voorstel die tint en maakt het de kleur donkerder of lichter tot het contrast genoeg is. Lukt dat niet, dan wordt het zwart of wit.
+De tool meet eerst de kleur van de letters op de scan. Hebben ze een kleur, zoals groen, dan houdt het voorstel die tint en maakt het de kleur donkerder of lichter tot het contrast genoeg is. Lukt dat niet, dan wordt het zwart of wit. Zijn de letters wit, grijs of zwart zonder tint, dan is het voorstel zwart of wit. Vindt de tool geen letters in het kader, dan doet hij geen voorstel.
+
+Op een scan kunnen witte letters een lichte tint van het vlak eromheen hebben. De tool ziet dan een kleur. Bij witte letters op een lichtgroene balk stelde de tool bijvoorbeeld donker grijsgroen voor (#3a3f39). Wil je zwart of wit, kies dan **Zwart** of **Wit**.
 
 Haalt een gekozen kleur 4,5 op 1 niet, dan staat dat in het voorbeeld en weigert **Bewaren** de kleur met een melding.
 
@@ -63,9 +65,9 @@ Staat de tekst schuin in een vlak, dan kan een rechthoek deels buiten dat vlak u
 
 ## Wat je in de export ziet
 
-In de PDF met de originele opmaak hebben de letters in het kader de nieuwe kleur. Het beeld van de scan zelf blijft zoals het was: de tool zet het herkleurde deel als los beeld over de scan. Een afbeelding in de HTML die uit dat deel van de pagina komt, heeft de nieuwe kleur ook.
+In de PDF met de originele opmaak hebben de letters in het kader de nieuwe kleur. Het beeld van de scan zelf blijft zoals het was: de tool zet het herkleurde deel als los beeld over de scan. Die PDF kan de tool alleen maken als hij tekst in de scan heeft herkend, of als je een deel van de scan als afbeelding hebt aangewezen. Is dat niet zo, dan meldt het venster Exporteren dat deze PDF niet kan, en staat de nieuwe kleur in geen enkele export. Wijs het deel van de scan met de tekst aan als afbeelding, dan kan de PDF met de originele opmaak wel, en heeft die afbeelding in de HTML en in de PDF met een nieuwe opmaak ook de nieuwe kleur.
 
-Het venster Exporteren noemt per kader het contrast voor en na. Kreeg een kader geen nieuwe kleur, dan staat daar waarom.
+Kan de tool de PDF met de originele opmaak maken, dan noemt het venster Exporteren per kader het contrast voor en na. Kreeg een kader geen nieuwe kleur, dan staat daar waarom.
 
 {{< notice "info" >}}
 
