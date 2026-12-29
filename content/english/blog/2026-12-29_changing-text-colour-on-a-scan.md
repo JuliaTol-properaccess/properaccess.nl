@@ -19,14 +19,28 @@ In a scanned page the letters are pixels. The editor of [our PDF tool](https://p
 
 It fits text on a plain area, such as white letters on a light green bar. Only the letters change. The area and the background keep their colour.
 
-The requirement is 4.5 to 1 (WCAG 1.4.3 Contrast (Minimum)). In a scan the tool does not know the letter size, so the lower requirement for large text does not apply here.
+The requirement is 4.5 to 1. Read more in [what WCAG 1.4.3 Contrast (Minimum) means](/en/blog/wcag-1-4-3-contrast-minimum/). In a scan the tool does not know the letter size, so the lower requirement for large text does not apply here.
+
+If the text is real text in the PDF, read [Colour and contrast in an accessible PDF](/en/blog/colour-and-contrast-in-a-pdf/).
 
 ## Making a frame with another text colour
 
 1.  Choose **More options** in the toolbar and then **Text colour in a frame…**. Under **Page**, choose the page with the scan. This choice is only in the menu when the document has a scanned page.
+
+    ![The editor with the scanned page on the left and the lines on the right. The More options menu is open and the choice Text colour in a frame… has focus.](/images/blog/tekstkleur-scan-menu-en.webp)
+
 2.  Mark the frame. Drag with the mouse over the page, or fill in the four measurements under **Frame in millimetres**: **From the left**, **From the top**, **Width** and **Height**. You measure from the top left corner of the page.
+
+    ![The dialog Text colour in a frame, page 1, with a sample scan. A blue frame sits just around the white letters Sign up before 1 March, inside the light green bar.](/images/blog/tekstkleur-scan-kader-en.webp)
+
 3.  Under **Colour of the letters**, choose the **Suggestion from the tool**, **Black**, **White** or **Your own colour**. You type your own colour as a hex code, for example #3A7D44.
+
+    ![The fields under Frame in millimetres: from the left 20, from the top 47, width 170 and height 21. Below them Colour of the letters, with Suggestion from the tool (#3b3f39) selected.](/images/blog/tekstkleur-scan-kleur-en.webp)
+
 4.  Look at **Preview of the colour**. It shows the frame **Now** next to the frame **With the new colour**, with the contrast below in text. Every change to the frame or the colour gives a new preview.
+
+    ![Preview of the colour. On the left under Now, white letters on light green; on the right under With the new colour, dark letters on the same green. Below: Contrast 2.2:1 becomes 4.9:1, requirement 4.5:1. The colour #3b3f39 meets the requirement.](/images/blog/tekstkleur-scan-voorbeeld-en.webp)
+
 5.  Choose **Save**. The frame then appears under **Frames on this page**. With **Remove** you undo it.
 
 The suggestion from the tool is black or white if the letters have no colour. If they do have a colour, such as green, the suggestion keeps that hue and makes the colour darker or lighter until the contrast is enough. If that does not work, it becomes black or white.
@@ -59,6 +73,6 @@ The Export dialog lists the contrast before and after for each frame. If a frame
 
 The tool only measures the frames you mark. If there is text with too little contrast elsewhere in the scan, you make a frame for that as well.
 
-This only solves the contrast. The letters remain pixels, so a screen reader does not read them out.
+This only solves the contrast. The letters remain pixels, so a screen reader does not read them out. How a scanned page gets text is explained in [Tags in an accessible PDF](/en/blog/tags-in-a-pdf/).
 
 {{< /notice >}}

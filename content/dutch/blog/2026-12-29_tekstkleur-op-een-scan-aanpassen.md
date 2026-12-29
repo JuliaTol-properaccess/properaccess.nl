@@ -19,14 +19,28 @@ In een gescande pagina zijn de letters pixels. De editor van [onze PDF-tool](htt
 
 Het past bij tekst op een effen vlak, zoals witte letters op een lichtgroene balk. Alleen de letters veranderen. Het vlak en de achtergrond houden hun kleur.
 
-De eis is 4,5 op 1 (WCAG 1.4.3 Contrast (minimum)). In een scan weet de tool de lettergrootte niet, dus de lagere eis voor grote tekst geldt hier niet.
+De eis is 4,5 op 1. Lees meer in [wat WCAG 1.4.3 Contrast (minimum) betekent](/blog/sc-1-4-3-wat-betekent-contrast-minimum/). In een scan weet de tool de lettergrootte niet, dus de lagere eis voor grote tekst geldt hier niet.
+
+Staat de tekst als echte tekst in de PDF, lees dan [Kleur en contrast in een toegankelijke PDF](/blog/kleur-en-contrast-in-een-pdf/).
 
 ## Een kader met een andere tekstkleur maken
 
 1.  Kies **Meer opties** in de werkbalk en dan **Tekstkleur in een kader…**. Kies bij **Pagina** de pagina met de scan. Deze keuze staat alleen in het menu als het document een gescande pagina heeft.
+
+    ![De editor met links de gescande pagina en rechts de regels. Het menu Meer opties is open en de keuze Tekstkleur in een kader… heeft de focus.](/images/blog/tekstkleur-scan-menu-nl.webp)
+
 2.  Geef het kader aan. Sleep met de muis over de pagina, of vul bij **Kader in millimeters** de vier maten in: **Van links**, **Van boven**, **Breedte** en **Hoogte**. Je meet vanaf de linkerbovenhoek van de pagina.
+
+    ![Het venster Tekstkleur in een kader, pagina 1, met een voorbeeldscan. Een blauw kader staat net om de witte letters Inschrijven kan tot 1 maart, binnen de lichtgroene balk.](/images/blog/tekstkleur-scan-kader-nl.webp)
+
 3.  Kies bij **Kleur van de letters** het **Voorstel van de tool**, **Zwart**, **Wit** of **Eigen kleur**. Een eigen kleur typ je als hexcode, bijvoorbeeld #3A7D44.
+
+    ![De velden onder Kader in millimeters: van links 20, van boven 47, breedte 170 en hoogte 21. Daaronder Kleur van de letters, met Voorstel van de tool (#3a3f39) gekozen.](/images/blog/tekstkleur-scan-kleur-nl.webp)
+
 4.  Kijk bij **Voorbeeld van de kleur**. Daar staat het kader **Nu** naast het kader **Met de nieuwe kleur**, met het contrast eronder in tekst. Elke wijziging van het kader of de kleur geeft een nieuw voorbeeld.
+
+    ![Voorbeeld van de kleur. Links bij Nu witte letters op lichtgroen, rechts bij Met de nieuwe kleur donkere letters op hetzelfde groen. Daaronder: Contrast 2,2:1 wordt 4,9:1, eis 4,5:1. De kleur #3a3f39 haalt de eis.](/images/blog/tekstkleur-scan-voorbeeld-nl.webp)
+
 5.  Kies **Bewaren**. Het kader staat dan onder **Kaders op deze pagina**. Met **Weghalen** maak je het ongedaan.
 
 Het voorstel van de tool is zwart of wit als de letters geen kleur hebben. Hebben ze wel een kleur, zoals groen, dan houdt het voorstel die tint en maakt het de kleur donkerder of lichter tot het contrast genoeg is. Lukt dat niet, dan wordt het zwart of wit.
@@ -59,6 +73,6 @@ Het venster Exporteren noemt per kader het contrast voor en na. Kreeg een kader 
 
 De tool meet alleen de kaders die je aangeeft. Staat er elders in de scan tekst met te weinig contrast, dan maak je daar ook een kader voor.
 
-Dit lost alleen het contrast op. De letters blijven pixels, dus een schermlezer leest ze niet voor.
+Dit lost alleen het contrast op. De letters blijven pixels, dus een schermlezer leest ze niet voor. Hoe een gescande pagina tekst krijgt, lees je in [Tags in een toegankelijke PDF](/blog/tags-in-een-pdf/).
 
 {{< /notice >}}
