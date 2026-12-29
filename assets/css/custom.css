@@ -23427,6 +23427,16 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 1.5rem;
 }
 
+.bb__status:not(:empty) {
+  margin: 1rem 0 0;
+  font-weight: 700;
+}
+
+.bb__knop[aria-disabled="true"] {
+  cursor: progress;
+  opacity: 0.75;
+}
+
 .bb__knop {
   font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
   font-size: 1rem;
