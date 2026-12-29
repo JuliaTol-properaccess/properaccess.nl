@@ -11,7 +11,7 @@ tags:
 description: "How to give the letters on a scanned page another colour so that they meet the contrast of WCAG 1.4.3, and when that does not work."
 ---
 
-In a scanned page the letters are pixels. The editor of [our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren) therefore cannot give them another colour as text. If text in a scan does not meet the contrast, you mark a frame and choose a colour for the letters in it.
+In a scanned page the letters are pixels. The editor of [our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/omzetten) therefore cannot give them another colour as text. If text in a scan does not meet the contrast, you mark a frame and choose a colour for the letters in it.
 
 **WCAG success criterion:** 1.4.3 Contrast (Minimum) (AA)
 
