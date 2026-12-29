@@ -1,0 +1,64 @@
+---
+title: "Changing the text colour on a scanned page"
+date: 2026-12-29
+slug: "changing-text-colour-on-a-scan"
+categories:
+  - "pdf"
+tags:
+  - "pdf"
+  - "contrast"
+  - "scan"
+description: "How to give the letters on a scanned page another colour so that they meet the contrast of WCAG 1.4.3, and when that does not work."
+---
+
+In a scanned page the letters are pixels. The editor of [our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren) therefore cannot give them another colour as text. If text in a scan does not meet the contrast, you mark a frame and choose a colour for the letters in it.
+
+**WCAG success criterion:** 1.4.3 Contrast (Minimum) (AA)
+
+## When this fits
+
+It fits text on a plain area, such as white letters on a light green bar. Only the letters change. The area and the background keep their colour.
+
+The requirement is 4.5 to 1 (WCAG 1.4.3 Contrast (Minimum)). In a scan the tool does not know the letter size, so the lower requirement for large text does not apply here.
+
+## Making a frame with another text colour
+
+1.  Choose **More options** in the toolbar and then **Text colour in a frame…**. Under **Page**, choose the page with the scan. This choice is only in the menu when the document has a scanned page.
+2.  Mark the frame. Drag with the mouse over the page, or fill in the four measurements under **Frame in millimetres**: **From the left**, **From the top**, **Width** and **Height**. You measure from the top left corner of the page.
+3.  Under **Colour of the letters**, choose the **Suggestion from the tool**, **Black**, **White** or **Your own colour**. You type your own colour as a hex code, for example #3A7D44.
+4.  Look at **Preview of the colour**. It shows the frame **Now** next to the frame **With the new colour**, with the contrast below in text. Every change to the frame or the colour gives a new preview.
+5.  Choose **Save**. The frame then appears under **Frames on this page**. With **Remove** you undo it.
+
+The suggestion from the tool is black or white if the letters have no colour. If they do have a colour, such as green, the suggestion keeps that hue and makes the colour darker or lighter until the contrast is enough. If that does not work, it becomes black or white.
+
+If a chosen colour does not reach 4.5 to 1, the preview says so and **Save** refuses the colour with a message.
+
+## Drawing the frame
+
+Draw the frame just around the letters, inside the coloured area. If a letter touches the edge of the frame, that letter also gets the new colour. A shape that runs along a large part of the edge, such as paper or a speech bubble, stays as it is. Check in the preview that every letter has changed colour.
+
+If the text slopes inside an area, a rectangle can end up partly outside that area. Paper that touches the edge of the frame stays as it is. Check in the preview that only the letters have changed colour and that the area and the paper are the same. If so, you can save the frame. If not, remove the frame and draw it smaller.
+
+## When it does not work
+
+- Text on a photo or a colour gradient. The tool says the background is not plain and changes nothing.
+- A frame with paper around it and a large coloured area in the middle. The tool refuses that frame and changes nothing, because the area would get another colour. Draw the frame smaller, inside the area.
+- A page with more than one image, or an image the tool cannot read. The tool says there is no scan there and changes nothing.
+- A frame without letters. The tool says that no letters were found.
+- A page that is not a scan. For text that is real text in the PDF, the tool adjusts the colour at each place in the PDF in the original layout. What did not work or could not be measured is listed in the Export dialog.
+
+## What you see in the export
+
+In the PDF in the original layout, the letters in the frame have the new colour. The image of the scan itself stays as it was: the tool places the recoloured part over the scan as a separate image. An image in the HTML that comes from that part of the page has the new colour too.
+
+The Export dialog lists the contrast before and after for each frame. If a frame did not get a new colour, it says why.
+
+{{< notice "info" >}}
+
+**Good to know**
+
+The tool only measures the frames you mark. If there is text with too little contrast elsewhere in the scan, you make a frame for that as well.
+
+This only solves the contrast. The letters remain pixels, so a screen reader does not read them out.
+
+{{< /notice >}}
