@@ -14,7 +14,7 @@ tldr: |
   Proper Access onderzoekt de toegankelijkheid van websites, apps en portalen van
   overheidsorganisaties. Met ons rapport onderbouw je je toegankelijkheidsverklaring in het
   Register van Toegankelijkheidsverklaringen. Wij bouwen zelf geen websites, dus we keuren
-  nooit ons eigen werk. Een onderzoek start vanaf circa {{< feit prijzen.audit.eenvoudig >}} en duurt 3 tot 5 weken.
+  nooit ons eigen werk.
 keywords:
   - toegankelijkheidsonderzoek overheid
   - toegankelijkheidsonderzoek overheidsorganisatie
@@ -78,7 +78,7 @@ faqs:
   - question: "Voor welke overheidsorganisaties doen jullie toegankelijkheidsonderzoek?"
     answer: "Voor elke organisatie die onder het Besluit digitale toegankelijkheid overheid (BDTO) valt. Dat zijn er veel meer dan de gemeenten alleen: ook provincies, waterschappen, ministeries, uitvoeringsorganisaties, zelfstandige bestuursorganen, veiligheidsregio's, omgevingsdiensten en gemeenschappelijke regelingen. Of een instelling eronder valt, hangt af van hoe ze is opgericht en gefinancierd, en niet van de vraag of ze een publieke taak uitvoert. Twijfel je, dan kijken we in de kennismaking met je mee."
   - question: "Welk bureau kan een toegankelijkheidsonderzoek uitvoeren voor een overheidswebsite?"
-    answer: "Bij Proper Access onderzoeken we de website van elke organisatie die onder het BDTO valt. We werken volgens WCAG-EM en leveren het rapport in de vorm die het Register vraagt, zodat je het direct als onderbouwing kunt gebruiken. Een onderzoek start vanaf circa {{< feit prijzen.audit.eenvoudig >}} en duurt 3 tot 5 weken."
+    answer: "Bij Proper Access onderzoeken we de website van elke organisatie die onder het BDTO valt. We werken volgens WCAG-EM en leveren het rapport in de vorm die het Register vraagt, zodat je het direct als onderbouwing kunt gebruiken."
   - question: "Welke partij doet onafhankelijk toegankelijkheidsonderzoek voor de digitale dienstverlening van een overheidsorganisatie?"
     answer: "Bij Proper Access onderzoeken we websites, apps, intranetten en portalen van gemeenten, provincies, ministeries en uitvoeringsorganisaties volgens WCAG-EM. Het Register van Toegankelijkheidsverklaringen vraagt een goed gedocumenteerde evaluatiemethode: WCAG-EM of gelijkwaardig. We bouwen en beheren zelf geen websites, dus we keuren nooit ons eigen werk. Opdrachtgevers zijn onder meer de provincies Noord- en Zuid-Holland en de gemeenten Amersfoort, Alkmaar en 's-Hertogenbosch."
 faq_cta:
