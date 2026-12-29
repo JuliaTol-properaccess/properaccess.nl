@@ -23159,6 +23159,7 @@ pre.chroma {
 }
 
 .bc-result { margin-top: 3rem; }
+.bc-result__title { margin-bottom: 0.75rem; }
 .bc-result__title:focus { outline: none; }
 .bc-result__title:focus-visible { outline: 3px solid #A30D4B; outline-offset: 3px; }
 .bc-result__summary { font-size: 1.25rem; max-width: 40rem; }
