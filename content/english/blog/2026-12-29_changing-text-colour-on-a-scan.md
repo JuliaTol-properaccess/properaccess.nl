@@ -43,7 +43,9 @@ If the text is real text in the PDF, read [Colour and contrast in an accessible 
 
 5.  Choose **Save**. The frame then appears under **Frames on this page**. With **Remove** you undo it.
 
-The suggestion from the tool is black or white if the letters have no colour. If they do have a colour, such as green, the suggestion keeps that hue and makes the colour darker or lighter until the contrast is enough. If that does not work, it becomes black or white.
+The tool first measures the colour of the letters on the scan. If they have a colour, such as green, the suggestion keeps that hue and makes the colour darker or lighter until the contrast is enough. If that does not work, it becomes black or white. If the letters are white, grey or black without a tint, the suggestion is black or white. If the tool finds no letters in the frame, it makes no suggestion.
+
+On a scan, white letters can have a light tint of the area around them. The tool then sees a colour. For white letters on a light green bar, for example, the tool suggested a dark grey green (#3a3f39). If you want black or white, choose **Black** or **White**.
 
 If a chosen colour does not reach 4.5 to 1, the preview says so and **Save** refuses the colour with a message.
 
@@ -63,9 +65,9 @@ If the text slopes inside an area, a rectangle can end up partly outside that ar
 
 ## What you see in the export
 
-In the PDF in the original layout, the letters in the frame have the new colour. The image of the scan itself stays as it was: the tool places the recoloured part over the scan as a separate image. An image in the HTML that comes from that part of the page has the new colour too.
+In the PDF in the original layout, the letters in the frame have the new colour. The image of the scan itself stays as it was: the tool places the recoloured part over the scan as a separate image. The tool can only make that PDF if it recognised text in the scan, or if you marked part of the scan as an image. If not, the Export dialog says this PDF cannot be made, and the new colour is in none of the exports. Mark the part of the scan with the text as an image; then the PDF in the original layout can be made, and that image also has the new colour in the HTML and in the PDF in a new layout.
 
-The Export dialog lists the contrast before and after for each frame. If a frame did not get a new colour, it says why.
+If the tool can make the PDF in the original layout, the Export dialog lists the contrast before and after for each frame. If a frame did not get a new colour, it says why.
 
 {{< notice "info" >}}
 
