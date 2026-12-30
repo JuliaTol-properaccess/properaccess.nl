@@ -428,6 +428,16 @@
 </section>
 {{ end }}
 
+{{ with .Params.faq_cta }}
+<!-- ─── CTA onder de FAQ ─── -->
+<section class="hp-container py-16">
+  <p class="mb-6">{{ .tekst }}</p>
+  <a class="hp-btn hp-btn--primary" href="{{ .link | relLangURL }}">
+    {{ .label }}
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+  </a>
+</section>
+{{ end }}
 
 <!-- ─── CTA ─── -->
 {{ partial "call-to-action.html" . }}

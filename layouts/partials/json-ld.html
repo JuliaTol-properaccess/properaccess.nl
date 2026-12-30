@@ -566,7 +566,7 @@
       "name": "{{ $faq.question }}",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "{{ partial "feiten-invullen.html" $faq.answer }}"
+        "text": "{{ partial "feiten-invullen.html" $faq.answer | markdownify | plainify | htmlUnescape | strings.TrimSpace }}"
       }
     }
     {{- end }}
