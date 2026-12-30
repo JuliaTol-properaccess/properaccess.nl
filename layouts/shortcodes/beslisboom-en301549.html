@@ -13,6 +13,10 @@
   Pdf van de uitkomst (stap 4): maakPdf() in hetzelfde script, met PDFKit uit
   static/js/vendor/ en Nunito uit static/fonts/pdf/. De pdf is getagd (PDF/UA-1).
   Testpdf's maken: node scripts/beslisboom-pdf.js, daarna verapdf --flavour ua1.
+
+  E-mail vóór de download (stap 5): downloadBlok() in hetzelfde script. Verstuurt via
+  paFormSubmit (js/form-submit.js, in de footer) met bron beslisboom-en301549; de
+  antwoorden gaan mee in het veld "bericht". Het vinkje nieuws_akkoord staat nooit aan.
 */}}
 {{- $id := .Get "id" | default "beslisboom" -}}
 {{- $kop := .Get "kop" | default "2" -}}

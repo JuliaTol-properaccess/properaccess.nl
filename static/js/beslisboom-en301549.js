@@ -556,13 +556,9 @@
         scherm.appendChild(sectie);
       });
 
+      if (pdfBronnen) scherm.appendChild(downloadBlok(m, p));
+
       var knoppen = el('div', { class: 'bb__knoppen' });
-      var status = el('p', { class: 'bb__status', role: 'status' });
-      if (pdfBronnen) {
-        var pdfKnop = el('button', { type: 'button', class: 'bb__knop bb__knop--verder' }, 'Download de uitkomst als pdf');
-        pdfKnop.addEventListener('click', function () { downloadPdf(m, pdfKnop, status); });
-        knoppen.appendChild(pdfKnop);
-      }
       var terug = el('button', { type: 'button', class: 'bb__knop bb__knop--terug' }, 'Antwoorden aanpassen');
       terug.addEventListener('click', function () { toonVraag(p.vragen.length - 1, true); });
       var opnieuw = el('button', { type: 'button', class: 'bb__knop bb__knop--terug' }, 'Opnieuw beginnen');
@@ -570,9 +566,140 @@
       knoppen.appendChild(terug);
       knoppen.appendChild(opnieuw);
       scherm.appendChild(knoppen);
-      scherm.appendChild(status);
 
       focusOp(h);
+    }
+
+    // ─── E-mail vóór de download (stap 5) ───
+    // Eerst een e-mailadres, dan de pdf. Het formulier gaat via paFormSubmit
+    // (static/js/form-submit.js, in de footer) naar de pipedrive-forms-Worker en
+    // het CRM. De antwoorden gaan mee in het veld "bericht": dat veld nemen de
+    // Worker (interne mail) en het CRM (notitie bij de lead) al over, zonder
+    // aanpassing aan een van beide. Het vinkje nieuws_akkoord staat nooit vooraf
+    // aan, net als bij de whitepaper. Na één gelukte inzending blijft de pdf in
+    // dit bezoek beschikbaar zonder opnieuw te versturen, ook na "Antwoorden
+    // aanpassen"; het CRM heeft dan de antwoorden van de eerste keer.
+    var BRON = 'beslisboom-en301549';
+    var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    var ingezonden = false;
+
+    function antwoordenTekst(p) {
+      var regels = ['Antwoorden in de keuzehulp EN 301 549:'];
+      p.vragen.forEach(function (id) {
+        var v = motor.vraag(id);
+        var labels = (antwoorden[id] || []).map(function (aid) {
+          var a = v.antwoorden.filter(function (x) { return x.id === aid; })[0];
+          return a ? motor.vul(a.label, antwoorden) : aid;
+        });
+        regels.push('- ' + motor.vul(v.vraag, antwoorden) + ' ' + labels.join(', '));
+      });
+      return regels.join('\n');
+    }
+
+    function downloadBlok(m, p) {
+      var sectie = el('section', { class: 'bb__download' });
+      sectie.appendChild(kop(kopNiveau + 1, { class: 'bb__groep-kop' }, 'De uitkomst als pdf'));
+      var status = el('p', { class: 'bb__status', role: 'status' });
+
+      function toonKnop(metFocus) {
+        var pdfKnop = el('button', { type: 'button', class: 'bb__knop bb__knop--verder' }, 'Download de uitkomst als pdf');
+        pdfKnop.addEventListener('click', function () { downloadPdf(m, pdfKnop, status); });
+        var knoppen = el('div', { class: 'bb__knoppen' });
+        knoppen.appendChild(pdfKnop);
+        sectie.appendChild(knoppen);
+        sectie.appendChild(status);
+        if (metFocus) pdfKnop.focus();
+        return pdfKnop;
+      }
+
+      if (ingezonden) {
+        toonKnop(false);
+        return sectie;
+      }
+
+      var emailId = basis + '-email';
+      var foutId = emailId + '-fout';
+      var form = el('form', { class: 'bb__dl-form', novalidate: true });
+      form.appendChild(el('p', { class: 'bb__inleiding' }, 'Vul je e-mailadres in. Daarna download je de uitkomst als pdf.'));
+      // Honeypot, net als bij de whitepaper: display:none verbergt hem al.
+      var gotcha = el('input', { type: 'text', name: '_gotcha', tabindex: '-1', autocomplete: 'off' });
+      gotcha.style.display = 'none';
+      form.appendChild(gotcha);
+
+      var veld = el('div', { class: 'bb__veld' });
+      veld.appendChild(el('label', { for: emailId, class: 'bb__veld-label' }, 'E-mailadres (verplicht)'));
+      var fout = el('p', { class: 'bb__fout', id: foutId, hidden: true });
+      var email = el('input', {
+        type: 'email', id: emailId, name: 'email', class: 'hp-form__input',
+        required: true, autocomplete: 'email', 'aria-describedby': foutId
+      });
+      veld.appendChild(fout);
+      veld.appendChild(email);
+      form.appendChild(veld);
+
+      var vinkje = el('div', { class: 'bb__vinkje' });
+      vinkje.appendChild(el('input', { type: 'checkbox', id: basis + '-nieuws', name: 'nieuws_akkoord', value: 'ja' }));
+      vinkje.appendChild(el('label', { for: basis + '-nieuws' }, 'Stuur me af en toe nieuws over digitale toegankelijkheid'));
+      form.appendChild(vinkje);
+
+      var bericht = el('input', { type: 'hidden', name: 'bericht' });
+      bericht.value = antwoordenTekst(p);
+      form.appendChild(bericht);
+
+      var privacy = el('p', { class: 'bb__privacy' }, 'Je e-mailadres en je antwoorden op de vragen komen in ons klantsysteem. Zonder vinkje gebruiken we je e-mailadres alleen voor deze pdf. Meer hierover lees je in onze ');
+      privacy.appendChild(el('a', { href: '/privacyverklaring/' }, 'privacyverklaring'));
+      privacy.appendChild(document.createTextNode('.'));
+      form.appendChild(privacy);
+
+      var knoppen = el('div', { class: 'bb__knoppen' });
+      knoppen.appendChild(el('button', { type: 'submit', class: 'bb__knop bb__knop--verder' }, 'Verstuur en download de pdf'));
+      form.appendChild(knoppen);
+      // paFormSubmit zet zijn melding in het eerste [role=status] in het formulier.
+      form.appendChild(el('p', { class: 'bb__status', role: 'status' }));
+
+      function controleer() {
+        var w = email.value.trim();
+        if (!w) return 'Vul je e-mailadres in.';
+        if (!EMAIL.test(w)) return 'Dit e-mailadres is niet compleet. Een e-mailadres ziet eruit als naam@organisatie.nl.';
+        return '';
+      }
+      function zetFout(melding) {
+        fout.textContent = melding;
+        fout.hidden = !melding;
+        if (melding) email.setAttribute('aria-invalid', 'true');
+        else email.removeAttribute('aria-invalid');
+      }
+
+      email.addEventListener('input', function () {
+        if (email.getAttribute('aria-invalid') === 'true' && !controleer()) zetFout('');
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var melding = controleer();
+        zetFout(melding);
+        if (melding) { email.focus(); return; }
+        email.value = email.value.trim();
+        if (typeof window.paFormSubmit !== 'function') {
+          form.querySelector('[role="status"]').textContent = 'Het versturen is niet gelukt. Probeer het later opnieuw, of mail naar info@properaccess.nl.';
+          return;
+        }
+        window.paFormSubmit(form, {
+          bron: BRON,
+          successMessage: 'Dank je wel.',
+          errorMessage: 'Het versturen is niet gelukt. Probeer het opnieuw, of mail naar info@properaccess.nl.',
+          onSuccess: function () {
+            ingezonden = true;
+            form.remove();
+            sectie.appendChild(el('p', { class: 'bb__inleiding' }, 'Dank je wel. De pdf wordt nu gemaakt en gedownload.'));
+            var knop = toonKnop(true);
+            downloadPdf(m, knop, status);
+          }
+        });
+      });
+
+      sectie.appendChild(form);
+      return sectie;
     }
 
     // PDFKit (ongeveer 1 MB) en de lettertypen laden pas bij de eerste klik.
