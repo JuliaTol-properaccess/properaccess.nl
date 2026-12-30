@@ -45,7 +45,6 @@
       <address class="hc-adres">Proper Access B.V.<br>{{ partial "feit.html" "kantoren.hoofdkantoor.straat" }}<br>{{ partial "feit.html" "kantoren.hoofdkantoor.postcode" }} {{ partial "feit.html" "kantoren.hoofdkantoor.plaats" }}</address>
     </div>
   </div>
-  <p class="hc-wrap hc-peil hc-label hc-label--klein">Stand {{ partial "feit.html" (dict "sleutel" "track_record.peildatum_maand" "taal" "nl") }}</p>
 </section>
 
 {{ with .Params.faqs }}
@@ -125,7 +124,6 @@
 .hc-cijfers dd { margin: 4px 0 0; font-family: var(--hc-kopfont); font-weight: 800; font-size: 32px; line-height: 1; }
 .hc-adreskop { margin: 0; font-weight: 500; }
 .hc-adres { margin: 4px 0 0; font-style: normal; }
-.hc-peil { max-width: 1200px; padding: 12px 0 0; }
 
 /* Veelgestelde vragen: witte lijst zoals het prototype */
 .hc-faq { max-width: 860px; padding-top: 104px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 28px; }
