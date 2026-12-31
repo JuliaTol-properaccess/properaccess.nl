@@ -1,10 +1,9 @@
 {{/* Tools page (EN), same design and structure as overzicht-nl.html.
-     Numbers come from the tool pages: 50 checks and 29 free from
+     Numbers come from the tool pages: 68 checks, all free, from
      content/english/tools/wcag-radar.md. The English site has no pages for the
      success criteria per disability or the statement generators; it does have the
      colour contrast checker and the text spacing check. */}}
 {{ $lens := .GetPage "wcag-radar" }}
-{{ $bm := index hugo.Data.bookmarklets "lens" }}
 {{ $arrowDown := `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/></svg>` | safeHTML }}
 
 <div class="tp">
@@ -31,9 +30,9 @@
       </li>
       <li>
         <a class="tp-toolcard" href="#wcag-radar">
-          <span class="tp-toolcard__meta"><span>[ web page ]</span><span>50 checks, 29 free</span></span>
+          <span class="tp-toolcard__meta"><span>[ web page ]</span><span>68 checks, all free</span></span>
           <span class="tp-toolcard__title">WCAG Radar</span>
-          <span class="tp-muted">50 accessibility checks, in your own browser.</span>
+          <span class="tp-muted">68 accessibility checks, in your own browser.</span>
           <span class="tp-chips"><span class="tp-chip">web editors</span><span class="tp-chip">designers</span><span class="tp-chip">developers</span></span>
           <span class="tp-toolcard__go">Go to WCAG Radar{{ $arrowDown }}</span>
         </a>
@@ -84,44 +83,13 @@
 
     <div class="tp-split__col tp-radar__visual">
       <img class="tp-radar__shot" src="/images/tools/wcag-radar-paneel.webp" width="534" height="442" loading="lazy"
-           alt="The WCAG Radar panel, with the tabs Redactie (Editors), Designer and Developer. You switch each check on with a toggle, such as page title and headings. Checks marked PRO need a licence.">
-
-      {{ with $bm }}
-      <div class="tp-panel">
-        <div class="tp-panel__bar"><span>bookmarklet</span><span>wcag radar</span></div>
-        <div class="tp-panel__body">
-          <div class="tp-stack">
-            <p class="tp-mono">step 1: drag to your bookmarks bar</p>
-            <div class="tp-dropzone">
-              {{/* No draggable="true": anchors are draggable by default and the browser
-                   fills in the bookmark URL itself. With draggable="true" HTML5 drag and
-                   drop starts and the bookmark stays empty. */}}
-              <a class="tp-btn tp-btn--drag" href="{{ .href | safeURL }}">
-                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg>
-                WCAG Radar
-              </a>
-            </div>
-            <p class="tp-mono">Drag the button, don't click it.</p>
-          </div>
-
-          <div class="tp-stack">
-            <p class="tp-mono">can't see your bookmarks bar?</p>
-            <dl class="tp-keys">
-              <div><dt>Windows and Linux</dt><dd><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>B</kbd></dd></div>
-              <div><dt>Mac</dt><dd><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>B</kbd></dd></div>
-            </dl>
-          </div>
-
-          <p class="tp-mono tp-panel__step">step 2: open a page and click the bookmark</p>
-        </div>
-      </div>
-      {{ end }}
+           alt="The WCAG Radar panel, with the tabs Redactie (Editors), Designer and Developer. You switch each check on with a toggle, such as page title and headings.">
     </div>
 
     <div class="tp-split__col tp-stack-lg">
       <p class="tp-eyebrow">/ wcag radar</p>
-      <h2 class="tp-h2" id="wcag-radar-title">50 accessibility checks, in your own browser</h2>
-      <p class="tp-lede">The WCAG Radar tests the page you have open. 29 of the 50 checks are free and need no account.</p>
+      <h2 class="tp-h2" id="wcag-radar-title">68 accessibility checks, in your own browser</h2>
+      <p class="tp-lede">The WCAG Radar tests the page you have open. All 68 checks are free and need no account.</p>
       <div class="tp-stack">
         <p class="tp-mono">made for</p>
         <ul class="tp-audience" aria-label="Audiences">
@@ -136,7 +104,7 @@
         <li><span aria-hidden="true">✓</span>Works behind a login and on localhost</li>
         <li><span aria-hidden="true">✓</span>Sends nothing</li>
       </ul>
-      {{ with $lens }}<a class="tp-link" href="{{ .RelPermalink }}">See all 50 checks of the WCAG Radar</a>{{ end }}
+      {{ with $lens }}<a class="tp-link" href="{{ .RelPermalink }}">See all 68 checks of the WCAG Radar</a>{{ end }}
     </div>
 
   </div>
