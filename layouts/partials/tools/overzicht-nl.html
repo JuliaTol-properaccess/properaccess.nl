@@ -1,9 +1,8 @@
 {{/* Toolspagina (NL), naar het design "Toolspagina properaccess.nl" van 22 november 2026.
      De Engelse versie staat in overzicht-en.html, met dezelfde opbouw.
-     Getallen op deze pagina komen uit de toolpagina's zelf: 50 checks en 29 gratis uit
+     Getallen op deze pagina komen uit de toolpagina's zelf: 68 checks, alle gratis, uit
      content/dutch/tools/wcag-radar.md, 55 succescriteria uit sc-per-beperking.md. */}}
 {{ $lens := .GetPage "wcag-radar" }}
-{{ $bm := index hugo.Data.bookmarklets "lens" }}
 {{ $pijlOmlaag := `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/></svg>` | safeHTML }}
 
 <div class="tp">
@@ -30,9 +29,9 @@
       </li>
       <li>
         <a class="tp-toolcard" href="#wcag-radar">
-          <span class="tp-toolcard__meta"><span>[ webpagina ]</span><span>50 checks, 29 gratis</span></span>
+          <span class="tp-toolcard__meta"><span>[ webpagina ]</span><span>68 checks, alle gratis</span></span>
           <span class="tp-toolcard__title">WCAG Radar</span>
-          <span class="tp-muted">50 checks op toegankelijkheid, in je eigen browser.</span>
+          <span class="tp-muted">68 checks op toegankelijkheid, in je eigen browser.</span>
           <span class="tp-chips"><span class="tp-chip">webredacties</span><span class="tp-chip">designers</span><span class="tp-chip">developers</span></span>
           <span class="tp-toolcard__go">Naar WCAG Radar{{ $pijlOmlaag }}</span>
         </a>
@@ -84,43 +83,12 @@
     <div class="tp-split__col tp-radar__visual">
       <img class="tp-radar__shot" src="/images/tools/wcag-radar-paneel.webp" width="534" height="442" loading="lazy"
            alt="Het paneel van de WCAG Radar, met de tabbladen Redactie, Designer en Developer. Per check zet je een schakelaar aan, zoals Paginatitel en Koppen en structuur. Checks met het label PRO vragen een licentie.">
-
-      {{ with $bm }}
-      <div class="tp-panel">
-        <div class="tp-panel__bar"><span>bookmarklet</span><span>wcag radar</span></div>
-        <div class="tp-panel__body">
-          <div class="tp-stack">
-            <p class="tp-mono">stap 1: sleep naar je bladwijzerbalk</p>
-            <div class="tp-dropzone">
-              {{/* Geen draggable="true": anchors zijn standaard sleepbaar en de browser vult
-                   dan zelf de bookmark-URL. Met draggable="true" start HTML5-drag-en-drop en
-                   blijft de bookmark leeg. */}}
-              <a class="tp-btn tp-btn--drag" href="{{ .href | safeURL }}">
-                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="6" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg>
-                WCAG Radar
-              </a>
-            </div>
-            <p class="tp-mono">Sleep de knop, klik hem niet aan.</p>
-          </div>
-
-          <div class="tp-stack">
-            <p class="tp-mono">zie je geen bladwijzerbalk?</p>
-            <dl class="tp-keys">
-              <div><dt>Windows en Linux</dt><dd><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>B</kbd></dd></div>
-              <div><dt>Mac</dt><dd><kbd>Cmd</kbd><kbd>Shift</kbd><kbd>B</kbd></dd></div>
-            </dl>
-          </div>
-
-          <p class="tp-mono tp-panel__step">stap 2: open een pagina en klik op de bladwijzer</p>
-        </div>
-      </div>
-      {{ end }}
     </div>
 
     <div class="tp-split__col tp-stack-lg">
       <p class="tp-eyebrow">/ wcag radar</p>
-      <h2 class="tp-h2" id="wcag-radar-titel">50 checks op toegankelijkheid, in je eigen browser</h2>
-      <p class="tp-lede">De WCAG Radar test de pagina die je open hebt. 29 van de 50 checks zijn gratis en vragen geen account.</p>
+      <h2 class="tp-h2" id="wcag-radar-titel">68 checks op toegankelijkheid, in je eigen browser</h2>
+      <p class="tp-lede">De WCAG Radar test de pagina die je open hebt. Alle 68 checks zijn gratis en vragen geen account.</p>
       <div class="tp-stack">
         <p class="tp-mono">gemaakt voor</p>
         <ul class="tp-audience" aria-label="Doelgroepen">
@@ -135,7 +103,7 @@
         <li><span aria-hidden="true">✓</span>Werkt achter een login en op localhost</li>
         <li><span aria-hidden="true">✓</span>Verstuurt niets</li>
       </ul>
-      {{ with $lens }}<a class="tp-link" href="{{ .RelPermalink }}">Bekijk alle 50 checks van de WCAG Radar</a>{{ end }}
+      {{ with $lens }}<a class="tp-link" href="{{ .RelPermalink }}">Bekijk alle 68 checks van de WCAG Radar</a>{{ end }}
     </div>
 
   </div>
