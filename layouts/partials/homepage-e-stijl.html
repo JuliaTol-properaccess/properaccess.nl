@@ -14,7 +14,7 @@
 .he a:focus-visible, .he button:focus-visible, .he input:focus-visible { outline: 3px solid var(--he-teal); outline-offset: 2px; }
 .he-wrap { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
 .he-magenta { color: var(--he-magenta); }
-.he-label { font-family: var(--he-mono); font-size: 15px; font-weight: 600; color: var(--he-zacht); }
+.he-label { font-family: var(--he-mono); font-size: 15px; font-weight: 400; color: var(--he-zacht); }
 .he-label.he-magenta { color: var(--he-magenta); }
 .he-label--klein { font-size: 14px; }
 .he-label--mini { font-size: 12px; margin-bottom: 4px !important; }
@@ -78,16 +78,16 @@
 .he-bev__sitebody span:nth-child(2) { width: 85%; }
 .he-bev__sitebody span:nth-child(3) { width: 70%; }
 .he-bev__body { gap: 16px; }
-.he-bev__titel { margin: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: 20px; line-height: 1.3; }
+.he-bev__titel { margin: 0; font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.3; }
 .he-bev__meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px !important; font-size: 14px; color: var(--he-zacht); }
-.he-bev__meta b { color: var(--he-navy); font-weight: 700; }
+.he-bev__meta b { color: var(--he-navy); font-weight: 400; }
 .he-bev__hoor .he-label, .he-bev__body .he-label { margin-bottom: 6px; }
 .he-bev__spraak { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .he-bev__zin { margin: 0 !important; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--he-magenta); border-radius: 10px 10px 10px 2px; }
 .he-bev__zin--goed { border-color: var(--he-teal); }
 .he-bev__wanneer { font-size: 13px; font-weight: 600; color: var(--he-magenta); }
 .he-bev__zin--goed .he-bev__wanneer { color: var(--he-teal); }
-.he-bev__citaat { font-family: var(--he-kopfont); font-weight: 700; font-size: 17px; }
+.he-bev__citaat { font-size: 17px; }
 .he-bev__code { margin: 0; padding: 10px 12px; border: 1px solid var(--he-rand); border-radius: 8px; background: #fff; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.7; color: var(--he-navy); }
 .he-bev__regel { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
 .he-bev__regel--weg { color: var(--he-magenta); text-decoration: line-through; text-decoration-thickness: 1px; }
@@ -138,9 +138,9 @@
 .he-diensten__rij { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0 8px; border-top: 1px solid var(--he-navy); }
 .he-dienst { padding: 28px 32px 8px 0; display: flex; flex-direction: column; gap: 12px; }
 .he-dienst__label { display: flex; justify-content: space-between; gap: 12px; }
-.he-dienst__titel { margin: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: 22px; line-height: 1.25; }
+.he-dienst__titel { margin: 0; font-weight: 400; font-size: 22px; line-height: 1.25; }
 .he-dienst__tekst { flex-grow: 1; }
-.he-dienst__link { font-weight: 700; display: inline-flex; min-height: 44px; align-items: center; }
+.he-dienst__link { font-weight: 600; display: inline-flex; min-height: 44px; align-items: center; }
 
 .he-lead { font-size: 18px; }
 .he-assistent p a, .he-lead a { text-decoration: underline; text-underline-offset: .2em; }
@@ -159,7 +159,7 @@
 .he-rapporten .he-kop { gap: 16px; }
 .he-rapporten__rij { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 8px; border-top: 1px solid var(--he-navy); }
 .he-punt { padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 10px; }
-.he-punt__titel { margin: 0; font-family: var(--he-kopfont); font-weight: 700; font-size: 20px; line-height: 1.3; }
+.he-punt__titel { margin: 0; font-weight: 400; font-size: 20px; line-height: 1.3; }
 .he-vergelijk { display: flex; flex-wrap: wrap; gap: 24px; }
 .he-vergelijk__vak { flex: 1 1 440px; min-width: 0; border: 1px solid rgba(31,41,55,.3); border-radius: 12px; overflow: hidden; }
 .he-vergelijk__vak--pa { border-color: var(--he-navy); }
@@ -170,7 +170,7 @@
 .he-sc-lijst li:last-child { border-bottom: 1px solid var(--he-rand); }
 .he-element { border: 1px solid var(--he-rand); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
 .he-element__kop { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.he-element__naam { font-family: var(--he-kopfont); font-weight: 700; }
+.he-element__naam { font-weight: 600; }
 .he-element__lijst { margin: 0; padding-left: 18px; font-size: 15px; display: flex; flex-direction: column; gap: 4px; list-style: disc; }
 .he-element__lijst li { margin: 0; }
 .he-vergelijk__noot { margin-top: -24px !important; }
@@ -212,7 +212,7 @@
 .he-log { display: flex; flex-direction: column; gap: 18px; border-left: 2px solid var(--he-magenta); padding-left: 20px; }
 .he-log:empty { display: none; }
 .he .hb-bericht { margin: 0; }
-.he .hb-bericht--vraag { font-family: var(--he-kopfont); font-weight: 800; font-size: 20px; line-height: 1.3; color: var(--he-magenta); }
+.he .hb-bericht--vraag { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.3; color: var(--he-magenta); }
 .he .hb-bericht--antwoord, .he .hb-bericht--fout { white-space: pre-wrap; }
 .he .hb-bericht--antwoord a { font-weight: 700; }
 .he-denkt { display: flex; gap: 5px; align-items: center; padding-left: 22px; }
