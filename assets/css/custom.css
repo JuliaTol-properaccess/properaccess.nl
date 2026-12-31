@@ -18528,6 +18528,12 @@ html.dark .contrast-voorbeeld__swatch {
   align-items: flex-start;
 }
 
+/* Eyebrow in de hero: lettertype en "/ " komen uit de site-brede
+   eyebrow-regel; hier alleen de kleur, gelijk aan .rad-role__eyebrow. */
+.rad-hero__eyebrow {
+  color: #A30D4B;
+}
+
 .rad-hero__visual {
   max-width: 100%;
 }
