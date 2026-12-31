@@ -172,11 +172,7 @@
 <section class="rad-caveat">
   <div class="hp-container">
     <div class="rad-caveat__box">
-      <span class="rad-caveat__icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="7"/>
-          <path d="m16 16 5 5M11 8v4M11 15h.01"/>
-        </svg>
+      <span class="rad-caveat__icon rad-caveat__icon--lijn" aria-hidden="true">{{ partial "icoon-lijn.html" "zoeken-signaal" }}
       </span>
       <div class="rad-caveat__text">
         <h2 class="rad-caveat__title">
@@ -212,11 +208,7 @@
     <ul class="rad-promise__grid">
 
       <li class="rad-promise__item">
-        <span class="rad-promise__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="4" y="10" width="16" height="10" rx="2"/>
-            <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
-          </svg>
+        <span class="rad-promise__icon rad-promise__icon--lijn" aria-hidden="true">{{ partial "icoon-lijn.html" (dict "naam" "slot" "donker" true) }}
         </span>
         <h3 class="rad-promise__title">{{ if $nl }}Er wordt niets opgeslagen{{ else }}Nothing is stored{{ end }}</h3>
         <p class="rad-promise__text">
@@ -230,11 +222,7 @@
       </li>
 
       <li class="rad-promise__item">
-        <span class="rad-promise__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3 4 6v6c0 4.4 3.2 8.3 8 9 4.8-.7 8-4.6 8-9V6l-8-3Z"/>
-            <path d="m9 12 2 2 4-4"/>
-          </svg>
+        <span class="rad-promise__icon rad-promise__icon--lijn" aria-hidden="true">{{ partial "icoon-lijn.html" (dict "naam" "schild" "donker" true) }}
         </span>
         <h3 class="rad-promise__title">{{ if $nl }}Veilig in afgeschermde omgevingen{{ else }}Safe in protected environments{{ end }}</h3>
         <p class="rad-promise__text">
@@ -248,11 +236,7 @@
       </li>
 
       <li class="rad-promise__item">
-        <span class="rad-promise__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="9"/>
-            <path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/>
-          </svg>
+        <span class="rad-promise__icon rad-promise__icon--lijn" aria-hidden="true">{{ partial "icoon-lijn.html" (dict "naam" "taal" "donker" true) }}
         </span>
         <h3 class="rad-promise__title">{{ if $nl }}100% Europees{{ else }}100% European{{ end }}</h3>
         <p class="rad-promise__text">
@@ -266,11 +250,7 @@
       </li>
 
       <li class="rad-promise__item">
-        <span class="rad-promise__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12a9 9 0 1 1-2.6-6.4"/>
-            <path d="M21 4v5h-5"/>
-          </svg>
+        <span class="rad-promise__icon rad-promise__icon--lijn" aria-hidden="true">{{ partial "icoon-lijn.html" (dict "naam" "vernieuwen" "donker" true) }}
         </span>
         <h3 class="rad-promise__title">{{ if $nl }}Actief in ontwikkeling{{ else }}Actively developed{{ end }}</h3>
         <p class="rad-promise__text">

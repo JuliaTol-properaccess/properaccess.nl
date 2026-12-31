@@ -128,19 +128,19 @@ paginanav:
 <p class="ca-muted">Among other things, we test:</p>
 </div>
 <ul class="ca-topics">
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5v14M12 5v14M4 12h8M16 9l3-2v12"/></svg></span>Headings, texts, lists and quotes</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg></span>Tables</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>Link texts</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>Alt texts and other text alternatives</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>Interactive presentations, such as Power BI</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></svg></span>The language of passages in another language</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span>Whether images are accessible</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg></span>Use of colour and colour contrast</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14h8M8 17h5"/></svg></span>PDFs</li>
-<li><span class="ca-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="6" rx="1.5"/><path d="M3 15h10M3 19h7"/><circle cx="18" cy="17" r="3.5"/><path d="M18 15.5v1.8M18 18.8h.01"/></svg></span>Forms, instructions and error messages</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "koppen" >}}</span>Headings, texts, lists and quotes</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "tabel" >}}</span>Tables</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "link" >}}</span>Link texts</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "tekstalternatief" >}}</span>Alt texts and other text alternatives</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "grafiek" >}}</span>Interactive presentations, such as Power BI</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "taal" >}}</span>The language of passages in another language</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "afbeelding" >}}</span>Whether images are accessible</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "contrast" >}}</span>Use of colour and colour contrast</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "rapport" >}}</span>PDFs</li>
+<li><span class="ca-icon ca-icon--lijn">{{< icoon "formulier" >}}</span>Forms, instructions and error messages</li>
 </ul>
 <div class="ca-note">
-<span class="ca-note__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8h10M7 12h6"/><path d="M4 4h16v12H9l-5 4z"/></svg></span>
+<span class="ca-note__icon ca-note__icon--lijn">{{< icoon "notitie" >}}</span>
 <p>We explain everything in plain language. You do not need technical knowledge to work with the report.</p>
 </div>
 </div>

@@ -1,1 +1,1 @@
-{{- partial "icoon-lijn.html" (.Get 0) -}}
+{{- partial "icoon-lijn.html" (dict "naam" (.Get 0) "donker" (eq (.Get 1) "donker")) -}}
