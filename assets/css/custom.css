@@ -23854,6 +23854,37 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
   }
 }
 
+/* Op mobiel past het kruimelpad niet veilig in de 38px boven de eyebrow:
+   een lang pad loopt over twee regels en zou over de eyebrow vallen. Het
+   blijft daarom in de gewone volgorde, dicht onder het menu, met 1.25rem
+   tussen kruimelpad en eyebrow. Bij een pad van één regel staat de
+   eyebrow dan rond 38px. */
+@media (max-width: 47.99rem) {
+  .ca > .ca-crumbs,
+  .gp > .gp-crumbs {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0 !important;
+  }
+
+  .ca > .ca-crumbs + .ca-hero,
+  .gp > .gp-crumbs + .gp-section {
+    padding-top: 1.25rem !important;
+  }
+
+  .ta-hero,
+  .rs-hero {
+    padding-top: 0.5rem !important;
+  }
+
+  .ta-crumbs {
+    margin-bottom: 0.75rem !important;
+  }
+
+  .rs-crumb ol {
+    margin: 0 0 1rem !important;
+  }
+}
+
 /* De community-intro had een eigen bovenpadding bovenop die van .cm-top. */
 .cm-intro {
   padding-top: 0 !important;
