@@ -249,6 +249,10 @@ tabs:
         uitleg: "Een horizontale en verticale hulplijn volgen je muis en tonen de x- en y-positie in pixels, zodat je uitlijning en afstanden nauwkeurig kunt nalopen."
   - label: "Developer"
     checks:
+      - titel: "De drie grootste fouten: naam, toetsenbord en focus"
+        uitleg: "Eén schakelaar bovenaan het tabblad die drie dingen tegelijk nakijkt: interactieve elementen zonder bruikbare naam, onderdelen die je met de muis bedient maar niet met het toetsenbord, en een focus die je niet ziet. Elk onderdeel meet met dezelfde code als de losse check. Bij elke markering staat bij welk van de drie hij hoort."
+        wcag: "/blog/wat-is-een-toegankelijke-naam/"
+        onderwerp: "de toegankelijke naam"
       - titel: "Element-info bij hover"
         uitleg: "Beweeg met de muis over de pagina en zie tag, id, class, rol, toegankelijke naam en afmeting van elk element. Sneller dan de inspector openen voor een snelle check."
       - titel: "Toon toegankelijke naam"
@@ -331,6 +335,22 @@ tabs:
         uitleg: "Meet het contrast van de randen van invoervelden en van de focusstijl (WCAG 1.4.11). De Radar zet daarvoor kort focus op elk element en waarschuwt onder 3:1, of als een zichtbare focusstijl helemaal ontbreekt."
         wcag: "/blog/sc-1-4-11-wat-betekent-contrast-ui/"
         onderwerp: "contrast van niet-tekstuele onderdelen"
+      - titel: "Live regions (single-page app)"
+        uitleg: "Een schermlezer leest een live region voor als de tekst erin verandert. Komt het hele element met tekst en al in de pagina, dan lezen veel schermlezers niets voor. Zo verdwijnt een melding als \"Opgeslagen\" zonder dat iemand hem hoort. De vier checks voor single-page apps kijken mee zolang ze aanstaan: zet de check aan en gebruik de app. Bij role=\"alert\" krijg je een waarschuwing en geen fout, want een deel van de schermlezers leest die wel voor."
+        wcag: "/blog/sc-4-1-3-wat-betekent-statusbericht/"
+        onderwerp: "statusberichten"
+      - titel: "Paginawissel (single-page app)"
+        uitleg: "Een single-page app laadt bij een klik op een link geen nieuwe pagina, maar vervangt een deel van de inhoud. Een schermlezer merkt dat niet vanzelf. Per wissel kijkt de Radar of de paginatitel meeveranderde, waar de focus terechtkwam en of er iets voorgelezen kan worden. Elke wissel krijgt een regel in het paneel met het oude en het nieuwe pad."
+        wcag: "/blog/sc-4-1-3-wat-betekent-statusbericht/"
+        onderwerp: "statusberichten"
+      - titel: "Focus kwijt (single-page app)"
+        uitleg: "Haalt een app het element met de focus weg of verbergt hij het, dan valt de focus terug naar het begin van de pagina. Dat gebeurt vaak bij een knop die zichzelf vervangt, zoals Bewerken die Opslaan wordt, bij een rij die je verwijdert of bij een menu dat sluit. Een toetsenbordgebruiker moet dan vanaf boven terug naar dezelfde plek. De Radar meldt elke keer dat dit gebeurt."
+        wcag: "/blog/sc-2-4-3-wat-betekent-focusvolgorde/"
+        onderwerp: "de focusvolgorde"
+      - titel: "Dialogen (single-page app)"
+        uitleg: "Een venster dat opengaat, moet de focus krijgen. Is het modaal, dan hoort de rest van de pagina onbereikbaar te zijn zolang het open staat. Na het sluiten gaat de focus terug naar de knop die het venster opende. De Radar controleert alle drie. Of Escape het venster sluit, kan de Radar niet zelf nagaan: dat zet hij in het paneel als iets om zelf te proberen."
+        wcag: "/blog/sc-2-4-3-wat-betekent-focusvolgorde/"
+        onderwerp: "de focusvolgorde"
 ---
 
 Bovenin het paneel wissel je tussen drie tabbladen, afgestemd op wat jij doet. Elk tabblad bevat de controles die bij die rol horen, dus je hoeft niet langs alles te scrollen wat je toch niet gebruikt.

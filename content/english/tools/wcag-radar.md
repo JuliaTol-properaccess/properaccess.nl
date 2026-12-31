@@ -232,6 +232,10 @@ tabs:
         uitleg: "A horizontal and vertical guide follow your mouse and show the x and y position in pixels, so you can verify alignment and distances precisely."
   - label: "Developer"
     checks:
+      - titel: "The three biggest errors: name, keyboard and focus"
+        uitleg: "One switch at the top of the tab that checks three things at once: interactive elements without a usable name, parts you can operate with a mouse but not with a keyboard, and a focus you cannot see. Each part measures with the same code as the separate check. Every mark says which of the three it belongs to."
+        wcag: "/en/blog/what-is-an-accessible-name/"
+        onderwerp: "accessible names"
       - titel: "Element info on hover"
         uitleg: "Move your mouse over the page and see tag, id, class, role, accessible name, size, focusability and (where measurable) colour and contrast of each element. Also works in embedded frames from the same domain. Faster than opening the inspector for a quick check."
       - titel: "Show accessible name"
@@ -314,6 +318,22 @@ tabs:
         uitleg: "Measures the contrast of input field borders and of the focus style (WCAG 1.4.11). The Radar briefly focuses each element and warns below 3:1, or when a visible focus style is missing entirely."
         wcag: "/en/blog/wcag-1-4-11-non-text-contrast/"
         onderwerp: "non-text contrast"
+      - titel: "Live regions (single-page app)"
+        uitleg: "A screen reader announces a live region when the text inside it changes. If the whole element arrives in the page with its text already in it, many screen readers announce nothing. A message like \"Saved\" then disappears without anyone hearing it. The four single-page app checks watch for as long as they are on: switch the check on and use the app. With role=\"alert\" you get a warning instead of an error, because some screen readers do announce those."
+        wcag: "/en/blog/wcag-4-1-3-status-messages/"
+        onderwerp: "status messages"
+      - titel: "Route change (single-page app)"
+        uitleg: "A single-page app does not load a new page when you click a link: it replaces part of the content. A screen reader does not notice that by itself. For each change the Radar checks whether the page title changed with it, where the focus ended up and whether anything can be announced. Each change gets a line in the panel with the old and the new path."
+        wcag: "/en/blog/wcag-4-1-3-status-messages/"
+        onderwerp: "status messages"
+      - titel: "Lost focus (single-page app)"
+        uitleg: "When an app removes or hides the element that has focus, the focus falls back to the start of the page. This often happens with a button that replaces itself, such as Edit turning into Save, a row you delete, or a menu that closes. A keyboard user then has to go back from the top to the same spot. The Radar reports every time this happens."
+        wcag: "/en/blog/wcag-2-4-3-focus-order/"
+        onderwerp: "focus order"
+      - titel: "Dialogs (single-page app)"
+        uitleg: "A window that opens must receive focus. If it is modal, the rest of the page should be out of reach while it is open. After closing, focus returns to the button that opened it. The Radar checks all three. Whether Escape closes the window is something the Radar cannot check by itself, so it lists that in the panel as something to try yourself."
+        wcag: "/en/blog/wcag-2-4-3-focus-order/"
+        onderwerp: "focus order"
 ---
 
 At the top of the panel you switch between three tabs, tuned to what you do. Each tab holds the checks that belong to that role, so you never scroll past things you do not use.
