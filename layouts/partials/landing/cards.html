@@ -3,7 +3,7 @@
      numbered (true: 01, 02 … en een <ol>), stijl (vlak: witte kaart op grijs,
      rand: kaart met rand), slot (markdown onder de kaarten),
      extra (partial uit landing/ tussen kaarten en slot, bv. status-bar),
-     items[]: {kicker, title, text, icon (Font Awesome-klasse), link, linklabel}.
+     items[]: {kicker, title, text, icon (naam uit partials/icoon-lijn.html; een fa-klasse werkt nog), link, linklabel}.
      Met een link wordt de hele kaart klikbaar; de link zit op de kop. */}}
 {{ $s := .s }}
 {{ $kopid := printf "lp-%d-kop" .i }}
@@ -15,7 +15,7 @@
       {{ range $n, $k := $s.items }}
       <li class="lp-card{{ if $k.link }} lp-card--link{{ end }}">
         {{ if $s.numbered }}<span class="lp-card__nr" aria-hidden="true">{{ printf "%02d" (add $n 1) }}</span>{{ end }}
-        {{ with $k.icon }}<span class="lp-card__icoon" aria-hidden="true"><i class="{{ . }}"></i></span>{{ end }}
+        {{ with $k.icon }}<span class="lp-card__icoon{{ if not (hasPrefix . "fa-") }} lp-card__icoon--lijn{{ end }}" aria-hidden="true">{{ if hasPrefix . "fa-" }}<i class="{{ . }}"></i>{{ else }}{{ partial "icoon-lijn.html" . }}{{ end }}</span>{{ end }}
         {{ with $k.kicker }}<span class="lp-card__kicker">{{ . }}</span>{{ end }}
         <h3 class="lp-card__titel">
           {{- if $k.link -}}<a href="{{ $k.link }}">{{ $k.title }}</a>{{- else -}}{{ $k.title }}{{- end -}}

@@ -72,16 +72,16 @@ sections:
     intro: "Your website, and everything else a student needs to be able to study."
     columns: 4
     items:
-      - icon: "fa-solid fa-graduation-cap"
+      - icon: "onderwijs"
         title: "Learning environment and student portal"
         text: "Course pages, handing in an assignment, checking grades, enrolling in a course. If a student cannot do that on their own, someone else has to do it for them. We test with a student account, in courses your students take."
-      - icon: "fa-solid fa-stopwatch"
+      - icon: "tijd"
         title: "Exam environment"
         text: "An exam has a time limit. If a student with a screen reader cannot find the answers that belong to the question, that student loses time the rest of the group does have. We take a practice exam the way a student does."
-      - icon: "fa-regular fa-circle-play"
+      - icon: "video"
         title: "E-learning modules"
         text: "Modules from an authoring tool have their own buttons, drag-and-drop exercises and videos. Do you have many? Then we test a sample and write down what to change in all modules."
-      - icon: "fa-regular fa-file-lines"
+      - icon: "rapport"
         title: "Videos and PDFs"
         text: "A recorded lecture needs captions. A reader or syllabus in PDF needs headings, text alternatives and tables that a screen reader can read out."
 
@@ -138,7 +138,7 @@ sections:
         kop: "systems we know, from custom builds to standard platforms."
         text: "So we can see whether a problem is in the theme, a plugin or the platform itself. That decides who fixes it: your team or the supplier."
       licht:
-        icon: "fa-solid fa-shield-halved"
+        icon: "schild"
         kop: "Independent."
         text: "We do not build learning environments and do not manage content. So we never assess our own work."
 

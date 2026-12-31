@@ -94,7 +94,7 @@ sections:
       prijs: "On quotation"
       text: "If you want another re-check, you get a separate quote. The price depends on the number of findings, because we go through all of them."
     notitie:
-      icon: "fa-regular fa-calendar"
+      icon: "kalender"
       kop: "Audit ordered before 23 October 2026?"
       text: "Then the quote from that time applies, and you get a separate quote for the re-check. It usually comes to between {{< feit prijzen.hercontrole_extra.van >}} and {{< feit prijzen.hercontrole_extra.tot >}}, excluding 21% VAT."
 
@@ -117,13 +117,13 @@ sections:
     intro: "We nearly always find things we need to report."
     columns: 3
     items:
-      - icon: "fa-solid fa-right-left"
+      - icon: "wisselen"
         title: "Replacement pages"
         text: "Has a page from the sample disappeared? Then we pick a comparable page and check it in full. Criteria that passed before can still fail there."
-      - icon: "fa-regular fa-clone"
+      - icon: "nieuw-onderdeel"
         title: "New components"
         text: "Has the team added a new card, modal or form to a page in the sample? Then we include it."
-      - icon: "fa-solid fa-triangle-exclamation"
+      - icon: "waarschuwing"
         title: "New errors in the fix"
         text: "For example an aria-label that accidentally overrides the visible label text, or a focus trap that is set too strictly."
     slot: "We write it all down. The goal is a website that works and a statement that is correct. A polished report is not the goal."

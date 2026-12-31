@@ -1,0 +1,33 @@
+{{- /* Lijnicoon in de stijl van pdf.properaccess.nl: navy lijn 1.9, één magenta accent.
+     Aanroep: partial "icoon-lijn.html" "naam"  of  (dict "naam" "code" "maat" 40).
+     In content: shortcode {{< icoon "naam" >}}. */ -}}
+{{- $naam := . -}}
+{{- $maat := 34 -}}
+{{- if reflect.IsMap . }}{{ $naam = .naam }}{{ $maat = .maat | default 34 }}{{ end -}}
+{{- $m := "#A30D4B" -}}
+{{- $paden := dict
+  "onderzoek" (printf `<path d="M25 12h10M27 12v12L16 42a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L33 24V12"/><path d="M20 36h20" stroke="%s"/>` $m)
+  "collegas" (printf `<circle cx="24" cy="23" r="6"/><path d="M13 46c0-7 5-11 11-11s11 4 11 11"/><circle cx="39" cy="21" r="4.5" stroke="%s"/><path d="M39 31c5 0 8 4 8 9" stroke="%s"/>` $m $m)
+  "overleg" (printf `<path d="M13 14h22v15H21l-6 5v-5h-2z"/><path d="M39 21h8v15h-2v5l-6-5H27v-3" stroke="%s"/>` $m)
+  "groei" (printf `<path d="M14 13v33h33"/><path d="M20 38l8-9 6 5 10-12M38 22h6v6" stroke="%s"/>` $m)
+  "rapport" (printf `<path d="M18 12h16l8 8v28H18z"/><path d="M34 12v8h8M23 28h14M23 34h14"/><path d="M23 40h9" stroke="%s"/>` $m)
+  "bezoeker" (printf `<circle cx="25" cy="24" r="6"/><path d="M13 46c0-7 5-11 12-11s12 4 12 11"/><path d="M35 13h12v9h-6l-3 3v-3h-3z" stroke="%s"/>` $m)
+  "strippenkaart" (printf `<path d="M13 19h34v7a4 4 0 0 0 0 8v7H13v-7a4 4 0 0 0 0-8z"/><path d="M30 21v18" stroke="%s" stroke-dasharray="2 4"/>` $m)
+  "onafhankelijk" (printf `<path d="M30 15v30M21 45h18M15 19h30"/><path d="M15 19l-4 11a4 3 0 0 0 8 0zM45 19l-4 11a4 3 0 0 0 8 0z"/><circle cx="30" cy="15" r="2" fill="%s" stroke="%s"/>` $m $m)
+  "code" (printf `<path d="M22 20l-9 10 9 10M38 20l9 10-9 10"/><path d="M33 15l-6 30" stroke="%s"/>` $m)
+  "toegankelijkheid" (printf `<circle cx="30" cy="30" r="17"/><circle cx="30" cy="21" r="2" fill="%s" stroke="%s"/><path d="M21 26l9 2 9-2M30 28v7l-5 8M30 35l5 8" stroke="%s"/>` $m $m $m)
+  "hulpsoftware" (printf `<rect x="13" y="14" width="34" height="23" rx="3"/><path d="M24 46h12M30 37v9M19 22h9M19 28h6"/><path d="M35 22a5 5 0 0 1 0 7M39 19a9 9 0 0 1 0 13" stroke="%s"/>` $m)
+  "onderwijs" (printf `<path d="M12 24l18-8 18 8-18 8z"/><path d="M20 28v9c0 3 5 5 10 5s10-2 10-5v-9"/><path d="M46 25v11" stroke="%s"/>` $m)
+  "tijd" (printf `<circle cx="30" cy="32" r="14"/><path d="M26 13h8M30 13v5"/><path d="M30 32l6-6" stroke="%s"/>` $m)
+  "video" (printf `<rect x="12" y="14" width="36" height="25" rx="3"/><path d="M14 46h32"/><path d="M26 21v11l9-5.5z M14 46h12" stroke="%s"/>` $m)
+  "schild" (printf `<path d="M30 12l15 5v11c0 10-7 17-15 20-8-3-15-10-15-20V17z"/><path d="M23 30l5 5 9-9" stroke="%s"/>` $m)
+  "kalender" (printf `<rect x="13" y="15" width="34" height="31" rx="3"/><path d="M13 24h34M21 11v8M39 11v8"/><rect x="21" y="30" width="7" height="7" rx="1" stroke="%s"/>` $m)
+  "wisselen" (printf `<path d="M14 22h30M38 16l6 6-6 6"/><path d="M46 38H16M22 32l-6 6 6 6" stroke="%s"/>` $m)
+  "nieuw-onderdeel" (printf `<path d="M15 38V17a2 2 0 0 1 2-2h21"/><rect x="21" y="21" width="25" height="25" rx="3"/><path d="M33.5 28v11M28 33.5h11" stroke="%s"/>` $m)
+  "waarschuwing" (printf `<path d="M30 13l17 31H13z"/><path d="M30 25v9M30 39v.1" stroke="%s"/>` $m)
+-}}
+{{- with index $paden $naam -}}
+<svg class="icoon-lijn" focusable="false" width="{{ $maat }}" height="{{ $maat }}" viewBox="10 10 40 40" aria-hidden="true" fill="none" stroke="#1F2937" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{{ . | safeHTML }}</svg>
+{{- else -}}
+{{- errorf "icoon-lijn: onbekend icoon %q" $naam -}}
+{{- end -}}

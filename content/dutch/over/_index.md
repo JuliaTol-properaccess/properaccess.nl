@@ -156,22 +156,22 @@ Zit je nog midden in de keuze voor een bureau? Op [hoe kies je een auditbureau](
 
 {{< section-cards title="Hoe we de beste blijven in ons vak" columns="2" bg="light" >}}
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "onderzoek" >}}</div>
   <h3 class="card__title">Eigen research, elke week</h3>
   <p>We testen zelf met echte hulpsoftware en browsers. <strong>"Dat staat in de standaard"</strong> is voor ons niet genoeg: we willen weten of we de standaard correct interpreteren, en of het in de praktijk ook zo werkt.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "collegas" >}}</div>
   <h3 class="card__title">Peer review door collega-onderzoekers</h3>
   <p>We tonen ons werk aan vakgenoten voor kritische review. Het <strong>6-ogen-principe</strong> op elk rapport, en regelmatig overleg met onderzoekers buiten ons team om onze bevindingen te toetsen.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "overleg" >}}</div>
   <h3 class="card__title">Veel intern overleg</h3>
   <p>We bespreken onze rapporten, nieuwe WCAG-interpretaties, het gedrag van hulpsoftware en hoe we gevonden problemen het beste kunnen oplossen. <strong>Geen enkele auditor werkt in z'n eentje.</strong></p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "groei" >}}</div>
   <h3 class="card__title">We investeren in betere oplossingen</h3>
   <p>We bouwen eigen tools, automatiseren waar het kan en blijven onze rapportstructuur verbeteren. <strong>Elke audit leert ons iets</strong>, en dat gebruiken we om de volgende nog scherper te maken.</p>
 </div>
@@ -180,22 +180,22 @@ Zit je nog midden in de keuze voor een bureau? Op [hoe kies je een auditbureau](
 
 {{< section-cards title="Wat ons praktisch anders maakt" columns="2" >}}
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "rapport" >}}</div>
   <h3 class="card__title">Rapport per element</h3>
   <p>Niet per succescriterium, maar <strong>per element op de pagina</strong>. Je team ziet direct wat er moet veranderen, zonder vertaalslag.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-user" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "bezoeker" >}}</div>
   <h3 class="card__title">User story per bevinding</h3>
   <p>Elke bevinding begint met een <strong>verhaal vanuit de bezoeker</strong> die vastloopt. Niet "SC 1.3.2 niet voldaan", maar in mensentaal: wat gaat er mis en waarom doet het ertoe?</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "strippenkaart" >}}</div>
   <h3 class="card__title">Begeleiding tijdens het oplossen</h3>
   <p>Na het rapport verdwijnen we niet. Je vragen gaan naar de auditor die je rapport schreef, met een strippenkaart: <strong>één strip is één vraag</strong>.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "onafhankelijk" >}}</div>
   <h3 class="card__title">Onafhankelijk</h3>
   <p>We bouwen geen websites en beheren geen content. We keuren dus <strong>nooit ons eigen werk</strong> en hebben geen belang bij een uitkomst.</p>
 </div>
@@ -204,17 +204,17 @@ Zit je nog midden in de keuze voor een bureau? Op [hoe kies je een auditbureau](
 
 {{< section-cards title="Kennis van alle kanten" subtitle="Wij begrijpen code, browsers én hulpsoftware" columns="3" >}}
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "code" >}}</div>
   <h3 class="card__title">Programmeertalen</h3>
   <p>HTML, CSS, JavaScript, ARIA: wij lezen en schrijven code. Onze oplossingen zijn direct bruikbaar voor developers.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "toegankelijkheid" >}}</div>
   <h3 class="card__title">WCAG & wetgeving</h3>
   <p>WCAG 2.2, EN 301 549, European Accessibility Act, Besluit digitale toegankelijkheid overheid (BDTO): we kennen de regels en helpen je ze toe te passen.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-desktop" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "hulpsoftware" >}}</div>
   <h3 class="card__title">Hulpsoftware</h3>
   <p>NVDA, VoiceOver, TalkBack: we testen websites én apps op echte hulpsoftware en weten hoe browsers en screenreaders zich gedragen.</p>
 </div>
