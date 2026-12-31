@@ -100,7 +100,7 @@ sections:
       prijs: "Op offerte"
       text: "Wil je nog een hercontrole, dan krijg je een aparte offerte. De prijs hangt af van het aantal bevindingen, want we lopen ze allemaal na."
     notitie:
-      icon: "fa-regular fa-calendar"
+      icon: "kalender"
       kop: "Audit besteld vóór 23 oktober 2026?"
       text: "Dan geldt je offerte van toen en krijg je voor de hercontrole een aparte offerte. Meestal komt die uit tussen {{< feit prijzen.hercontrole_extra.van >}} en {{< feit prijzen.hercontrole_extra.tot >}}, exclusief 21% btw."
 
@@ -123,13 +123,13 @@ sections:
     intro: "We komen vrijwel altijd dingen tegen die we moeten benoemen."
     columns: 3
     items:
-      - icon: "fa-solid fa-right-left"
+      - icon: "wisselen"
         title: "Vervangende pagina's"
         text: "Is een pagina uit de steekproef verdwenen? Dan kiezen we een vergelijkbare pagina en kijken die volledig na. Eerder goedgekeurde criteria kunnen daar alsnog worden afgekeurd."
-      - icon: "fa-regular fa-clone"
+      - icon: "nieuw-onderdeel"
         title: "Nieuwe componenten"
         text: "Heeft het team een nieuwe kaart, modal of formulier toegevoegd op een pagina in de steekproef? Dan nemen we die mee."
-      - icon: "fa-solid fa-triangle-exclamation"
+      - icon: "waarschuwing"
         title: "Nieuwe fouten in de oplossing"
         text: "Bijvoorbeeld een aria-label dat per ongeluk de zichtbare labeltekst overschrijft, of een focus-trap die te streng is ingesteld."
     slot: "We schrijven het allemaal op. Het doel is geen mooi rapport, maar een website die werkt en een verklaring die klopt."

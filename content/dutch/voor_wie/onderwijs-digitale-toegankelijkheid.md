@@ -74,16 +74,16 @@ sections:
     intro: "Niet alleen je website, maar alles wat een student nodig heeft om te kunnen studeren."
     columns: 4
     items:
-      - icon: "fa-solid fa-graduation-cap"
+      - icon: "onderwijs"
         title: "Leeromgeving en studentportaal"
         text: "Cursuspagina's, een opdracht inleveren, cijfers bekijken, je inschrijven voor een vak. Lukt dat een student niet zelf, dan moet iemand anders het doen. We testen met een studentaccount, in cursussen die jullie studenten volgen."
-      - icon: "fa-solid fa-stopwatch"
+      - icon: "tijd"
         title: "Toetsomgeving"
         text: "Een toets heeft een tijdslimiet. Vindt een student met een schermlezer de antwoorden niet bij de vraag, dan verliest die tijd die de rest van de groep wel heeft. We maken een proeftoets zoals een student dat doet."
-      - icon: "fa-regular fa-circle-play"
+      - icon: "video"
         title: "E-learningmodules"
         text: "Modules uit een auteurstool hebben eigen knoppen, sleepoefeningen en video's. Heb je er veel? Dan testen we een steekproef en schrijven we op wat je in alle modules aanpast."
-      - icon: "fa-regular fa-file-lines"
+      - icon: "rapport"
         title: "Video's en pdf's"
         text: "Een opgenomen college heeft ondertiteling nodig. Een reader of syllabus in pdf heeft koppen, tekstalternatieven en tabellen nodig die een schermlezer kan voorlezen."
 
@@ -140,7 +140,7 @@ sections:
         kop: "systemen kennen we, van maatwerk tot standaardplatform."
         text: "Daardoor zien we of een probleem in het thema, een plugin of het platform zelf zit. Dat bepaalt wie het oplost: jullie team of de leverancier."
       licht:
-        icon: "fa-solid fa-shield-halved"
+        icon: "schild"
         kop: "Onafhankelijk."
         text: "We bouwen geen leeromgevingen en beheren geen content. We keuren dus nooit ons eigen werk."
 

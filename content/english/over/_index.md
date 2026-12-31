@@ -152,22 +152,22 @@ Still choosing a firm? On <a href="/en/choosing-an-accessibility-auditor/">how t
 
 {{< section-cards title="How we stay among the best in our field" columns="2" bg="light" >}}
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "onderzoek" >}}</div>
   <h3 class="card__title">Our own research, every week</h3>
   <p>We test with real assistive technology and browsers ourselves. <strong>"That is what the standard says"</strong> is not enough for us: we want to know whether we read the standard correctly, and whether it works that way in practice.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "collegas" >}}</div>
   <h3 class="card__title">Peer review by fellow researchers</h3>
   <p>We show our work to other specialists for a critical review. The <strong>six-eyes principle</strong> on every report, and regular discussions with researchers outside our team to test our findings.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "overleg" >}}</div>
   <h3 class="card__title">A lot of internal discussion</h3>
   <p>We discuss our reports, new interpretations of WCAG, how assistive technology behaves and how best to fix the problems we find. <strong>No auditor works alone.</strong></p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "groei" >}}</div>
   <h3 class="card__title">We invest in better solutions</h3>
   <p>We build our own tools, automate where we can and keep improving the structure of our reports. <strong>Every audit teaches us something</strong>, and we use that to make the next one better.</p>
 </div>
@@ -176,22 +176,22 @@ Still choosing a firm? On <a href="/en/choosing-an-accessibility-auditor/">how t
 
 {{< section-cards title="What makes us different in practice" columns="2" >}}
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "rapport" >}}</div>
   <h3 class="card__title">A report per component</h3>
   <p>Not per success criterion, but <strong>per component on the page</strong>. Your team sees straight away what has to change, without having to translate the findings first.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-user" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "bezoeker" >}}</div>
   <h3 class="card__title">A user story per finding</h3>
   <p>Every finding starts with a <strong>story from the visitor</strong> who cannot continue. Not "SC 1.3.2 not met", but in plain language: what goes wrong and why it matters.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "strippenkaart" >}}</div>
   <h3 class="card__title">Support while you fix</h3>
   <p>We do not disappear after the report. Your questions go to the auditor who wrote your report, with accessibility credits: <strong>one credit is one question</strong>.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "onafhankelijk" >}}</div>
   <h3 class="card__title">Independent</h3>
   <p>We do not build websites and do not manage content. So we <strong>never assess our own work</strong> and have no interest in any outcome.</p>
 </div>
@@ -200,17 +200,17 @@ Still choosing a firm? On <a href="/en/choosing-an-accessibility-auditor/">how t
 
 {{< section-cards title="Knowledge from every side" subtitle="We understand code, browsers and assistive technology" columns="3" >}}
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "code" >}}</div>
   <h3 class="card__title">Programming languages</h3>
   <p>HTML, CSS, JavaScript, ARIA: we read and write code. Developers can use our solutions directly.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "toegankelijkheid" >}}</div>
   <h3 class="card__title">WCAG and legislation</h3>
   <p>WCAG 2.2, EN 301 549, the European Accessibility Act and the <span lang="nl">Besluit digitale toegankelijkheid overheid</span> (BDTO), the Dutch decree on digital accessibility for government bodies: we know the rules and help you apply them.</p>
 </div>
 <div class="card">
-  <div class="card__icon"><i class="fa-solid fa-desktop" aria-hidden="true"></i></div>
+  <div class="card__icon card__icon--lijn">{{< icoon "hulpsoftware" >}}</div>
   <h3 class="card__title">Assistive technology</h3>
   <p>NVDA, VoiceOver, TalkBack: we test websites and apps on real assistive technology and know how browsers and screen readers behave.</p>
 </div>

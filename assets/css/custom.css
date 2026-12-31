@@ -23945,3 +23945,14 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .rs-hero .rs-eyebrow > span[aria-hidden="true"] {
   display: none;
 }
+
+/* ─── Lijniconen (stijl pdf.properaccess.nl) ─── */
+.card__icon--lijn { display: block; margin-bottom: 1rem; line-height: 0; }
+.icoon-lijn { flex: none; display: block; }
+.hp-service-card__icon--lijn,
+.ca-icon--lijn,
+.ca-note__icon--lijn,
+.rad-promise__icon--lijn,
+.rad-caveat__icon--lijn { width: auto; height: auto; background: none; border-radius: 0; line-height: 0; }
+.rad-promise__icon--lijn svg,
+.rad-caveat__icon--lijn svg { width: 34px; height: 34px; }

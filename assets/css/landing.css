@@ -456,3 +456,10 @@
 /* ─── FAQ (faq-blok.html, donkerblauw) binnen een landing ─── */
 .lp .lp-faq .hp-faq__title { color: #fff; }
 .lp-faq + .lp-cta { padding-top: 56px; }
+
+/* Lijniconen: geen vlak, het icoon staat los zoals op pdf.properaccess.nl */
+.lp-card__icoon--lijn,
+.lp-duo__icoon--lijn,
+.lp-notitie__icoon--lijn,
+.lp-sectie--grijs .lp-cards--rand .lp-card__icoon--lijn,
+.lp-sectie:not(.lp-sectie--grijs) .lp-cards--vlak .lp-card__icoon--lijn { width: auto; height: auto; background: none; border-radius: 0; }

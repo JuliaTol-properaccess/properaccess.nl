@@ -57,22 +57,22 @@
         <div class="hp-hero__image-frame" style="aspect-ratio: auto; padding: 2rem; background: #f9fafb;">
           <div class="qs-offer-items">
             <div class="hp-service-card">
-              <div class="hp-service-card__icon">
-                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+              <div class="hp-service-card__icon hp-service-card__icon--lijn">
+                {{ partial "icoon-lijn.html" "rapport" }}
               </div>
               <h3 class="hp-service-card__title">{{ if $en }}A report per component{{ else }}Rapport per element{{ end }}</h3>
               <p class="hp-service-card__desc">{{ if $en }}Per page and per component, instead of per success criterion.{{ else }}Per pagina en per onderdeel, in plaats van per succescriterium.{{ end }}</p>
             </div>
             <div class="hp-service-card">
-              <div class="hp-service-card__icon">
-                <span class="material-symbols-outlined" aria-hidden="true">forum</span>
+              <div class="hp-service-card__icon hp-service-card__icon--lijn">
+                {{ partial "icoon-lijn.html" "overleg" }}
               </div>
               <h3 class="hp-service-card__title">{{ if $en }}Questions after delivery{{ else }}Vragen na oplevering{{ end }}</h3>
               <p class="hp-service-card__desc">{{ if $en }}To the auditor who wrote your report, with accessibility credits. One credit is one question.{{ else }}Bij de auditor die je rapport schreef, via de strippenkaart. Eén strip is één vraag.{{ end }}</p>
             </div>
             <div class="hp-service-card">
-              <div class="hp-service-card__icon">
-                <span class="material-symbols-outlined" aria-hidden="true">science</span>
+              <div class="hp-service-card__icon hp-service-card__icon--lijn">
+                {{ partial "icoon-lijn.html" "onderzoek" }}
               </div>
               <h3 class="hp-service-card__title">{{ if $en }}Our own research{{ else }}Eigen research{{ end }}</h3>
               <p class="hp-service-card__desc">{{ if $en }}We test on real assistive technology and browsers ourselves.{{ else }}We testen zelf op echte hulpsoftware en browsers.{{ end }}</p>

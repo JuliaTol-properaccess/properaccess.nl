@@ -1,7 +1,7 @@
 {{/* Prijs in twee kaarten (donker en wit) met een notitieregel eronder.
      Velden: id, bg, eyebrow, title, intro,
      donker: {kicker, prijs, text}, licht: {kicker, prijs, text},
-     notitie: {icon (Font Awesome-klasse), kop, text} */}}
+     notitie: {icon (naam uit partials/icoon-lijn.html), kop, text} */}}
 {{ $s := .s }}
 {{ $kopid := printf "lp-%d-kop" .i }}
 <section class="lp-sectie{{ if eq $s.bg "grijs" }} lp-sectie--grijs{{ end }}"{{ with $s.id }} id="{{ . }}"{{ end }} aria-labelledby="{{ $kopid }}">
@@ -20,7 +20,7 @@
     </div>
     {{ with $s.notitie }}
     <div class="lp-notitie">
-      <span class="lp-notitie__icoon" aria-hidden="true"><i class="{{ .icon | default "fa-regular fa-calendar" }}"></i></span>
+      {{ $ic := .icon | default "kalender" }}<span class="lp-notitie__icoon{{ if not (hasPrefix $ic "fa-") }} lp-notitie__icoon--lijn{{ end }}" aria-hidden="true">{{ if hasPrefix $ic "fa-" }}<i class="{{ $ic }}"></i>{{ else }}{{ partial "icoon-lijn.html" $ic }}{{ end }}</span>
       <p>{{ with .kop }}<strong>{{ . }}</strong> {{ end }}{{ .text | markdownify }}</p>
     </div>
     {{ end }}

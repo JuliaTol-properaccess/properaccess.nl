@@ -11,7 +11,7 @@
   {{ end }}
   {{ with .licht }}
   <div class="lp-duo__blok">
-    {{ with .icon }}<span class="lp-duo__icoon" aria-hidden="true"><i class="{{ . }}"></i></span>{{ end }}
+    {{ with .icon }}<span class="lp-duo__icoon{{ if not (hasPrefix . "fa-") }} lp-duo__icoon--lijn{{ end }}" aria-hidden="true">{{ if hasPrefix . "fa-" }}<i class="{{ . }}"></i>{{ else }}{{ partial "icoon-lijn.html" . }}{{ end }}</span>{{ end }}
     <p><strong>{{ .kop }}</strong> {{ .text | markdownify }}</p>
   </div>
   {{ end }}
