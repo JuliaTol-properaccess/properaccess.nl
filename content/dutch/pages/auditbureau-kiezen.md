@@ -262,7 +262,7 @@ redactielaag.
 {{< section-full title="Waar onze ervaring vandaan komt" id="ervaring" >}}
 
 Sinds {{< feit track_record.sinds >}} deden we ruim {{< feit track_record.audits >}} audits. Dat waren {{< feit track_record.opdrachten >}} opdrachten voor {{< feit track_record.opdrachtgevers >}} opdrachtgevers, en 40%
-daarvan kwam terug voor een tweede opdracht. Die cijfers zijn de stand per {{< feit track_record.peildatum >}}.
+daarvan kwam terug voor een tweede opdracht.
 
 Onder onze opdrachtgevers zitten het Rijksmuseum, het Van Gogh Museum en de Museumvereniging, de
 provincies Noord- en Zuid-Holland, de gemeenten Amersfoort, 's-Hertogenbosch en Alkmaar, en aan

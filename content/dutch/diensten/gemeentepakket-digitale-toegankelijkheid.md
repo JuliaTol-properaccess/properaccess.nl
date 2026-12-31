@@ -144,7 +144,6 @@ service:
 <div><p class="gp-stats__num">63</p><p class="gp-stats__label">opdrachtgevers</p></div>
 <div><p class="gp-stats__num">40%</p><p class="gp-stats__label">komt terug voor een tweede opdracht</p></div>
 </div>
-<p class="gp-peildatum">Peildatum {{< feit track_record.peildatum >}}.</p>
 <h2 class="gp-clients__title">Wij werken onder meer voor</h2>
 <ul class="gp-clients">
 <li>Provincie Noord-Holland</li>

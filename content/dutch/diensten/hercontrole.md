@@ -161,7 +161,6 @@ sections:
       - { label: "Lees over de audit zelf", link: "/toegankelijkheidsonderzoek/", variant: "spook" }
 
   - type: feiten
-    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---

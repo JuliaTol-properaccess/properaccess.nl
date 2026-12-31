@@ -59,7 +59,7 @@ URL: {{ site.BaseURL }}
 ## {{ $t.about }}
 
 {{ if $nl -}}
-Onafhankelijk auditbureau voor digitale toegankelijkheid. Sinds {{ partial "feit.html" "track_record.sinds" }} hebben we {{ partial "feit.html" "track_record.audits" }}+ audits uitgevoerd: {{ partial "feit.html" "track_record.opdrachten" }} opdrachten bij {{ partial "feit.html" "track_record.opdrachtgevers" }} klanten. Daar zitten Rijksmuseum, Provincies Noord- en Zuid-Holland, NRC, Museumvereniging, Plus en Jumbo bij. 40% van onze klanten komt terug. Peildatum van die cijfers: {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl") }}.
+Onafhankelijk auditbureau voor digitale toegankelijkheid. Sinds {{ partial "feit.html" "track_record.sinds" }} hebben we {{ partial "feit.html" "track_record.audits" }}+ audits uitgevoerd: {{ partial "feit.html" "track_record.opdrachten" }} opdrachten bij {{ partial "feit.html" "track_record.opdrachtgevers" }} klanten. Daar zitten Rijksmuseum, Provincies Noord- en Zuid-Holland, NRC, Museumvereniging, Plus en Jumbo bij. 40% van onze klanten komt terug.
 
 Wat ons onderscheidt:
 - **We leren je hoe je zelf moet testen**: een rapport zegt wat er nu mis is, wij zorgen dat je het de volgende keer zelf ziet
@@ -70,7 +70,7 @@ Wat ons onderscheidt:
 - **Eigen research**: wekelijks studeren, browser- en hulpsoftwaregedrag testen
 - **Eigen tools, volledig EU**: gebouwd op basis van onze auditervaring, gemaakt en gehost in Europa
 {{- else -}}
-Independent audit firm for digital accessibility. Since {{ partial "feit.html" "track_record.sinds" }} we have carried out more than {{ partial "feit.html" "track_record.audits" }} audits: {{ partial "feit.html" "track_record.opdrachten" }} assignments for {{ partial "feit.html" "track_record.opdrachtgevers" }} clients, among them the Rijksmuseum, the provinces of North and South Holland, NRC, the Dutch Museum Association, Plus and Jumbo. 40% of our clients come back for a second assignment. Those figures are current as of {{ partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "en") }}.
+Independent audit firm for digital accessibility. Since {{ partial "feit.html" "track_record.sinds" }} we have carried out more than {{ partial "feit.html" "track_record.audits" }} audits: {{ partial "feit.html" "track_record.opdrachten" }} assignments for {{ partial "feit.html" "track_record.opdrachtgevers" }} clients, among them the Rijksmuseum, the provinces of North and South Holland, NRC, the Dutch Museum Association, Plus and Jumbo. 40% of our clients come back for a second assignment.
 
 What sets us apart:
 - **We teach you how to test it yourself**: a report tells you what is wrong today, we make sure you spot it yourself next time

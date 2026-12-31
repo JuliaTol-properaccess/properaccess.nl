@@ -36,7 +36,7 @@ Je leeromgeving draait, je docenten zijn enthousiast over digitaal onderwijs en 
 
 Sinds 28 juni 2025 is de [European Accessibility Act (EAA)](/eaa/) van kracht. Voor een deel van de onderwijsinstellingen is dat de wet die geldt. Voor het andere deel gold de plicht al jaren, via het Besluit digitale toegankelijkheid overheid. Welke van de twee bij jou hoort, staat hieronder. Maar wat moet je dan precies doen? En waar begin je als je meerdere platformen hebt, honderden documenten en een IT-afdeling die al overvol zit?
 
-In dit artikel neem ik je mee door de zes stappen die we bij Proper Access doorlopen met onderwijsinstellingen. Het stappenplan komt uit de {{< feit track_record.audits >}}+ audits die we sinds {{< feit track_record.sinds >}} hebben gedaan, stand {{< feit track_record.peildatum >}}.
+In dit artikel neem ik je mee door de zes stappen die we bij Proper Access doorlopen met onderwijsinstellingen. Het stappenplan komt uit de {{< feit track_record.audits >}}+ audits die we sinds {{< feit track_record.sinds >}} hebben gedaan.
 
 ## Eerst even: onder welke wet valt jouw instelling?
 

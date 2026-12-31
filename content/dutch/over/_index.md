@@ -38,7 +38,7 @@ banner:
     - jaar: "2023"
       tekst: "IAAP-gecertificeerd: WAS en CPACC"
     - jaar: "2026"
-      tekst: "{{< feit track_record.audits >}}+ audits, {{< feit track_record.opdrachten >}} opdrachten voor {{< feit track_record.opdrachtgevers >}} opdrachtgevers. Stand op {{< feit track_record.peildatum >}}"
+      tekst: "{{< feit track_record.audits >}}+ audits, {{< feit track_record.opdrachten >}} opdrachten voor {{< feit track_record.opdrachtgevers >}} opdrachtgevers"
   button:
     enable: true
     label: "Plan een vrijblijvend gesprek"

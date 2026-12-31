@@ -14,6 +14,5 @@
       <li class="lp-feit"><span class="lp-feit__getal">{{ .getal }}</span> <span class="lp-feit__label">{{ .label }}</span></li>
       {{ end }}
     </ul>
-    <p class="lp-feiten__peildatum">{{ cond $en "Reference date" "Peildatum" }} {{ partial "feiten-invullen.html" $s.peildatum | default (partial "feit.html" (dict "sleutel" "track_record.peildatum" "taal" "nl")) }}.</p>
   </div>
 </section>

@@ -155,7 +155,6 @@ sections:
       - { label: "Read about the audit itself", link: "/en/accessibility-audit/", variant: "spook" }
 
   - type: feiten
-    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---

@@ -178,7 +178,6 @@ sections:
       - { label: "Bel {{< feit contact.telefoon >}}", link: "tel:{{< feit contact.telefoon_tel >}}", variant: "spook" }
 
   - type: feiten
-    peildatum: "{{< feit track_record.peildatum >}}"
 
   - type: bron
 ---
