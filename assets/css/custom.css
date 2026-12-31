@@ -23744,7 +23744,10 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .tp-intro__grid,
 .hc-intro,
 .ecx-hero,
-.blog-list {
+.blog-list,
+.cm-top,
+.ho-intro,
+.ak-hero__inner {
   padding-top: 3rem !important;
 }
 
@@ -23757,7 +23760,10 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
   .tp-intro__grid,
   .hc-intro,
   .ecx-hero,
-  .blog-list {
+  .blog-list,
+  .cm-top,
+  .ho-intro,
+  .ak-hero__inner {
     padding-top: 4.75rem !important;
   }
 }
@@ -23768,6 +23774,54 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .he-intro__wrap,
 .lp-hero__grid,
 .tp-intro__grid,
-.hc-intro {
+.hc-intro,
+.ak-hero__inner {
   align-items: flex-start !important;
+}
+
+/* De community-intro had een eigen bovenpadding bovenop die van .cm-top. */
+.cm-intro {
+  padding-top: 0 !important;
+}
+
+/* ─── HERO: eyebrow overal gelijk aan de homepagina (.he-label) ───
+   JetBrains Mono 500, 15px, grijs, zonder pil-achtergrond, met een
+   decoratieve schuine streep ervoor. Waar "/ " al in de tekst staat
+   (tools, community, contact, offerte) komt er geen tweede bij.
+   Uitzondering: de Academy heeft een donkere hero, daar blijft de
+   eyebrow wit voor het contrast. */
+.rad-hero__eyebrow,
+.hp-hero__badge,
+.lp-hero .lp-pil,
+.ecx-hero .ecx-eyebrow,
+.ak-hero__eyebrow,
+.cm-crumb,
+:is(.hero-top .pa-label, .tp-intro .tp-eyebrow, .hc-intro .hc-label, .ho-intro .ho-label):has(+ h1) {
+  font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+  font-weight: 500 !important;
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  color: rgba(31, 41, 55, 0.78) !important;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.ak-hero__eyebrow {
+  color: #ffffff !important;
+}
+
+.hp-hero__badge::before,
+.lp-hero .lp-pil::before,
+.ecx-hero .ecx-eyebrow::before {
+  content: "/ ";
+  content: "/ " / "";
+}
+
+.ecx-hero .ecx-eyebrow > span[aria-hidden="true"] {
+  display: none;
 }
