@@ -49,7 +49,7 @@ faqs:
 
 <!-- HERO -->
 <section style="background: #ffffff">
-<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div class="hero-top" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
 <div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <span class="pa-label" style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">WCAG 2.2 · level AA · {{< feit track_record.audits >}}+ audits since {{< feit track_record.sinds >}}</span>
 <h1 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.035em; font-weight: 800">Selling in the Netherlands? Find out where your website or app is not accessible</h1>
