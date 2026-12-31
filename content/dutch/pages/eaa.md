@@ -84,6 +84,23 @@ faqs:
   - question: "Voldoe ik als ik een overlay-tool installeer?"
     answer: "Nee. Een overlay is JavaScript dat bovenop je site draait en de code eronder ongemoeid laat. Een knop zonder toegankelijke naam blijft een knop zonder toegankelijke naam, ook met een widget erbij. Wij testten de drie bekendste overlay-tools en kwamen tot dezelfde conclusie als de ACM, die daar op de Dag van Digitale Toegankelijkheid in juni 2026 duidelijk over was. Wat een overlay wel doet, is een knop op je site zetten die suggereert dat het geregeld is."
 translationKey: "eaa"
+paginanav:
+  - label: "Wat is de EAA"
+    id: "wat-is-het"
+  - label: "Voor wie"
+    id: "voor-wie"
+  - label: "Welke wet"
+    id: "welke-wet"
+  - label: "Wat regel je"
+    id: "wat-regelen"
+  - label: "Uitzonderingen"
+    id: "uitzonderingen"
+  - label: "Toezicht"
+    id: "toezicht"
+  - label: "Hulp"
+    id: "hoe-we-helpen"
+  - label: "Bronnen"
+    id: "bronnen"
 ---
 
 {{< section-feiten title="Wat is de European Accessibility Act?" eyebrow="Sinds 28 juni 2025" id="wat-is-het" feiten="eaa_feiten" >}}

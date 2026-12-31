@@ -72,6 +72,19 @@ faqs:
     answer: "A full audit takes three to five weeks, counted from the moment the environment is open to us. A mini audit gives you a first picture within a few days."
   - question: "Does it bring anything besides compliance?"
     answer: "Yes, and that is not a side issue. A correct heading structure helps both a screen reader user and Google. Descriptive alt texts put your images in the image search results. A checkout that works with the keyboard alone also works on a phone with an unreliable touchscreen. And 400% zoom is the same requirement as being easy to read for someone of seventy."
+paginanav:
+  - label: "What it is"
+    id: "wat"
+  - label: "How many people"
+    id: "voor-wie"
+  - label: "WCAG"
+    id: "wcag"
+  - label: "The law"
+    id: "wet"
+  - label: "Where you stand"
+    id: "meten"
+  - label: "Costs"
+    id: "kosten"
 ---
 
 {{< section-feiten title="What digital accessibility is" eyebrow="The basics" id="wat" feiten="beperkingen" >}}

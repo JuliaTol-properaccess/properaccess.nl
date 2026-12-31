@@ -43,6 +43,15 @@ faqs:
     answer: "Micro-enterprises that provide services are exempt. The directive defines a micro-enterprise as fewer than 10 employees and an annual turnover or annual balance sheet total of at most 2 million euros. The ACM, the Dutch consumer and market authority, leaves the balance sheet total out on its own page. If you provide products, this exemption does not apply. Ask a lawyer to assess your situation if you are close to a threshold."
   - question: "Where do I publish my statement?"
     answer: "On a separate page on your website, in a place where visitors can find the information without reading your terms and conditions. You do not register in the public Register van Toegankelijkheidsverklaringen; that register belongs to the Besluit digitale toegankelijkheid overheid, the Dutch decree for government."
+paginanav:
+  - label: "Differences"
+    id: "differences"
+  - label: "Content"
+    id: "content"
+  - label: "Draw it up yourself"
+    id: "generator"
+  - label: "Help"
+    id: "help"
 ---
 
 {{< section-full title="Who does the EAA apply to?" >}}
