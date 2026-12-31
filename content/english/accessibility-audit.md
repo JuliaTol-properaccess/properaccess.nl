@@ -45,6 +45,19 @@ faqs:
     answer: "No. We advise, and your developers do the work. That keeps us independent. If you have no developers of your own, we refer you to agencies we work with. If you want us to think along while you fix, use our [accessibility credits](/en/accessibility-credits/)."
   - question: "Is an accessibility audit the same as a WCAG audit?"
     answer: "Yes. Accessibility audit, WCAG audit and accessibility evaluation are names for the same work: a manual test against WCAG 2.2, level A and AA. In Dutch it is called a <span lang=\"nl\">toegankelijkheidsonderzoek</span>."
+paginanav:
+  - label: "Why"
+    id: "waarom"
+  - label: "The report"
+    id: "voorbeeld"
+  - label: "How we work"
+    id: "werkwijze"
+  - label: "Price"
+    id: "prijs"
+  - label: "Other audits"
+    id: "andere-onderzoeken"
+  - label: "FAQ"
+    id: "vragen"
 ---
 
 <!-- HERO -->
@@ -101,6 +114,8 @@ faqs:
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 32px"><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.rijksmuseum.nl/en" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Rijksmuseum</a><span style="font-size: 13px; color: #AEB6C2">national museum of the Netherlands</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.debijenkorf.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">De Bijenkorf</a><span style="font-size: 13px; color: #AEB6C2">Dutch department store chain</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.nrc.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">NRC</a><span style="font-size: 13px; color: #AEB6C2">Dutch national newspaper</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.plus.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Plus</a><span style="font-size: 13px; color: #AEB6C2">Dutch supermarket chain</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.jumbo.com" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Jumbo</a><span style="font-size: 13px; color: #AEB6C2">Dutch supermarket chain</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.noord-holland.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Provincie Noord-Holland</a><span style="font-size: 13px; color: #AEB6C2">provincial government of North Holland</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.zuid-holland.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Provincie Zuid-Holland</a><span style="font-size: 13px; color: #AEB6C2">provincial government of South Holland</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.pleio.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Pleio</a><span style="font-size: 13px; color: #AEB6C2">online collaboration platform for Dutch government</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.bij12.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">BIJ12</a><span style="font-size: 13px; color: #AEB6C2">shared service organisation of the twelve Dutch provinces</span></li><li style="display: flex; flex-direction: column; align-items: center; text-align: center"><a href="https://www.amersfoort.nl" lang="nl" style="font-weight: 800; font-size: 17px; color: #ffffff">Gemeente Amersfoort</a><span style="font-size: 13px; color: #AEB6C2">municipality of Amersfoort</span></li><li style="display: flex; align-items: center; font-weight: 800; font-size: 17px">and many Dutch municipalities</li></ul>
 </div>
 </section>
+
+{{< pagina-nav >}}
 
 <!-- VOOR WIE -->
 <section id="waarom" style="background: #F6F7F9">

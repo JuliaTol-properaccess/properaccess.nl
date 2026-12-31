@@ -36,6 +36,15 @@ faqs:
     answer: "Ja. Zodra je een rapport van ons hebt, loopt het contact rechtstreeks met een senior auditor. Vragen gaan via de strippenkaart: één vraag over één onderwerp kost één strip, en vervolgvragen in dezelfde draad kosten niets extra. De strip gaat er af op het moment dat wij antwoorden, dus een vraag die buiten scope valt kost je niets. Een strip kost {{< feit prijzen.strippenkaart.per_vraag_10 >}} en een bundel is twaalf maanden geldig.\n\nBen je nog geen klant, dan spreek je eerst onze relatiebeheerder."
   - question: "Wat als jullie een systeem niet kennen?"
     answer: "We kennen er inmiddels zo’n 150, van maatwerkframeworks tot standaard-CMS’en met modules en plug-ins eroverheen. Kom je met iets dat we nog niet zijn tegengekomen, dan verandert dat weinig aan het onderzoek: we toetsen wat de bezoeker in de browser krijgt. Bij het oplossen denken we mee over wat er binnen de grenzen van jouw systeem mogelijk is."
+paginanav:
+  - label: "Zeven vragen"
+    id: "zeven-vragen"
+  - label: "Twee beloften"
+    id: "beloften"
+  - label: "Prijzen"
+    id: "prijzen"
+  - label: "Onze ervaring"
+    id: "ervaring"
 ---
 
 {{< section-full >}}

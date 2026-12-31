@@ -44,6 +44,19 @@ faqs:
     answer: "Ja. Er is geen regel die voorschrijft dat een externe partij het onderzoek uitvoert. De eisen zijn wel hetzelfde: een goed gedocumenteerde evaluatiemethode, WCAG-EM of gelijkwaardig, alle eisen uit hoofdstuk 9 van EN 301 549, representatieve content en onderzoek dat jonger is dan 36 maanden."
   - question: "Is een automatische scan genoeg als onderbouwing?"
     answer: "Nee. Een geautomatiseerde scan herkent ongeveer 30% van de succescriteria. Het Register vraagt een goed gedocumenteerde evaluatiemethode, WCAG-EM of gelijkwaardig, met handmatig onderzoek en een verantwoorde steekproef."
+paginanav:
+  - label: "Register"
+    id: "register"
+  - label: "Stappen"
+    id: "stappen"
+  - label: "Statussen"
+    id: "statussen"
+  - label: "Nieuw model"
+    id: "nieuw-model"
+  - label: "In de praktijk"
+    id: "praktijk"
+  - label: "Hulp"
+    id: "hulp"
 ---
 
 {{< section-full title="Wie moet een verklaring publiceren?" >}}

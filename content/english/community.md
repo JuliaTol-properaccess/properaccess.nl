@@ -7,6 +7,19 @@ slug: "community"
 url: "/en/community/"
 layout: community
 translationKey: "community"
+paginanav:
+  - label: "Home page"
+    id: "startpagina"
+  - label: "Forum"
+    id: "forum"
+  - label: "Monthly theme"
+    id: "maandthema"
+  - label: "Calendar"
+    id: "agenda"
+  - label: "Knowledge base"
+    id: "kennisbank"
+  - label: "Sign up"
+    id: "aanmelden"
 ---
 
 <!-- The content of this page is in layouts/_default/community.en.html (design December 2026). -->

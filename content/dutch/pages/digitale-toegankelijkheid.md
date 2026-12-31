@@ -74,6 +74,19 @@ faqs:
     answer: "Een volledig onderzoek duurt drie tot vijf weken, gerekend vanaf het moment dat de omgeving voor ons open staat. Een mini-audit levert binnen een paar dagen een eerste beeld op."
   - question: "Levert het nog iets op behalve naleving?"
     answer: "Ja, en dat is geen bijzaak. Een koppenstructuur die klopt helpt zowel een schermlezergebruiker als Google. Beschrijvende alt-teksten zetten je afbeeldingen in de beeldresultaten. Een bestelproces dat met alleen het toetsenbord werkt, werkt ook op een telefoon met een haperend touchscreen. En 400% zoom is dezelfde eis als goed leesbaar zijn voor iemand van zeventig."
+paginanav:
+  - label: "Wat het is"
+    id: "wat"
+  - label: "Om hoeveel mensen"
+    id: "voor-wie"
+  - label: "WCAG"
+    id: "wcag"
+  - label: "De wet"
+    id: "wet"
+  - label: "Waar sta je"
+    id: "meten"
+  - label: "Kosten"
+    id: "kosten"
 ---
 
 {{< section-feiten title="Wat digitale toegankelijkheid is" eyebrow="De basis" id="wat" feiten="beperkingen" >}}
