@@ -84,6 +84,23 @@ faqs:
   - question: "Does an overlay tool make me compliant?"
     answer: "No. An overlay is JavaScript that runs on top of your site and leaves the code underneath unchanged. A button without an accessible name stays a button without an accessible name, with or without a widget. We tested the three best-known overlay tools and reached the same conclusion as the ACM, which was clear about it at the Dutch Day of Digital Accessibility in June 2026. What an overlay does do is put a button on your site that suggests the matter is settled."
 translationKey: "eaa"
+paginanav:
+  - label: "What is the EAA"
+    id: "wat-is-het"
+  - label: "Who it applies to"
+    id: "voor-wie"
+  - label: "Which law"
+    id: "welke-wet"
+  - label: "What to arrange"
+    id: "wat-regelen"
+  - label: "Exceptions"
+    id: "uitzonderingen"
+  - label: "Supervision"
+    id: "toezicht"
+  - label: "Help"
+    id: "hoe-we-helpen"
+  - label: "Sources"
+    id: "bronnen"
 ---
 
 {{< section-feiten title="What is the European Accessibility Act?" eyebrow="Since 28 June 2025" id="wat-is-het" feiten="eaa_feiten" >}}

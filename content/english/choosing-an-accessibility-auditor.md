@@ -31,6 +31,15 @@ faqs:
     answer: "Yes. Once you have a report from us, contact goes directly to a senior auditor. Questions go through accessibility credits: one question about one topic costs one credit, and follow-up questions in the same thread cost nothing extra. The credit is deducted when we answer, so a question that falls outside the scope costs you nothing. A credit costs {{< feit prijzen.strippenkaart.per_vraag_10 >}} and a bundle is valid for twelve months.\n\nIf you are not a client yet, you first speak to our account manager."
   - question: "What if you do not know a system?"
     answer: "We now know about 150, from custom frameworks to standard CMSs with modules and plug-ins on top. If you come with something we have not seen before, that changes little about the audit: we test what the visitor gets in the browser. When fixing, we think along about what is possible within the limits of your system."
+paginanav:
+  - label: "Seven questions"
+    id: "zeven-vragen"
+  - label: "Two promises"
+    id: "beloften"
+  - label: "Prices"
+    id: "prijzen"
+  - label: "Our experience"
+    id: "ervaring"
 ---
 
 {{< section-full >}}

@@ -51,6 +51,19 @@ faqs:
     answer: "Nee, wij adviseren en jouw developers voeren uit. Zo blijven we onafhankelijk. Heb je geen eigen developers, dan verwijzen we je door naar bureaus waarmee we samenwerken. Meedenken tijdens het oplossen kan met een strippenkaart."
   - question: "Is een toegankelijkheidsonderzoek hetzelfde als een audit?"
     answer: "Ja. Toegankelijkheidsonderzoek, toegankelijkheidsaudit, WCAG-audit en toegankelijkheidstoets zijn vier namen voor hetzelfde werk: een handmatige toets aan WCAG 2.2, niveau A en AA."
+paginanav:
+  - label: "Waarom"
+    id: "waarom"
+  - label: "Het rapport"
+    id: "voorbeeld"
+  - label: "Werkwijze"
+    id: "werkwijze"
+  - label: "Prijs"
+    id: "prijs"
+  - label: "Andere onderzoeken"
+    id: "andere-onderzoeken"
+  - label: "Veelgestelde vragen"
+    id: "vragen"
 ---
 
 <!-- HERO -->
@@ -107,6 +120,8 @@ faqs:
 <span style="font-weight: 800; font-size: 17px">Rijksmuseum</span><span style="font-weight: 800; font-size: 17px">De Bijenkorf</span><span style="font-weight: 800; font-size: 17px">NRC</span><span style="font-weight: 800; font-size: 17px">Plus</span><span style="font-weight: 800; font-size: 17px">Jumbo</span><span style="font-weight: 800; font-size: 17px">Provincie Noord-Holland</span><span style="font-weight: 800; font-size: 17px">Provincie Zuid-Holland</span><span style="font-weight: 800; font-size: 17px">Pleio</span><span style="font-weight: 800; font-size: 17px">BIJ12</span><span style="font-weight: 800; font-size: 17px">Gemeente Amersfoort</span><span style="font-weight: 800; font-size: 17px">en vele gemeenten</span>
 </div>
 </section>
+
+{{< pagina-nav >}}
 
 <!-- VOOR WIE -->
 <section id="waarom" style="background: #F6F7F9">

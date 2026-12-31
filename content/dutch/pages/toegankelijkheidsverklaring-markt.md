@@ -43,6 +43,15 @@ faqs:
     answer: "Voor diensten zijn micro-ondernemingen vrijgesteld. De richtlijn omschrijft die als minder dan 10 werknemers én een jaaromzet of balanstotaal van ten hoogste 2 miljoen euro. Lever je producten, dan geldt deze vrijstelling niet. Laat een jurist je situatie beoordelen als je precies op een grens zit."
   - question: "Waar publiceer ik mijn verklaring?"
     answer: "Op een eigen pagina op je website, op een plek waar bezoekers de informatie kunnen vinden zonder door je algemene voorwaarden te hoeven lezen. Je hoeft je niet te registreren in het openbare Register van Toegankelijkheidsverklaringen; dat Register hoort bij het Besluit digitale toegankelijkheid overheid."
+paginanav:
+  - label: "Verschillen"
+    id: "verschillen"
+  - label: "Inhoud"
+    id: "inhoud"
+  - label: "Zelf opstellen"
+    id: "generator"
+  - label: "Hulp"
+    id: "hulp"
 ---
 
 {{< section-full title="Voor wie geldt de EAA?" >}}
