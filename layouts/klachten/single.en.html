@@ -52,11 +52,12 @@
           the faster we can help you. Fields marked with an asterisk are required.
         </p>
 
-        <form
+        <form method="post" action="{{ site.Params.form_submit_endpoint }}"
           id="klacht-form"
           class="hp-form klacht__form"
           novalidate
           onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'klacht', successMessage: 'Thank you, we received your complaint. Within 2 business days you get a personal confirmation from us.' });">
+          {{ partial "form-post-fields.html" (dict "bron" "klacht" "next" "/en/message-sent/") }}
 
           <!-- Honeypot tegen bots, niet zichtbaar voor bezoekers -->
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"

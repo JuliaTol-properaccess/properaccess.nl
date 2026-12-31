@@ -1,4 +1,9 @@
 #################### default parameters ############################
+# Formulieren: action voor een post zonder JavaScript. Zelfde Worker als WORKER_URL in
+# static/js/form-submit.js (tools/pipedrive-forms). Lokaal testen kan met de omgevingsvariabele
+# HUGOxPARAMSxFORM_SUBMIT_ENDPOINT (x als scheidingsteken, want de naam bevat _),
+# bijvoorbeeld HUGOxPARAMSxFORM_SUBMIT_ENDPOINT=http://127.0.0.1:8787/submit hugo server.
+form_submit_endpoint = "https://pipedrive-forms.juliatol.workers.dev/submit"
 # favicon module: https://github.com/gethugothemes/hugo-modules/tree/master/images#favicon-implementation
 favicon = "images/favicon.png"
 # logo module: https://github.com/gethugothemes/hugo-modules/tree/master/images#logo-implementation

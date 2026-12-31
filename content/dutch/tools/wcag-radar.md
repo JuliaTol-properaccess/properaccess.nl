@@ -2,7 +2,7 @@
 title: "WCAG Radar: contrast, koppen en alt-teksten checken in je browser"
 meta_title: "Kleurcontrast, koppen en alt-teksten checken in je browser | Proper Access"
 translationKey: "wcag-radar"
-description: "Check kleurcontrast, koppen, alt-teksten, linkteksten en tekstafstand op elke pagina in je browser. 29 van de 50 checks zijn gratis, zonder account."
+description: "Check kleurcontrast, koppen, alt-teksten, linkteksten en tekstafstand op elke pagina in je browser. Alle checks zijn gratis, zonder account."
 layout: "bookmarklet-install"
 bookmarklet_key: "lens"
 bookmark_naam: "WCAG Radar"
@@ -43,7 +43,7 @@ keywords:
   - tekst vergroten testen
   - focus zichtbaar maken
   - bookmarklet toegankelijkheid
-hero_sub: "Een knop in je bladwijzerbalk of een extensie voor Chrome en Firefox, die op elke pagina laat zien hoe het met de toegankelijkheid staat. 29 van de 50 checks zijn gratis en vragen geen account. Koppen, alt-teksten, contrast, focus en ARIA, direct zichtbaar op je eigen scherm. De Radar rekent alles in je eigen browser uit: hij verstuurt niets en slaat niets op."
+hero_sub: "Een knop in je bladwijzerbalk of een extensie voor Chrome en Firefox, die op elke pagina laat zien hoe het met de toegankelijkheid staat. Alle checks zijn gratis en vragen geen account. Koppen, alt-teksten, contrast, focus en ARIA, direct zichtbaar op je eigen scherm. De Radar rekent alles in je eigen browser uit: hij verstuurt niets en slaat niets op."
 rollen:
   - eyebrow: "Voor webredactie"
     titel: "De controles die je elke week doet, in één klik"
@@ -93,12 +93,10 @@ tabs:
         uitleg: "De pagina als klikbare lijst, precies zoals voorleessoftware hem doorloopt: de koppen, de links, de knoppen en de invoervelden, in de volgorde waarin ze in de pagina staan. Lees die lijst van boven naar beneden. Snap je zo waar de pagina over gaat en wat je er kunt doen? Klik op een regel om naar dat stuk op de pagina te springen."
         wcag: "/blog/sc-1-3-2-wat-betekent-betekenisvolle-volgorde/"
         onderwerp: "de leesvolgorde"
-        pro: true
       - titel: "Verborgen onderdelen tonen"
         uitleg: "Sommige stukken staan wel in de pagina, maar zie je niet. Vaak klopt dat, bijvoorbeeld een menu dat pas opengaat als je erop klikt. Soms is het per ongeluk, en dan leest voorleessoftware iets voor dat er niet meer hoort te staan, of twee keer hetzelfde. De Radar maakt die verborgen stukken zichtbaar en zet erbij op welke manier ze verstopt zijn. Kijk of er iets tussen staat dat allang weg had gemoeten."
         wcag: "/blog/aria-hidden-wat-het-doet-en-wanneer-je-het-gebruikt/"
         onderwerp: "verborgen inhoud"
-        pro: true
       - titel: "Koppen en structuur"
         uitleg: "De Radar tekent alle koppen met hun niveau en waarschuwt als je een niveau overslaat. Een logische koppenstructuur helpt iedereen die de pagina scant of met een screenreader leest."
         wcag: "/blog/sc-1-3-1-wat-betekent-informatie-en-relaties/"
@@ -107,7 +105,6 @@ tabs:
         uitleg: "De Radar markeert lege koppen en koppen met een nietszeggende tekst zoals “Ga naar” of “Lees meer”. Wie op koppen navigeert, moet aan de koptekst kunnen zien waar de sectie over gaat."
         wcag: "/blog/sc-2-4-6-wat-betekent-koppen-en-labels/"
         onderwerp: "koppen en labels"
-        pro: true
       - titel: "Verwijzingen naar plek, kleur of vorm"
         uitleg: "De Radar markeert woorden als “links”, “rechts” en “hieronder”. Wie de pagina niet ziet, weet dan niet waar iets staat. Controleer of je de instructie ook zonder die verwijzing kunt begrijpen."
         wcag: "/blog/sc-1-3-3-wat-betekent-zintuigelijke-eigenschappen/"
@@ -116,17 +113,14 @@ tabs:
         uitleg: "Twee lege regels achter elkaar zien eruit als ruimte tussen twee alinea's. Voor voorleessoftware is het één lange alinea: je kunt er niet per alinea doorheen springen en de korte pauze tussen alinea's valt weg. Regels die met een streepje of een bolletje beginnen zijn een nagemaakte lijst, en tellen dus niet als lijst. De Radar markeert allebei. Losse regeleinden, zoals in een adres of een gedicht, laat hij met rust."
         wcag: "/blog/sc-1-3-1-wat-betekent-informatie-en-relaties/"
         onderwerp: "informatie en relaties"
-        pro: true
       - titel: "Sterke nadruk (strong)"
         uitleg: "De Radar markeert elk stukje tekst met sterke nadruk, het strong-element. Sterke nadruk betekent: dit is belangrijk. Het is niet bedoeld om letters dikker te maken, dat is een kwestie van vormgeving. Staat er een hele zin of een hele alinea in, dan ligt de nadruk op alles en dus op niets; die krijgen een markering. Gebruik nadruk voor het woord of de paar woorden waar het echt om draait."
         wcag: "/blog/sc-1-3-1-wat-betekent-informatie-en-relaties/"
         onderwerp: "informatie en relaties"
-        pro: true
       - titel: "Nadruk (em)"
         uitleg: "De Radar markeert elk stukje tekst met nadruk, het em-element. Nadruk legt de klemtoon op een woord, zoals je dat in een gesprek met je stem doet. Het is niet bedoeld om letters schuin te zetten, dat is vormgeving. Een hele zin of een hele alinea met nadruk wordt gemarkeerd, want dan hoor je niet meer waar de klemtoon ligt."
         wcag: "/blog/sc-1-3-1-wat-betekent-informatie-en-relaties/"
         onderwerp: "informatie en relaties"
-        pro: true
       - titel: "Lijststructuur"
         uitleg: "De Radar markeert echte lijsten, zodat je ziet of opsommingen ook echt als lijst zijn opgemaakt en niet als losse regels met streepjes."
         wcag: "/blog/sc-1-3-1-wat-betekent-informatie-en-relaties/"
@@ -147,7 +141,6 @@ tabs:
         uitleg: "De Radar markeert tabellen zonder kopcellen of bijschrift. Kopcellen vertellen voorleessoftware welke rij of kolom bij een cel hoort, zodat een bezoeker een tabel kan volgen."
         wcag: "/blog/sc-1-3-1-tabellen/"
         onderwerp: "tabellen"
-        pro: true
       - titel: "Namen van links en knoppen"
         uitleg: "Elke link, knop en elk invoerveld heeft een naam die voorleessoftware hardop noemt. Meestal is dat gewoon de tekst die je ziet, maar niet altijd: bij een knop met alleen een pictogram, bijvoorbeeld een vergrootglas, zit de naam in de code. De Radar zet bij elk element die naam in beeld. Zo zie je of iemand die de pagina niet ziet dezelfde informatie krijgt als jij. Links, knoppen en velden zonder naam worden rood gemarkeerd."
         wcag: "/blog/sc-4-1-2-wat-betekent-naam-rol-waarde/"
@@ -160,12 +153,10 @@ tabs:
         uitleg: "Alle links op de pagina in één lijst in het paneel, zoals voorleessoftware ze voorleest: alleen de linktekst, zonder context eromheen. Lege en vage teksten springen eruit. Klik op een regel om naar de link op de pagina te springen."
         wcag: "/blog/sc-2-4-4-wat-betekent-doel-van-links-in-context/"
         onderwerp: "linkteksten"
-        pro: true
       - titel: "Titels bij ingesloten video's en kaarten"
         uitleg: "De Radar markeert ingesloten kaders (iframes), zoals een video of een kaart, zonder titel. Een titel vertelt een screenreadergebruiker wat er in het kader zit."
         wcag: "/blog/sc-4-1-2-wat-betekent-naam-rol-waarde/"
         onderwerp: "titels van iframes"
-        pro: true
       - titel: "Pagina in grijstinten"
         uitleg: "Met één klik wordt de pagina grijs. Zo controleer je of informatie zoals links of foutmeldingen ook zonder kleur te herkennen is."
         wcag: "/blog/sc-1-4-1-wat-betekent-gebruik-van-kleur/"
@@ -186,7 +177,6 @@ tabs:
         uitleg: "Een browser kan velden zoals naam, adres en e-mailadres vanzelf invullen met gegevens die de bezoeker eerder heeft bewaard. Daarvoor moet in de code staan wat voor gegeven er in het veld hoort. Staat dat er, dan scheelt dat typwerk, en dat helpt vooral mensen die moeilijk typen of die dingen snel vergeten. De Radar laat per veld zien of het er staat en waarschuwt als het ontbreekt. Aanpassen doet een developer."
         wcag: "/blog/sc-1-3-5-wat-betekent-invoerdoel-identificeren/"
         onderwerp: "het invoerdoel"
-        pro: true
       - titel: "Labels bij invoervelden"
         uitleg: "Bij elk invoerveld hoort een label: het woord ernaast dat vertelt wat je moet invullen, zoals “E-mailadres”. Voorleessoftware noemt dat label zodra iemand in het veld komt. Ontbreekt het, dan hoort die persoon alleen “invoerveld” en weet hij niet wat er moet komen. De Radar markeert die velden rood."
         wcag: "/blog/sc-3-3-2-wat-betekent-labels-en-instructies/"
@@ -215,7 +205,6 @@ tabs:
         onderwerp: "het gebruik van kleur"
       - titel: "Donkere modus"
         uitleg: "Past de donkere modus van de site geforceerd toe (de prefers-color-scheme: dark-stijlen), zodat je contrast en leesbaarheid in dark mode kunt controleren. Heeft de site geen dark-mode-stijlen, dan zegt de Radar dat gewoon."
-        pro: true
       - titel: "Focus zichtbaar maken"
         uitleg: "De Radar forceert een duidelijke focusrand op elk element. Tab door de pagina om te zien of de focus altijd zichtbaar is en logisch verspringt."
         wcag: "/blog/sc-2-4-7-wat-betekent-focus-zichtbaar/"
@@ -224,12 +213,10 @@ tabs:
         uitleg: "De Radar markeert klikbare elementen die kleiner zijn dan 24 bij 24 pixels. Let op: een klein doel kan toch voldoen, bijvoorbeeld een link midden in een tekst of een doel met genoeg ruimte eromheen. Gebruik de markering als startpunt om te controleren."
         wcag: "/blog/sc-2-5-8-wat-betekent-doelgrootte-minimum/"
         onderwerp: "doelgrootte"
-        pro: true
       - titel: "Gebaren en muis-only bediening"
         uitleg: "Markeert elementen die alleen met de muis of aanraking te bedienen zijn: script-klikbare elementen zonder toetsenbordfocus, drag-en-drop zonder duidelijk alternatief en nep-knoppen met alleen een muiscursor."
         wcag: "/blog/sc-2-1-1-wat-betekent-toetsenbord-toegankelijk/"
         onderwerp: "toetsenbordbediening"
-        pro: true
       - titel: "Alleen tekst vergroten (200%)"
         uitleg: "De Radar zet alle tekst op 200% en laat je viewport staan, zoals de instelling “Alleen tekst zoomen” in Firefox. Controleer of er tekst wegvalt, overlapt of buiten beeld raakt en of alles nog te bedienen is."
         wcag: "/blog/sc-1-4-4-wat-betekent-tekst-vergroten/"
@@ -242,7 +229,6 @@ tabs:
         uitleg: "Leest de viewport-metatag van de pagina. Staat daar user-scalable=no of een maximum-scale onder de 2, dan kan een bezoeker op zijn telefoon niet naar 200 procent inzoomen (WCAG 1.4.4). De check zegt welke waarde het blokkeert; die mag weg, de tag zelf mag blijven."
         wcag: "/blog/sc-1-4-4-wat-betekent-tekst-vergroten/"
         onderwerp: "tekst vergroten"
-        pro: true
       - titel: "Tekstafstand (1.4.12)"
         uitleg: "De Radar past de WCAG-tekstafstanden toe: regelhoogte, letter- en woordafstand en alinea-afstand. Zo zie je meteen of er tekst wegvalt, overlapt of wordt afgekapt."
         wcag: "/blog/sc-1-4-12-wat-betekent-tekstafstand/"
@@ -259,11 +245,14 @@ tabs:
         uitleg: "Vindt beweging die vanzelf start en langer dan 5 seconden duurt: CSS-animaties, autoplay-video's en marquees. De Radar kijkt ook 5 seconden mee naar scriptgestuurde beweging zoals carrousels en tickers."
         wcag: "/blog/sc-2-2-2-wat-betekent-pauzeren-stoppen-of-verbergen/"
         onderwerp: "automatische beweging"
-        pro: true
       - titel: "Liniaal en hulplijnen"
         uitleg: "Een horizontale en verticale hulplijn volgen je muis en tonen de x- en y-positie in pixels, zodat je uitlijning en afstanden nauwkeurig kunt nalopen."
   - label: "Developer"
     checks:
+      - titel: "De drie grootste fouten: naam, toetsenbord en focus"
+        uitleg: "Eén schakelaar bovenaan het tabblad die drie dingen tegelijk nakijkt: interactieve elementen zonder bruikbare naam, onderdelen die je met de muis bedient maar niet met het toetsenbord, en een focus die je niet ziet. Elk onderdeel meet met dezelfde code als de losse check. Bij elke markering staat bij welk van de drie hij hoort."
+        wcag: "/blog/wat-is-een-toegankelijke-naam/"
+        onderwerp: "de toegankelijke naam"
       - titel: "Element-info bij hover"
         uitleg: "Beweeg met de muis over de pagina en zie tag, id, class, rol, toegankelijke naam en afmeting van elk element. Sneller dan de inspector openen voor een snelle check."
       - titel: "Toon toegankelijke naam"
@@ -282,7 +271,6 @@ tabs:
         uitleg: "Velden die om persoonlijke gegevens vragen horen een autocomplete-attribuut met een geldige waarde te hebben (WCAG 1.3.5). De Radar toont de waarde per veld en waarschuwt bij ontbrekende of onbekende waarden."
         wcag: "/blog/sc-1-3-5-wat-betekent-invoerdoel-identificeren/"
         onderwerp: "het invoerdoel"
-        pro: true
       - titel: "Groepen en zichtbare labels"
         uitleg: "Fieldsets zonder legend en groepen (role=group) zonder naam worden als fout gemarkeerd. Daarnaast zie je welke velden alleen een aria-label hebben en dus geen zichtbaar label. Dat mag soms, bijvoorbeeld een vergrootglas-icoon bij een zoekveld, maar meestal hoort er zichtbare tekst bij."
         wcag: "/blog/sc-3-3-2-wat-betekent-labels-en-instructies/"
@@ -303,7 +291,6 @@ tabs:
         uitleg: "De Radar markeert elementen die plakken, kopiëren of slepen blokkeren via inline code (onpaste, oncopy, oncut, ondrop). In een inlogstap is dat een fout op 3.3.8: plakken blokkeren dwingt overtypen af en haalt de hulp van een wachtwoordmanager weg, tenzij er een andere manier van inloggen is. Buiten een inlogstap, bijvoorbeeld bij een e-mailbevestiging, is het een drempel. Daar is het pas een bevinding op 3.3.7 als de bezoeker dezelfde informatie opnieuw moet invullen en de site geen vooringevulde waarde geeft. Blokkades via scripts kan de Radar niet zien; test het plakken ook zelf."
         wcag: "/blog/sc-3-3-8-wat-betekent-toegankelijke-authenticatie/"
         onderwerp: "toegankelijke authenticatie"
-        pro: true
       - titel: "Focus zichtbaar maken"
         uitleg: "De Radar forceert een duidelijke focusrand op elk element. Tab door de pagina om te zien of de focus altijd zichtbaar is en logisch verspringt."
         wcag: "/blog/sc-2-4-7-wat-betekent-focus-zichtbaar/"
@@ -312,17 +299,14 @@ tabs:
         uitleg: "Elk focusbaar element krijgt een nummer in de volgorde waarin je er met Tab doorheen gaat. Positieve tabindex-waarden springen vóór de rest en worden als fout gemarkeerd, want die verstoren de logische toetsenbordvolgorde."
         wcag: "/blog/sc-2-4-3-wat-betekent-focusvolgorde/"
         onderwerp: "de focusvolgorde"
-        pro: true
       - titel: "Doelgrootte (24px)"
         uitleg: "De Radar markeert klikbare elementen die kleiner zijn dan 24 bij 24 pixels. Let op: een klein doel kan toch voldoen, bijvoorbeeld een link midden in een tekst of een doel met genoeg ruimte eromheen. Gebruik de markering als startpunt om te controleren."
         wcag: "/blog/sc-2-5-8-wat-betekent-doelgrootte-minimum/"
         onderwerp: "doelgrootte"
-        pro: true
       - titel: "Gebaren en muis-only bediening"
         uitleg: "Markeert elementen die alleen met de muis of aanraking te bedienen zijn: script-klikbare elementen zonder toetsenbordfocus, drag-en-drop zonder duidelijk alternatief en nep-knoppen met alleen een muiscursor."
         wcag: "/blog/sc-2-1-1-wat-betekent-toetsenbord-toegankelijk/"
         onderwerp: "toetsenbordbediening"
-        pro: true
       - titel: "Alleen tekst vergroten (200%)"
         uitleg: "De Radar zet alle tekst op 200% en laat je viewport staan, zoals de instelling “Alleen tekst zoomen” in Firefox. Controleer of er tekst wegvalt, overlapt of buiten beeld raakt en of alles nog te bedienen is."
         wcag: "/blog/sc-1-4-4-wat-betekent-tekst-vergroten/"
@@ -335,7 +319,6 @@ tabs:
         uitleg: "Leest de viewport-metatag van de pagina. Staat daar user-scalable=no of een maximum-scale onder de 2, dan kan een bezoeker op zijn telefoon niet naar 200 procent inzoomen (WCAG 1.4.4). De check zegt welke waarde het blokkeert; die mag weg, de tag zelf mag blijven."
         wcag: "/blog/sc-1-4-4-wat-betekent-tekst-vergroten/"
         onderwerp: "tekst vergroten"
-        pro: true
       - titel: "Tekstafstand (1.4.12)"
         uitleg: "De Radar past de WCAG-tekstafstanden toe: regelhoogte, letter- en woordafstand en alinea-afstand. Zo zie je meteen of er tekst wegvalt, overlapt of wordt afgekapt."
         wcag: "/blog/sc-1-4-12-wat-betekent-tekstafstand/"
@@ -352,10 +335,26 @@ tabs:
         uitleg: "Meet het contrast van de randen van invoervelden en van de focusstijl (WCAG 1.4.11). De Radar zet daarvoor kort focus op elk element en waarschuwt onder 3:1, of als een zichtbare focusstijl helemaal ontbreekt."
         wcag: "/blog/sc-1-4-11-wat-betekent-contrast-ui/"
         onderwerp: "contrast van niet-tekstuele onderdelen"
+      - titel: "Live regions (single-page app)"
+        uitleg: "Een schermlezer leest een live region voor als de tekst erin verandert. Komt het hele element met tekst en al in de pagina, dan lezen veel schermlezers niets voor. Zo verdwijnt een melding als \"Opgeslagen\" zonder dat iemand hem hoort. De vier checks voor single-page apps kijken mee zolang ze aanstaan: zet de check aan en gebruik de app. Bij role=\"alert\" krijg je een waarschuwing en geen fout, want een deel van de schermlezers leest die wel voor."
+        wcag: "/blog/sc-4-1-3-wat-betekent-statusbericht/"
+        onderwerp: "statusberichten"
+      - titel: "Paginawissel (single-page app)"
+        uitleg: "Een single-page app laadt bij een klik op een link geen nieuwe pagina, maar vervangt een deel van de inhoud. Een schermlezer merkt dat niet vanzelf. Per wissel kijkt de Radar of de paginatitel meeveranderde, waar de focus terechtkwam en of er iets voorgelezen kan worden. Elke wissel krijgt een regel in het paneel met het oude en het nieuwe pad."
+        wcag: "/blog/sc-4-1-3-wat-betekent-statusbericht/"
+        onderwerp: "statusberichten"
+      - titel: "Focus kwijt (single-page app)"
+        uitleg: "Haalt een app het element met de focus weg of verbergt hij het, dan valt de focus terug naar het begin van de pagina. Dat gebeurt vaak bij een knop die zichzelf vervangt, zoals Bewerken die Opslaan wordt, bij een rij die je verwijdert of bij een menu dat sluit. Een toetsenbordgebruiker moet dan vanaf boven terug naar dezelfde plek. De Radar meldt elke keer dat dit gebeurt."
+        wcag: "/blog/sc-2-4-3-wat-betekent-focusvolgorde/"
+        onderwerp: "de focusvolgorde"
+      - titel: "Dialogen (single-page app)"
+        uitleg: "Een venster dat opengaat, moet de focus krijgen. Is het modaal, dan hoort de rest van de pagina onbereikbaar te zijn zolang het open staat. Na het sluiten gaat de focus terug naar de knop die het venster opende. De Radar controleert alle drie. Of Escape het venster sluit, kan de Radar niet zelf nagaan: dat zet hij in het paneel als iets om zelf te proberen."
+        wcag: "/blog/sc-2-4-3-wat-betekent-focusvolgorde/"
+        onderwerp: "de focusvolgorde"
 ---
 
 Bovenin het paneel wissel je tussen drie tabbladen, afgestemd op wat jij doet. Elk tabblad bevat de controles die bij die rol horen, dus je hoeft niet langs alles te scrollen wat je toch niet gebruikt.
 
 Vindt een check iets, dan verschijnen er knoppen om vooruit en achteruit door de resultaten te springen. Zo loop je elke bevinding op de pagina langs zonder zelf te zoeken.
 
-De Radar telt 50 checks. Daarvan zijn er 29 gratis en die blijven dat, zonder account. De overige 21 zijn gemarkeerd met "Licentie": die staan wel in het paneel, maar draaien pas als je een licentie hebt. Daarbij hoort ook het opslaan van een rapport van je testsessie. Wat een licentie kost, staat op [de prijzenpagina van Testtoegankelijkheid](https://testtoegankelijkheid.nl/prijzen).
+Alle checks zijn gratis en je hebt geen account nodig. Dat geldt ook voor het opslaan van een rapport van je testsessie. Klik hieronder op een check om te lezen wat hij doet.

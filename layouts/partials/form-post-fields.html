@@ -1,0 +1,13 @@
+{{/*
+  Verborgen velden voor een formulier dat ook zonder JavaScript werkt. Het formulier
+  zelf krijgt method="post" en action="{{ site.Params.form_submit_endpoint }}".
+  Zonder JavaScript post de browser naar de Worker (tools/pipedrive-forms); die stuurt
+  door naar de bedankpagina in __next (alleen paden op de lijst BEDANKPAGINAS in worker.js).
+  Met JavaScript post paFormSubmit JSON zoals altijd: het slaat namen met __ over, en
+  bron heeft dezelfde waarde als in de aanroep van paFormSubmit.
+
+  Gebruik: {{ partial "form-post-fields.html" (dict "bron" "contactformulier" "next" "/bericht-verstuurd/") }}
+*/}}
+<input type="hidden" name="bron" value="{{ .bron }}">
+<input type="hidden" name="__lang" value="{{ site.Language.Lang }}">
+<input type="hidden" name="__next" value="{{ .next | absURL }}">

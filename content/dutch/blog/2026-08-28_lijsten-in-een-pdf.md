@@ -41,4 +41,13 @@ In HTML telt een genummerde lijst zelf. Dat geeft fouten die in de PDF niet voor
 
 Maak een lijst met de lijstknop van het programma. Streepjes of bolletjes die je zelf typt, worden losse alinea's die met een streepje beginnen.
 
-Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.
+## Zo doe je het in onze tool
+
+[Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
+
+In de structuur-editor staan onder **Meer opties**:
+
+- **Nieuwe lijst vanaf dit punt**, als twee lijsten bij het omzetten één lijst zijn geworden.
+- **Bij de lijst erboven voegen**, als één lijst in twee stukken is omgezet. Daarna kan het eerste punt van het tweede stuk inspringen.
+- **Eerste nummer van de genummerde lijst…**, als een genummerde lijst na een tussenzin doorloopt.
+- **Inspringen** en **Terugspringen**, voor een lijst in een lijst.

@@ -132,7 +132,7 @@ index at [properaccess.nl/llms.txt](https://www.properaccess.nl/llms.txt).
 - [Mini audit](https://www.properaccess.nl/en/mini-audit/): up to five hours of manual review by a senior auditor of technical, design and content issues, with advice and a project estimate. {{ partial "feit.html" "prijzen.mini_audit" }} excluding VAT, report within five working days
 - [Content audit](https://www.properaccess.nl/en/content-audit/): an audit of the content your editors manage: headings, alt texts, link texts, PDFs and forms, with explanations in plain language
 - [Technical audit](https://www.properaccess.nl/en/technical-audit/): a manual test of the technology of your platform against WCAG 2.2, with a report per element your development team can act on
-- [Re-check](https://www.properaccess.nl/en/re-check/): tests whether the findings from an earlier audit have been fixed correctly. The guideline is within 12 weeks of the audit
+- [Re-check](https://www.properaccess.nl/en/re-check/): tests whether the findings from an earlier audit have been fixed correctly. The guideline is within {{ partial "feit.html" "hercontrole" }} of the audit
 - [Accessibility testing during development](https://www.properaccess.nl/en/accessibility-testing-during-development/): manual WCAG tests within your sprint while you build or redesign, with direct feedback for developers
 - [Automated monitoring](https://www.properaccess.nl/en/automated-monitoring/): a monthly measurement of your website. Accessibility in the base package, plus seven themes you can add
 - [All services](https://www.properaccess.nl/en/services/): audits, mini audits, training and ongoing support

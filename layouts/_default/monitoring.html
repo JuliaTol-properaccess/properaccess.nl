@@ -332,11 +332,12 @@
       </ul>
     </div>
 
-    <form
+    <form method="post" action="{{ site.Params.form_submit_endpoint }}"
       class="mo-form"
       id="mo-contact-form"
       novalidate
       onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'monitoring', successMessage: 'Dank je, we hebben je bericht. Je hoort binnen {{ partial "feit.html" "reactietermijn" }} van ons.' });">
+      {{ partial "form-post-fields.html" (dict "bron" "monitoring" "next" "/bericht-verstuurd/") }}
       <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1">
       <fieldset class="mo-veld mo-keuzeveld">
         <legend class="mo-veld__label">Waar gaat het over?</legend>

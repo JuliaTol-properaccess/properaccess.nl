@@ -429,7 +429,8 @@
     <div class="qs-form-wrapper">
       <h2 class="hp-heading-lg" style="color: #1F2937; margin-bottom: 1.5rem;">Request the mini audit</h2>
 
-      <form class="hp-form" id="qs-order-form" novalidate>
+      <form method="post" action="{{ site.Params.form_submit_endpoint }}" class="hp-form" id="qs-order-form" novalidate>
+        {{ partial "form-post-fields.html" (dict "bron" "mini-audit-quickscan" "next" "/en/mini-audit-thank-you/") }}
         <input type="hidden" name="_subject" value="Nieuwe mini-audit aanvraag (Engels)" />
         <input type="hidden" name="taal_formulier" value="Engels" />
         <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />

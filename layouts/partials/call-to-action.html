@@ -33,11 +33,12 @@
             </div>
 
             <div class="md:col-5 lg:col-4 md:order-2">
-              <form
+              <form method="post" action="{{ site.Params.form_submit_endpoint }}"
                 id="cta-form"
                 class="space-y-5"
                 novalidate
                 onsubmit="event.preventDefault(); paFormSubmit(this, { bron: 'contactformulier', successMessage: 'Bericht verstuurd! We nemen binnen {{ partial "feit.html" (dict "sleutel" "reactietermijn" "taal" "nl") }} contact op.' });">
+                {{ partial "form-post-fields.html" (dict "bron" "contactformulier" "next" (cond (eq site.Language.Lang "en") "/en/message-sent/" "/bericht-verstuurd/")) }}
                 <input type="text" name="_gotcha" style="display:none" aria-hidden="true" tabindex="-1" />
 
                 <div>

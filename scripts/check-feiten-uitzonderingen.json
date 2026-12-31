@@ -1,0 +1,37 @@
+{
+  "toelichting": "Uitzonderingen voor scripts/check-feiten.mjs. Een uitzondering geldt voor de regels in 'bestand' die 'tekst' bevatten; zonder 'tekst' voor het hele bestand. Een pad dat op / eindigt, geldt voor de hele map. Geef altijd een reden.",
+  "uitzonderingen": [
+    { "bestand": "layouts/partials/feit.html", "reden": "De partial zelf: het commentaar toont voorbeelden van de opmaak." },
+    { "bestand": "tools/chat-worker/test-feiten.mjs", "reden": "Test van de chatbot: bevat de verwachte waarden (stap 5)." },
+    { "bestand": "tools/chat-worker/test-opslag.mjs", "tekst": "antwoordVanClaude = \"Mail naar info@properaccess.nl of bel", "reden": "Test: voorbeeldantwoord om het wegfilteren van telefoonnummers te testen." },
+    { "bestand": "tools/chat-worker/worker.js", "tekst": "\"€ 2.175\" (NL) of \"€2,175\" (EN)", "reden": "Codecommentaar over de notatie." },
+    { "bestand": "tools/chat-worker/worker.js", "tekst": "Negen cijfers is de ondergrens", "reden": "Codecommentaar over het wegfilteren van telefoonnummers." },
+    { "bestand": "layouts/partials/essentials/topbalk.html", "tekst": "toont 085 5055 890, de Engelse", "reden": "Codecommentaar." },
+
+    { "bestand": "content/dutch/webshop-quickscan/index.md", "tekst": "meta_title:", "reden": "SEO-veld; Hugo voert in meta_title geen shortcodes uit (stap 2)." },
+    { "bestand": "content/dutch/webshop-quickscan/index.md", "tekst": "description:", "reden": "SEO-veld; Hugo voert in description geen shortcodes uit (stap 2)." },
+    { "bestand": "content/english/quick-scan.md", "tekst": "meta_title:", "reden": "SEO-veld (stap 2)." },
+    { "bestand": "content/english/quick-scan.md", "tekst": "description:", "reden": "SEO-veld (stap 2)." },
+    { "bestand": "content/dutch/blog/wat-kost-een-toegankelijkheidsaudit.md", "tekst": "meta_title:", "reden": "SEO-veld (stap 2)." },
+    { "bestand": "content/dutch/blog/2026-04-09_wat-kost-wcag-audit-webshop.md", "tekst": "description:", "reden": "SEO-veld (stap 2)." },
+    { "bestand": "content/dutch/diensten/hercontrole.md", "tekst": "description:", "reden": "SEO-veld (stap 3)." },
+    { "bestand": "content/english/re-check.md", "tekst": "description:", "reden": "SEO-veld (stap 3)." },
+    { "bestand": "content/dutch/wiezijnwij/_index.md", "tekst": "description:", "reden": "SEO-veld (stap 3)." },
+    { "bestand": "content/dutch/voor_wie/digital_agency.md", "tekst": "description:", "reden": "SEO-veld (stap 3)." },
+    { "bestand": "content/english/voor_wie/digital_agency.md", "tekst": "description:", "reden": "SEO-veld (stap 3)." },
+
+    { "bestand": "content/dutch/blog/202602_eaa-boetes.md", "tekst": "Administratieve boetes van € 250", "reden": "Boetebedrag van de overheid, geen prijs van Proper Access." },
+    { "bestand": "content/dutch/blog/2026-04-09_overlay-tools-accessibe-userway-wcag.md", "tekst": "€ 2.000", "reden": "Prijs van overlay-abonnementen, geen prijs van Proper Access." },
+    { "bestand": "content/dutch/blog/2026-04-09_wat-kost-wcag-audit-webshop.md", "tekst": "Onder de € 2.000", "reden": "Marktprijs van anderen." },
+    { "bestand": "content/dutch/academy/developers/structuur-en-semantiek/overige-semantische-elementen.md", "tekst": "Een eenvoudige audit kost vanaf ca. 2.175 euro.", "reden": "Voorbeeldcode in een les (stap 2)." },
+
+    { "bestand": "content/dutch/blog/wat-kost-een-toegankelijkheidsaudit.md", "tekst": "| Extra uur nabespreking | 250 euro |", "reden": "Nabespreking staat niet in feiten.yaml; open vraag 3 uit stap 2 (250 naast uurtarief 150)." },
+    { "bestand": "layouts/_default/homepage-e.html", "tekst": "waarde € 250", "reden": "Waarde van de nabespreking; staat niet in feiten.yaml (open vraag 3 uit stap 2)." },
+    { "bestand": "layouts/_default/homepage-e.en.html", "tekst": "value €250", "reden": "Waarde van de nabespreking; staat niet in feiten.yaml (open vraag 3 uit stap 2)." },
+    { "bestand": "layouts/_default/monitoring.html", "tekst": "nooit meer dan € 250 samen", "reden": "Monitoringprijs; staat nog niet in feiten.yaml (open vraag 4 uit stap 2)." },
+    { "bestand": "layouts/_default/monitoring.en.html", "tekst": "never pay more than €250", "reden": "Monitoringprijs; staat nog niet in feiten.yaml (open vraag 4 uit stap 2)." },
+
+    { "bestand": "data/tools/aria_referentie.json", "tekst": "tel:+31855055890", "reden": "Tekst voor een tool als JSON; geen template, dus de partial werkt hier niet. Open punt." },
+    { "bestand": "data/tools/foutmeldingen.json", "tekst": "tel:+31855055890", "reden": "Tekst voor een tool als JSON; geen template, dus de partial werkt hier niet. Open punt." }
+  ]
+}

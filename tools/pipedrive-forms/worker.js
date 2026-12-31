@@ -5,7 +5,11 @@
  * personalized quiz follow-up email to participants — all via AhaSend (EU).
  *
  * POST /submit  → forward to CRM webhook, notify Proper Access, send quiz email if applicable
- *   Body: { bron, email, naam?, bedrijf?, bericht?, quiz_* }
+ *   JSON (static/js/form-submit.js): { bron, email, naam?, bedrijf?, bericht?, quiz_* }
+ *   Of een gewone formulierpost zonder JavaScript (application/x-www-form-urlencoded
+ *   of multipart/form-data), met dezelfde veldnamen plus __next en __lang. Velden die
+ *   met __ beginnen gaan niet naar het CRM. Bij succes volgt een 303 naar de
+ *   bedankpagina uit __next, als die op de lijst BEDANKPAGINAS staat.
  *
  * Secrets (set via wrangler secret put):
  *   WEBSITE_FORM_SECRET   — shared secret for CRM webhook
@@ -107,8 +111,10 @@ export default {
     if (url.pathname === "/submit" && request.method === "POST") {
       const clientIP = request.headers.get("CF-Connecting-IP") || "unknown";
       if (isRateLimited(clientIP)) {
+        if (isFormRequest(request)) return htmlResponse(foutPagina("nl"), 429);
         return json({ error: "Too many requests. Please try again later." }, 429, allowedOrigin);
       }
+      if (isFormRequest(request)) return handleFormSubmit(request, env);
       return handleSubmit(request, env, allowedOrigin);
     }
 
@@ -145,43 +151,198 @@ async function handleSubmit(request, env, origin) {
   }
 
   try {
-    // Forward to CRM webhook
-    const crmResponse = await fetch(CRM_WEBHOOK_URL, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "x-webhook-secret": secret,
-      },
-      body: JSON.stringify(body),
-    });
-
-    if (!crmResponse.ok) {
-      const err = await crmResponse.text();
-      throw new Error("CRM responded with " + crmResponse.status + ": " + err);
-    }
-
-    // Notificatie naar Proper Access voor elke inzending (vervangt Formspree).
-    try {
-      await sendNotificationEmail(env, body);
-    } catch (e) { /* e-mailfout is niet-blokkerend */ }
-
-    // Gepersonaliseerde opvolgmail naar quizdeelnemers via AhaSend.
-    // Alleen versturen als er ook echte quizresultaten zijn (geen kale trigger),
-    // en hooguit 1x per 24 uur per ontvanger, tegen misbruik als mail-versterker.
-    if (
-      bron.startsWith("quiz") &&
-      hasQuizResults(body) &&
-      !isEmailThrottled(email)
-    ) {
-      try {
-        await sendQuizEmail(env, email, body);
-      } catch (e) { /* e-mailfout is niet-blokkerend */ }
-    }
-
+    await verwerkInzending(env, body, secret);
     return json({ ok: true }, 200, origin);
   } catch (err) {
     return json({ error: "Internal error" }, 500, origin);
   }
+}
+
+// CRM, notificatie en quizmail. Gooit een fout als het CRM de inzending weigert;
+// een mailfout blokkeert niet. Gedeeld door de JSON-route en de formulierroute.
+async function verwerkInzending(env, body, secret) {
+  const { bron, email } = body;
+
+  // Forward to CRM webhook
+  const crmResponse = await fetch(CRM_WEBHOOK_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-webhook-secret": secret,
+    },
+    body: JSON.stringify(body),
+  });
+
+  if (!crmResponse.ok) {
+    const err = await crmResponse.text();
+    throw new Error("CRM responded with " + crmResponse.status + ": " + err);
+  }
+
+  // Notificatie naar Proper Access voor elke inzending (vervangt Formspree).
+  try {
+    await sendNotificationEmail(env, body);
+  } catch (e) { /* e-mailfout is niet-blokkerend */ }
+
+  // Gepersonaliseerde opvolgmail naar quizdeelnemers via AhaSend.
+  // Alleen versturen als er ook echte quizresultaten zijn (geen kale trigger),
+  // en hooguit 1x per 24 uur per ontvanger, tegen misbruik als mail-versterker.
+  if (
+    bron.startsWith("quiz") &&
+    hasQuizResults(body) &&
+    !isEmailThrottled(email)
+  ) {
+    try {
+      await sendQuizEmail(env, email, body);
+    } catch (e) { /* e-mailfout is niet-blokkerend */ }
+  }
+}
+
+// ── Formulierpost zonder JavaScript ─────────────────────────
+//
+// De formulieren op de site hebben method="post" en action naar /submit. Met
+// JavaScript onderschept paFormSubmit de verzending en post JSON (route hierboven).
+// Zonder JavaScript komt hier een gewone formulierpost binnen. Het antwoord is een
+// 303 naar een vaste bedankpagina, of een kleine HTML-pagina. Ingevulde gegevens
+// komen nooit terug in de HTML of in de redirect.
+
+// Alleen deze paden mogen als bedankpagina dienen.
+const BEDANKPAGINAS = new Set([
+  "/bericht-verstuurd/",
+  "/offerte-verstuurd/",
+  "/whitepaper-downloaden/",
+  "/webshop-quickscan-bedankt/",
+  "/en/message-sent/",
+  "/en/quote-sent/",
+  "/en/mini-audit-thank-you/",
+]);
+
+const SITE_HOSTS = ["www.properaccess.nl", "properaccess.nl"];
+const TEST_HOSTS = ["localhost", "127.0.0.1"];
+
+// Dezelfde zinnen als in static/js/form-submit.js.
+const TEKSTEN = {
+  nl: {
+    succes: "Verstuurd! We nemen contact op.",
+    fout: "Er ging iets mis. Probeer het later opnieuw.",
+  },
+  en: {
+    succes: "Sent! We will be in touch.",
+    fout: "Something went wrong. Please try again later.",
+  },
+};
+
+function isFormRequest(request) {
+  const ct = (request.headers.get("Content-Type") || "").toLowerCase();
+  return ct.startsWith("application/x-www-form-urlencoded") || ct.startsWith("multipart/form-data");
+}
+
+async function handleFormSubmit(request, env) {
+  let form;
+  try {
+    form = await request.formData();
+  } catch {
+    return htmlResponse(foutPagina("nl"), 400);
+  }
+
+  // Zelfde samenvoeging als paFormSubmit: meerdere waarden onder één naam (aangevinkte
+  // checkboxen) worden een kommagescheiden string. Lege waarden tellen niet mee als er
+  // al een waarde is, zodat een leeg verborgen veld een ingevuld veld niet wegdrukt.
+  // Bestanden in multipart negeren we.
+  const body = {};
+  const meta = {};
+  for (const [key, value] of form.entries()) {
+    if (typeof value !== "string") continue;
+    if (key.startsWith("__")) {
+      if (!(key in meta)) meta[key] = value;
+      continue;
+    }
+    if (!Object.prototype.hasOwnProperty.call(body, key) || body[key] === "") {
+      body[key] = value;
+    } else if (value !== "") {
+      body[key] = body[key] + ", " + value;
+    }
+  }
+
+  const lang = meta.__lang === "en" ? "en" : "nl";
+  const next = veiligeBedankpagina(meta.__next);
+  const { bron, email } = body;
+
+  if (!bron || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return htmlResponse(foutPagina(lang), 400);
+  }
+
+  // Honeypot: doe alsof het gelukt is.
+  if (body._gotcha) return succes(next, lang);
+
+  const secret = env.WEBSITE_FORM_SECRET;
+  if (!secret) return htmlResponse(foutPagina(lang), 500);
+
+  try {
+    await verwerkInzending(env, body, secret);
+  } catch {
+    return htmlResponse(foutPagina(lang), 500);
+  }
+  return succes(next, lang);
+}
+
+// Geeft de bedankpagina terug als absolute URL, of "" als hij niet mag.
+// Alleen https op properaccess.nl, of http op localhost/127.0.0.1 om te testen.
+// Geen query, hash of gebruikersnaam, en alleen paden uit BEDANKPAGINAS.
+function veiligeBedankpagina(waarde) {
+  if (!waarde || typeof waarde !== "string") return "";
+  let url;
+  try {
+    url = new URL(waarde);
+  } catch {
+    return "";
+  }
+  const site = url.protocol === "https:" && SITE_HOSTS.includes(url.hostname) && url.port === "";
+  const test = url.protocol === "http:" && TEST_HOSTS.includes(url.hostname);
+  if (!site && !test) return "";
+  if (url.username || url.password || url.search || url.hash) return "";
+  if (waarde.includes("?") || waarde.includes("#")) return "";
+  if (!BEDANKPAGINAS.has(url.pathname)) return "";
+  return url.origin + url.pathname;
+}
+
+function succes(next, lang) {
+  if (next) {
+    return new Response(null, {
+      status: 303,
+      headers: { Location: next, "Cache-Control": "no-store" },
+    });
+  }
+  return htmlResponse(pagina(lang, TEKSTEN[lang].succes), 200);
+}
+
+function foutPagina(lang) {
+  return pagina(lang, TEKSTEN[lang].fout);
+}
+
+// Vaste tekst, geen invoer van de bezoeker.
+function pagina(lang, zin) {
+  return `<!DOCTYPE html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${zin} | Proper Access</title>
+</head>
+<body>
+<main>
+<h1>${zin}</h1>
+<p><a href="https://www.properaccess.nl/">properaccess.nl</a></p>
+</main>
+</body>
+</html>`;
+}
+
+function htmlResponse(html, status) {
+  return new Response(html, {
+    status,
+    headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+  });
 }
 
 // ── Quiz email ──────────────────────────────────────────────

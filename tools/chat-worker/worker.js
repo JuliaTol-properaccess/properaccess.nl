@@ -157,7 +157,7 @@ ${r(() => `- Kantoor in ${feit(f, "kantoren.hoofdkantoor.plaats")}\n`, "")}- Ona
 - Iedereen kan een strippenkaart kopen, ook zonder audit bij ons
 
 ## Diensten${r(() => " (indicaties, exclusief btw)", "")}
-- WCAG-audit (WCAG 2.2 AA)${r(() => `: vanaf circa ${p("prijzen.audit.eenvoudig")} voor een eenvoudige website. De meeste websites liggen rond ${p("prijzen.audit.gemiddeld")}.`, ".")} https://www.properaccess.nl/toegankelijkheidsaudit/
+- WCAG-audit (WCAG 2.2 AA)${r(() => `: vanaf circa ${p("prijzen.audit.eenvoudig")} voor een eenvoudige website. De meeste websites liggen rond ${p("prijzen.audit.gemiddeld")}.`, ".")} https://www.properaccess.nl/toegankelijkheidsonderzoek/
 - Mini-audit${r(() => `: ${p("prijzen.mini_audit")}.`, ".")} https://www.properaccess.nl/webshop-quickscan/
 - Contentaudit, gericht op redactionele content${r(() => `: vanaf circa ${p("prijzen.contentaudit_vanaf")}.`, ".")} https://www.properaccess.nl/contentaudit/
 - Techniekaudit, gericht op de technische bouw${r(() => `: vanaf circa ${p("prijzen.techniekaudit_vanaf")}.`, ".")} https://www.properaccess.nl/techniekaudit/

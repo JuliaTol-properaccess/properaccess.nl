@@ -35,4 +35,4 @@ Stel de taal in het bronbestand in, en apart voor een stuk tekst in een andere t
 
 [Een PDF controleren met onze PDF-tool](https://pdf.properaccess.nl/controleren) is gratis en zonder account.
 
-Bij de omzetting naar HTML kijkt de tool of tekst met een andere taal eigenlijk in de taal van het document is. Zo ja, dan haalt hij die andere taal weg. Een stuk dat echt in een andere taal is, houdt zijn taal. Dit werkt voor Nederlands en Engels. Een document dat je al eerder hebt omgezet, houdt de talen die het had.
+Word en PowerPoint zetten soms een andere taal op een kop of een alinea. Bij de omzetting naar HTML krijgt daarom alle tekst de taal van het document. Had een alinea in je PDF een andere taal, dan meldt de editor dat. Is de tekst echt in die taal, dan zet je hem met één knop terug. Je kiest in de editor ook zelf de taal van een alinea, of van meer alinea's tegelijk.

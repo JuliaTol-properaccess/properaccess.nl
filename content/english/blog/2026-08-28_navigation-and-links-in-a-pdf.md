@@ -32,4 +32,8 @@ A link should be in a /Link tag and have a name that is useful to a reader. Some
 
 The export creates bookmarks from your headings, so turn that option on. Give every link a name that is clear without the sentence around it, so not "read more".
 
-We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.
+## How to do it in our tool
+
+[Checking a PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren) is free and needs no account.
+
+If a link in your PDF is in a line with the tag Reference, choose **Make a paragraph with a link** for that line in the editor. The line becomes a paragraph with a link. The tool takes the address from your PDF. If the tool finds no address or more than one, the editor says so.
