@@ -53,7 +53,7 @@ paginanav:
 
 <!-- HERO -->
 <section style="background: #ffffff">
-<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div class="hero-top" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
 <div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <span class="pa-label" style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B; background: #FBEFF4; border-radius: 999px; padding: 6px 14px">Training for web editors</span>
 <h1 style="margin: 0; font-size: clamp(40px, 5vw, 62px); line-height: 1.06; letter-spacing: -0.035em; font-weight: 800">Your editors publish every day, but nobody taught them accessible content</h1>
