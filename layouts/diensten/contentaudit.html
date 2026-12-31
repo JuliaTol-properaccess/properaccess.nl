@@ -5,7 +5,27 @@
      staan onder "CONTENTAUDIT" in assets/css/custom.css. */}}
 <div class="ca">
   <div class="ca-wrap ca-crumbs">
+    {{/* De Engelse pagina staat direct onder home, dus het kruimelpad heeft
+         maar twee stappen. De gedeelde partial toont pas vanaf drie; hier
+         tonen we het ook bij twee, zoals op de Engelse techniekaudit. */}}
+    {{- $trail := partial "breadcrumb-trail.html" . -}}
+    {{- if gt (len $trail) 2 -}}
     {{ partial "breadcrumb.html" . }}
+    {{- else if eq (len $trail) 2 -}}
+    <nav class="breadcrumb" aria-label="{{ i18n "breadcrumb_label" | default "Kruimelpad" }}">
+      <ol class="breadcrumb__list">
+        {{- range $trail }}
+        <li class="breadcrumb__item">
+          {{- if .current -}}
+          <span class="breadcrumb__current" aria-current="page">{{ .name }}</span>
+          {{- else -}}
+          <a class="breadcrumb__link" href="{{ .url }}">{{ .name }}</a>
+          {{- end -}}
+        </li>
+        {{- end }}
+      </ol>
+    </nav>
+    {{- end }}
   </div>
   {{ .Content }}
 </div>
