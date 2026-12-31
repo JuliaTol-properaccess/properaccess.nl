@@ -6,7 +6,7 @@
 {{ if not $t }}{{ $t = hugo.Data.tools.alt_tekst_keuzehulp.nl }}{{ end }}
 {{ $keuzehulpData := printf "data/apps/%s" $t.data }}
 {{ if not (fileExists $keuzehulpData) }}{{ $keuzehulpData = "data/apps/alt_tekst_keuzehulp.json" }}{{ end }}
-<section class="section pt-14">
+<section class="section hero-top">
   <div class="tool-container">
 
     <h1 class="mb-2">{{ .Title }}</h1>
