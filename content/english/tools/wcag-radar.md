@@ -1,8 +1,8 @@
 ---
 title: "WCAG Radar"
-meta_title: "WCAG Radar: 29 free accessibility checks | Proper Access"
+meta_title: "WCAG Radar: free accessibility checks | Proper Access"
 translationKey: "wcag-radar"
-description: "Bookmarklet and browser extension for Chrome and Firefox. Checks alt text, headings, contrast, focus and tab order live on any page. 29 of 50 checks are free."
+description: "Bookmarklet and browser extension for Chrome and Firefox. Checks alt text, headings, contrast, focus and tab order live on any page. Every check is free."
 layout: "bookmarklet-install"
 bookmarklet_key: "lens-en"
 gratis: true
@@ -28,7 +28,7 @@ keywords:
   - resize text test
   - make focus visible
   - accessibility bookmarklet
-hero_sub: "A button in your bookmarks bar, or an extension for Chrome and Firefox, that shows how any page is doing on accessibility. 29 of the 50 checks are free and need no account. Headings, alt text, contrast, focus, ARIA and tab order, visible right on your own screen. The Radar does all the work in your own browser: it sends nothing and stores nothing."
+hero_sub: "A button in your bookmarks bar, or an extension for Chrome and Firefox, that shows how any page is doing on accessibility. Every check is free and needs no account. Headings, alt text, contrast, focus, ARIA and tab order, visible right on your own screen. The Radar does all the work in your own browser: it sends nothing and stores nothing."
 rollen:
   - eyebrow: "For web editors"
     titel: "The checks you run every week, in one click"
@@ -78,10 +78,8 @@ tabs:
         uitleg: "The page as a clickable list, the way assistive software walks through it: headings, landmarks, links, buttons and fields in document order. See whether the story makes sense, and click straight through to any element."
         wcag: "/en/blog/wcag-1-3-2-meaningful-sequence/"
         onderwerp: "meaningful sequence"
-        pro: true
       - titel: "Show hidden parts"
         uitleg: "See which elements are hidden and why (display:none, visibility:hidden, the hidden attribute or aria-hidden). Handy for spotting content that is accidentally invisible, or read out twice."
-        pro: true
       - titel: "Headings and structure"
         uitleg: "The Radar draws every heading with its level and warns when you skip a level. A logical heading structure helps everyone who scans the page or reads it with a screen reader."
         wcag: "/en/blog/wcag-1-3-1-info-and-relationships/"
@@ -90,7 +88,6 @@ tabs:
         uitleg: "Marks empty headings and headings with uninformative text such as “Go to” or “Read more”. Anyone navigating by headings should be able to tell from the heading what the section is about."
         wcag: "/en/blog/wcag-2-4-6-headings-and-labels/"
         onderwerp: "headings and labels"
-        pro: true
       - titel: "References to place, colour or shape"
         uitleg: "Marks references to position, colour or shape, such as “on the left”, “top right” or “the red button”, including inside alt text. Someone who cannot see the page gets nothing from those. Check that the instruction works without them."
         wcag: "/en/blog/wcag-1-3-3-sensory-characteristics/"
@@ -99,17 +96,14 @@ tabs:
         uitleg: "Two blank lines in a row look like space between two paragraphs. To screen reader software it is one long paragraph: you cannot move through it paragraph by paragraph and the short pause between paragraphs is gone. Lines that start with a dash or a bullet are a list in disguise, so they do not count as a list either. The Radar flags both. Single line breaks, as in an address or a poem, are left alone."
         wcag: "/en/blog/wcag-1-3-1-info-and-relationships/"
         onderwerp: "info and relationships"
-        pro: true
       - titel: "Strong emphasis (strong)"
         uitleg: "The Radar marks every piece of text with strong emphasis, the strong element. Strong emphasis means: this matters. It is not a way to make letters thicker, that is a styling choice. When a whole sentence or a whole paragraph sits inside it, the emphasis lands on everything and therefore on nothing, so those get flagged. Save emphasis for the word or few words that carry the point."
         wcag: "/en/blog/wcag-1-3-1-info-and-relationships/"
         onderwerp: "info and relationships"
-        pro: true
       - titel: "Emphasis (em)"
         uitleg: "The Radar marks every piece of text with emphasis, the em element. Emphasis puts the stress on a word, the way your voice does in conversation. It is not a way to slant letters, that is styling. A whole sentence or a whole paragraph in emphasis gets flagged, because then you can no longer hear where the stress falls."
         wcag: "/en/blog/wcag-1-3-1-info-and-relationships/"
         onderwerp: "info and relationships"
-        pro: true
       - titel: "List structure"
         uitleg: "Marks real lists, so you can see whether bullet points are actually marked up as lists rather than loose lines with dashes."
         wcag: "/en/blog/wcag-1-3-1-info-and-relationships/"
@@ -130,7 +124,6 @@ tabs:
         uitleg: "Marks tables without header cells or a caption. Header cells tell assistive software which row or column a cell belongs to. A caption gives the table a title."
         wcag: "/en/blog/wcag-1-3-1-tables/"
         onderwerp: "tables"
-        pro: true
       - titel: "Names of links and buttons"
         uitleg: "Every link, button and form field has a name that screen reader software reads out. Usually that is simply the text you can see, but not always: for a button with only an icon, a magnifying glass say, the name sits in the code. The Radar puts that name on screen for every element. That shows you whether someone who cannot see the page gets the same information you do."
         wcag: "/en/blog/wcag-4-1-2-name-role-value/"
@@ -143,12 +136,10 @@ tabs:
         uitleg: "All links on the page in a single list in the panel, the way a screen reader announces them: just the link text, without surrounding context. Empty and vague texts stand out. Click a row to jump to that link on the page."
         wcag: "/en/blog/wcag-2-4-4-link-purpose-in-context/"
         onderwerp: "link text"
-        pro: true
       - titel: "Titles on embedded videos and maps"
         uitleg: "Marks embedded frames (iframes), such as a video or a map, without a title. A title tells a screen reader user what is inside the frame."
         wcag: "/en/blog/wcag-4-1-2-name-role-value/"
         onderwerp: "iframe titles"
-        pro: true
       - titel: "Page in shades of grey"
         uitleg: "One click turns the page grey. Check that information such as links or error messages is still recognisable without colour."
         wcag: "/en/blog/wcag-1-4-1-use-of-colour/"
@@ -169,7 +160,6 @@ tabs:
         uitleg: "Fields asking for personal data should have an autocomplete attribute with a valid value (WCAG 1.3.5). The Radar shows the value per field and warns about missing or unknown values."
         wcag: "/en/blog/wcag-1-3-5-identify-input-purpose/"
         onderwerp: "input purpose"
-        pro: true
       - titel: "Labels on input fields"
         uitleg: "Every input field needs a label: the word next to it that says what to fill in, such as “Email address”. Screen reader software announces that label as soon as someone lands in the field. Without one, all they hear is “input field” and they have no idea what to type. The Radar flags those fields in red."
         wcag: "/en/blog/wcag-3-3-2-labels-or-instructions/"
@@ -198,7 +188,6 @@ tabs:
         onderwerp: "use of colour"
       - titel: "Dark mode"
         uitleg: "Force-applies the site's own dark mode (the prefers-color-scheme: dark styles), so you can check contrast and readability in dark mode. If the site has no dark mode styles, the Radar says so honestly."
-        pro: true
       - titel: "Make focus visible"
         uitleg: "The Radar forces a clear focus outline on every element. Tab through the page to see whether focus is always visible and moves logically."
         wcag: "/en/blog/wcag-2-4-7-focus-visible/"
@@ -207,12 +196,10 @@ tabs:
         uitleg: "Every clickable element shows its dimensions; elements smaller than 24 by 24 pixels get an orange mark. A small target can still pass, for example a link within a sentence."
         wcag: "/en/blog/wcag-2-5-8-target-size-minimum/"
         onderwerp: "target size"
-        pro: true
       - titel: "Gestures and mouse-only controls"
         uitleg: "Marks elements that can only be operated with a mouse or touch: script-clickable elements without keyboard focus, drag and drop without a clear alternative, and fake buttons with only a mouse cursor."
         wcag: "/en/blog/wcag-2-1-1-keyboard/"
         onderwerp: "keyboard access"
-        pro: true
       - titel: "Resize text only (200%)"
         uitleg: "The Radar sets all text to 200% and keeps your viewport as it is, like the “Zoom text only” setting in Firefox. Check whether text disappears, overlaps or falls off screen, and whether everything still works."
         wcag: "/en/blog/wcag-1-4-4-resize-text/"
@@ -225,7 +212,6 @@ tabs:
         uitleg: "Reads the page's viewport meta tag. If it carries user-scalable=no or a maximum-scale below 2, people cannot zoom to 200 percent on a phone (WCAG 1.4.4). The check names the value that blocks it; that value can go, the tag itself can stay."
         wcag: "/en/blog/wcag-1-4-4-resize-text/"
         onderwerp: "resizing text"
-        pro: true
       - titel: "Text spacing (1.4.12)"
         uitleg: "Applies the WCAG text spacing values: line height, letter and word spacing and paragraph spacing. You immediately see whether text disappears, overlaps or is cut off."
         wcag: "/en/blog/wcag-1-4-12-text-spacing/"
@@ -242,7 +228,6 @@ tabs:
         uitleg: "Finds motion that starts by itself and lasts longer than 5 seconds: CSS animations, autoplay videos and marquees. The Radar also watches script-driven motion, such as carousels and tickers, for 5 seconds."
         wcag: "/en/blog/wcag-2-2-2-pause-stop-hide/"
         onderwerp: "automatic motion"
-        pro: true
       - titel: "Ruler and guides"
         uitleg: "A horizontal and vertical guide follow your mouse and show the x and y position in pixels, so you can verify alignment and distances precisely."
   - label: "Developer"
@@ -265,7 +250,6 @@ tabs:
         uitleg: "Fields asking for personal data should have an autocomplete attribute with a valid value (WCAG 1.3.5). The Radar shows the value per field and warns about missing or unknown values."
         wcag: "/en/blog/wcag-1-3-5-identify-input-purpose/"
         onderwerp: "input purpose"
-        pro: true
       - titel: "Groups and visible labels"
         uitleg: "Fieldsets without a legend and groups (role=group) without a name are marked as errors. You also see which fields only have an aria-label and no visible label. That is sometimes fine, for example a magnifying glass icon on a search field, but usually visible text belongs there."
         wcag: "/en/blog/wcag-3-3-2-labels-or-instructions/"
@@ -286,7 +270,6 @@ tabs:
         uitleg: "Marks elements that block pasting, copying or dragging via inline code (onpaste, oncopy, oncut, ondrop). In an authentication step this fails SC 3.3.8: blocking paste forces retyping and takes away the help of a password manager, unless another way to sign in is available. Outside an authentication step, for example on an email confirmation field, it is a barrier. There it is only an SC 3.3.7 finding when the visitor has to enter the same information again and the site offers no pre-filled value. Blocks added through scripts are invisible to the Radar; also test pasting yourself."
         wcag: "/en/blog/wcag-3-3-8-accessible-authentication/"
         onderwerp: "accessible authentication"
-        pro: true
       - titel: "Make focus visible"
         uitleg: "The Radar forces a clear focus outline on every element. Tab through the page to see whether focus is always visible and moves logically."
         wcag: "/en/blog/wcag-2-4-7-focus-visible/"
@@ -295,17 +278,14 @@ tabs:
         uitleg: "Every focusable element gets a number in the order you reach it with Tab. Positive tabindex values jump ahead of the rest and are marked as errors, because they disturb the logical keyboard order."
         wcag: "/en/blog/wcag-2-4-3-focus-order/"
         onderwerp: "focus order"
-        pro: true
       - titel: "Target size (24px)"
         uitleg: "Every clickable element shows its dimensions; elements smaller than 24 by 24 pixels get an orange mark. A small target can still pass, for example a link within a sentence."
         wcag: "/en/blog/wcag-2-5-8-target-size-minimum/"
         onderwerp: "target size"
-        pro: true
       - titel: "Gestures and mouse-only controls"
         uitleg: "Marks elements that can only be operated with a mouse or touch: script-clickable elements without keyboard focus, drag and drop without a clear alternative, and fake buttons with only a mouse cursor."
         wcag: "/en/blog/wcag-2-1-1-keyboard/"
         onderwerp: "keyboard access"
-        pro: true
       - titel: "Resize text only (200%)"
         uitleg: "The Radar sets all text to 200% and keeps your viewport as it is, like the “Zoom text only” setting in Firefox. Check whether text disappears, overlaps or falls off screen, and whether everything still works."
         wcag: "/en/blog/wcag-1-4-4-resize-text/"
@@ -318,7 +298,6 @@ tabs:
         uitleg: "Reads the page's viewport meta tag. If it carries user-scalable=no or a maximum-scale below 2, people cannot zoom to 200 percent on a phone (WCAG 1.4.4). The check names the value that blocks it; that value can go, the tag itself can stay."
         wcag: "/en/blog/wcag-1-4-4-resize-text/"
         onderwerp: "resizing text"
-        pro: true
       - titel: "Text spacing (1.4.12)"
         uitleg: "Applies the WCAG text spacing values: line height, letter and word spacing and paragraph spacing. You immediately see whether text disappears, overlaps or is cut off."
         wcag: "/en/blog/wcag-1-4-12-text-spacing/"
@@ -341,4 +320,4 @@ At the top of the panel you switch between three tabs, tuned to what you do. Eac
 
 When a check finds something, previous and next buttons appear in the panel. Use them to jump along every finding on the page instead of hunting for them yourself.
 
-The Radar holds 50 checks. 29 of them are free and will stay that way, with no account. The other 21 are marked "Licence": they sit in the panel but only run once you have one. Saving a report of your test session belongs to that group too. What a licence costs is on [the WCAG Radar page at WCAG Toolkit](https://wcagtoolkit.com/wcag-radar#licentie).
+Every check is free and you need no account. That includes saving a report of your test session. Click a check below to read what it does.

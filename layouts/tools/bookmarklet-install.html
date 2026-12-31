@@ -329,29 +329,25 @@
         </h3>
         <ul class="rad-checks__grid">
           {{ range $check := $tab.checks }}
-          <li class="rad-check">
-            {{/* Checks met `pro: true` in de front matter zitten in de extensie
-                 achter een licentie. De markering staat in de kop en niet bij de
-                 uitleg: wie de lijst met een screenreader doorloopt, hoort hem dan
-                 meteen bij de naam. De aria-label noemt de check erbij, anders
-                 heet elke markering "Licentie" en zijn ze in een lijst met links
-                 niet uit elkaar te houden. Zelfde opzet als op
-                 testtoegankelijkheid.nl/wcag-radar. */}}
-            <h4 class="rad-check__title">{{ $check.titel }}{{ if $check.pro }}
-              <a class="rad-check__pro" href="{{ if $nl }}https://testtoegankelijkheid.nl/prijzen{{ else }}https://wcagtoolkit.com/wcag-radar#licentie{{ end }}"
-                 aria-label="{{ if $nl }}{{ $check.titel }} vraagt een licentie, bekijk de prijzen{{ else }}{{ $check.titel }} requires a licence, see the pricing{{ end }}"
-                >{{ if $nl }}Licentie{{ else }}Licence{{ end }}</a>
-            {{ end }}</h4>
-            <p class="rad-check__text">{{ $check.uitleg }}</p>
-            {{ with $check.wcag }}
-            {{/* Linktekst benoemt het onderwerp van de check, zodat elke link op
-                 zichzelf leesbaar is en niet overal hetzelfde zegt. Zonder
-                 onderwerp valt hij terug op de titel van de check. */}}
-            {{ $onderwerp := $check.onderwerp | default (lower $check.titel) }}
-            <a class="rad-check__link" href="{{ . }}">
-              {{ if $nl }}Lees meer uitleg over {{ $onderwerp }}{{ else }}Read more about {{ $onderwerp }}{{ end }}
-            </a>
-            {{ end }}
+          <li>
+            {{/* Ingeklapt met details/summary, zodat de lijst kort blijft. Sinds
+                 Radar 2.47.0 (31 december 2026) zijn alle checks gratis; de
+                 markering "Licentie" is daarom weg. */}}
+            <details class="rad-check">
+              <summary class="rad-check__title">{{ $check.titel }}</summary>
+              <div class="rad-check__body">
+                <p class="rad-check__text">{{ $check.uitleg }}</p>
+                {{ with $check.wcag }}
+                {{/* Linktekst benoemt het onderwerp van de check, zodat elke link op
+                     zichzelf leesbaar is en niet overal hetzelfde zegt. Zonder
+                     onderwerp valt hij terug op de titel van de check. */}}
+                {{ $onderwerp := $check.onderwerp | default (lower $check.titel) }}
+                <a class="rad-check__link" href="{{ . }}">
+                  {{ if $nl }}Lees meer uitleg over {{ $onderwerp }}{{ else }}Read more about {{ $onderwerp }}{{ end }}
+                </a>
+                {{ end }}
+              </div>
+            </details>
           </li>
           {{ end }}
         </ul>
