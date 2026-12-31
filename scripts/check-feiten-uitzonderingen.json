@@ -30,7 +30,6 @@
     { "bestand": "layouts/_default/homepage-e.en.html", "tekst": "value €250", "reden": "Waarde van de nabespreking; staat niet in feiten.yaml (open vraag 3 uit stap 2)." },
     { "bestand": "layouts/_default/monitoring.html", "tekst": "nooit meer dan € 250 samen", "reden": "Monitoringprijs; staat nog niet in feiten.yaml (open vraag 4 uit stap 2)." },
     { "bestand": "layouts/_default/monitoring.en.html", "tekst": "never pay more than €250", "reden": "Monitoringprijs; staat nog niet in feiten.yaml (open vraag 4 uit stap 2)." },
-    { "bestand": "layouts/_default/community.html", "tekst": "Antwoord van een expert binnen 1 werkdag", "reden": "Antwoordtijd in de community (gratis leden: 2 werkdagen), een andere termijn dan de reactietermijn op een aanvraag." },
 
     { "bestand": "data/tools/aria_referentie.json", "tekst": "tel:+31855055890", "reden": "Tekst voor een tool als JSON; geen template, dus de partial werkt hier niet. Open punt." },
     { "bestand": "data/tools/foutmeldingen.json", "tekst": "tel:+31855055890", "reden": "Tekst voor een tool als JSON; geen template, dus de partial werkt hier niet. Open punt." }
