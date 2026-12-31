@@ -23270,11 +23270,12 @@ html.dark .bc-limits { background: var(--color-darkmode-light); border-color: va
 html.dark .bc-list__item { border-left-color: #A30D4B; }
 html.dark .bc-list__el { color: var(--color-darkmode-text-dark); }
 /* Alle koppen in Fraunces (serif), 10 december 2026. Veel templates zetten
-   zelf Plus Jakarta Sans op hun kopklassen, daarom !important. Gewicht 600:
-   800 is in een serif te zwaar. Labels, knoppen en prijzen blijven sans. */
+   zelf Plus Jakarta Sans op hun kopklassen, daarom !important. Gewicht 400
+   sinds 31 december 2026, zoals op pdf.properaccess.nl (Julia): lichter en
+   rustiger dan 600. Labels, knoppen en prijzen blijven sans. */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Fraunces', Georgia, serif !important;
-  font-weight: 600 !important;
+  font-weight: 400 !important;
   letter-spacing: -0.01em !important;
 }
 /* "Uitgelicht" in JetBrains Mono met een schuine streep, zoals de categorielabels
