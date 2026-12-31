@@ -254,7 +254,7 @@ editorial layer.
 {{< section-full title="Where our experience comes from" id="ervaring" >}}
 
 Since {{< feit track_record.sinds >}} we have carried out more than {{< feit track_record.audits >}} audits. That was {{< feit track_record.opdrachten >}} assignments for {{< feit track_record.opdrachtgevers >}} clients, and 40%
-of them came back for a second assignment. Those figures are as of {{< feit track_record.peildatum >}}.
+of them came back for a second assignment.
 
 Our clients include the [Rijksmuseum](https://www.rijksmuseum.nl/en) (the national museum of the Netherlands), the [Van Gogh Museum](https://www.vangoghmuseum.nl/en) and the [Museumvereniging](https://www.museumvereniging.nl) (the association of Dutch museums), the
 provinces of North and South Holland, the municipalities of Amersfoort, 's-Hertogenbosch and Alkmaar, and on

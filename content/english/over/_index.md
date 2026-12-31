@@ -33,7 +33,7 @@ banner:
     - jaar: "2023"
       tekst: "Certified by the International Association of Accessibility Professionals (IAAP): WAS and CPACC"
     - jaar: "2026"
-      tekst: "{{< feit track_record.audits >}}+ audits, {{< feit track_record.opdrachten >}} assignments for {{< feit track_record.opdrachtgevers >}} clients. Measured on {{< feit track_record.peildatum >}}"
+      tekst: "{{< feit track_record.audits >}}+ audits, {{< feit track_record.opdrachten >}} assignments for {{< feit track_record.opdrachtgevers >}} clients"
   button:
     enable: true
     label: "Schedule a call, no obligations"

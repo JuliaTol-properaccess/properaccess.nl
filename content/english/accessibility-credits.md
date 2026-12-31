@@ -139,7 +139,7 @@ in between who passes your question on.
 
 - Answers with explanation, code examples and context
 - We match your background: developers get code, product owners get plain language
-- Since {{< feit track_record.sinds >}} we have carried out more than {{< feit track_record.audits >}} audits, as of {{< feit track_record.peildatum >}}. That is what the
+- Since {{< feit track_record.sinds >}} we have carried out more than {{< feit track_record.audits >}} audits. That is what the
   answers are based on
 - You can attach files, such as a screenshot or a PDF
 - All conversations are kept together in the portal, so you can read back later what was agreed

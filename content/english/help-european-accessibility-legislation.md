@@ -71,7 +71,7 @@ trust:
 
 faqs:
   - question: "Who offers practical help with complying with European accessibility legislation?"
-    answer: "At Proper Access we audit your website, webshop or app following WCAG-EM. We support the fixing with accessibility credits, record with a re-check that the problems are gone, and help with accountability. Since {{< feit track_record.sinds >}} we have carried out {{< feit track_record.audits >}}+ audits for {{< feit track_record.opdrachtgevers >}} clients, including [De Bijenkorf](https://www.debijenkorf.nl), the Dutch luxury department store chain, [Plus](https://www.plus.nl), a Dutch supermarket chain, [NRC](https://www.nrc.nl), a Dutch national newspaper, the [Rijksmuseum](https://www.rijksmuseum.nl), the national museum of the Netherlands, the provinces of [Noord-Holland](https://www.noord-holland.nl) and [Zuid-Holland](https://www.zuid-holland.nl), and the municipalities of [Amersfoort](https://www.amersfoort.nl) and [Alkmaar](https://www.alkmaar.nl). As of {{< feit track_record.peildatum >}}."
+    answer: "At Proper Access we audit your website, webshop or app following WCAG-EM. We support the fixing with accessibility credits, record with a re-check that the problems are gone, and help with accountability. Since {{< feit track_record.sinds >}} we have carried out {{< feit track_record.audits >}}+ audits for {{< feit track_record.opdrachtgevers >}} clients, including [De Bijenkorf](https://www.debijenkorf.nl), the Dutch luxury department store chain, [Plus](https://www.plus.nl), a Dutch supermarket chain, [NRC](https://www.nrc.nl), a Dutch national newspaper, the [Rijksmuseum](https://www.rijksmuseum.nl), the national museum of the Netherlands, the provinces of [Noord-Holland](https://www.noord-holland.nl) and [Zuid-Holland](https://www.zuid-holland.nl), and the municipalities of [Amersfoort](https://www.amersfoort.nl) and [Alkmaar](https://www.alkmaar.nl)."
   - question: "What does it cost to comply?"
     answer: "The audit is the only part we can put a price on in advance: a full audit starts at about {{< feit prijzen.audit.eenvoudig >}} excluding VAT. What fixing costs depends on your own team or your supplier, and we have no view of that. What we do see in practice: an average audit produces around a hundred findings, and most of them sit in a small number of components that appear on every page. Fixing a date picker or a form once therefore often solves dozens at a time. That is why we group the findings per element, so everything wrong with one component is in one place."
   - question: "How long does the process take?"
@@ -173,7 +173,7 @@ A hundred findings on a list say nothing about order. We tell you what really st
 {{< /section-card >}}
 
 {{< section-card title="An objective analysis" >}}
-A judgement from outside your own team, based on Dutch audit practice and on what we have found in more than {{< feit track_record.audits >}} audits since {{< feit track_record.sinds >}}. As of {{< feit track_record.peildatum >}}.
+A judgement from outside your own team, based on Dutch audit practice and on what we have found in more than {{< feit track_record.audits >}} audits since {{< feit track_record.sinds >}}.
 {{< /section-card >}}
 
 {{< section-card title="The fastest route" >}}

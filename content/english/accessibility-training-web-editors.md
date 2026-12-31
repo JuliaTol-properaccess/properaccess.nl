@@ -210,6 +210,5 @@ paginanav:
 <div style="background: #F6F7F9; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em">63</span><span style="font-size: 14px; font-weight: 600; color: #4A5463">Clients</span></div>
 <div style="background: #F6F7F9; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em">40%</span><span style="font-size: 14px; font-weight: 600; color: #4A5463">Repeat clients</span></div>
 </div>
-<p style="margin: 0; font-size: 14px; color: #4A5463">Figures as of {{< feit track_record.peildatum >}}.</p>
 </div>
 </section>
