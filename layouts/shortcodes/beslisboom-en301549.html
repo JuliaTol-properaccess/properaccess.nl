@@ -9,11 +9,22 @@
   mee in de pagina. Het script static/js/beslisboom-en301549.js bouwt de schermen;
   de stijl staat onder "BESLISBOOM EN 301 549" in assets/css/custom.css.
   Controle van alle paden: node scripts/beslisboom-paden.js
+
+  Pdf van de uitkomst (stap 4): maakPdf() in hetzelfde script, met PDFKit uit
+  static/js/vendor/ en Nunito uit static/fonts/pdf/. De pdf is getagd (PDF/UA-1).
+  Testpdf's maken: node scripts/beslisboom-pdf.js, daarna verapdf --flavour ua1.
+
+  E-mail vóór de download (stap 5): downloadBlok() in hetzelfde script. Verstuurt via
+  paFormSubmit (js/form-submit.js, in de footer) met bron beslisboom-en301549; de
+  antwoorden gaan mee in het veld "bericht". Het vinkje nieuws_akkoord staat nooit aan.
 */}}
 {{- $id := .Get "id" | default "beslisboom" -}}
 {{- $kop := .Get "kop" | default "2" -}}
 {{- $data := index site.Data "beslisboom-en301549" -}}
-<div class="bb" id="{{ $id }}" data-beslisboom data-kop="{{ $kop }}">
+<div class="bb" id="{{ $id }}" data-beslisboom data-kop="{{ $kop }}"
+  data-pdfkit="{{ "js/vendor/pdfkit-0.21.0.standalone.js" | relURL }}"
+  data-font-regular="{{ "fonts/pdf/nunito-400.ttf" | relURL }}"
+  data-font-bold="{{ "fonts/pdf/nunito-700.ttf" | relURL }}">
   <script type="application/json">{{ $data | jsonify | safeJS }}</script>
   <div class="bb__scherm">
     <noscript>
