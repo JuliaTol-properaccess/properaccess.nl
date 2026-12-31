@@ -23747,7 +23747,17 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .blog-list,
 .cm-top,
 .ho-intro,
-.ak-hero__inner {
+.ak-hero__inner,
+.ca-hero,
+.ta-hero,
+.gp-section:has(.gp-pill),
+.mo-hero,
+.dn-hero,
+.zwj-hero,
+.rs-hero,
+.klacht,
+.from-body.to-light,
+.offerte-hero {
   padding-top: 3rem !important;
 }
 
@@ -23763,7 +23773,17 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
   .blog-list,
   .cm-top,
   .ho-intro,
-  .ak-hero__inner {
+  .ak-hero__inner,
+  .ca-hero,
+  .ta-hero,
+  .gp-section:has(.gp-pill),
+  .mo-hero,
+  .dn-hero,
+  .zwj-hero,
+  .rs-hero,
+  .klacht,
+  .from-body.to-light,
+  .offerte-hero {
     padding-top: 4.75rem !important;
   }
 }
@@ -23775,8 +23795,63 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .lp-hero__grid,
 .tp-intro__grid,
 .hc-intro,
-.ak-hero__inner {
+.ak-hero__inner,
+.ca-hero__grid,
+.ta-hero__grid,
+.rs-hero .rs-w,
+.gp-section:has(.gp-pill) .gp-split {
   align-items: flex-start !important;
+}
+
+/* Kruimelpaden boven de eyebrow (techniekaudit) hadden eigen ruimte;
+   die gaat eraf zodat de bovenkant van de hero overal gelijk begint. */
+.mo-hero__kenmerken {
+  padding-top: 0 !important;
+  font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+}
+
+.offerte-hero__grid {
+  align-items: start !important;
+}
+
+.klacht__label,
+.gp-pill {
+  display: block !important;
+}
+
+/* Kruimelpad boven de hero (contentaudit, techniekaudit, gemeentepakket,
+   reseller): vanaf 48rem staat het in de witruimte boven de eyebrow, zodat
+   de eyebrow ook hier 76px onder het menu staat. Op mobiel blijft het in
+   de gewone volgorde boven de hero. */
+@media (min-width: 48rem) {
+  .ca,
+  .gp,
+  .ta-hero,
+  .rs-hero {
+    position: relative !important;
+  }
+
+  .ca > .ca-crumbs,
+  .gp > .gp-crumbs {
+    position: absolute !important;
+    top: 1.5rem;
+    left: 0;
+    right: 0;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    z-index: 1;
+  }
+
+  .ta-crumbs,
+  .rs-crumb {
+    position: absolute !important;
+    top: 1.5rem;
+    margin: 0 !important;
+  }
+
+  .rs-crumb ol {
+    margin: 0 !important;
+  }
 }
 
 /* De community-intro had een eigen bovenpadding bovenop die van .cm-top. */
@@ -23796,6 +23871,13 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .ecx-hero .ecx-eyebrow,
 .ak-hero__eyebrow,
 .cm-crumb,
+.ca-hero .ca-pill,
+.ta-badge,
+.gp-pill,
+.zwj-hero__eyebrow,
+.rs-hero .rs-eyebrow,
+.klacht__label,
+.mo-hero__kenmerken span,
 :is(.hero-top .pa-label, .tp-intro .tp-eyebrow, .hc-intro .hc-label, .ho-intro .ho-label):has(+ h1) {
   font-family: 'JetBrains Mono', ui-monospace, monospace !important;
   font-weight: 500 !important;
@@ -23816,12 +23898,19 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 }
 
 .hp-hero__badge::before,
+.ca-hero .ca-pill::before,
+.ta-badge::before,
+.gp-pill::before,
+.zwj-hero__eyebrow::before,
+.rs-hero .rs-eyebrow::before,
+.klacht__label::before,
 .lp-hero .lp-pil::before,
 .ecx-hero .ecx-eyebrow::before {
   content: "/ ";
   content: "/ " / "";
 }
 
-.ecx-hero .ecx-eyebrow > span[aria-hidden="true"] {
+.ecx-hero .ecx-eyebrow > span[aria-hidden="true"],
+.rs-hero .rs-eyebrow > span[aria-hidden="true"] {
   display: none;
 }
