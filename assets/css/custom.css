@@ -18910,47 +18910,64 @@ html.dark .contrast-voorbeeld__swatch {
   padding: 0;
 }
 
+.rad-checks__grid {
+  align-items: start;
+}
+
 .rad-check {
   border: 1px solid #e5e7eb;
   border-radius: 1rem;
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
 }
 
 .rad-check__title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
   font-family: "Plus Jakarta Sans", "Nunito Sans", sans-serif;
   font-size: 1.05rem;
   font-weight: 800;
   color: #1F2937;
-  margin: 0 0 0.625rem;
-  padding-left: 1rem;
-  border-left: 3px solid #A30D4B;
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 1rem;
 }
 
-.rad-check__pro {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: 0.5rem;
-  font-family: "Nunito", "Nunito Sans", sans-serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #004050;
-  background: #F5F5F5;
-  border: 1px solid #D1D5DB;
-  border-radius: 0.25rem;
-  padding: 0.125rem 0.5rem;
-  text-decoration: none;
+.rad-check__title::-webkit-details-marker {
+  display: none;
 }
 
-.rad-check__pro:hover {
+/* Pijltje dat omdraait als de check open staat. */
+.rad-check__title::after {
+  content: "";
+  flex-shrink: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-top: 0.35rem;
+  border-right: 2px solid #A30D4B;
+  border-bottom: 2px solid #A30D4B;
+  transform: rotate(45deg);
+}
+
+.rad-check[open] > .rad-check__title::after {
+  transform: rotate(-135deg);
+  margin-top: 0.6rem;
+}
+
+.rad-check__title:hover {
   color: #A30D4B;
-  border-color: #A30D4B;
 }
 
-.rad-check__pro:focus-visible {
+.rad-check__title:focus-visible {
   outline: 2px solid #A30D4B;
   outline-offset: 2px;
+}
+
+.rad-check__body {
+  display: flex;
+  flex-direction: column;
+  padding: 0 1.5rem 1.5rem;
 }
 
 .rad-check__text {
