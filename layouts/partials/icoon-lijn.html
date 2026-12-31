@@ -1,7 +1,7 @@
 {{- /* Lijnicoon in de stijl van pdf.properaccess.nl: navy lijn 1.9, één magenta accent, geen vlak eromheen.
      Aanroep: partial "icoon-lijn.html" "naam"
           of: partial "icoon-lijn.html" (dict "naam" "slot" "maat" 40 "donker" true)
-     donker: witte lijn, voor een donkere achtergrond.
+     donker: alles wit, ook het accent, voor een donkere achtergrond.
      In content: shortcode {{< icoon "naam" >}} of {{< icoon "naam" "donker" >}}. */ -}}
 {{- $naam := . -}}
 {{- $maat := 34 -}}
@@ -55,7 +55,7 @@
   "slot" (printf `<rect x="15" y="27" width="30" height="20" rx="3"/><path d="M21 27v-6a9 9 0 0 1 18 0v6"/><path d="M30 34v6" stroke="%s"/>` $m)
 -}}
 {{- with index $paden $naam -}}
-<svg class="icoon-lijn" focusable="false" width="{{ $maat }}" height="{{ $maat }}" viewBox="10 10 40 40" aria-hidden="true" fill="none" stroke="{{ if $donker }}#ffffff{{ else }}#1F2937{{ end }}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{{ . | safeHTML }}</svg>
+<svg class="icoon-lijn" focusable="false" width="{{ $maat }}" height="{{ $maat }}" viewBox="10 10 40 40" aria-hidden="true" fill="none" stroke="{{ if $donker }}#ffffff{{ else }}#1F2937{{ end }}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{{ cond $donker (replace . $m "#ffffff") . | safeHTML }}</svg>
 {{- else -}}
 {{- errorf "icoon-lijn: onbekend icoon %q" $naam -}}
 {{- end -}}
