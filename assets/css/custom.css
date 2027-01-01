@@ -23993,3 +23993,6 @@ html[lang|="en"] :is(.hp-hero__badge, .hp-trust__label, .hp-vp__eyebrow, .hp-ins
 .rad-caveat__icon--lijn { width: auto; height: auto; background: none; border-radius: 0; line-height: 0; }
 .rad-promise__icon--lijn svg,
 .rad-caveat__icon--lijn svg { width: 34px; height: 34px; }
+/* .hp-hero__visual svg rekt elke svg op tot 420px; lijniconen in de hero houden hun eigen maat. */
+.hp-hero__visual svg.icoon-lijn { width: 34px; height: 34px; max-width: none; margin: 0; }
+.hp-hero__visual .hp-service-card__icon--lijn { justify-content: flex-start; }
