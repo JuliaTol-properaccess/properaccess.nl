@@ -88,7 +88,7 @@ Artikelen per onderdeel van een PDF: wat het is, waarom een schermlezer het nodi
 - [Waarom een PDF toegankelijk maken zo lastig is](https://www.properaccess.nl/blog/waarom-een-pdf-toegankelijk-maken-lastig-is/): Wat je op de pagina ziet, staat niet altijd zo in het bestand. Een overzicht van de lastige situaties die we tegenkomen in PDF's van klanten.
 - [Hoe maak je een citaat in een PDF-document (en waarom dat belangrijk is voor toegankelijkheid)](https://www.properaccess.nl/blog/citaat-in-toegankelijke-pdf/): Leer hoe je een citaat correct tagt in een toegankelijke PDF. Praktische uitleg voor webredacties volgens WCAG-richtlijnen.
 - [Hoe herken je niet-getagde tekst in een PDF](https://www.properaccess.nl/blog/hoe-herken-je-niet-getagde-tekst-in-een-pdf/): Leer hoe je niet-getagde tekst in een PDF herkent met PAC. Praktische uitleg voor webredacties volgens WCAG 1.3.1.
-- [PDF-tool van Proper Access](https://pdf.properaccess.nl/): zet een tagstructuur in een PDF die er geen had; nu in besloten test
+- [PDF-tool van Proper Access](https://pdf.properaccess.nl/): zet een tagstructuur in een PDF die er geen had
 
 ## Over ons
 
