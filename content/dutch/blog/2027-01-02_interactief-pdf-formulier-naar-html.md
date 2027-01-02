@@ -95,4 +95,18 @@ Die HTML geef je aan je developer of aan de leverancier van je formulierenbouwer
 - de rekenregels en de velden die pas na een keuze verschijnen opnieuw bouwen, want scripts uit de PDF neemt de tool niet over;
 - het versturen, opslaan en bevestigen regelen, met je IT-afdeling en je privacyfunctionaris.
 
-Niemand in je team hoeft de formulieren dan over te typen. Wil je zien wat de tool van jouw formulier maakt? Upload het in [de PDF-tool](https://pdf.properaccess.nl/).
+Niemand in je team hoeft de formulieren dan over te typen.
+
+## Een voorbeeld om te downloaden
+
+We hebben een voorbeeldformulier gemaakt: een aanvraag voor een parkeervergunning van een verzonnen gemeente. Het formulier is gemaakt in LibreOffice Writer en opgeslagen als PDF met invulvelden. Daarna hebben we het door de PDF-tool gehaald en in de editor de namen van de velden nagekeken. De tool nam de technische namen uit het bestand over, zoals "email" en "soort". Die hebben we veranderd in "E-mailadres" en "Voor wie is de vergunning?".
+
+[Download het voorbeeld (zip, 73 kB)](/downloads/voorbeeld-pdf-formulier.zip). Daarin zitten drie mappen:
+
+- PDF_Origineel: het formulier zoals het uit LibreOffice kwam;
+- PDF_Toegankelijk/pdf: de toegankelijke PDF in de oorspronkelijke opmaak, met de invulvelden;
+- PDF_Toegankelijk/html: de HTML-pagina.
+
+In de HTML zie je elk label twee keer. Eerst als tekst uit de PDF, zoals "Voorletters:", en daarna in de regel van het veld: "Voorletters: invulveld, leeg". Onder de keuzerondjes staan de keuzes, omdat ze in deze PDF als gewone tekst staan.
+
+Wil je zien wat de tool van jouw formulier maakt? Upload het in [de PDF-tool](https://pdf.properaccess.nl/).
