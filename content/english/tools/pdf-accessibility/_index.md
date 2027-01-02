@@ -13,8 +13,7 @@ doelgroep:
 
 You can check a PDF with our PDF tool at
 [pdf.properaccess.nl](https://pdf.properaccess.nl/controleren), for free and without an account. The
-tool is mostly in Dutch. Repairing a PDF and converting it to HTML sit in the same tool. The tool is
-ours and in closed testing at the moment. Your document goes to our own server in Germany and leaves it as soon as the check
+tool is mostly in Dutch. Repairing a PDF and converting it to HTML sit in the same tool. Your document goes to our own server in Germany and leaves it as soon as the check
 is done.
 
 Want to know whether your PDF has to be accessible in the Netherlands, or have an auditor look at
@@ -55,8 +54,7 @@ tool does not allow it either: it tells your browser to load files from our own 
 
 ## The step after the check
 
-Repairing sits in the same tool and is in closed testing at the moment, with access arranged per
-organisation.
+Repairing sits in the same tool.
 
 You upload a PDF and you get **your own document back**, with a tag structure where there was none
 and with the title, the language and the matching viewer settings written in. Same pages, same
