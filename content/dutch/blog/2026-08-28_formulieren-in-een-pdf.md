@@ -29,6 +29,8 @@ Voor iemand met een schermlezer is een veld pas bruikbaar als twee dingen kloppe
 
 ## Waar je het oplost
 
-Geef elk veld een naam en een knopinfo in het programma waarin je het formulier maakt. Die knopinfo is wat een schermlezer voorleest; in Acrobat staat hij bij de eigenschappen van het veld.
+Geef elk veld een naam en een knopinfo in het programma waarin je het formulier maakt. Die knopinfo is wat een schermlezer voorleest.
 
-Zelf hebben we een tool gebouwd die PDF's repareert. [Controleer je PDF met onze PDF-tool](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account, en je ziet per onderwerp wat er in je PDF ontbreekt.
+Heb je alleen de PDF, dan geef je de velden een naam in [onze PDF-tool](https://pdf.properaccess.nl/). De editor stelt per veld een naam voor. Die haalt hij uit de naam die al in het veld staat, uit het label naast of boven het veld, of uit de kopcellen als het veld in een tabel staat. Jij kijkt de naam na. In de PDF die je daarna exporteert, staat elk veld in de structuur, met die naam. Wil je eerst weten wat er ontbreekt? [Controleer je PDF](https://pdf.properaccess.nl/controleren): dat is gratis en zonder account.
+
+Wil je het formulier naar je website overzetten? Lees dan [Een invulbaar PDF-formulier omzetten naar HTML](/blog/interactief-pdf-formulier-naar-html/).
