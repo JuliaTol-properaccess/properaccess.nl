@@ -45,11 +45,17 @@ prijzen:
     strippen_100: 2000
     losse_vraag: 37.50
   uurtarief: 150
-  # Training voor webredacteuren, per deelnemer. Dagdeel = één onderwerp; dag = beide dagdelen.
-  # Zelfde prijs online en op kantoor (Julia, 10 december 2026).
+  # Trainingen, per deelnemer, excl. btw. Zelfde prijs online en op kantoor (Julia, 10 december 2026).
+  # dagdeel = webcontent (incl. 1 jaar WCAG Radar).
+  # pdf_dagdeel = "Van Word naar toegankelijke PDF" en "PDF's repareren met de PDF-tool",
+  #   elk incl. 1 jaar PDF-tool; € 795 omdat die licentie erbij zit (Julia, 2 januari 2027).
+  # Combinatie op één dag = som van de twee dagdelen, afgerond op 95 (zo kwam ook de oude € 1.195 tot stand):
+  # dag = webcontent + een PDF-dagdeel; dag_pdf = de twee PDF-dagdelen.
   training_webredactie:
     dagdeel: 595
-    dag: 1195
+    pdf_dagdeel: 795
+    dag: 1395
+    dag_pdf: 1595
 
 # Hercontrole: één zit in de prijs van elke audit, binnen zoveel weken na oplevering van het rapport.
 # Gebruik: {{< feit hercontrole >}} geeft "12 weken" (NL) of "12 weeks" (EN).

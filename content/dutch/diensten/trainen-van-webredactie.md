@@ -8,7 +8,7 @@ slug: "trainen-van-webredactie"
 url: "/trainen-van-webredactie/"
 layout: "training"
 translationKey: "training-webredactie"
-lastmod: 2026-11-05
+lastmod: 2027-01-02
 description: "Praktische training digitale toegankelijkheid voor webredacties. Leer toegankelijke webcontent en PDF's maken met direct toepasbare kennis."
 keywords:
   - training digitale toegankelijkheid webredactie
@@ -19,7 +19,7 @@ service:
   serviceType: "WCAG-training voor webredactie"
   price:
     amount: 595
-    description: "Per dagdeel {{< feit prijzen.training_webredactie.dagdeel >}} per deelnemer. Beide dagdelen op één dag: {{< feit prijzen.training_webredactie.dag >}} per deelnemer. Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij de organisatie op kantoor. Alle prijzen exclusief btw."
+    description: "Dagdeel webcontent {{< feit prijzen.training_webredactie.dagdeel >}} per deelnemer. Dagdeel PDF {{< feit prijzen.training_webredactie.pdf_dagdeel >}} per deelnemer. Webcontent en een PDF-dagdeel op één dag: {{< feit prijzen.training_webredactie.dag >}}. De twee PDF-dagdelen op één dag: {{< feit prijzen.training_webredactie.dag_pdf >}}. Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij de organisatie op kantoor. Alle prijzen exclusief btw."
   isCourse: true
   courseMode: "onsite"
   duration: "PT1D"
@@ -43,8 +43,8 @@ trust:
     - "Toegankelijke PDF's"
 
 paginanav:
-  - { label: "Twee trainingen", id: "trainingen" }
-  - { label: "Beide op één dag", id: "beide" }
+  - { label: "Drie trainingen", id: "trainingen" }
+  - { label: "Twee op één dag", id: "beide" }
   - { label: "Whitepaper", id: "whitepaper" }
   - { label: "Aanpak", id: "aanpak" }
   - { label: "Offerte", id: "contact" }
@@ -95,19 +95,19 @@ paginanav:
 <span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Alt-teksten</span>
 <span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Linkteksten</span>
 <span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Kleurcontrast</span>
-<span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Toegankelijke pdf's</span>
+<span style="font-weight: 700; font-size: 15px; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 6px 16px">Toegankelijke PDF's</span>
 </div>
 </section>
 
 {{< pagina-nav >}}
 
-<!-- TWEE TRAININGEN -->
+<!-- DRIE TRAININGEN -->
 <section id="trainingen" style="background: #F6F7F9">
 <div style="max-width: 1240px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
 <span class="pa-label" style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #A30D4B">Aanbod</span>
-<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Twee trainingen, twee doelgroepen</h2>
-<p style="margin: 0; color: #4A5463">Allebei een dagdeel van 3,5 uur met maximaal 8 deelnemers. Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor.</p>
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Drie trainingen, drie doelgroepen</h2>
+<p style="margin: 0; color: #4A5463">Elk een dagdeel van 3,5 uur met maximaal 8 deelnemers. Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
 
@@ -133,10 +133,10 @@ paginanav:
 <div style="background: #ffffff; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <span class="pa-label" style="font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B">Voor makers van documenten</span>
-<h3 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2">Van Word naar toegankelijke pdf</h3>
-<p style="margin: 0; color: #4A5463; font-size: 16px">Voor redacteuren die rapporten, verslagen of folders als pdf maken vanuit Word. We maken vooraf een toegankelijk Word-sjabloon in jullie huisstijl.</p>
+<h3 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2">Van Word naar toegankelijke PDF</h3>
+<p style="margin: 0; color: #4A5463; font-size: 16px">Voor redacteuren die rapporten, verslagen of folders als PDF maken vanuit Word. We maken vooraf een toegankelijk Word-sjabloon in jullie huisstijl.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid #E3E6EB; border-bottom: 1px solid #E3E6EB"><div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">{{< feit prijzen.training_webredactie.dagdeel >}}</span><span style="font-size: 15px; color: #4A5463">per deelnemer, excl. btw</span></div><span style="font-size: 15px; color: #4A5463">Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor.</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid #E3E6EB; border-bottom: 1px solid #E3E6EB"><div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">{{< feit prijzen.training_webredactie.pdf_dagdeel >}}</span><span style="font-size: 15px; color: #4A5463">per deelnemer, excl. btw</span></div><span style="font-size: 15px; color: #4A5463">Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor.</span></div>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Een toegankelijk Word-sjabloon in jullie huisstijl</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Structuur met koppen, lijsten en tussenkoppen</li>
@@ -145,22 +145,49 @@ paginanav:
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Inhoud logisch ordenen voor schermlezers</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Onder begeleiding je eigen document controleren</li>
 </ul>
-<div style="background: #FBEFF4; border-radius: 14px; padding: 16px 18px; font-size: 15px; line-height: 1.5"><strong>Inclusief 1 jaar onze pdf-tool.</strong> De licentie staat op naam van de deelnemer. Het is geen domeinlicentie.</div>
+<div style="background: #FBEFF4; border-radius: 14px; padding: 16px 18px; font-size: 15px; line-height: 1.5"><strong>Inclusief 1 jaar onze <a href="https://pdf.properaccess.nl/">PDF-tool</a>.</strong> De licentie staat op naam van de deelnemer. Het is geen domeinlicentie.</div>
 <a href="/contact/" style="margin-top: auto; align-self: flex-start; background: #A30D4B; color: #ffffff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 24px; min-height: 48px; display: flex; align-items: center">Vraag een offerte aan</a>
+</div>
+
+<div style="background: #ffffff; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span class="pa-label" style="font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A30D4B">Voor gebruikers van de PDF-tool</span>
+<h3 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2">PDF's repareren met de PDF-tool</h3>
+<p style="margin: 0; color: #4A5463; font-size: 16px">Voor wie PDF's toegankelijk moet maken die er al zijn, ook als het Word-bestand ontbreekt. Je werkt de hele training in onze PDF-tool.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid #E3E6EB; border-bottom: 1px solid #E3E6EB"><div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">{{< feit prijzen.training_webredactie.pdf_dagdeel >}}</span><span style="font-size: 15px; color: #4A5463">per deelnemer, excl. btw</span></div><span style="font-size: 15px; color: #4A5463">Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor.</span></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Je PDF in de editor van de tool zetten</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Bij elke regel de juiste soort kiezen, zoals Kop 2 of Alinea</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Alt-teksten schrijven, of een afbeelding decoratief maken</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Tabellen met een bijschrift en kopcellen</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>De meldingen van de structuurcontrole oplossen</li>
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Onder begeleiding je eigen PDF repareren</li>
+</ul>
+<div style="background: #FBEFF4; border-radius: 14px; padding: 16px 18px; font-size: 15px; line-height: 1.5"><strong>Inclusief 1 jaar onze <a href="https://pdf.properaccess.nl/">PDF-tool</a>.</strong> De licentie staat op naam van de deelnemer. Het is geen domeinlicentie.</div>
+<a href="/training-pdf-tool/" style="margin-top: auto; align-self: flex-start; background: #A30D4B; color: #ffffff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: 0 24px; min-height: 48px; display: flex; align-items: center">Bekijk het programma</a>
 </div>
 
 </div>
 
 <!-- combi -->
 <div id="beide" style="scroll-margin-top: 6rem; background: linear-gradient(100deg, #1F2937 55%, #3B2440); color: #ffffff; border-radius: 24px; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15">Of beide trainingen op één dag</h3>
-<p style="margin: 0; color: #D3D9E1; font-size: 16px">'s Ochtends webcontent, 's middags pdf's, met lunch ertussen. De uitleg over WCAG doen we maar één keer, dus er blijft meer tijd over om te oefenen. Je krijgt allebei de licenties.</p>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 34px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15">Of twee trainingen op één dag</h3>
+<p style="margin: 0; color: #D3D9E1; font-size: 16px">'s Ochtends het ene dagdeel, 's middags het andere, met lunch ertussen. De uitleg over WCAG doen we maar één keer, dus er blijft meer tijd over om te oefenen. Je krijgt de licenties van allebei.</p>
+<p style="margin: 0; color: #ffffff; font-size: 15px">Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor. Op kantoor is de lunch inbegrepen.</p>
 </div>
-<div style="flex: 0 1 300px; background: rgba(255,255,255,0.07); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<div style="flex: 1 1 500px; min-width: 0; display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 240px; background: rgba(255,255,255,0.07); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 15px; font-weight: 700">Webcontent en een PDF-training</span>
 <span style="font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05">{{< feit prijzen.training_webredactie.dag >}}</span>
 <span style="font-size: 14px; color: #D3D9E1">per deelnemer, excl. btw</span>
-<span style="margin-top: 10px; font-size: 15px; color: #ffffff">Online, op ons kantoor in {{< feit kantoren.tweede_kantoor.plaats >}} of bij jullie op kantoor. Op kantoor is de lunch inbegrepen.</span>
+</div>
+<div style="flex: 1 1 240px; background: rgba(255,255,255,0.07); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 15px; font-weight: 700">Van Word naar PDF en PDF's repareren</span>
+<span style="font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05">{{< feit prijzen.training_webredactie.dag_pdf >}}</span>
+<span style="font-size: 14px; color: #D3D9E1">per deelnemer, excl. btw</span>
+</div>
 </div>
 </div>
 </div>

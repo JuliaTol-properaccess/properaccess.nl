@@ -21,7 +21,7 @@ service:
   serviceType: "WCAG training for web editors"
   price:
     amount: 595
-    description: "Per half day {{< feit prijzen.training_webredactie.dagdeel >}} per participant. Both half days in one day: {{< feit prijzen.training_webredactie.dag >}} per participant. Online, at our office in {{< feit kantoren.tweede_kantoor.plaats >}} or at your office. All prices excluding VAT."
+    description: "Web content half day {{< feit prijzen.training_webredactie.dagdeel >}} per participant. PDF half day {{< feit prijzen.training_webredactie.pdf_dagdeel >}} per participant. Both half days in one day: {{< feit prijzen.training_webredactie.dag >}} per participant. Online, at our office in {{< feit kantoren.tweede_kantoor.plaats >}} or at your office. All prices excluding VAT."
   isCourse: true
   courseMode: "onsite"
   duration: "PT1D"
@@ -137,7 +137,7 @@ paginanav:
 <h3 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2">From Word to accessible PDF</h3>
 <p style="margin: 0; color: #4A5463; font-size: 16px">For editors who create reports, minutes or brochures as PDFs from Word. Before the training we build an accessible Word template in your house style.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid #E3E6EB; border-bottom: 1px solid #E3E6EB"><div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">{{< feit prijzen.training_webredactie.dagdeel >}}</span><span style="font-size: 15px; color: #4A5463">per participant, excl. VAT</span></div><span style="font-size: 15px; color: #4A5463">Online, at our office in {{< feit kantoren.tweede_kantoor.plaats >}} or at your office.</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding: 18px 0; border-top: 1px solid #E3E6EB; border-bottom: 1px solid #E3E6EB"><div style="display: flex; align-items: baseline; gap: 10px"><span style="font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1">{{< feit prijzen.training_webredactie.pdf_dagdeel >}}</span><span style="font-size: 15px; color: #4A5463">per participant, excl. VAT</span></div><span style="font-size: 15px; color: #4A5463">Online, at our office in {{< feit kantoren.tweede_kantoor.plaats >}} or at your office.</span></div>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>An accessible Word template in your house style</li>
 <li style="display: flex; gap: 10px; align-items: flex-start"><svg style="flex: 0 0 auto; margin-top: 3px" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A30D4B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 5 5 9-10"></path></svg>Structure with headings, subheadings and lists</li>
