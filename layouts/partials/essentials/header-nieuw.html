@@ -21,6 +21,9 @@
 
   Tools is sinds 20-12-2026 een knop met een submenu: PDF-tool, WCAG Radar en
   Alle tools. Academy en Community staan sindsdien als eigen link in het menu.
+  Sinds 02-01-2027 is ook Academy een knop met een submenu: de online lessen en de drie
+  trainingen. De losse link "Training" is toen uit de balk gehaald. Elk submenu krijgt
+  een eigen id (hn-sub-<label>), omdat er nu twee zijn.
 
   Actieve link: aria-current="page" als de link precies naar deze pagina gaat,
   aria-current="true" als deze pagina eronder valt (een blogartikel onder
@@ -38,13 +41,16 @@
 {{ if $nl }}
 {{ $links = slice
   (dict "label" "Onderzoek" "href" "/toegankelijkheidsonderzoek/" "onder" (slice "/toegankelijkheidsonderzoek/" "/contentaudit/" "/techniekaudit/"))
-  (dict "label" "Training" "href" "/trainen-van-webredactie/" "onder" (slice "/trainen-van-webredactie/"))
   (dict "label" "Tools" "href" "/tools/" "onder" (slice "/tools/") "kinderen" (slice
     (dict "label" "PDF-tool" "href" "https://pdf.properaccess.nl/")
     (dict "label" "WCAG Radar" "href" "/tools/wcag-radar/")
     (dict "label" "Alle tools" "href" "/tools/")))
   (dict "label" "Blog" "href" "/blog/" "onder" (slice "/blog/" "/categories/" "/eaa/"))
-  (dict "label" "Academy" "href" "/academy/" "onder" (slice "/academy/"))
+  (dict "label" "Academy" "href" "/academy/" "onder" (slice "/academy/" "/trainen-van-webredactie/" "/training-pdf-tool/" "/training-devteams/") "kinderen" (slice
+    (dict "label" "Online lessen" "href" "/academy/")
+    (dict "label" "Training webredactie" "href" "/trainen-van-webredactie/")
+    (dict "label" "Training PDF-tool" "href" "/training-pdf-tool/")
+    (dict "label" "Training devteams" "href" "/training-devteams/")))
   (dict "label" "Community" "href" "/community/" "onder" (slice "/community/"))
   (dict "label" "Over ons" "href" "/auditbureau-digitale-toegankelijkheid/" "onder" (slice "/auditbureau-digitale-toegankelijkheid/"))
   (dict "label" "Contact" "href" "/contact/" "onder" (slice "/contact/"))
@@ -86,11 +92,11 @@
           {{ $label := .label }}
           {{ with .kinderen }}
             <li class="hn__sub" data-hn-sub>
-              <button type="button" class="hn__link hn__subknop{{ with $huidig }} is-huidig{{ end }}" aria-expanded="false" aria-controls="hn-sub-tools">
+              <button type="button" class="hn__link hn__subknop{{ with $huidig }} is-huidig{{ end }}" aria-expanded="false" aria-controls="hn-sub-{{ urlize $label }}">
                 {{ $label }}
                 <svg class="hn__pijl" width="12" height="12" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
-              <ul class="hn__sublijst" id="hn-sub-tools">
+              <ul class="hn__sublijst" id="hn-sub-{{ urlize $label }}">
                 {{ range . }}
                   <li><a class="hn__sublink" href="{{ .href }}"{{ if eq $hier .href }} aria-current="page"{{ end }}>{{ .label }}</a></li>
                 {{ end }}
