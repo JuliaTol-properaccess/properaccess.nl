@@ -29,6 +29,6 @@ For someone with a screen reader, a field can only be used if two things are rig
 
 ## Where you fix it
 
-Give every field a name and a tooltip in the program in which you make the form. That tooltip is what a screen reader reads out; in Acrobat it is in the properties of the field.
+Give every field a name and a tooltip in the program in which you make the form. That tooltip is what a screen reader reads out.
 
-We built a tool that repairs PDFs. [Check your PDF with our PDF tool](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free, needs no account, and shows per topic what is missing in your PDF.
+If you only have the PDF, you name the fields in [our PDF tool](https://pdf.properaccess.nl/taal/en). The editor suggests a name for every field. It takes that name from the name already in the field, from the label next to or above the field, or from the header cells when the field is in a table. You check the name. In the PDF you then export, every field is in the structure, with that name. Want to know first what is missing? [Check your PDF](https://pdf.properaccess.nl/taal/en?terug=/controleren): it is free and needs no account.
