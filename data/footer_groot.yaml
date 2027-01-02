@@ -5,6 +5,7 @@
 # trainingen sinds 8 oktober 2026 weer actief aan, in dagdelen.
 # /training-devteams/ staat er bewust niet in en blijft bereikbaar via de
 # contentpagina's.
+# Training PDF-tool staat er sinds 02-01-2027 in (Julia).
 # Op 16-11-2026 gingen er 16 links uit (losse tools, quizzen, Mini-audit,
 # Strippenkaart, abonnement, testen tijdens de bouw en enkele kennispagina's).
 
@@ -15,6 +16,7 @@ kolommen:
       - { naam: "Monitoring van je website", url: "/automatische-monitoring/" }
       - { naam: "App-audit", url: "/app-toegankelijkheid-testen/" }
       - { naam: "Training webredactie", url: "/trainen-van-webredactie/" }
+      - { naam: "Training PDF-tool", url: "/training-pdf-tool/" }
       - { naam: "Contentaudit", url: "/contentaudit/" }
       - { naam: "Techniekaudit", url: "/techniekaudit/" }
       - { naam: "Hercontrole", url: "/hercontrole/" }
